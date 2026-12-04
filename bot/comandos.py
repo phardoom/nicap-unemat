@@ -135,7 +135,7 @@ def _comando(
         prefs = _garantir(estado, chat_id)
         if comando == "/start":
             for op in oportunidades_urgentes(dados.get("oportunidades") or [], agora):
-                nivel = classificar_prazo(op.get("prazo"), agora)["chave"]
+                nivel = classificar_prazo(op.get("prazo"), agora, bool(op.get("fluxo_continuo")))["chave"]
                 prefs.setdefault("lembretes", {}).setdefault(op["id"], [])
                 if nivel not in prefs["lembretes"][op["id"]]:
                     prefs["lembretes"][op["id"]].append(nivel)

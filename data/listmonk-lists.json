@@ -1,0 +1,156 @@
+{
+ "base_url": "https://nicap.srv1910845.hstgr.cloud",
+ "endpoint": "/api/public/subscription",
+ "listas": [
+  {
+   "uuid": "2fd9de33-b9df-4864-86b4-812761350b3c",
+   "name": "Geral – todas as oportunidades",
+   "tipo": "geral"
+  },
+  {
+   "uuid": "6f0360d2-dea6-4187-80e0-09b21538c7be",
+   "name": "Segmento 01 – Ensino de graduação",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "691f7696-c634-4aea-b196-5439e6c090dd",
+   "name": "Segmento 02 – Pesquisa científica",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "c26ec1c7-7977-453b-bb3f-716dc8f38ff0",
+   "name": "Segmento 03 – Pós-graduação",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "ba41c984-7c6b-4ced-8c50-aba331598290",
+   "name": "Segmento 04 – Extensão universitária",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "5c2fe61a-c1d5-4d48-aa5a-af387d621973",
+   "name": "Segmento 05 – Infraestrutura",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "8f4f1f7d-5b13-4d58-a659-882702717c62",
+   "name": "Segmento 06 – Tecnologia e inovação",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "50d32b8b-bdd0-4311-a4b9-9900afcd233a",
+   "name": "Segmento 07 – Agronegócio",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "77b07bb4-1228-47e7-a175-4e3e8d3e4169",
+   "name": "Segmento 08 – Agricultura familiar",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "60ec94ba-585b-4e85-aa02-9e654adf8d43",
+   "name": "Segmento 09 – Meio ambiente",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "df3f10fa-ca72-4292-8a9c-2b8d00d22a49",
+   "name": "Segmento 10 – Saúde",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "917ceaf3-bf72-4d39-a1be-7074429d0c1d",
+   "name": "Segmento 11 – Educação básica",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "b0e61f6d-0109-46e6-a6fa-a6b7cba2931b",
+   "name": "Segmento 12 – Cultura e patrimônio",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "f9fb3c78-fdef-4e0c-b800-8e2200c5ac27",
+   "name": "Segmento 13 – Assistência estudantil",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "7d1fee8b-b83e-41ba-912e-8f58bdedd282",
+   "name": "Segmento 14 – Internacionalização",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "89d7b025-2c9c-4b61-aa64-365d83cbf719",
+   "name": "Segmento 15 – Gestão pública",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "6d110b92-a575-4992-bc7a-4b8e541a081a",
+   "name": "Segmento 16 – Desenvolvimento regional",
+   "tipo": "segmento"
+  },
+  {
+   "uuid": "8b790470-0d58-43c7-9433-fc7d7ad4d82f",
+   "name": "Câmpus – Cáceres",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "4d320888-4ac5-4360-b4d3-2482f78d883f",
+   "name": "Câmpus – Sinop",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "fb8347cc-bfd9-4380-8a41-e80d168f6049",
+   "name": "Câmpus – Tangará da Serra",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "3f5024fc-bcce-47da-af46-9b152c26d12e",
+   "name": "Câmpus – Alta Floresta",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "84fa5468-81ba-432b-ac7e-dd87b4eba03a",
+   "name": "Câmpus – Nova Xavantina",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "dda32911-81bd-479f-8406-19712f689bca",
+   "name": "Câmpus – Barra do Bugres",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "15acca44-f9ae-408f-8fa1-558f8472325c",
+   "name": "Câmpus – Colíder",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "3f9ec544-d61c-4d35-bd3f-20afee31936e",
+   "name": "Câmpus – Juara",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "9f7857b9-b822-4622-88da-c05daea4bcc0",
+   "name": "Câmpus – Pontes e Lacerda",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "4487c898-4065-4420-9439-15c7cfc996bc",
+   "name": "Câmpus – Alto Araguaia",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "9e632542-cec2-42f8-ab06-ba68a7b02761",
+   "name": "Câmpus – Luciara",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "3122f41f-d59d-41e5-ae17-b6494f3265e3",
+   "name": "Câmpus – Diamantino",
+   "tipo": "campus"
+  },
+  {
+   "uuid": "8641284b-3859-403b-941c-3482b639e526",
+   "name": "Câmpus – Nova Mutum",
+   "tipo": "campus"
+  }
+ ]
+}

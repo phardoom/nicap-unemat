@@ -17,6 +17,7 @@ from bot.filtros import (  # noqa: E402
     lembretes_pendentes,
     oportunidades_urgentes,
 )
+from bot.prazos import classificar_prazo  # noqa: E402
 
 FUSO = ZoneInfo("America/Cuiaba")
 
@@ -75,6 +76,16 @@ class TestLembretes(unittest.TestCase):
         ids = [op["id"] for op in oportunidades_urgentes(OPS, agora)]
         self.assertEqual(ids, ["a", "d", "b"])
         self.assertNotIn("c", ids)
+
+    def test_fluxo_continuo_nao_e_urgente(self):
+        agora = dt.datetime(2026, 12, 4, 12, 0, tzinfo=FUSO)
+        continuo = _op("rufford", [9], ["Cáceres"], None)
+        continuo["fluxo_continuo"] = True
+        ids = [op["id"] for op in oportunidades_urgentes([*OPS, continuo], agora)]
+        self.assertNotIn("rufford", ids)
+        classif = classificar_prazo(None, agora, fluxo_continuo=True)
+        self.assertEqual(classif["chave"], "continuo")
+        self.assertFalse(classif["urgente"])
 
     def test_nao_reenvia_lembrete_do_mesmo_nivel(self):
         agora = dt.datetime(2026, 12, 4, 12, 0, tzinfo=FUSO)

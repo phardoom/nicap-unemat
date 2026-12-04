@@ -30,7 +30,11 @@ def ids_novos(atuais: Iterable[str], known: Iterable[str] | None) -> list[str]:
 
 
 def oportunidades_urgentes(ops: list[dict[str, Any]], agora) -> list[dict[str, Any]]:
-    urgentes = [op for op in ops if classificar_prazo(op.get("prazo"), agora)["urgente"]]
+    urgentes = [
+        op
+        for op in ops
+        if classificar_prazo(op.get("prazo"), agora, bool(op.get("fluxo_continuo")))["urgente"]
+    ]
 
     def chave(op: dict[str, Any]):
         data = parse_prazo(op.get("prazo"), agora)
@@ -50,7 +54,7 @@ def lembretes_pendentes(
     for op in oportunidades_urgentes(ops, agora):
         if not combina_preferencias(op, prefs):
             continue
-        nivel = classificar_prazo(op.get("prazo"), agora)["chave"]
+        nivel = classificar_prazo(op.get("prazo"), agora, bool(op.get("fluxo_continuo")))["chave"]
         if nivel in (ja_enviados.get(op["id"]) or []):
             continue
         pendentes.append((op, nivel))

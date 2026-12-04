@@ -4,17 +4,31 @@
     "orgao_proponente": "NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT",
     "data_referencia": "2026-12-04",
     "fuso_usuario": "America/Cuiaba",
-    "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital.",
+    "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 21,
-      "descartadas": 15,
-      "oportunidades_verificadas": 19,
-      "oportunidades_a_confirmar": 2,
+      "oportunidades": 28,
+      "descartadas": 39,
+      "oportunidades_verificadas": 27,
+      "oportunidades_a_confirmar": 1,
       "segmentos": 16,
       "campus": 13,
       "grupos_fonte": 7,
-      "portais_monitorados": 14
+      "portais_monitorados": 102,
+      "oportunidades_fluxo_continuo": 1,
+      "novas_por_bloco": {
+        "t12u": 6,
+        "t8u": 1,
+        "t7u": 0,
+        "t9u": 0,
+        "t10u": 0,
+        "t11u": 0
+      },
+      "portais_por_acesso": {
+        "parcial": 17,
+        "carregou": 75,
+        "nao_carregou": 10
+      }
     },
     "segmentos": [
       {
@@ -276,98 +290,1122 @@
         "prioridade": "Muito alta",
         "url": "https://www.finep.gov.br/oportunidades",
         "acesso": "parcial",
-        "observacao": "A listagem de oportunidades é dinâmica e não renderiza fora do navegador. Foram lidas as páginas individuais de COOPERAMAIS, PRONINC e pesquisa para o SUS; pode haver outras não listadas."
+        "observacao": "A listagem de oportunidades é dinâmica e não renderiza fora do navegador. Foram lidas as páginas individuais de COOPERAMAIS, PRONINC e pesquisa para o SUS; pode haver outras não listadas.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
       },
       {
         "nome": "FAPEMAT",
         "prioridade": "Muito alta",
         "url": "https://www.fapemat.mt.gov.br/pt/editais_1",
         "acesso": "carregou",
-        "observacao": "Os 3 editais listados como abertos estão com prazos vencidos: PIETec 05/2026 (04/09), Centelha 3 (fases encerradas) e Laboratórios Multiusuários 009/2022 (só rerratificação de execução). Nenhuma chamada aberta."
+        "observacao": "Os 3 editais listados como abertos estão com prazos vencidos: PIETec 05/2026 (04/09), Centelha 3 (fases encerradas) e Laboratórios Multiusuários 009/2022 (só rerratificação de execução). Nenhuma chamada aberta.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
       },
       {
         "nome": "Transferegov",
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/transferegov/pt-br",
         "acesso": "parcial",
-        "observacao": "Lidos os programas discricionários de MT pela API pública de dados abertos (inclusive janelas de emenda). Cronogramas de emendas do portal carregam por script e não foram lidos; o módulo de transferências especiais não foi consultado."
+        "observacao": "Lidos os programas discricionários de MT pela API pública de dados abertos (inclusive janelas de emenda). Cronogramas de emendas do portal carregam por script e não foram lidos; o módulo de transferências especiais não foi consultado.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
       },
       {
         "nome": "CAPES",
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
         "acesso": "carregou",
-        "observacao": "Lista de editais abertos e páginas dos programas lidas; só 2 têm prazo futuro aderente (APCN e Cátedra Jorge Amado)."
+        "observacao": "Lista de editais abertos e páginas dos programas lidas; só 2 têm prazo futuro aderente (APCN e Cátedra Jorge Amado).",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
       },
       {
         "nome": "CNPq",
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
         "acesso": "carregou",
-        "observacao": "Chamadas abertas lidas: 7 aderentes no radar; as demais foram para a lista de descartadas por elegibilidade ou baixa aderência."
+        "observacao": "Chamadas abertas lidas: 7 aderentes no radar; as demais foram para a lista de descartadas por elegibilidade ou baixa aderência.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
       },
       {
         "nome": "SIGFAPEMAT",
         "prioridade": "Muito alta",
         "url": "http://sigfap.fapemat.mt.gov.br/",
         "acesso": "nao_carregou",
-        "observacao": "O endereço http devolve erro 500; no https só aparece a tela de login. Chamadas internas não foram consultadas."
+        "observacao": "O endereço http devolve erro 500; no https só aparece a tela de login. Chamadas internas não foram consultadas.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
       },
       {
         "nome": "SUDECO",
         "prioridade": "Alta",
         "url": "https://www.gov.br/sudeco/pt-br/assuntos/projetos-para-o-desenvolvimento-local",
         "acesso": "carregou",
-        "observacao": "A página é institucional (banco de projetos e como solicitar apoio), sem chamada com prazo. Banco de projetos e fluxo de solicitação não foram varridos."
+        "observacao": "A página é institucional (banco de projetos e como solicitar apoio), sem chamada com prazo. Banco de projetos e fluxo de solicitação não foram varridos.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
       },
       {
         "nome": "Fundo Amazônia",
         "prioridade": "Alta",
         "url": "https://www.fundoamazonia.gov.br/pt/como-apresentar-projetos/chamadas-publicas/",
         "acesso": "carregou",
-        "observacao": "4 chamadas de 2026 lidas: só o Desafios da Amazônia tem prazo futuro; Prospera Amazônia, Amazônia Viva e Sanear Indígena já encerraram e miram organizações da sociedade civil."
+        "observacao": "4 chamadas de 2026 lidas: só o Desafios da Amazônia tem prazo futuro; Prospera Amazônia, Amazônia Viva e Sanear Indígena já encerraram e miram organizações da sociedade civil.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
       },
       {
         "nome": "BNDES",
         "prioridade": "Alta",
         "url": "https://www.bndes.gov.br/",
         "acesso": "parcial",
-        "observacao": "Página inicial carregou, sem varredura de chamadas. Oportunidades do Fundo Amazônia vieram do portal do Fundo."
+        "observacao": "Página inicial carregou, sem varredura de chamadas. Oportunidades do Fundo Amazônia vieram do portal do Fundo.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
       },
       {
         "nome": "Diário Oficial da União",
         "prioridade": "Alta",
         "url": "https://www.in.gov.br/",
         "acesso": "parcial",
-        "observacao": "Página inicial carregou, mas não foi feita busca por termos nas edições. Lacuna a fechar."
+        "observacao": "Página inicial carregou, mas não foi feita busca por termos nas edições. Lacuna a fechar.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
       },
       {
         "nome": "CONFAP",
         "prioridade": "Alta",
         "url": "https://confap.org.br/",
         "acesso": "carregou",
-        "observacao": "6 chamadas lidas; todas com pré-propostas ou submissão encerradas. FAPEMAT não aparece entre as FAPs listadas nas páginas lidas."
+        "observacao": "6 chamadas lidas; todas com pré-propostas ou submissão encerradas. FAPEMAT não aparece entre as FAPs listadas nas páginas lidas.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
       },
       {
         "nome": "União Europeia (Funding & Tenders)",
         "prioridade": "Estratégica",
         "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
         "acesso": "nao_carregou",
-        "observacao": "O portal entrega só a casca em JavaScript, sem dados. As datas vieram das páginas da REA, do Erasmus+ e do CONFAP."
+        "observacao": "O portal entrega só a casca em JavaScript, sem dados. As datas vieram das páginas da REA, do Erasmus+ e do CONFAP. Também é o portal do Horizon Europe (bloco t12u); continua sem renderizar fora do navegador.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t2u, t12u",
+        "chamada_aberta_aderente": true
       },
       {
         "nome": "Energisa",
-        "prioridade": "Setor privado",
+        "prioridade": "Alta",
         "url": "https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-chamada-publica-para-selecao-de-projetos-de",
         "acesso": "parcial",
-        "observacao": "O edital em PDF bloqueou o download (acesso negado); a notícia oficial carregou por outra ferramenta."
+        "observacao": "O edital em PDF bloqueou o download (acesso negado); a notícia oficial carregou por outra ferramenta. Home www.energisa.com.br também devolve 403 ao curl (04/12).",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t2u, t7u",
+        "chamada_aberta_aderente": true
       },
       {
         "nome": "EUR-Lex (Diário Oficial da UE)",
         "prioridade": "Apoio",
         "url": "https://eur-lex.europa.eu/",
+        "acesso": "parcial",
+        "observacao": "Acesso direto devolve 202 vazio (proteção anti-robô); o texto da chamada Erasmus+ 2027 (C/2026/6148) foi lido via índice de busca e confirmou o CBHE em 09/02/2027.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
+      },
+      {
+        "nome": "Petrobras Socioambiental",
+        "prioridade": "Alta",
+        "url": "https://petrobras.com.br/sustentabilidade/selecoes-publicas",
+        "acesso": "carregou",
+        "observacao": "Página informa 'Dezembro/2026 — não temos seleções em aberto'. Seleções anteriores vedavam entidades públicas (só OSCs).",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Petrobras Patrocínios / Cultural",
+        "prioridade": "Média",
+        "url": "https://petrobras.com.br/cultural/selecoes-publicas-culturais",
+        "acesso": "carregou",
+        "observacao": "Seleção Petrobras Cultural 2026 encerrou em 31/07/2026 (resultado até 15/12). Cadastro de patrocínio fora de seleção existe, sem prazo.",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "ANEEL – PDI (chamadas estratégicas)",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/aneel/pt-br/assuntos/programa-de-pesquisa-desenvolvimento-e-inovacao/chamadas-de-projetos-de-pdi-estrategicos",
+        "acesso": "carregou",
+        "observacao": "Última chamada estratégica é a 023/2024 (hidrogênio). Nenhuma nova aberta.",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "ANEEL – PEE (chamadas públicas)",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/aneel/pt-br/assuntos/programa-de-eficiencia-energetica/chamadas-publicas",
+        "acesso": "carregou",
+        "observacao": "Página só orienta; as chamadas são das distribuidoras. A da Energisa MT (CPP 001/2026, até 09/12) já está no radar.",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "ANP – Investimentos em PD&I",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/pesquisa-desenvolvimento-inovacao/investimentos-em-pd-i",
+        "acesso": "carregou",
+        "observacao": "Página institucional e de dados; recursos da cláusula de PD&I são aplicados pelas petroleiras, sem chamada pública aberta.",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "EMBRAPII",
+        "prioridade": "Média",
+        "url": "https://embrapii.org.br/chamadas-publicas/",
+        "acesso": "carregou",
+        "observacao": "Chamadas abertas são para Unidades Embrapii, empresas ou Institutos Federais (nova chamada MEC de 03/12/2026). UNEMAT não é elegível hoje.",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "RNP",
+        "prioridade": "Média",
+        "url": "https://rnp.br/chamadas/chamadas-publicas/",
+        "acesso": "carregou",
+        "observacao": "Chamadas listadas como abertas já venceram (LibrasNET em 29/11/2026; PCI em 26/10/2026).",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "SENAI – Plataforma de Inovação",
+        "prioridade": "Média",
+        "url": "https://plataformainovacao.senai.br/",
         "acesso": "nao_carregou",
-        "observacao": "Sem resposta; o prazo do Erasmus+ CBHE ficou a confirmar."
+        "observacao": "Sem resposta (timeout no curl e erro 500 no fetch).",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": null
+      },
+      {
+        "nome": "ABDI",
+        "prioridade": "Baixa",
+        "url": "https://www.abdi.com.br/",
+        "acesso": "carregou",
+        "observacao": "Só notícias; nenhuma chamada de fomento aberta na página.",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "SEBRAE",
+        "prioridade": "Média",
+        "url": "https://sebrae.com.br/",
+        "acesso": "nao_carregou",
+        "observacao": "Página entrega só a casca em JavaScript (266 caracteres).",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": null
+      },
+      {
+        "nome": "SOFTEX",
+        "prioridade": "Baixa",
+        "url": "https://softex.br/",
+        "acesso": "carregou",
+        "observacao": "Sem chamada de fomento aberta na página inicial.",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "ENAP – Desafios",
+        "prioridade": "Baixa",
+        "url": "https://desafios.enap.gov.br/",
+        "acesso": "parcial",
+        "observacao": "Página inicial carregou; a lista de desafios abertos é dinâmica. Destaque visível: audiência pública TRE-SP (não é fomento).",
+        "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
+        "idioma": "pt",
+        "bloco": "t7u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "FUNBIO",
+        "prioridade": "Alta",
+        "url": "https://chamadas.funbio.org.br/",
+        "acesso": "carregou",
+        "observacao": "Única aberta é a 11/2026 (litoral do Paraná), que encerra hoje.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundo Casa Socioambiental",
+        "prioridade": "Alta",
+        "url": "https://casa.org.br/chamadas/",
+        "acesso": "carregou",
+        "observacao": "Todas as chamadas listadas estão encerradas; foco em organizações comunitárias.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundo Ecos – ISPN",
+        "prioridade": "Alta",
+        "url": "https://fundoecos.org.br/editais/",
+        "acesso": "carregou",
+        "observacao": "3 editais abertos, todos restritos a Terras Indígenas; o 54º (TI Urubu Branco, MT) entrou no radar como parceria.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": true
+      },
+      {
+        "nome": "Fundação Grupo Boticário",
+        "prioridade": "Alta",
+        "url": "https://fundacaogrupoboticario.org.br/",
+        "acesso": "parcial",
+        "observacao": "Página /editais deu 404; pela busca, os editais de 2026 (Sprint Fogo, Sprint El Niño, Conexão Oceano) já encerraram.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundação Amazônia Sustentável – FAS",
+        "prioridade": "Alta",
+        "url": "https://fas-amazonia.org/editais-e-chamadas/",
+        "acesso": "carregou",
+        "observacao": "Todas as chamadas listadas com 'inscrições encerradas', inclusive REM MT 2026.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Programa REM Mato Grosso",
+        "prioridade": "Alta",
+        "url": "https://rem.sema.mt.gov.br/",
+        "acesso": "carregou",
+        "observacao": "Editais de Agricultura Familiar e Terras Indígenas 2026 encerrados (112 propostas inscritas).",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Instituto Serrapilheira",
+        "prioridade": "Alta",
+        "url": "https://serrapilheira.org/todas-as-chamadas/",
+        "acesso": "carregou",
+        "observacao": "Chamada colaborativa (até 08/01/2027) é restrita a grantees; Ecologia Quantitativa 2027 encerrada.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "FunBEA",
+        "prioridade": "Média",
+        "url": "https://www.funbea.org.br/chamadas/",
+        "acesso": "carregou",
+        "observacao": "Chamadas recentes focadas no Litoral Norte de SP; nenhuma aberta aderente.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "WWF Brasil",
+        "prioridade": "Média",
+        "url": "https://www.wwf.org.br/",
+        "acesso": "carregou",
+        "observacao": "Sem chamada de financiamento aberta na página inicial.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Conservação Internacional Brasil",
+        "prioridade": "Média",
+        "url": "https://brasil.conservation.org/",
+        "acesso": "carregou",
+        "observacao": "Página institucional, sem chamadas.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundação SOS Mata Atlântica",
+        "prioridade": "Baixa",
+        "url": "https://www.sosma.org.br/",
+        "acesso": "carregou",
+        "observacao": "Sem edital aberto; bioma fora da área de atuação da UNEMAT.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Instituto Clima e Sociedade – iCS",
+        "prioridade": "Alta",
+        "url": "https://climaesociedade.org/editais/",
+        "acesso": "carregou",
+        "observacao": "Página diz textualmente: 'No momento, não temos nenhum edital com inscrições abertas'.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Agência Nacional de Águas – ANA",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/ana/pt-br/assuntos/acontece-na-ana/chamada-publica-para-selecao-de-bolsas",
+        "acesso": "carregou",
+        "observacao": "Chamadas ANA/CNPq de bolsas listadas como encerradas.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Amazônia+10",
+        "prioridade": "Alta",
+        "url": "https://www.amazoniamaisdez.org.br/chamadas-abertas",
+        "acesso": "nao_carregou",
+        "observacao": "amazoniamais10.org.br não respondeu (timeout/500); o cronograma do Desafios da Amazônia foi lido em amazoniamaisdez.org.br via busca e na FAPESP. Fase 2 (convidados) até 08/12/2026, já no radar.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": true
+      },
+      {
+        "nome": "Fundação Agrisus",
+        "prioridade": "Alta",
+        "url": "https://agrisus.org.br/edital/",
+        "acesso": "carregou",
+        "observacao": "2º edital de 2026 encerrou em 09/07/2026.",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundação MT",
+        "prioridade": "Média",
+        "url": "https://www.fundacaomt.com.br/",
+        "acesso": "carregou",
+        "observacao": "Site de pesquisa e eventos; sem chamada de fomento.",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Embrapa",
+        "prioridade": "Média",
+        "url": "https://www.embrapa.br/",
+        "acesso": "nao_carregou",
+        "observacao": "Sem resposta (timeout no curl e no fetch).",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": null
+      },
+      {
+        "nome": "FAMATO",
+        "prioridade": "Baixa",
+        "url": "https://sistemafamato.org.br/",
+        "acesso": "carregou",
+        "observacao": "Só notícias; sem chamada.",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "SENAR-MT",
+        "prioridade": "Média",
+        "url": "https://www.senarmt.org.br/",
+        "acesso": "nao_carregou",
+        "observacao": "Timeout no curl e erro 500 no fetch.",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": null
+      },
+      {
+        "nome": "APROSOJA-MT",
+        "prioridade": "Média",
+        "url": "https://aprosoja.com.br/",
+        "acesso": "carregou",
+        "observacao": "Sem chamada de pesquisa aberta na página.",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "AMPA",
+        "prioridade": "Baixa",
+        "url": "https://ampa.com.br/",
+        "acesso": "carregou",
+        "observacao": "Sem chamada aberta.",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Instituto Mato-grossense do Algodão – IMAmt",
+        "prioridade": "Média",
+        "url": "https://imamt.org.br/",
+        "acesso": "carregou",
+        "observacao": "Sem chamada aberta.",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Ministério da Agricultura – MAPA",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/participacao-social/editais",
+        "acesso": "carregou",
+        "observacao": "Página de chamamentos sem edital aberto aderente; programas MAPA via Transferegov já estão no radar.",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Ministério do Desenvolvimento Agrário – MDA",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/mda/pt-br/acesso-a-informacao/participacao-social/Editais-de-chamamento-publico/2026",
+        "acesso": "carregou",
+        "observacao": "10 editais de 2026 lidos; todos em fase de resultado (submissões encerradas).",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "CONAB",
+        "prioridade": "Baixa",
+        "url": "https://www.gov.br/conab/pt-br/acesso-a-informacao/licitacoes-e-contratos/editais-de-chamamento",
+        "acesso": "carregou",
+        "observacao": "Chamadas são de compras do PAA e armazenagem; não é fomento para IES.",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "OCB-MT",
+        "prioridade": "Baixa",
+        "url": "https://www.ocbmt.coop.br/",
+        "acesso": "parcial",
+        "observacao": "Curl sem resposta; via fetch carregou só notícias e programas para cooperativas.",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "IICA",
+        "prioridade": "Média",
+        "url": "https://iica.int/es",
+        "acesso": "parcial",
+        "observacao": "Curl bloqueado (403); via fetch carregou a home em espanhol: só notícias, bolsas e licitações, sem chamada aberta.",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "es",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Itaú Social",
+        "prioridade": "Alta",
+        "url": "https://www.itausocial.org.br/editais/",
+        "acesso": "carregou",
+        "observacao": "Nenhum edital aberto: Educação e Trabalho 2026 encerrado (17/07), Educação Integral encerrado (17/05), FIA 2026 suspenso.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundação Banco do Brasil",
+        "prioridade": "Alta",
+        "url": "https://fbb.org.br/editais-de-projetos/editais-publicos/",
+        "acesso": "carregou",
+        "observacao": "Página diz 'Ainda não há editais públicos abertos'.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundação Maria Emília",
+        "prioridade": "Alta",
+        "url": "https://mariaemilia.org.br/edital-fme-transforma/",
+        "acesso": "carregou",
+        "observacao": "FME Transforma 02/2026 (até R$ 1 milhão) encerrou em 30/10/2026.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundação Lemann",
+        "prioridade": "Média",
+        "url": "https://fundacaolemann.org.br/",
+        "acesso": "carregou",
+        "observacao": "Sem edital aberto na página.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Instituto Unibanco",
+        "prioridade": "Média",
+        "url": "https://www.institutounibanco.org.br/",
+        "acesso": "nao_carregou",
+        "observacao": "Página entrega só a casca em JavaScript.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": null
+      },
+      {
+        "nome": "Fundação Abrinq",
+        "prioridade": "Baixa",
+        "url": "https://www.fadc.org.br/",
+        "acesso": "carregou",
+        "observacao": "Edital Creche 2027 restrito ao Norte e Nordeste.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundação Telefônica Vivo",
+        "prioridade": "Média",
+        "url": "https://www.fundacaotelefonicavivo.org.br/",
+        "acesso": "parcial",
+        "observacao": "Curl bloqueado (403); via fetch carregou só a home institucional, sem edital.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Instituto Claro",
+        "prioridade": "Baixa",
+        "url": "https://www.institutoclaro.org.br/",
+        "acesso": "carregou",
+        "observacao": "Sem edital aberto.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundação Maria Cecilia Souto Vidigal",
+        "prioridade": "Média",
+        "url": "https://fundacaomariacecilia.org.br/",
+        "acesso": "carregou",
+        "observacao": "Sem edital aberto.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "BrazilFoundation",
+        "prioridade": "Baixa",
+        "url": "https://brazilfoundation.org/",
+        "acesso": "parcial",
+        "observacao": "Página inicial carregou; /editais deu 404. Sem edital aberto visível.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundo Brasil de Direitos Humanos",
+        "prioridade": "Baixa",
+        "url": "https://www.fundobrasil.org.br/",
+        "acesso": "carregou",
+        "observacao": "Edital aberto (Trabalhadores Informais 2027) só para coletivos e OSCs.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Instituto ACP",
+        "prioridade": "Baixa",
+        "url": "https://www.institutoacp.org.br/",
+        "acesso": "carregou",
+        "observacao": "Sem chamada aberta.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundação Sicredi",
+        "prioridade": "Baixa",
+        "url": "https://www.sicredi.com.br/",
+        "acesso": "carregou",
+        "observacao": "Site do banco; sem edital da fundação visível.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Instituto C&A",
+        "prioridade": "Baixa",
+        "url": "https://institutocea.org.br/",
+        "acesso": "carregou",
+        "observacao": "Sem edital aberto.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Instituto Votorantim",
+        "prioridade": "Baixa",
+        "url": "https://www.institutovotorantim.org.br/",
+        "acesso": "carregou",
+        "observacao": "Sem edital aberto.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundação Grupo Volkswagen",
+        "prioridade": "Baixa",
+        "url": "https://fundacaogrupovw.org.br/",
+        "acesso": "parcial",
+        "observacao": "Página carregou; link do Edital Somando Impactos redireciona para a home da Simbi, sem prazo visível.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Ministério da Saúde – DECIT",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/saude/pt-br/composicao/sectics/decit/fomento-a-pesquisa-em-saude",
+        "acesso": "carregou",
+        "observacao": "Páginas institucionais; chamadas do DECIT saem via CNPq/Finep (a Finep pesquisa clínica no SUS já está no radar).",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "pt",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "PPSUS",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/saude/pt-br/composicao/sectics/ppsus",
+        "acesso": "carregou",
+        "observacao": "8ª edição em MT (Edital FAPEMAT 004/2025) encerrada e contratada; nenhuma chamada nova em 2026.",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "pt",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fiocruz",
+        "prioridade": "Média",
+        "url": "https://fiocruz.br/coordenacao-de-fomento-pesquisa",
+        "acesso": "carregou",
+        "observacao": "Editais listados são internos ou antigos (PIBIC 2023, chamadas 2021/2023).",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "pt",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "OPAS",
+        "prioridade": "Média",
+        "url": "https://www.paho.org/pt/brasil",
+        "acesso": "carregou",
+        "observacao": "Sem chamada de financiamento aberta.",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "pt",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "PROADI-SUS",
+        "prioridade": "Baixa",
+        "url": "https://www.gov.br/saude/pt-br/se/proadi-sus/projetos",
+        "acesso": "carregou",
+        "observacao": "Projetos executados por hospitais filantrópicos de excelência; não há chamada para IES.",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "pt",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Wellcome Trust",
+        "prioridade": "Média",
+        "url": "https://wellcome.org/research-funding/schemes",
+        "acesso": "carregou",
+        "observacao": "Esquemas de fluxo contínuo, mas a instituição sede tem de estar no Reino Unido ou em país de baixa/média renda da África e da Ásia. Brasil não é elegível.",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "en",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Gates Foundation",
+        "prioridade": "Baixa",
+        "url": "https://gcgh.grandchallenges.org/grant-opportunities",
+        "acesso": "carregou",
+        "observacao": "Grand Challenges informa que não há oportunidades abertas.",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "en",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "NIH Grants",
+        "prioridade": "Baixa",
+        "url": "https://grants.nih.gov/",
+        "acesso": "nao_carregou",
+        "observacao": "Bloqueou o acesso (403).",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "en",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": null
+      },
+      {
+        "nome": "Fogarty International Center",
+        "prioridade": "Baixa",
+        "url": "https://fic.nih.gov/Funding/NonNIH/Pages/default.aspx",
+        "acesso": "carregou",
+        "observacao": "Lista de oportunidades não-NIH vazia ('There are no funding opportunities').",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "en",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "FIOTEC",
+        "prioridade": "Baixa",
+        "url": "https://www.fiotec.fiocruz.br/pt",
+        "acesso": "carregou",
+        "observacao": "Chamadas são processos seletivos de pessoal, não fomento.",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "pt",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Erasmus+",
+        "prioridade": "Alta",
+        "url": "https://erasmus-plus.ec.europa.eu/",
+        "acesso": "parcial",
+        "observacao": "Página inicial carregou; prazos da chamada 2027 lidos no Jornal Oficial (C/2026/6148) via busca. CBHE 09/02/2027 e KA171 18/02/2027 no radar.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": true
+      },
+      {
+        "nome": "IDRC – Canadá",
+        "prioridade": "Média",
+        "url": "https://idrc-crdi.ca/en/funding",
+        "acesso": "carregou",
+        "observacao": "Página diz 'no open calls at the moment'.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en/fr",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "GIZ – Alemanha",
+        "prioridade": "Média",
+        "url": "https://www.giz.de/de",
+        "acesso": "carregou",
+        "observacao": "Lido em alemão: 'Ausschreibungen' são licitações para prestadores; o fomento da GIZ que interessa (IKI Small Grants) está no radar.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "de/en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "IKI – Alemanha",
+        "prioridade": "Alta",
+        "url": "https://www.international-climate-initiative.com/en/find-funding",
+        "acesso": "carregou",
+        "observacao": "3 chamadas abertas: Small (08/01/2027), Medium (12/01/2027) e Large (09/02/2027). Todas no radar.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en/de",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": true
+      },
+      {
+        "nome": "IKI Small Grants",
+        "prioridade": "Média",
+        "url": "https://iki-small-grants.de/funding/",
+        "acesso": "carregou",
+        "observacao": "8ª chamada aberta de 15/11/2026 a 08/01/2027; só para OSCs locais.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en/de",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": true
+      },
+      {
+        "nome": "DAAD",
+        "prioridade": "Média",
+        "url": "https://www.daad-brasil.org/pt/bolsas/busca/",
+        "acesso": "carregou",
+        "observacao": "daad.de e DAAD Brasil lidos; único prazo futuro aderente: Study Visits para artistas e arquitetos (11/03/2027).",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "de/en/pt",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": true
+      },
+      {
+        "nome": "British Council",
+        "prioridade": "Média",
+        "url": "https://www.britishcouncil.org.br/",
+        "acesso": "parcial",
+        "observacao": "Curl sem resposta; via fetch só a home (IELTS). TNE Exploratory Grants 2026 encerrou em 06/07/2026.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "pt/en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "TWAS",
+        "prioridade": "Baixa",
+        "url": "https://twas.org/opportunities/deadlines",
+        "acesso": "carregou",
+        "observacao": "Prazos futuros (28/02 e 01/04/2027) são bolsas individuais não aderentes.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Banco Mundial",
+        "prioridade": "Baixa",
+        "url": "https://www.worldbank.org/ext/en/home",
+        "acesso": "carregou",
+        "observacao": "Página institucional; não há chamadas de subvenção para universidades.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "BID",
+        "prioridade": "Baixa",
+        "url": "https://www.iadb.org/en",
+        "acesso": "carregou",
+        "observacao": "Página institucional; sem chamada aberta.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "es/en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "BID Lab",
+        "prioridade": "Baixa",
+        "url": "https://bidlab.org/en",
+        "acesso": "carregou",
+        "observacao": "Desafios listados (Amazonia BioBuilders etc.) estão encerrados desde 2024.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "es/en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "FAO",
+        "prioridade": "Baixa",
+        "url": "https://www.fao.org/home/en/",
+        "acesso": "carregou",
+        "observacao": "Sem chamada de financiamento; página de apelos humanitários.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en/es/fr",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "UNESCO",
+        "prioridade": "Baixa",
+        "url": "https://www.unesco.org/en",
+        "acesso": "carregou",
+        "observacao": "Sem chamada de financiamento na página inicial.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en/fr",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "PNUD Brasil",
+        "prioridade": "Média",
+        "url": "https://www.undp.org/pt/brazil",
+        "acesso": "nao_carregou",
+        "observacao": "Bloqueou o curl (403) e o fetch esgotou o tempo.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "pt/en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": null
+      },
+      {
+        "nome": "GEF / GEF Small Grants Programme",
+        "prioridade": "Média",
+        "url": "https://sgp.undp.org/",
+        "acesso": "carregou",
+        "observacao": "Brasil participa do SGP, operado no país pelo Fundo Ecos/ISPN (ver Fundo Ecos).",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Green Climate Fund",
+        "prioridade": "Baixa",
+        "url": "https://www.greenclimate.fund/",
+        "acesso": "carregou",
+        "observacao": "Financia via entidades acreditadas; sem chamada aberta para universidades.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Rufford Foundation",
+        "prioridade": "Média",
+        "url": "https://apply.ruffordsmallgrants.org/",
+        "acesso": "carregou",
+        "observacao": "Small Grants em fluxo contínuo (£7 mil a £18 mil), no radar.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": true
+      },
+      {
+        "nome": "CEPF",
+        "prioridade": "Média",
+        "url": "https://www.cepf.net/grants/open-calls-for-proposals",
+        "acesso": "carregou",
+        "observacao": "Chamadas abertas só para a Ásia Central.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Darwin Initiative",
+        "prioridade": "Média",
+        "url": "https://www.darwininitiative.org.uk/how-to-apply/",
+        "acesso": "carregou",
+        "observacao": "Round 32 encerrado; próximo deve abrir por volta de maio/2027.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Grants.gov",
+        "prioridade": "Baixa",
+        "url": "https://www.grants.gov/",
+        "acesso": "carregou",
+        "observacao": "Busca na API pública por 'Brazil' (6 resultados): nenhum aderente à UNEMAT.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "UN Global Marketplace",
+        "prioridade": "Baixa",
+        "url": "https://www.ungm.org/public/Notice",
+        "acesso": "parcial",
+        "observacao": "Página de avisos carregou, mas a lista é filtrada por script; não foi possível filtrar chamadas de parceria para o Brasil.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Nature Funding",
+        "prioridade": "Média",
+        "url": "https://naturefunding.org/countries/brazil/",
+        "acesso": "carregou",
+        "observacao": "Agregador lido (80 programas, 12 abertos). Usado para cruzar IKI, Rufford e FUNBIO; os demais abertos são pequenos ou fora do perfil.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": true
+      },
+      {
+        "nome": "National Geographic Society",
+        "prioridade": "Média",
+        "url": "https://www.nationalgeographic.org/explore/grants-investments",
+        "acesso": "parcial",
+        "observacao": "Modelo mudou para RFPs com prazo; a lista de RFPs ativas carrega por script e não foi lida.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t12u",
+        "chamada_aberta_aderente": null
       }
     ],
     "lacunas": [
@@ -381,7 +1419,49 @@
       "FAPEMAT não tem chamada com submissão aberta (os 3 itens listados como abertos estão vencidos).",
       "Fontes sem pesquisa específica nesta rodada: SEDEC, SETASC, BID, Banco Mundial e a janela de emendas federais de 2027.",
       "Setor privado (Itaú Social, Vale, Fundação Banco do Brasil e Petrobras Socioambiental): checados só por busca na web, sem confirmação em cada portal.",
-      "Janela de emendas da ALMT ao PLOA 2027 veio de notícia que reproduz o Ato 023/2026; a data de 07/12/2026 está a confirmar na fonte oficial da Assembleia."
+      "Janela de emendas da ALMT ao PLOA 2027 veio de notícia que reproduz o Ato 023/2026; a data de 07/12/2026 está a confirmar na fonte oficial da Assembleia.",
+      "Não carregaram nesta rodada: SENAI Plataforma de Inovação, SEBRAE, Embrapa, SENAR-MT, Instituto Unibanco, PNUD Brasil, NIH Grants e o domínio amazoniamais10.org.br (o cronograma veio do domínio amazoniamaisdez.org.br via busca).",
+      "Carregaram só em parte: IICA, OCB-MT, Fundação Telefônica Vivo e British Council (só a home via fetch, curl bloqueado); listas dinâmicas de RFPs da National Geographic, desafios da ENAP e avisos do UNGM não foram lidas.",
+      "EUR-Lex bloqueia acesso direto: prazos do Erasmus+ 2027 (CBHE e KA171) foram lidos no texto do Jornal Oficial via índice de busca e confirmados pelas agências nacionais da Áustria e da Finlândia.",
+      "Valor do Edital 54º do Fundo Ecos (TI Urubu Branco) e orçamento do KA171 ficaram a confirmar no edital/na IES europeia parceira.",
+      "Itaú Social e Fundação Maria Emília (destaques do usuário) estão sem edital aberto: vale cadastrar a newsletter das duas e monitorar a próxima edição.",
+      "Blocos setorial (t7u), agro (t9u), educação (t10u) e saúde (t11u) não renderam oportunidade nova aberta e aderente nesta data; os principais editais desses portais encerraram entre julho e novembro de 2026."
+    ],
+    "blocos_tematicos": [
+      {
+        "bloco": "t7u",
+        "nome": "Setoriais (energia, inovação, indústria, redes)"
+      },
+      {
+        "bloco": "t8u",
+        "nome": "Meio ambiente, biodiversidade e clima (eixo prioritário)"
+      },
+      {
+        "bloco": "t9u",
+        "nome": "Agronegócio, agricultura familiar e desenvolvimento rural"
+      },
+      {
+        "bloco": "t10u",
+        "nome": "Educação, inclusão social e desenvolvimento humano"
+      },
+      {
+        "bloco": "t11u",
+        "nome": "Saúde, medicina e pesquisa aplicada ao SUS"
+      },
+      {
+        "bloco": "t12u",
+        "nome": "Organismos internacionais e fundos estrangeiros"
+      }
+    ],
+    "rodadas": [
+      {
+        "data": "2026-12-04",
+        "descricao": "Radar inicial: agências, governo, fundos e portais prioritários (21 oportunidades)."
+      },
+      {
+        "data": "2026-12-04",
+        "descricao": "Ampliação com 90 portais temáticos dos blocos t7u a t12u, lidos em português, inglês, espanhol e alemão (sites franceses consultados: IDRC e CEPF têm versão em francês, com o mesmo conteúdo)."
+      }
     ]
   },
   "oportunidades": [
@@ -423,7 +1503,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
       "resumo": "Auxílio a eventos científicos com teto de R$ 150 mil a R$ 200 mil por proposta. O prazo encerra em 04/12/2026, às 23h59.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "almt-emendas-ploa-2027",
@@ -471,7 +1553,9 @@
       "status_verificacao": "a_confirmar",
       "link_oficial": "https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas",
       "resumo": "Janela para deputados estaduais apresentarem emendas ao orçamento de 2027, útil para infraestrutura, laboratórios e permanência estudantil. A data veio de notícia que reproduz o Ato 023/2026 da ALMT e permanece a confirmar.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "cnpq-petrobras-31-2026-inspiracao",
@@ -515,7 +1599,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
       "resumo": "Chamada institucional de bolsas para jovens negras do ensino médio, apresentada pela Pró-Reitoria de Extensão. O orçamento global é de R$ 30,24 milhões, com prazo em 08/12/2026.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "finep-cooperamais-tecnologia-ict",
@@ -549,7 +1635,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.finep.gov.br/l/1060260",
       "resumo": "P,D&I para a agricultura familiar, com R$ 3 a 15 milhões por proposta. Só pode submeter quem já tem parceria formal de pelo menos um ano com cooperativa com CAF ativo.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "desafios-da-amazonia-propostas-finais",
@@ -586,8 +1674,10 @@
       "prioridade": "Média",
       "status_verificacao": "verificado",
       "link_oficial": "https://www.amazoniamaisdez.org.br/chamadas-abertas",
-      "resumo": "Fase final de propostas de redes da Amazônia Legal, com R$ 6 a 8 milhões do Fundo Amazônia por projeto. Só entra quem foi aprovado na pré-proposta em 13/10/2026; a participação da UNEMAT está a confirmar.",
-      "data_atualizacao": "2026-12-04"
+      "resumo": "Fase final de propostas de redes da Amazônia Legal, com R$ 6 a 8 milhões do Fundo Amazônia por projeto. Só entra quem foi aprovado na pré-proposta em 13/10/2026; a participação da UNEMAT está a confirmar. Cronograma reconfirmado em 04/12/2026 na página da Amazônia+10 (propostas finais até 08/12/2026, 18h de Brasília).",
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "energisa-mt-cpp-001-2026",
@@ -627,7 +1717,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-chamada-publica-para-selecao-de-projetos-de",
       "resumo": "Chamada de eficiência energética (climatização, iluminação e solar) para clientes da concessão. O prazo e o valor do Grupo vieram da notícia oficial; o edital em PDF não pôde ser baixado e o valor da Energisa MT fica a confirmar.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "cnpq-capes-30-2026-mai-dai",
@@ -658,7 +1750,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
       "resumo": "Bolsas de mestrado e doutorado em pesquisa com empresas, com R$ 62,44 milhões no total. Quem submete é o Representante Institucional da ICT, até 11/12/2026.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "capes-20-2026-apcn",
@@ -694,7 +1788,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
       "resumo": "Chamada para autorização de cursos novos de mestrado e doutorado na Plataforma Sucupira. Não traz recurso direto, mas habilita a pós-graduação a bolsas e fomento posteriores.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "capes-11-2026-catedra-jorge-amado",
@@ -734,7 +1830,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
       "resumo": "Programa individual de bolsas na Cátedra Jorge Amado, em Cuba, com inscrição até 30/12/2026. A aderência institucional é baixa, mas exige cadastro da IES na CAPES.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "transferegov-56585-ms-telessaude",
@@ -764,7 +1862,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56585",
       "resumo": "Janela de emenda parlamentar para saúde digital e telessaúde no SUS, aberta até 30/12/2026. Só anda com indicação parlamentar; o enquadramento da UNEMAT está a confirmar.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "transferegov-55942-mec-fnde-ies-nao-federais",
@@ -804,7 +1904,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=55942",
       "resumo": "Programa do MEC/FNDE para obras e manutenção em IES públicas não federais, com janela até 31/12/2026. Depende de emenda indicada e de a UNEMAT se enquadrar como Administração Pública Estadual.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "transferegov-56088-mapa-agropecuario",
@@ -836,7 +1938,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56088",
       "resumo": "Janela de emenda de comissão do MAPA para fomento agropecuário, aberta até 31/12/2026. A aderência da UNEMAT é baixa e depende de emenda já indicada.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "transferegov-56526-minc-emenda-comissao",
@@ -872,7 +1976,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56526",
       "resumo": "Emenda de comissão do Ministério da Cultura executada apenas por entes públicos. O prazo encerra em 04/12/2026.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "cnpq-33-2026-bolsas-produtividade",
@@ -908,7 +2014,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
       "resumo": "Chamada individual de bolsas de produtividade em pesquisa e desenvolvimento tecnológico, com prazo em 07/01/2027. Os critérios estão no Anexo I, atualizado em 09/11/2026.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "finep-proninc-2026",
@@ -946,7 +2054,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.finep.gov.br/l/1057230",
       "resumo": "R$ 100 milhões para tecnologias com cooperativas populares, com prazo em 14/01/2027. O cadastro institucional na Finep venceu em 17/11/2026 e precisa ser confirmado antes da submissão.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "erasmus-plus-2027-cbhe",
@@ -983,14 +2093,16 @@
         "Nova Mutum"
       ],
       "valor_texto": "De € 200 mil a € 1 mi por projeto, conforme a linha",
-      "prazo": "2027-02-09",
-      "prazo_texto": "09/02/2027 (a confirmar)",
+      "prazo": "2027-02-09T17:00:00+01:00",
+      "prazo_texto": "09/02/2027, 17h (horário de Bruxelas) = 13h em Brasília / 12h em Cuiabá",
       "elegibilidade": "Brasil está na região 10 (América Latina). Parceria mínima de 4 organizações, com pelo menos 2 IES de países não associados; candidatura pelo portal Funding & Tenders.",
       "prioridade": "Média",
-      "status_verificacao": "a_confirmar",
-      "link_oficial": "https://erasmus-plus.ec.europa.eu/resources-and-tools/documents-and-guidelines/call-for-proposals-2027-erasmus-programme",
-      "resumo": "Chamada europeia de capacitação em ensino superior, com valores de € 200 mil a € 1 milhão. O prazo de 09/02/2027 veio de fonte secundária, porque o EUR-Lex não carregou.",
-      "data_atualizacao": "2026-12-04"
+      "status_verificacao": "verificado",
+      "link_oficial": "https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng",
+      "resumo": "Chamada europeia de capacitação em ensino superior, com valores de € 200 mil a € 1 milhão. O prazo de 09/02/2027 veio de fonte secundária, porque o EUR-Lex não carregou. Prazo confirmado no Jornal Oficial da UE (C/2026/6148, 18/11/2026), lido via índice de busca, e nas páginas das agências nacionais da Áustria (OeAD) e da Finlândia (EDUFI).",
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "cnpq-23-2026-lelia-gonzalez",
@@ -1024,7 +2136,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
       "resumo": "Apoio a projetos sobre desigualdades étnico-raciais, com teto de R$ 400 mil e prazo em 01/03/2027. O coordenador precisa ser doutor com vínculo formal na instituição de execução.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "cnpq-38-2026-feminicidio",
@@ -1058,7 +2172,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
       "resumo": "Chamada de CT&I contra o feminicídio e as violências de gênero, com R$ 3 milhões no total e prazo em 02/03/2027. Há linhas de evidências, soluções digitais e redes de atendimento.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "finep-pesquisa-clinica-sus",
@@ -1092,7 +2208,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.finep.gov.br/l/1171625",
       "resumo": "Chamada de pesquisa estratégica para o SUS, com mínimo de R$ 5 milhões por proposta e prazo em 04/03/2027. O cadastro institucional vai até 15/01/2027 e há reserva de 30% para Norte, Nordeste e Centro-Oeste.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "cnpq-anr-32-2026-brasil-franca",
@@ -1130,7 +2248,9 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
       "resumo": "Projetos conjuntos Brasil–França nas áreas de Saúde/Uma Só Saúde e Contínuo Digital, com até R$ 1,5 milhão de custeio por proposta. O prazo é 31/03/2027 e exige grupo parceiro na França.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
     },
     {
       "id": "msca-staff-exchanges-2027",
@@ -1170,7 +2290,279 @@
       "status_verificacao": "verificado",
       "link_oficial": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-curie-actions/msca-staff-exchanges_en",
       "resumo": "Chamada de intercâmbio de equipes do Horizon Europe, com abertura em 15/12/2026 e prazo em 13/04/2027. A UNEMAT entraria como parceira de um consórcio europeu; o cofinanciamento da FAPEMAT em 2027 está a confirmar.",
-      "data_atualizacao": "2026-12-04"
+      "data_atualizacao": "2026-12-04",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false
+    },
+    {
+      "id": "iki-medium-grants-2026",
+      "titulo": "IKI Medium Grants 2026 — ação climática local e ecossistemas (Alemanha/BMUKN)",
+      "orgao": "IKI — Ministério Federal do Meio Ambiente da Alemanha (BMUKN), operado pela ZUG",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 8,
+          "nome": "Agricultura familiar"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        }
+      ],
+      "campus": [
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Cáceres",
+        "Juara",
+        "Tangará da Serra"
+      ],
+      "valor_texto": "€300 mil a €800 mil por projeto; orçamento total da chamada de até €8 milhões",
+      "prazo": "2027-01-12T11:59:00+01:00",
+      "prazo_texto": "12/01/2027, 11h59 (horário da Europa Central) = 07h59 em Brasília / 06h59 em Cuiabá",
+      "elegibilidade": "Proponente líder: OSC, instituição acadêmica ou entidade sem fins lucrativos sediada na Alemanha. A UNEMAT entra como parceira de implementação no Brasil (1 ou 2 países por projeto). Prioridade temática I (green skills para ação climática local: agricultura sustentável, energia comunitária, construção de baixa emissão) é a aderente.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/",
+      "resumo": "Edital alemão para projetos de 2 a 3 anos em clima e biodiversidade em países emergentes. A UNEMAT precisa de um parceiro alemão (universidade ou ONG) que lidere a proposta; o prazo do esboço é 12/01/2027.",
+      "data_atualizacao": "2026-12-04",
+      "fluxo_continuo": false
+    },
+    {
+      "id": "iki-large-grants-2026",
+      "titulo": "IKI Large Grants 2026 — concurso de ideias (prioridades temáticas 7 e 8)",
+      "orgao": "IKI — BMUKN e Ministério das Relações Exteriores da Alemanha, operado pela ZUG",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 15,
+          "nome": "Gestão pública"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Cáceres",
+        "Luciara"
+      ],
+      "valor_texto": "€7 milhões a €15 milhões por projeto (1 a 2 projetos por prioridade)",
+      "prazo": "2027-02-09T14:00:00+01:00",
+      "prazo_texto": "09/02/2027, 14h (horário da Europa Central) = 10h em Brasília / 09h em Cuiabá",
+      "elegibilidade": "Aberto a organizações internacionais e alemãs. Proposta de grande porte, em consórcio; a UNEMAT atuaria como parceira técnico-científica. Prioridades aderentes ao Brasil: 7 (segurança jurídica e combate ao desmatamento ilegal / crime ambiental) e 8 (ação integrada biodiversidade-clima com governança e financiamento).",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.international-climate-initiative.com/en/find-funding/large-grants/large-grants-2026/",
+      "resumo": "Concurso de ideias para projetos de €7 a €15 milhões. Exige consórcio liderado por organização com porte internacional; a UNEMAT pode entrar com monitoramento de desmatamento e biodiversidade nos três biomas.",
+      "data_atualizacao": "2026-12-04",
+      "fluxo_continuo": false
+    },
+    {
+      "id": "iki-small-grants-call8",
+      "titulo": "IKI Small Grants — 8ª chamada internacional (soluções baseadas na natureza)",
+      "orgao": "IKI — BMUKN, operado pela GIZ",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Cáceres",
+        "Luciara",
+        "Juara"
+      ],
+      "valor_texto": "€60 mil a €200 mil por projeto (1 a 2 anos, início a partir do 2º trimestre de 2028)",
+      "prazo": "2027-01-08T23:59:00+01:00",
+      "prazo_texto": "08/01/2027, 23h59 (horário da Europa Central) = 19h59 em Brasília / 18h59 em Cuiabá",
+      "elegibilidade": "Organizações locais sem fins lucrativos com receita anual média entre €60 mil e €500 mil. A UNEMAT não se enquadra como proponente; pode apoiar uma OSC parceira (associação, cooperativa, ONG regional) como parceira técnica.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://iki-small-grants.de/funding/",
+      "resumo": "Edital para OSCs locais em clima e biodiversidade. Vale indicar a OSCs parceiras dos câmpus; a UNEMAT entra como apoio técnico, não como proponente.",
+      "data_atualizacao": "2026-12-04",
+      "fluxo_continuo": false
+    },
+    {
+      "id": "erasmus-plus-2027-ka171",
+      "titulo": "Erasmus+ 2027 — Mobilidade internacional de estudantes e servidores (KA171), via universidade europeia parceira",
+      "orgao": "Comissão Europeia / agências nacionais Erasmus+",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 1,
+          "nome": "Ensino de graduação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "a_confirmar (o orçamento é pedido pela universidade europeia à sua agência nacional)",
+      "prazo": "2027-02-18T12:00:00+01:00",
+      "prazo_texto": "18/02/2027, 12h (horário de Bruxelas) = 08h em Brasília / 07h em Cuiabá",
+      "elegibilidade": "Quem submete é a universidade europeia com Carta Erasmus (ECHE). A UNEMAT participa como parceira de país terceiro, enviando e recebendo estudantes e servidores. Exige acordo interinstitucional com a IES europeia antes do prazo.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng",
+      "resumo": "Mobilidade de estudantes, docentes e técnicos com universidades europeias. O passo prático é acionar parceiros europeus da UNEMAT para incluí-la no pedido KA171 até 18/02/2027. Prazo lido no texto do Jornal Oficial da UE (C/2026/6148) via índice de busca, pois o EUR-Lex bloqueia acesso direto.",
+      "data_atualizacao": "2026-12-04",
+      "fluxo_continuo": false
+    },
+    {
+      "id": "fundo-ecos-54-2026-urubu-branco",
+      "titulo": "Fundo Ecos (ISPN) Edital 54º (8º/2026) — pequenos projetos na Terra Indígena Urubu Branco (MT)",
+      "orgao": "Fundo Ecos — ISPN",
+      "grupo_fonte": "Fundos de financiamento",
+      "bloco": "t8u",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [
+        "Luciara"
+      ],
+      "valor_texto": "a_confirmar (pequenos projetos; valor no edital)",
+      "prazo": "2027-01-29T18:00:00-03:00",
+      "prazo_texto": "29/01/2027, 18h (horário de Brasília) = 17h em Cuiabá",
+      "elegibilidade": "Restrito a organizações da Terra Indígena Urubu Branco (MT). A UNEMAT não é proponente; pode apoiar as organizações indígenas como parceira técnica ou em extensão.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://fundoecos.org.br/editais/",
+      "resumo": "Edital restrito às organizações da TI Urubu Branco, na região do câmpus de Luciara. Oportunidade de articulação via extensão e apoio técnico às comunidades.",
+      "data_atualizacao": "2026-12-04",
+      "fluxo_continuo": false
+    },
+    {
+      "id": "daad-study-visits-artistas-arquitetos-2027",
+      "titulo": "DAAD — Study Visits for Academics: Artists and Architects (estadias na Alemanha a partir de set/2027)",
+      "orgao": "DAAD — Serviço Alemão de Intercâmbio Acadêmico",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [
+        "Alto Araguaia",
+        "Cáceres",
+        "Barra do Bugres"
+      ],
+      "valor_texto": "Bolsa mensal de cerca de €2.000 e auxílio para passagem aérea; estadias de 1 a 3 meses",
+      "prazo": "2027-03-11",
+      "prazo_texto": "11/03/2027 (candidatura no portal do DAAD)",
+      "elegibilidade": "Professores universitários de arquitetura, artes plásticas, cinema, design, comunicação visual, artes cênicas, dança ou música, com instituição anfitriã na Alemanha. Auxílio individual, concedido uma vez a cada três anos.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.daad-brasil.org/pt/2026/02/09/estadias-de-pesquisa-na-alemanha-para-professores-universitarios-de-artes-e-arquitetura/",
+      "resumo": "Bolsa individual para docentes de artes, comunicação e arquitetura passarem 1 a 3 meses em instituição alemã. Útil para cursos de comunicação e artes da UNEMAT.",
+      "data_atualizacao": "2026-12-04",
+      "fluxo_continuo": false
+    },
+    {
+      "id": "rufford-small-grants-continuo",
+      "titulo": "Rufford Small Grants — conservação da natureza (fluxo contínuo)",
+      "orgao": "The Rufford Foundation (Reino Unido)",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        }
+      ],
+      "campus": [
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Cáceres",
+        "Tangará da Serra"
+      ],
+      "valor_texto": "£7 mil a £18 mil por projeto (1º RSG, 2º RSG, Booster e Completion)",
+      "prazo": null,
+      "prazo_texto": "Fluxo contínuo: sem prazo, candidaturas o ano todo",
+      "elegibilidade": "Conservacionistas em início de carreira em países emergentes ou em desenvolvimento, com foco em mestrandos, doutorandos e recém-formados. Candidatura individual (o pesquisador, não a instituição).",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://apply.ruffordsmallgrants.org/",
+      "resumo": "Bolsas de £7 a £18 mil para projetos de conservação de estudantes e jovens pesquisadores. Bom encaixe para pós-graduandos da UNEMAT que atuam no Pantanal, Cerrado e Amazônia.",
+      "data_atualizacao": "2026-12-04",
+      "fluxo_continuo": true
     }
   ],
   "descartadas": [
@@ -1203,7 +2595,8 @@
       "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
       "resumo": "Chamada de cursos de biodiversidade restrita a quatro estados da Amazônia. A UNEMAT, em Mato Grosso, não é elegível.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Restrito a instituições do Amapá, Amazonas, Pará e Roraima."
+      "motivo_descarte": "Restrito a instituições do Amapá, Amazonas, Pará e Roraima.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "cnpq-embrapii-39-2026-mai-dai",
@@ -1230,7 +2623,8 @@
       "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
       "resumo": "Linha MAI/DAI restrita a unidades e centros Embrapii. A UNEMAT não está credenciada e não pode submeter.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Só unidades e centros credenciados pela Embrapii."
+      "motivo_descarte": "Só unidades e centros credenciados pela Embrapii.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "cnpq-37-2026-brasil-suecia",
@@ -1275,7 +2669,8 @@
       "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
       "resumo": "Bolsas individuais de doutorado e pós-doutorado no eixo Brasil–Suécia, com inscrição até 12/03/2027. A aderência institucional é baixa.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Bolsas individuais de doutorado e pós-doc; inscrição até 12/03/2027. Aderência institucional baixa."
+      "motivo_descarte": "Bolsas individuais de doutorado e pós-doc; inscrição até 12/03/2027. Aderência institucional baixa.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "capes-6-2026-rede-pesquisa-amazonia-legal",
@@ -1311,7 +2706,8 @@
       "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
       "resumo": "Edital de redes de pesquisa da Amazônia Legal cuja submissão encerrou em 02/10/2026.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Submissão encerrou em 02/10/2026."
+      "motivo_descarte": "Submissão encerrou em 02/10/2026.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "capes-paep-25-2026-e-paep-eb",
@@ -1356,7 +2752,8 @@
       "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
       "resumo": "Apoio a eventos da pós-graduação (PAEP) e da educação básica (PAEP-EB). As inscrições encerraram em 20/10 e 04/11/2026.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Inscrições encerraram em 20/10 e 04/11/2026."
+      "motivo_descarte": "Inscrições encerraram em 20/10 e 04/11/2026.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "capes-parfor",
@@ -1397,7 +2794,8 @@
       "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
       "resumo": "Programa de formação de professores da educação básica. A IES já não pode enviar proposta; o resultado preliminar sai em 08/12/2026.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Envio de propostas das IES encerrou em 17/11/2026; resultado preliminar em 08/12."
+      "motivo_descarte": "Envio de propostas das IES encerrou em 17/11/2026; resultado preliminar em 08/12.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "capes-pdse",
@@ -1438,7 +2836,8 @@
       "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
       "resumo": "Doutorado-sanduíche no exterior com candidaturas encerradas em 18/11/2026. Resta só a homologação interna pela Pró-Reitoria de Pós-Graduação, de 7 a 18/12.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Candidaturas encerraram em 18/11; de 7 a 18/12 a Pró-Reitoria de Pós-Graduação homologa as inscrições (tarefa interna)."
+      "motivo_descarte": "Candidaturas encerraram em 18/11; de 7 a 18/12 a Pró-Reitoria de Pós-Graduação homologa as inscrições (tarefa interna).",
+      "bloco": "radar_inicial"
     },
     {
       "id": "capes-23-2026-pdai",
@@ -1479,7 +2878,8 @@
       "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
       "resumo": "Seleção de estudantes pelos programas de pós-graduação, com prazo em 04/12/2026. Não é uma janela de captação de recursos para a universidade.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Seleção de estudantes pelos programas, até 04/12; não é janela de captação."
+      "motivo_descarte": "Seleção de estudantes pelos programas, até 04/12; não é janela de captação.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "capes-programas-internacionais-encerrados",
@@ -1520,7 +2920,8 @@
       "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
       "resumo": "Conjunto de programas internacionais da CAPES cujos prazos ou ciclos de inscrição já se encerraram.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Prazos vencidos ou ciclos encerrados."
+      "motivo_descarte": "Prazos vencidos ou ciclos encerrados.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "confap-chamadas-pre-propostas-encerradas",
@@ -1565,7 +2966,8 @@
       "link_oficial": "https://confap.org.br/pt/editais/",
       "resumo": "Chamadas internacionais intermediadas pelo CONFAP com pré-propostas encerradas entre 10/11 e 02/12/2026. A FAPEMAT não constava nas páginas lidas.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Pré-propostas encerraram entre 10/11 e 02/12/2026."
+      "motivo_descarte": "Pré-propostas encerraram entre 10/11 e 02/12/2026.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "fundo-amazonia-prospera-amazonia-viva-sanear",
@@ -1600,7 +3002,8 @@
       "link_oficial": "https://www.fundoamazonia.gov.br/pt/como-apresentar-projetos/chamadas-publicas/",
       "resumo": "Três chamadas do Fundo Amazônia já encerradas e voltadas a organizações da sociedade civil, não a universidades como proponentes principais.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Encerradas (01/12/2026, 06/05/2026 e 31/08/2026) e voltadas a organizações da sociedade civil."
+      "motivo_descarte": "Encerradas (01/12/2026, 06/05/2026 e 31/08/2026) e voltadas a organizações da sociedade civil.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "fapemat-pietec-centelha-laboratorios",
@@ -1645,7 +3048,8 @@
       "link_oficial": "https://www.fapemat.mt.gov.br/pt/editais_1",
       "resumo": "Os três editais que o site da FAPEMAT ainda lista como abertos já estão com prazos vencidos ou em fase de execução. Não há chamada aberta para nova submissão.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Sem janela de submissão aberta."
+      "motivo_descarte": "Sem janela de submissão aberta.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "serrapilheira-chamada-colaborativa-2026",
@@ -1668,7 +3072,8 @@
       "link_oficial": "https://serrapilheira.org/",
       "resumo": "Chamada colaborativa aberta até 08/01/2027, mas restrita a pesquisadores que já são grantees do instituto.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Só para grantees do Serrapilheira, em grupos de 2 ou 3."
+      "motivo_descarte": "Só para grantees do Serrapilheira, em grupos de 2 ou 3.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "fundacao-bb-petrobras-socioambiental-itau-social",
@@ -1699,7 +3104,8 @@
       "link_oficial": null,
       "resumo": "Seleções do setor privado já encerradas e com recorte geográfico ou temático fora de Mato Grosso. A verificação foi feita por busca na web, sem confirmação em cada portal.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Todos encerrados e com foco regional ou temático fora de MT."
+      "motivo_descarte": "Todos encerrados e com foco regional ou temático fora de MT.",
+      "bloco": "radar_inicial"
     },
     {
       "id": "transferegov-proner-integracao-justica-diea-uab",
@@ -1730,7 +3136,640 @@
       "link_oficial": "https://portal.transferegov.sistema.gov.br/portal/home",
       "resumo": "Programas discricionários lidos na API do Transferegov, mas destinados a municípios, organizações da sociedade civil ou segurança pública, com baixa aderência à UNEMAT.",
       "data_atualizacao": "2026-12-04",
-      "motivo_descarte": "Voltados a municípios, organizações da sociedade civil ou entes de segurança; baixa aderência à UNEMAT."
+      "motivo_descarte": "Voltados a municípios, organizações da sociedade civil ou entes de segurança; baixa aderência à UNEMAT.",
+      "bloco": "radar_inicial"
+    },
+    {
+      "id": "itau-social-educacao-trabalho-2026",
+      "titulo": "Itaú Social — Edital Educação e Trabalho 2026 (Escola e Território)",
+      "orgao": "Itaú Social / Fundação Itaú",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t10u",
+      "segmentos": [
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        },
+        {
+          "numero": 1,
+          "nome": "Ensino de graduação"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado em 17/07/2026",
+      "elegibilidade": "Inscrições encerradas (12/06 a 17/07/2026). Era voltado a escolas públicas de EPT; R$ 10 mil (relatos) ou até R$ 80 mil (projetos).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.itausocial.org.br/editais/edital-educacao-e-trabalho-2026-escola-e-territorio/",
+      "resumo": "Inscrições encerradas (12/06 a 17/07/2026). Era voltado a escolas públicas de EPT; R$ 10 mil (relatos) ou até R$ 80 mil (projetos).",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Inscrições encerradas (12/06 a 17/07/2026). Era voltado a escolas públicas de EPT; R$ 10 mil (relatos) ou até R$ 80 mil (projetos)."
+    },
+    {
+      "id": "itau-social-educacao-integral-evidencias-2026",
+      "titulo": "Itaú Social — Fomento a estudos sobre Educação Integral nos anos finais do EF",
+      "orgao": "Itaú Social",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t10u",
+      "segmentos": [
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado em 17/05/2026",
+      "elegibilidade": "Edital de produção de evidências com inscrições encerradas em 17/05/2026. Acompanhar próxima edição (perfil aderente à UNEMAT).",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.itausocial.org.br/editais/fomento-a-estudos-e-pesquisas-sobre-educacao-integral-em-tempo-integral-nos-anos-finais-do-ensino-fundamental/",
+      "resumo": "Edital de produção de evidências com inscrições encerradas em 17/05/2026. Acompanhar próxima edição (perfil aderente à UNEMAT).",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Edital de produção de evidências com inscrições encerradas em 17/05/2026. Acompanhar próxima edição (perfil aderente à UNEMAT)."
+    },
+    {
+      "id": "itau-social-fia-2026",
+      "titulo": "Itaú Social — Edital Fundos da Infância e da Adolescência (FIA) 2026",
+      "orgao": "Itaú Social",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t10u",
+      "segmentos": [
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Suspenso",
+      "elegibilidade": "Inscrições suspensas por revisão estratégica interna do Itaú Social.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.itausocial.org.br/editais/edital-fundos-da-infancia-e-da-adolescencia-2026/",
+      "resumo": "Inscrições suspensas por revisão estratégica interna do Itaú Social.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Inscrições suspensas por revisão estratégica interna do Itaú Social."
+    },
+    {
+      "id": "fme-transforma-02-2026",
+      "titulo": "Fundação Maria Emília — FME Transforma nº 02/2026 (saúde e educação, até R$ 1 milhão)",
+      "orgao": "Fundação Maria Emília",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t10u",
+      "segmentos": [
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado em 30/10/2026",
+      "elegibilidade": "Inscrições encerradas (24/08 a 30/10/2026). Acompanhar próxima edição: teto de até R$ 1 milhão em saúde e educação.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://mariaemilia.org.br/edital-fme-transforma/",
+      "resumo": "Inscrições encerradas (24/08 a 30/10/2026). Acompanhar próxima edição: teto de até R$ 1 milhão em saúde e educação.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Inscrições encerradas (24/08 a 30/10/2026). Acompanhar próxima edição: teto de até R$ 1 milhão em saúde e educação."
+    },
+    {
+      "id": "petrobras-cultural-2026",
+      "titulo": "Seleção Pública Petrobras Cultural 2026",
+      "orgao": "Petrobras",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t7u",
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado em 31/07/2026",
+      "elegibilidade": "Inscrições encerradas (01 a 31/07/2026); resultado até 15/12/2026.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://petrobras.com.br/cultural/selecoes-publicas-culturais",
+      "resumo": "Inscrições encerradas (01 a 31/07/2026); resultado até 15/12/2026.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Inscrições encerradas (01 a 31/07/2026); resultado até 15/12/2026."
+    },
+    {
+      "id": "rnp-librasnet-2026",
+      "titulo": "RNP — Chamada PD&I em infraestrutura computacional para o Projeto LibrasNET",
+      "orgao": "RNP",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t7u",
+      "segmentos": [
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado em 29/11/2026",
+      "elegibilidade": "Submissão encerrada em 29/11/2026 (bolsas até R$ 160,2 mil).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://rnp.br/chamadas-publicas/chamada-publica-para-pesquisa-desenvolvimento-e-inovacao-em-infraestrutura-computacional-para-o-projeto-librasnet/",
+      "resumo": "Submissão encerrada em 29/11/2026 (bolsas até R$ 160,2 mil).",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Submissão encerrada em 29/11/2026 (bolsas até R$ 160,2 mil)."
+    },
+    {
+      "id": "embrapii-02-2026-economia-circular",
+      "titulo": "Embrapii/Petrobras — Chamada 02/2026 Projetos de Alto Impacto em Economia Circular",
+      "orgao": "Embrapii / Petrobras",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t7u",
+      "segmentos": [
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado",
+      "elegibilidade": "Restrita a Unidades Embrapii e empresas; prazos encerrados (30/10 e 04/11/2026).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://embrapii.org.br/chamadas-publicas/chamada-publica-n02-2026-para-projetos-de-alto-impacto-em-economia-circular/",
+      "resumo": "Restrita a Unidades Embrapii e empresas; prazos encerrados (30/10 e 04/11/2026).",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Restrita a Unidades Embrapii e empresas; prazos encerrados (30/10 e 04/11/2026)."
+    },
+    {
+      "id": "embrapii-mec-unidades-ifs-2026",
+      "titulo": "Embrapii/MEC — credenciamento de Unidades Embrapii em Institutos Federais",
+      "orgao": "Embrapii / MEC",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t7u",
+      "segmentos": [
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Não elegível",
+      "elegibilidade": "Restrita a Institutos Federais; a UNEMAT (estadual) não é elegível.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://embrapii.org.br/chamada-de-r-9-mi-vai-credenciar-institutos-federais-como-unidades-de-inovacao/",
+      "resumo": "Restrita a Institutos Federais; a UNEMAT (estadual) não é elegível.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Restrita a Institutos Federais; a UNEMAT (estadual) não é elegível."
+    },
+    {
+      "id": "agrisus-2-edital-2026",
+      "titulo": "Fundação Agrisus — 2º Edital de 2026",
+      "orgao": "Fundação Agrisus",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t9u",
+      "segmentos": [
+        {
+          "numero": 7,
+          "nome": "Agronegócio"
+        },
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado em 09/07/2026",
+      "elegibilidade": "Período de submissão encerrado (09/06 a 09/07/2026). Acompanhar o 1º edital de 2027.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://agrisus.org.br/edital/",
+      "resumo": "Período de submissão encerrado (09/06 a 09/07/2026). Acompanhar o 1º edital de 2027.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Período de submissão encerrado (09/06 a 09/07/2026). Acompanhar o 1º edital de 2027."
+    },
+    {
+      "id": "rem-mt-editais-2026",
+      "titulo": "Programa REM MT — Editais AFPCT e Terras Indígenas 2026 (FAS)",
+      "orgao": "Programa REM MT / FAS",
+      "grupo_fonte": "Fundos de financiamento",
+      "bloco": "t8u",
+      "segmentos": [
+        {
+          "numero": 8,
+          "nome": "Agricultura familiar"
+        },
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado",
+      "elegibilidade": "Inscrições encerradas (prazo reaberto foi até 7 de agosto); voltados a organizações comunitárias e indígenas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://fas-amazonia.org/editais-e-chamadas/",
+      "resumo": "Inscrições encerradas (prazo reaberto foi até 7 de agosto); voltados a organizações comunitárias e indígenas.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Inscrições encerradas (prazo reaberto foi até 7 de agosto); voltados a organizações comunitárias e indígenas."
+    },
+    {
+      "id": "fundo-ecos-55-2026",
+      "titulo": "Fundo Ecos Edital 55º (9º/2026) — microprojetos TIs Xerente e Funil (TO)",
+      "orgao": "Fundo Ecos — ISPN",
+      "grupo_fonte": "Fundos de financiamento",
+      "bloco": "t8u",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Até 09/12/2026, fora da área elegível",
+      "elegibilidade": "Restrito a organizações de Terras Indígenas do Tocantins.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://fundoecos.org.br/editais/",
+      "resumo": "Restrito a organizações de Terras Indígenas do Tocantins.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Restrito a organizações de Terras Indígenas do Tocantins."
+    },
+    {
+      "id": "funbio-11-2026-taj-parana",
+      "titulo": "FUNBIO Chamada 11/2026 — Articulação Institucional (TAJ Litoral Paraná)",
+      "orgao": "FUNBIO",
+      "grupo_fonte": "Fundos de financiamento",
+      "bloco": "t8u",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerra 04/12/2026, fora de MT",
+      "elegibilidade": "Restrita ao litoral do Paraná e encerra hoje (04/12/2026).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://chamadas.funbio.org.br/",
+      "resumo": "Restrita ao litoral do Paraná e encerra hoje (04/12/2026).",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Restrita ao litoral do Paraná e encerra hoje (04/12/2026)."
+    },
+    {
+      "id": "serrapilheira-ecologia-quantitativa-2027",
+      "titulo": "Serrapilheira — Formação em Ecologia Quantitativa 2027",
+      "orgao": "Instituto Serrapilheira",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t8u",
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado em 17/09/2026",
+      "elegibilidade": "Formação individual com inscrições encerradas (27/08 a 17/09/2026).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://serrapilheira.org/ano/formacao-em-ecologia-quantitativa-2027/",
+      "resumo": "Formação individual com inscrições encerradas (27/08 a 17/09/2026).",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Formação individual com inscrições encerradas (27/08 a 17/09/2026)."
+    },
+    {
+      "id": "abrinq-creche-2027",
+      "titulo": "Fundação Abrinq — Edital 2027 Programa Creche para Todas as Crianças",
+      "orgao": "Fundação Abrinq",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t10u",
+      "segmentos": [
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Fora da área elegível",
+      "elegibilidade": "Restrito a creches do Norte e Nordeste (inscrições até 29/01/2027).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.fadc.org.br/",
+      "resumo": "Restrito a creches do Norte e Nordeste (inscrições até 29/01/2027).",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Restrito a creches do Norte e Nordeste (inscrições até 29/01/2027)."
+    },
+    {
+      "id": "fundo-brasil-informais-2027",
+      "titulo": "Fundo Brasil — Edital Fortalecendo Trabalhadores Informais 2027",
+      "orgao": "Fundo Brasil de Direitos Humanos",
+      "grupo_fonte": "Setor privado",
+      "bloco": "t10u",
+      "segmentos": [
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Não elegível",
+      "elegibilidade": "Voltado a coletivos, sindicatos e organizações sociais; universidade pública não é proponente.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.fundobrasil.org.br/",
+      "resumo": "Voltado a coletivos, sindicatos e organizações sociais; universidade pública não é proponente.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Voltado a coletivos, sindicatos e organizações sociais; universidade pública não é proponente."
+    },
+    {
+      "id": "darwin-initiative-round-32",
+      "titulo": "Darwin Initiative — Round 32 (Main e Capability & Capacity)",
+      "orgao": "Darwin Initiative / Defra (Reino Unido)",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado",
+      "elegibilidade": "Round 32 encerrado (estágio 1 em 20/07/2026; estágio 2 por convite em 30/11/2026). Próximo round costuma abrir em maio.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.darwininitiative.org.uk/how-to-apply/main-applications/",
+      "resumo": "Round 32 encerrado (estágio 1 em 20/07/2026; estágio 2 por convite em 30/11/2026). Próximo round costuma abrir em maio.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Round 32 encerrado (estágio 1 em 20/07/2026; estágio 2 por convite em 30/11/2026). Próximo round costuma abrir em maio."
+    },
+    {
+      "id": "wellcome-discovery-early-career",
+      "titulo": "Wellcome — Discovery, Career Development e Early-Career Awards",
+      "orgao": "Wellcome Trust",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t11u",
+      "segmentos": [
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Não elegível (geografia)",
+      "elegibilidade": "Fluxo contínuo, mas a instituição administradora tem de estar no Reino Unido ou em país de baixa/média renda da África, Sul ou Sudeste Asiático. Brasil não é elegível como sede.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://wellcome.org/research-funding/schemes/wellcome-discovery-awards",
+      "resumo": "Fluxo contínuo, mas a instituição administradora tem de estar no Reino Unido ou em país de baixa/média renda da África, Sul ou Sudeste Asiático. Brasil não é elegível como sede.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Fluxo contínuo, mas a instituição administradora tem de estar no Reino Unido ou em país de baixa/média renda da África, Sul ou Sudeste Asiático. Brasil não é elegível como sede."
+    },
+    {
+      "id": "cepf-calls-asia-central",
+      "titulo": "CEPF — chamadas abertas (GEF SGP Turcomenistão e Montanhas da Ásia Central)",
+      "orgao": "CEPF",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Fora da área elegível",
+      "elegibilidade": "As duas chamadas abertas (até 21/12 e 31/12/2026) são restritas à Ásia Central. Nenhum hotspot brasileiro aberto.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.cepf.net/grants/open-calls-for-proposals",
+      "resumo": "As duas chamadas abertas (até 21/12 e 31/12/2026) são restritas à Ásia Central. Nenhum hotspot brasileiro aberto.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "As duas chamadas abertas (até 21/12 e 31/12/2026) são restritas à Ásia Central. Nenhum hotspot brasileiro aberto."
+    },
+    {
+      "id": "twas-deadlines-2027",
+      "titulo": "TWAS — ANSO-CAS-TWAS PhD (28/02/2027) e TWAS-FAPESP Postdoc (01/04/2027)",
+      "orgao": "TWAS / UNESCO",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Não aderente",
+      "elegibilidade": "Bolsas individuais: doutorado na China e pós-doc em SP para estrangeiros de outros países em desenvolvimento. Não são captação institucional para a UNEMAT.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://twas.org/opportunities/deadlines",
+      "resumo": "Bolsas individuais: doutorado na China e pós-doc em SP para estrangeiros de outros países em desenvolvimento. Não são captação institucional para a UNEMAT.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Bolsas individuais: doutorado na China e pós-doc em SP para estrangeiros de outros países em desenvolvimento. Não são captação institucional para a UNEMAT."
+    },
+    {
+      "id": "daad-research-grants-2027",
+      "titulo": "DAAD — Research Grants in Germany 2027 e auxílio para doutorandos com bolsa nacional",
+      "orgao": "DAAD",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado",
+      "elegibilidade": "Prazos encerrados (03/09/2026 e 16/11/2026).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.daad-brasil.org/pt/bolsas/busca/",
+      "resumo": "Prazos encerrados (03/09/2026 e 16/11/2026).",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Prazos encerrados (03/09/2026 e 16/11/2026)."
+    },
+    {
+      "id": "british-council-tne-2026",
+      "titulo": "British Council — TNE Exploratory Grants 2026 (Reino Unido–Brasil)",
+      "orgao": "British Council",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado",
+      "elegibilidade": "Inscrições encerradas em 06/07/2026 (até £25 mil por parceria). Acompanhar edição 2027.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.britishcouncil.org.br/en/programmes/education/grants/TNE2026",
+      "resumo": "Inscrições encerradas em 06/07/2026 (até £25 mil por parceria). Acompanhar edição 2027.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Inscrições encerradas em 06/07/2026 (até £25 mil por parceria). Acompanhar edição 2027."
+    },
+    {
+      "id": "ms-82-2026-vivencias-sus-docente",
+      "titulo": "Ministério da Saúde — Chamamento 82/2026 Vivências no SUS (modalidade docente, para IES)",
+      "orgao": "Ministério da Saúde / SGTES",
+      "grupo_fonte": "Governo Federal",
+      "bloco": "t11u",
+      "segmentos": [
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 1,
+          "nome": "Ensino de graduação"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Encerrado em 18/10/2026",
+      "elegibilidade": "Inscrições de IES encerradas (09 a 18/10/2026); em fase de resultado.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-no-82-2026-sgtes",
+      "resumo": "Inscrições de IES encerradas (09 a 18/10/2026); em fase de resultado.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Inscrições de IES encerradas (09 a 18/10/2026); em fase de resultado."
+    },
+    {
+      "id": "idrc-open-calls",
+      "titulo": "IDRC (Canadá) — chamadas abertas",
+      "orgao": "IDRC",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t12u",
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Sem chamada aberta",
+      "elegibilidade": "O portal informa que não há chamadas abertas no momento.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://idrc-crdi.ca/en/funding",
+      "resumo": "O portal informa que não há chamadas abertas no momento.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "O portal informa que não há chamadas abertas no momento."
+    },
+    {
+      "id": "gates-grand-challenges",
+      "titulo": "Gates Foundation — Global Grand Challenges",
+      "orgao": "Gates Foundation",
+      "grupo_fonte": "Organismos internacionais",
+      "bloco": "t11u",
+      "segmentos": [
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não incorporado",
+      "prazo": null,
+      "prazo_texto": "Sem chamada aberta",
+      "elegibilidade": "O portal informa que não há oportunidades abertas no momento.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://gcgh.grandchallenges.org/grant-opportunities",
+      "resumo": "O portal informa que não há oportunidades abertas no momento.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "O portal informa que não há oportunidades abertas no momento."
     }
   ]
 }

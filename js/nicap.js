@@ -44,8 +44,11 @@
     return isNaN(data.getTime()) ? null : data;
   }
 
-  function classificarPrazo(prazo, agora) {
+  function classificarPrazo(prazo, agora, op) {
     agora = agora || new Date();
+    if (op && op.fluxo_continuo) {
+      return { chave: "continuo", rotulo: "Fluxo contínuo", urgente: false, encerrado: false, dias: null };
+    }
     var tz = fusoAtivo || FUSO_PADRAO;
     var data = parsePrazo(prazo);
     if (!data) {
@@ -115,6 +118,15 @@
   function ordenarPorPrazo(lista, agora) {
     agora = agora || new Date();
     return lista.slice().sort(function (a, b) {
+      var ca = classificarPrazo(a.prazo, agora, a);
+      var cb = classificarPrazo(b.prazo, agora, b);
+      var rank = function (c) {
+        if (c.chave === "continuo" || c.chave === "sem_prazo") return 2;
+        return 0;
+      };
+      var ra = rank(ca);
+      var rb = rank(cb);
+      if (ra !== rb) return ra - rb;
       var da = parsePrazo(a.prazo);
       var db = parsePrazo(b.prazo);
       if (!da && !db) return 0;
@@ -145,7 +157,7 @@
     agora = agora || new Date();
     var busca = (filtros.busca || "").trim().toLowerCase();
     return oportunidades.filter(function (op) {
-      var prazo = classificarPrazo(op.prazo, agora);
+      var prazo = classificarPrazo(op.prazo, agora, op);
       if (filtros.segmento) {
         var temSeg = (op.segmentos || []).some(function (s) {
           return String(s.numero) === String(filtros.segmento) || s.nome === filtros.segmento;
@@ -154,6 +166,10 @@
       }
       if (filtros.campus && (op.campus || []).indexOf(filtros.campus) === -1) return false;
       if (filtros.grupo && op.grupo_fonte !== filtros.grupo) return false;
+      if (filtros.bloco) {
+        var blocosOp = String(op.bloco || "").split(",").map(function (s) { return s.trim(); });
+        if (blocosOp.indexOf(filtros.bloco) === -1) return false;
+      }
       if (filtros.status) {
         var st = op.status_verificacao === "a_confirmar" ? "a_confirmar" : "verificado";
         if (st !== filtros.status) return false;
@@ -164,6 +180,7 @@
         if (filtros.prazo === "urgentes" && !prazo.urgente) return false;
         if (filtros.prazo === "hoje" && prazo.chave !== "hoje") return false;
         if (filtros.prazo === "proximos" && prazo.chave !== "proximo" && prazo.chave !== "hoje") return false;
+        if (filtros.prazo === "continuo" && prazo.chave !== "continuo") return false;
       }
       if (busca) {
         var blob = [
@@ -189,7 +206,7 @@
   function cartaoOportunidade(op, agora, opcoes) {
     opcoes = opcoes || {};
     agora = agora || new Date();
-    var prazo = classificarPrazo(op.prazo, agora);
+    var prazo = classificarPrazo(op.prazo, agora, op);
     var verif = statusVerificacao(op);
     var classes = ["card", "card-op"];
     if (prazo.urgente) classes.push("is-urgente");
@@ -324,6 +341,32 @@
     tagCampus: tagCampus,
     parsePrazo: parsePrazo,
     classificarPrazo: classificarPrazo,
+    blocosDe: function (valor) {
+      return String(valor || "")
+        .split(",")
+        .map(function (s) { return s.trim(); })
+        .filter(Boolean);
+    },
+    rotuloIdioma: function (codigo) {
+      var mapa = {
+        pt: "Português",
+        en: "Inglês",
+        es: "Espanhol",
+        fr: "Francês",
+        de: "Alemão",
+      };
+      return String(codigo || "")
+        .split("/")
+        .map(function (p) { return mapa[p] || p; })
+        .join(" / ");
+    },
+    blocosTematicos: function (meta) {
+      var lista = [{ bloco: "t2u", nome: "Portais prioritários (fontes gerais)" }];
+      (meta && meta.blocos_tematicos ? meta.blocos_tematicos : []).forEach(function (b) {
+        lista.push(b);
+      });
+      return lista;
+    },
     formatarDataISO: formatarDataISO,
     campusTexto: campusTexto,
     statusVerificacao: statusVerificacao,

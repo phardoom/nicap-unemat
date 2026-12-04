@@ -16,19 +16,35 @@ class TestDadosRadar(unittest.TestCase):
 
     def test_contagens(self):
         c = self.dados["metadados"]["contagens"]
-        self.assertEqual(len(self.dados["oportunidades"]), 21)
-        self.assertEqual(len(self.dados["descartadas"]), 15)
-        self.assertEqual(c["oportunidades"], 21)
-        self.assertEqual(c["descartadas"], 15)
+        self.assertEqual(len(self.dados["oportunidades"]), 28)
+        self.assertEqual(len(self.dados["descartadas"]), 39)
+        self.assertEqual(c["oportunidades"], 28)
+        self.assertEqual(c["descartadas"], 39)
         self.assertEqual(len(self.dados["metadados"]["segmentos"]), 16)
         self.assertEqual(len(self.dados["metadados"]["campus"]), 13)
         self.assertEqual(len(self.dados["metadados"]["grupos_fonte"]), 7)
-        self.assertEqual(len(self.dados["metadados"]["portais_monitorados"]), 14)
+        self.assertEqual(len(self.dados["metadados"]["portais_monitorados"]), 102)
+        self.assertEqual(c["portais_monitorados"], 102)
+        self.assertEqual(c["oportunidades_fluxo_continuo"], 1)
         a_confirmar = sum(
             1 for op in self.dados["oportunidades"] if op["status_verificacao"] == "a_confirmar"
         )
+        continuo = sum(1 for op in self.dados["oportunidades"] if op.get("fluxo_continuo"))
         self.assertEqual(a_confirmar, c["oportunidades_a_confirmar"])
-        self.assertEqual(c["oportunidades_verificadas"] + c["oportunidades_a_confirmar"], 21)
+        self.assertEqual(continuo, 1)
+        self.assertEqual(c["oportunidades_verificadas"] + c["oportunidades_a_confirmar"], 28)
+
+    def test_portais_tematicos_por_bloco(self):
+        blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
+        self.assertEqual(blocos, {"t7u", "t8u", "t9u", "t10u", "t11u", "t12u"})
+        for portal in self.dados["metadados"]["portais_monitorados"]:
+            self.assertTrue(portal["nome"])
+            self.assertTrue(portal["url"].startswith("http"))
+            self.assertIn(portal["acesso"], ("carregou", "parcial", "nao_carregou"))
+            self.assertTrue(portal["prioridade"])
+            self.assertTrue(portal["idioma"])
+            self.assertTrue(portal["bloco"])
+            self.assertTrue(portal["grupo_tematico"])
 
     def test_campos_obrigatorios(self):
         for op in self.dados["oportunidades"]:
@@ -41,10 +57,14 @@ class TestDadosRadar(unittest.TestCase):
 
     def test_config_sem_segredo(self):
         texto = (ROOT / "js" / "config.js").read_text(encoding="utf-8")
-        self.assertIn("NICAP_BUTTONDOWN_USERNAME", texto)
         self.assertIn("t.me/NicapUnemat_bot", texto)
+        self.assertIn("nicap.srv1910845.hstgr.cloud/api/public/subscription", texto)
+        self.assertNotIn("buttondown", texto.lower())
+        self.assertNotIn("BUTTONDOWN", texto)
         self.assertNotIn("sk-", texto)
         self.assertNotIn("api_key", texto.lower())
+        self.assertNotIn("smtp", texto.lower())
+        self.assertNotIn("password", texto.lower())
 
 
 if __name__ == "__main__":

@@ -12,10 +12,10 @@
           return '<span class="vocacao">' + NICAP.escapeHtml(v) + "</span>";
         }).join("");
         var urgentes = NICAP.ordenarPorPrazo(ops, agora).filter(function (op) {
-          return NICAP.classificarPrazo(op.prazo, agora).urgente;
+          return NICAP.classificarPrazo(op.prazo, agora, op).urgente;
         }).slice(0, 4);
         var lista = (urgentes.length ? urgentes : NICAP.ordenarPorPrazo(ops, agora).slice(0, 4)).map(function (op) {
-          var p = NICAP.classificarPrazo(op.prazo, agora);
+          var p = NICAP.classificarPrazo(op.prazo, agora, op);
           return "<li><a href='radar.html#" + encodeURIComponent(op.id) + "'>" + NICAP.escapeHtml(op.titulo) +
             "</a> <span class='badge badge-" + p.chave + "'>" + NICAP.escapeHtml(p.rotulo) + "</span></li>";
         }).join("");

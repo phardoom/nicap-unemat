@@ -14,13 +14,18 @@
     <header class="page-head">
       <p class="kicker">Prospecção</p>
       <h1>Fontes e portais monitorados</h1>
-      <p>Sete grupos de fontes alimentam o radar — agências de fomento, governos, fundos, setor privado, organismos internacionais e recursos parlamentares — junto com os portais varridos nesta atualização e as lacunas ainda abertas.</p>
+      <p>Sete grupos de fontes alimentam o radar — agências de fomento, governos, fundos, setor privado, organismos internacionais e recursos parlamentares — junto com os portais temáticos varridos nesta atualização e as lacunas ainda abertas.</p>
     </header>
     <h2 class="section-title">Grupos de fonte</h2>
     <div id="lista-grupos" class="grid grid-2"></div>
-    <h2 class="section-title">Portais monitorados</h2>
-    <p class="section-lead">Prioridade, URL oficial e situação de acesso nesta rodada (carregou, parcial ou não carregou).</p>
-    <div id="lista-portais" class="grid grid-3"></div>
+    <h2 class="section-title">Portais temáticos</h2>
+    <p class="section-lead" id="meta-portais">Portais agrupados por bloco temático, com idioma, prioridade e status de carga (carregou, parcial ou não carregou).</p>
+    <form class="filters" aria-label="Filtro de portais temáticos" onsubmit="return false">
+      <label>Bloco temático
+        <select id="filtro-bloco"></select>
+      </label>
+    </form>
+    <div id="lista-portais"></div>
     <h2 class="section-title">Lacunas desta rodada</h2>
     <p class="section-lead">Pontos que o NICAP ainda precisa fechar na próxima varredura. Não são oportunidades inventadas: são limites explícitos da coleta.</p>
     <ul id="lista-lacunas"></ul>
