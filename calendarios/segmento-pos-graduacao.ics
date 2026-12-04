@@ -1,0 +1,248 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NICAP UNEMAT//Radar de prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICAP UNEMAT — Pós-graduação
+X-WR-TIMEZONE:America/Cuiaba
+BEGIN:VEVENT
+UID:cnpq-capes-30-2026-mai-dai@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Prazo: CNPq/CAPES Chamada 30/2026 — Mestrado e Doutorado Acadêmi
+ co para Inovação (MAI/DAI)
+DESCRIPTION:Órgão: CNPq / CAPES\nValor: não informado no edital (orçame
+ nto global R$ 62\,44 milhões)\nEdital: https://www.gov.br/cnpq/pt-br/cham
+ adas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cn
+ pq-N-30-2026
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-30-2026/chamada-publica-cnpq-N-30-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/CAPES Chamada 30/2026 — Mestrado e Dout
+ orado Acadêmico para Inovação (MAI/DAI)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-capes-30-2026-mai-dai-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Prazo: CNPq/CAPES Chamada 30/2026 — Mestrado e Doutorado Acadêmi
+ co para Inovação (MAI/DAI) — Submissão da proposta
+DESCRIPTION:Órgão: CNPq / CAPES\nValor: não informado no edital (orçame
+ nto global R$ 62\,44 milhões)\nEdital: https://www.gov.br/cnpq/pt-br/cham
+ adas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cn
+ pq-N-30-2026\nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-30-2026/chamada-publica-cnpq-N-30-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/CAPES Chamada 30/2026 — Mestrado e Dout
+ orado Acadêmico para Inovação (MAI/DAI) — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-20-2026-apcn@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
+ o (APCN)
+DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (autoriza novos mestr
+ ados e doutorados)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-con
+ teudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/
+ @@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931
+ 284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES Edital 20/2026 — Chamada para proposta
+ s de curso novo (APCN)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-20-2026-apcn-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
+ o (APCN) — Cadastro da instituição proponente
+DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (autoriza novos mestr
+ ados e doutorados)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-con
+ teudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/
+ @@display-file/file\nEtapa: Cadastro da instituição proponente
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931
+ 284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES Edital 20/2026 — Chamada para proposta
+ s de curso novo (APCN) — Cadastro da instituição proponente
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-20-2026-apcn-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
+ o (APCN) — Submissão de propostas de cursos novos
+DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (autoriza novos mestr
+ ados e doutorados)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-con
+ teudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/
+ @@display-file/file\nEtapa: Submissão de propostas de cursos novos
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931
+ 284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES Edital 20/2026 — Chamada para proposta
+ s de curso novo (APCN) — Submissão de propostas de cursos novos
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-11-2026-catedra-jorge-amado@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
+ 026
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
+ //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
+ 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
+ ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)
+ \, Edital 11/2026
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-11-2026-catedra-jorge-amado-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
+ 026 — Cadastro de instituição no Sistema de Inscrições da CAPES
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
+ //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
+ 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Cadastro de
+  instituição no Sistema de Inscrições da CAPES
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
+ ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)
+ \, Edital 11/2026 — Cadastro de instituição no Sistema de Inscrições
+  da CAPES
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-11-2026-catedra-jorge-amado-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
+ 026 — Dúvidas e questionamentos
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
+ //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
+ 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Dúvidas e 
+ questionamentos
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
+ ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)
+ \, Edital 11/2026 — Dúvidas e questionamentos
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-11-2026-catedra-jorge-amado-etapa-3@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
+ 026 — Inscrição das propostas
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
+ //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
+ 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Inscrição
+  das propostas
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
+ ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)
+ \, Edital 11/2026 — Inscrição das propostas
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-11-2026-catedra-jorge-amado-etapa-4@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
+ 026 — Divulgação do resultado final (até 30 de junho de 2027)
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
+ //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
+ 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Divulgaçã
+ o do resultado final (até 30 de junho de 2027)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
+ ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)
+ \, Edital 11/2026 — Divulgação do resultado final (até 30 de junho de
+  2027)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-ka171@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Prazo: Erasmus+ 2027 — Mobilidade internacional de estudantes e s
+ ervidores (KA171)\, via universidade europeia parceira
+DESCRIPTION:Órgão: Comissão Europeia / agências nacionais Erasmus+\nVal
+ or: não informado no edital\nEdital: https://eur-lex.europa.eu/eli/C/2026
+ /6148/oj/eng
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Mobilidade internacional de 
+ estudantes e servidores (KA171)\, via universidade europeia parceira
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-ka171-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Prazo: Erasmus+ 2027 — Mobilidade internacional de estudantes e s
+ ervidores (KA171)\, via universidade europeia parceira — Submissão pela
+  universidade europeia (12h\, horário de Bruxelas)
+DESCRIPTION:Órgão: Comissão Europeia / agências nacionais Erasmus+\nVal
+ or: não informado no edital\nEdital: https://eur-lex.europa.eu/eli/C/2026
+ /6148/oj/eng\nEtapa: Submissão pela universidade europeia (12h\, horário
+  de Bruxelas)
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Mobilidade internacional de 
+ estudantes e servidores (KA171)\, via universidade europeia parceira — S
+ ubmissão pela universidade europeia (12h\, horário de Bruxelas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,271 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NICAP UNEMAT//Radar de prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICAP UNEMAT — Extensão universitária
+X-WR-TIMEZONE:America/Cuiaba
+BEGIN:VEVENT
+UID:cnpq-34-2026-arc@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Prazo: CNPq Chamada 34/2026 — Auxílio à promoção de eventos c
+ ientíficos (ARC)
+DESCRIPTION:Órgão: CNPq\nValor: Até R$ 200.000\,00 (linhas 1 e 2) ou R$ 
+ 150.000\,00 (linha 3)\; orçamento global R$ 20 milhões\nEdital: https://
+ www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-
+ 34-2026/Chamada_ARC_34_2026.pdf
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-34-2026/Chamada_ARC_34_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 34/2026 — Auxílio à promoçã
+ o de eventos científicos (ARC)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-34-2026-arc-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Prazo: CNPq Chamada 34/2026 — Auxílio à promoção de eventos c
+ ientíficos (ARC) — Submissão da proposta
+DESCRIPTION:Órgão: CNPq\nValor: Até R$ 200.000\,00 (linhas 1 e 2) ou R$ 
+ 150.000\,00 (linha 3)\; orçamento global R$ 20 milhões\nEdital: https://
+ www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-
+ 34-2026/Chamada_ARC_34_2026.pdf\nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-34-2026/Chamada_ARC_34_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 34/2026 — Auxílio à promoçã
+ o de eventos científicos (ARC) — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-34-2026-arc-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Prazo: CNPq Chamada 34/2026 — Auxílio à promoção de eventos c
+ ientíficos (ARC) — Resultado preliminar
+DESCRIPTION:Órgão: CNPq\nValor: Até R$ 200.000\,00 (linhas 1 e 2) ou R$ 
+ 150.000\,00 (linha 3)\; orçamento global R$ 20 milhões\nEdital: https://
+ www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-
+ 34-2026/Chamada_ARC_34_2026.pdf\nEtapa: Resultado preliminar
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-34-2026/Chamada_ARC_34_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 34/2026 — Auxílio à promoçã
+ o de eventos científicos (ARC) — Resultado preliminar
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-petrobras-31-2026-inspiracao@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO
+DESCRIPTION:Órgão: CNPq / Petrobras\nValor: não informado no edital (or
+ çamento global R$ 30\,24 milhões em bolsas ATP-B\, três ciclos de 36 me
+ ses)\nEdital: https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/cha
+ madas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projeto
+ inspirAO_2825317.pdf
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_28
+ 25317.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto Ins
+ pirAÇÃO
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-petrobras-31-2026-inspiracao-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO — 
+ Submissão da proposta
+DESCRIPTION:Órgão: CNPq / Petrobras\nValor: não informado no edital (or
+ çamento global R$ 30\,24 milhões em bolsas ATP-B\, três ciclos de 36 me
+ ses)\nEdital: https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/cha
+ madas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projeto
+ inspirAO_2825317.pdf\nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_28
+ 25317.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto Ins
+ pirAÇÃO — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finep-proninc-2026@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Prazo: Finep PRONINC/2026 — Incubadoras tecnológicas de cooperat
+ ivas populares (economia solidária)
+DESCRIPTION:Órgão: Finep / FNDCT\nValor: não informado no edital\nEdital
+ : https://www.finep.gov.br/l/1057230
+URL:https://www.finep.gov.br/l/1057230
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Finep PRONINC/2026 — Incubadoras tecnológic
+ as de cooperativas populares (economia solidária)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finep-proninc-2026-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Prazo: Finep PRONINC/2026 — Incubadoras tecnológicas de cooperat
+ ivas populares (economia solidária) — Cadastro SISGON
+DESCRIPTION:Órgão: Finep / FNDCT\nValor: não informado no edital\nEdital
+ : https://www.finep.gov.br/l/1057230\nEtapa: Cadastro SISGON
+URL:https://www.finep.gov.br/l/1057230
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Finep PRONINC/2026 — Incubadoras tecnológic
+ as de cooperativas populares (economia solidária) — Cadastro SISGON
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finep-proninc-2026-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Prazo: Finep PRONINC/2026 — Incubadoras tecnológicas de cooperat
+ ivas populares (economia solidária) — Envio da proposta
+DESCRIPTION:Órgão: Finep / FNDCT\nValor: não informado no edital\nEdital
+ : https://www.finep.gov.br/l/1057230\nEtapa: Envio da proposta
+URL:https://www.finep.gov.br/l/1057230
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Finep PRONINC/2026 — Incubadoras tecnológic
+ as de cooperativas populares (economia solidária) — Envio da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-small-grants-call8@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
+ aseadas na natureza)
+DESCRIPTION:Órgão: IKI — BMUKN\, operado pela GIZ\nValor: € 60.000 a 
+ € 200.000 por projeto (1 a 2 anos)\nEdital: https://iki-small-grants.de/
+ funding/
+URL:https://iki-small-grants.de/funding/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Small Grants — 8ª chamada internacional
+  (soluções baseadas na natureza)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-small-grants-call8-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
+ aseadas na natureza) — Verificação de elegibilidade
+DESCRIPTION:Órgão: IKI — BMUKN\, operado pela GIZ\nValor: € 60.000 a 
+ € 200.000 por projeto (1 a 2 anos)\nEdital: https://iki-small-grants.de/
+ funding/\nEtapa: Verificação de elegibilidade
+URL:https://iki-small-grants.de/funding/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Small Grants — 8ª chamada internacional
+  (soluções baseadas na natureza) — Verificação de elegibilidade
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-small-grants-call8-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
+ aseadas na natureza) — Convite às elegíveis
+DESCRIPTION:Órgão: IKI — BMUKN\, operado pela GIZ\nValor: € 60.000 a 
+ € 200.000 por projeto (1 a 2 anos)\nEdital: https://iki-small-grants.de/
+ funding/\nEtapa: Convite às elegíveis
+URL:https://iki-small-grants.de/funding/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Small Grants — 8ª chamada internacional
+  (soluções baseadas na natureza) — Convite às elegíveis
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-small-grants-call8-etapa-3@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
+ aseadas na natureza) — Proposta completa
+DESCRIPTION:Órgão: IKI — BMUKN\, operado pela GIZ\nValor: € 60.000 a 
+ € 200.000 por projeto (1 a 2 anos)\nEdital: https://iki-small-grants.de/
+ funding/\nEtapa: Proposta completa
+URL:https://iki-small-grants.de/funding/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Small Grants — 8ª chamada internacional
+  (soluções baseadas na natureza) — Proposta completa
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fundo-ecos-54-2026-urubu-branco@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Prazo: Fundo Ecos (ISPN) Edital 54º (8º/2026) — pequenos projet
+ os na Terra Indígena Urubu Branco (MT)
+DESCRIPTION:Órgão: Fundo Ecos — ISPN\nValor: não informado no edital\n
+ Edital: https://fundoecos.org.br/editais/
+URL:https://fundoecos.org.br/editais/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Fundo Ecos (ISPN) Edital 54º (8º/2026) — p
+ equenos projetos na Terra Indígena Urubu Branco (MT)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fundo-ecos-54-2026-urubu-branco-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Prazo: Fundo Ecos (ISPN) Edital 54º (8º/2026) — pequenos projet
+ os na Terra Indígena Urubu Branco (MT) — Inscrições (18h\, horário d
+ e Brasília)
+DESCRIPTION:Órgão: Fundo Ecos — ISPN\nValor: não informado no edital\n
+ Edital: https://fundoecos.org.br/editais/\nEtapa: Inscrições (18h\, hor
+ ário de Brasília)
+URL:https://fundoecos.org.br/editais/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Fundo Ecos (ISPN) Edital 54º (8º/2026) — p
+ equenos projetos na Terra Indígena Urubu Branco (MT) — Inscrições (18
+ h\, horário de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

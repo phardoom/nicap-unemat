@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NICAP UNEMAT//Radar de prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICAP UNEMAT — Saúde
+X-WR-TIMEZONE:America/Cuiaba
+BEGIN:VEVENT
+UID:transferegov-56585-ms-telessaude@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Prazo: Emenda parlamentar — MS: Saúde digital\, telessaúde e in
+ ovação no SUS (Transferegov 56585)
+DESCRIPTION:Órgão: Ministério da Saúde via Transferegov\nValor: não in
+ formado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br/
+ discricionarias/todos-programas?id_programa=56585
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56585
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MS: Saúde digital\, te
+ lessaúde e inovação no SUS (Transferegov 56585)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56585-ms-telessaude-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Prazo: Emenda parlamentar — MS: Saúde digital\, telessaúde e in
+ ovação no SUS (Transferegov 56585) — Janela para propostas com emenda
+DESCRIPTION:Órgão: Ministério da Saúde via Transferegov\nValor: não in
+ formado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br/
+ discricionarias/todos-programas?id_programa=56585\nEtapa: Janela para prop
+ ostas com emenda
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56585
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MS: Saúde digital\, te
+ lessaúde e inovação no SUS (Transferegov 56585) — Janela para propost
+ as com emenda
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finep-pesquisa-clinica-sus@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
+ a o SUS
+DESCRIPTION:Órgão: Finep / FNDCT\, Ministério da Saúde\nValor: Mínimo 
+ de R$ 5.000.000\,00 por proposta\; máximo conforme o grupo de município/
+ UF no edital. Orçamento global R$ 120 milhões.\nEdital: https://www.fine
+ p.gov.br/l/1171625
+URL:https://www.finep.gov.br/l/1171625
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Finep — Pesquisa não clínica e clínica es
+ tratégica para o SUS
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finep-pesquisa-clinica-sus-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
+ a o SUS — Cadastro «Básico de Pessoa Jurídica» e documentos instituc
+ ionais
+DESCRIPTION:Órgão: Finep / FNDCT\, Ministério da Saúde\nValor: Mínimo 
+ de R$ 5.000.000\,00 por proposta\; máximo conforme o grupo de município/
+ UF no edital. Orçamento global R$ 120 milhões.\nEdital: https://www.fine
+ p.gov.br/l/1171625\nEtapa: Cadastro «Básico de Pessoa Jurídica» e docu
+ mentos institucionais
+URL:https://www.finep.gov.br/l/1171625
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Finep — Pesquisa não clínica e clínica es
+ tratégica para o SUS — Cadastro «Básico de Pessoa Jurídica» e docum
+ entos institucionais
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finep-pesquisa-clinica-sus-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
+ a o SUS — Envio da proposta (18h\, horário de Brasília)
+DESCRIPTION:Órgão: Finep / FNDCT\, Ministério da Saúde\nValor: Mínimo 
+ de R$ 5.000.000\,00 por proposta\; máximo conforme o grupo de município/
+ UF no edital. Orçamento global R$ 120 milhões.\nEdital: https://www.fine
+ p.gov.br/l/1171625\nEtapa: Envio da proposta (18h\, horário de Brasília)
+URL:https://www.finep.gov.br/l/1171625
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Finep — Pesquisa não clínica e clínica es
+ tratégica para o SUS — Envio da proposta (18h\, horário de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-anr-32-2026-brasil-franca@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
+ –França
+DESCRIPTION:Órgão: CNPq / ANR (França)\nValor: Até R$ 1\,5 milhão de c
+ usteio por proposta (até 4 projetos)\nEdital: https://www.gov.br/cnpq/pt-
+ br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-pub
+ lica-cnpq-N-32-2026
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-32-2026/chamada-publica-cnpq-N-32-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos con
+ juntos Brasil–França
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-anr-32-2026-brasil-franca-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
+ –França — Submissão da proposta
+DESCRIPTION:Órgão: CNPq / ANR (França)\nValor: Até R$ 1\,5 milhão de c
+ usteio por proposta (até 4 projetos)\nEdital: https://www.gov.br/cnpq/pt-
+ br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-pub
+ lica-cnpq-N-32-2026\nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-32-2026/chamada-publica-cnpq-N-32-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos con
+ juntos Brasil–França — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

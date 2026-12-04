@@ -34,6 +34,14 @@
       var statPortais = document.getElementById("stat-portais");
       if (statPortais) statPortais.textContent = String(meta.contagens.portais_monitorados);
       document.getElementById("destaques").innerHTML = cards || "<p>Nenhum prazo urgente no momento.</p>";
+      document.getElementById("indice-campus").innerHTML = (meta.campus || []).map(function (campus) {
+        return '<a class="chip chip-nav" href="' + NICAP.urlSite("campus/" + NICAP.slugify(campus.nome) + "/") + '">' +
+          NICAP.escapeHtml(campus.nome) + "</a>";
+      }).join("");
+      document.getElementById("indice-segmentos").innerHTML = (meta.segmentos || []).map(function (seg) {
+        return '<a class="chip chip-nav" href="' + NICAP.urlSite("segmento/" + NICAP.slugify(seg.nome) + "/") + '">' +
+          NICAP.escapeHtml(seg.numero + ". " + seg.nome) + "</a>";
+      }).join("");
       document.getElementById("nota-prazos").textContent = meta.nota_prazos || "";
     })
     .catch(function (erro) {

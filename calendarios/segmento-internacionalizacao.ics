@@ -1,0 +1,410 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NICAP UNEMAT//Radar de prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICAP UNEMAT — Internacionalização
+X-WR-TIMEZONE:America/Cuiaba
+BEGIN:VEVENT
+UID:capes-11-2026-catedra-jorge-amado@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
+ 026
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
+ //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
+ 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
+ ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)
+ \, Edital 11/2026
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-11-2026-catedra-jorge-amado-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
+ 026 — Cadastro de instituição no Sistema de Inscrições da CAPES
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
+ //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
+ 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Cadastro de
+  instituição no Sistema de Inscrições da CAPES
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
+ ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)
+ \, Edital 11/2026 — Cadastro de instituição no Sistema de Inscrições
+  da CAPES
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-11-2026-catedra-jorge-amado-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
+ 026 — Dúvidas e questionamentos
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
+ //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
+ 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Dúvidas e 
+ questionamentos
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
+ ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)
+ \, Edital 11/2026 — Dúvidas e questionamentos
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-11-2026-catedra-jorge-amado-etapa-3@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
+ 026 — Inscrição das propostas
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
+ //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
+ 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Inscrição
+  das propostas
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
+ ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)
+ \, Edital 11/2026 — Inscrição das propostas
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-11-2026-catedra-jorge-amado-etapa-4@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
+ 026 — Divulgação do resultado final (até 30 de junho de 2027)
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
+ //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
+ 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Divulgaçã
+ o do resultado final (até 30 de junho de 2027)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
+ ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)
+ \, Edital 11/2026 — Divulgação do resultado final (até 30 de junho de
+  2027)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-cbhe@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: Erasmus+ 2027 — Capacity Building in Higher Education (CBH
+ E)
+DESCRIPTION:Órgão: Comissão Europeia\nValor: não informado no edital\nE
+ dital: https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Capacity Building in Higher 
+ Education (CBHE)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-cbhe-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: Erasmus+ 2027 — Capacity Building in Higher Education (CBH
+ E) — Submissão (17h\, horário de Bruxelas)
+DESCRIPTION:Órgão: Comissão Europeia\nValor: não informado no edital\nE
+ dital: https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng\nEtapa: Submissão
+  (17h\, horário de Bruxelas)
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Capacity Building in Higher 
+ Education (CBHE) — Submissão (17h\, horário de Bruxelas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-anr-32-2026-brasil-franca@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
+ –França
+DESCRIPTION:Órgão: CNPq / ANR (França)\nValor: Até R$ 1\,5 milhão de c
+ usteio por proposta (até 4 projetos)\nEdital: https://www.gov.br/cnpq/pt-
+ br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-pub
+ lica-cnpq-N-32-2026
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-32-2026/chamada-publica-cnpq-N-32-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos con
+ juntos Brasil–França
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-anr-32-2026-brasil-franca-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
+ –França — Submissão da proposta
+DESCRIPTION:Órgão: CNPq / ANR (França)\nValor: Até R$ 1\,5 milhão de c
+ usteio por proposta (até 4 projetos)\nEdital: https://www.gov.br/cnpq/pt-
+ br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-pub
+ lica-cnpq-N-32-2026\nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-32-2026/chamada-publica-cnpq-N-32-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos con
+ juntos Brasil–França — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:msca-staff-exchanges-2027@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe)
+DESCRIPTION:Órgão: União Europeia / REA\nValor: não informado no edital
+  (orçamento indicativo geral da chamada: € 95\,15 milhões)\nEdital: ht
+ tps://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-
+ curie-actions/msca-staff-exchanges_en
+URL:https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodo
+ wska-curie-actions/msca-staff-exchanges_en
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MSCA Staff Exchanges 2027 (Horizon Europe)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:msca-staff-exchanges-2027-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) — Abertura da c
+ hamada
+DESCRIPTION:Órgão: União Europeia / REA\nValor: não informado no edital
+  (orçamento indicativo geral da chamada: € 95\,15 milhões)\nEdital: ht
+ tps://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-
+ curie-actions/msca-staff-exchanges_en\nEtapa: Abertura da chamada
+URL:https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodo
+ wska-curie-actions/msca-staff-exchanges_en
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) —
+  Abertura da chamada
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:msca-staff-exchanges-2027-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) — Prazo de subm
+ issão (17h\, horário de Bruxelas)
+DESCRIPTION:Órgão: União Europeia / REA\nValor: não informado no edital
+  (orçamento indicativo geral da chamada: € 95\,15 milhões)\nEdital: ht
+ tps://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-
+ curie-actions/msca-staff-exchanges_en\nEtapa: Prazo de submissão (17h\, h
+ orário de Bruxelas)
+URL:https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodo
+ wska-curie-actions/msca-staff-exchanges_en
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) —
+  Prazo de submissão (17h\, horário de Bruxelas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-medium-grants-2026@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
+ temas (Alemanha/BMUKN)
+DESCRIPTION:Órgão: IKI — Ministério Federal do Meio Ambiente da Aleman
+ ha (BMUKN)\, operado pela ZUG\nValor: € 300.000 a € 800.000 por projet
+ o\nEdital: https://www.international-climate-initiative.com/en/find-fundin
+ g/medium-grants/medium-grants-2026/
+URL:https://www.international-climate-initiative.com/en/find-funding/medium
+ -grants/medium-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Medium Grants 2026 — ação climática l
+ ocal e ecossistemas (Alemanha/BMUKN)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-medium-grants-2026-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
+ temas (Alemanha/BMUKN) — Envio do esboço (outline)\, 11h59 CET
+DESCRIPTION:Órgão: IKI — Ministério Federal do Meio Ambiente da Aleman
+ ha (BMUKN)\, operado pela ZUG\nValor: € 300.000 a € 800.000 por projet
+ o\nEdital: https://www.international-climate-initiative.com/en/find-fundin
+ g/medium-grants/medium-grants-2026/\nEtapa: Envio do esboço (outline)\, 1
+ 1h59 CET
+URL:https://www.international-climate-initiative.com/en/find-funding/medium
+ -grants/medium-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Medium Grants 2026 — ação climática l
+ ocal e ecossistemas (Alemanha/BMUKN) — Envio do esboço (outline)\, 11h5
+ 9 CET
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-large-grants-2026@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: IKI Large Grants 2026 — concurso de ideias (prioridades te
+ máticas 7 e 8)
+DESCRIPTION:Órgão: IKI — BMUKN e Ministério das Relações Exteriores 
+ da Alemanha\, operado pela ZUG\nValor: € 7 milhões a € 15 milhões po
+ r projeto\nEdital: https://www.international-climate-initiative.com/en/fin
+ d-funding/large-grants/large-grants-2026/
+URL:https://www.international-climate-initiative.com/en/find-funding/large-
+ grants/large-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Large Grants 2026 — concurso de ideias (
+ prioridades temáticas 7 e 8)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-large-grants-2026-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: IKI Large Grants 2026 — concurso de ideias (prioridades te
+ máticas 7 e 8) — Envio de outlines\, 14h CET
+DESCRIPTION:Órgão: IKI — BMUKN e Ministério das Relações Exteriores 
+ da Alemanha\, operado pela ZUG\nValor: € 7 milhões a € 15 milhões po
+ r projeto\nEdital: https://www.international-climate-initiative.com/en/fin
+ d-funding/large-grants/large-grants-2026/\nEtapa: Envio de outlines\, 14h 
+ CET
+URL:https://www.international-climate-initiative.com/en/find-funding/large-
+ grants/large-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Large Grants 2026 — concurso de ideias (
+ prioridades temáticas 7 e 8) — Envio de outlines\, 14h CET
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-ka171@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Prazo: Erasmus+ 2027 — Mobilidade internacional de estudantes e s
+ ervidores (KA171)\, via universidade europeia parceira
+DESCRIPTION:Órgão: Comissão Europeia / agências nacionais Erasmus+\nVal
+ or: não informado no edital\nEdital: https://eur-lex.europa.eu/eli/C/2026
+ /6148/oj/eng
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Mobilidade internacional de 
+ estudantes e servidores (KA171)\, via universidade europeia parceira
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-ka171-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Prazo: Erasmus+ 2027 — Mobilidade internacional de estudantes e s
+ ervidores (KA171)\, via universidade europeia parceira — Submissão pela
+  universidade europeia (12h\, horário de Bruxelas)
+DESCRIPTION:Órgão: Comissão Europeia / agências nacionais Erasmus+\nVal
+ or: não informado no edital\nEdital: https://eur-lex.europa.eu/eli/C/2026
+ /6148/oj/eng\nEtapa: Submissão pela universidade europeia (12h\, horário
+  de Bruxelas)
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Mobilidade internacional de 
+ estudantes e servidores (KA171)\, via universidade europeia parceira — S
+ ubmissão pela universidade europeia (12h\, horário de Bruxelas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:daad-study-visits-artistas-arquitetos-2027@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Prazo: DAAD — Study Visits for Academics: Artists and Architects 
+ (estadias na Alemanha a partir de set/2027)
+DESCRIPTION:Órgão: DAAD — Serviço Alemão de Intercâmbio Acadêmico\n
+ Valor: Bolsa mensal de cerca de € 2.000 (assistentes/lecturers) ou € 2
+ .150 (professores)\, mais auxílio de viagem\; estadias de 1 a 3 meses\nEd
+ ital: https://www.daad-brasil.org/pt/2026/02/09/estadias-de-pesquisa-na-al
+ emanha-para-professores-universitarios-de-artes-e-arquitetura/
+URL:https://www.daad-brasil.org/pt/2026/02/09/estadias-de-pesquisa-na-alema
+ nha-para-professores-universitarios-de-artes-e-arquitetura/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: DAAD — Study Visits for Academics: Artists a
+ nd Architects (estadias na Alemanha a partir de set/2027)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:daad-study-visits-artistas-arquitetos-2027-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Prazo: DAAD — Study Visits for Academics: Artists and Architects 
+ (estadias na Alemanha a partir de set/2027) — Candidatura (estadias a pa
+ rtir de setembro de 2027)
+DESCRIPTION:Órgão: DAAD — Serviço Alemão de Intercâmbio Acadêmico\n
+ Valor: Bolsa mensal de cerca de € 2.000 (assistentes/lecturers) ou € 2
+ .150 (professores)\, mais auxílio de viagem\; estadias de 1 a 3 meses\nEd
+ ital: https://www.daad-brasil.org/pt/2026/02/09/estadias-de-pesquisa-na-al
+ emanha-para-professores-universitarios-de-artes-e-arquitetura/\nEtapa: Can
+ didatura (estadias a partir de setembro de 2027)
+URL:https://www.daad-brasil.org/pt/2026/02/09/estadias-de-pesquisa-na-alema
+ nha-para-professores-universitarios-de-artes-e-arquitetura/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: DAAD — Study Visits for Academics: Artists a
+ nd Architects (estadias na Alemanha a partir de set/2027) — Candidatura 
+ (estadias a partir de setembro de 2027)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

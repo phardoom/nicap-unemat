@@ -1,0 +1,122 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NICAP UNEMAT//Radar de prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICAP UNEMAT — Gestão pública
+X-WR-TIMEZONE:America/Cuiaba
+BEGIN:VEVENT
+UID:erasmus-plus-2027-cbhe@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: Erasmus+ 2027 — Capacity Building in Higher Education (CBH
+ E)
+DESCRIPTION:Órgão: Comissão Europeia\nValor: não informado no edital\nE
+ dital: https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Capacity Building in Higher 
+ Education (CBHE)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-cbhe-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: Erasmus+ 2027 — Capacity Building in Higher Education (CBH
+ E) — Submissão (17h\, horário de Bruxelas)
+DESCRIPTION:Órgão: Comissão Europeia\nValor: não informado no edital\nE
+ dital: https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng\nEtapa: Submissão
+  (17h\, horário de Bruxelas)
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Capacity Building in Higher 
+ Education (CBHE) — Submissão (17h\, horário de Bruxelas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-38-2026-feminicidio@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminic
+ ídio e às violências de gênero
+DESCRIPTION:Órgão: CNPq\nValor: não informado no edital\nEdital: https:/
+ /www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no
+ -38-2026/chamada-publica-cnpq-N-38-2026
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-38-2026/chamada-publica-cnpq-N-38-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamen
+ to ao feminicídio e às violências de gênero
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-38-2026-feminicidio-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminic
+ ídio e às violências de gênero — Submissão da proposta
+DESCRIPTION:Órgão: CNPq\nValor: não informado no edital\nEdital: https:/
+ /www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no
+ -38-2026/chamada-publica-cnpq-N-38-2026\nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-38-2026/chamada-publica-cnpq-N-38-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamen
+ to ao feminicídio e às violências de gênero — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-large-grants-2026@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: IKI Large Grants 2026 — concurso de ideias (prioridades te
+ máticas 7 e 8)
+DESCRIPTION:Órgão: IKI — BMUKN e Ministério das Relações Exteriores 
+ da Alemanha\, operado pela ZUG\nValor: € 7 milhões a € 15 milhões po
+ r projeto\nEdital: https://www.international-climate-initiative.com/en/fin
+ d-funding/large-grants/large-grants-2026/
+URL:https://www.international-climate-initiative.com/en/find-funding/large-
+ grants/large-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Large Grants 2026 — concurso de ideias (
+ prioridades temáticas 7 e 8)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-large-grants-2026-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: IKI Large Grants 2026 — concurso de ideias (prioridades te
+ máticas 7 e 8) — Envio de outlines\, 14h CET
+DESCRIPTION:Órgão: IKI — BMUKN e Ministério das Relações Exteriores 
+ da Alemanha\, operado pela ZUG\nValor: € 7 milhões a € 15 milhões po
+ r projeto\nEdital: https://www.international-climate-initiative.com/en/fin
+ d-funding/large-grants/large-grants-2026/\nEtapa: Envio de outlines\, 14h 
+ CET
+URL:https://www.international-climate-initiative.com/en/find-funding/large-
+ grants/large-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Large Grants 2026 — concurso de ideias (
+ prioridades temáticas 7 e 8) — Envio de outlines\, 14h CET
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

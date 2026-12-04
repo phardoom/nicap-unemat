@@ -360,6 +360,92 @@ main {
 .badge-prio { background: var(--azul-bandeira); color: #fff; }
 .badge-nacional { background: var(--verde-claro); color: var(--verde-escuro); }
 .badge-internacional { background: #e7eefc; color: var(--azul-bandeira); }
+.badge-prorrogado { background: #ffe7a3; color: var(--proximo); }
+
+.selo-verificado {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--tinta-suave);
+  background: transparent;
+  border: 1px solid var(--linha);
+  border-radius: 999px;
+  padding: 0.14rem 0.5rem;
+}
+.selo-verificado.is-antigo {
+  color: #8a5a00;
+  border-color: #e8b923;
+  background: #fff6d6;
+}
+
+.ficha-op {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0.9rem 0 1rem;
+}
+.ficha-op > div {
+  background: var(--papel);
+  border: 1px solid var(--linha);
+  border-radius: 10px;
+  padding: 0.55rem 0.75rem;
+}
+.ficha-op dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--tinta-suave);
+  font-weight: 700;
+}
+.ficha-op dd {
+  margin: 0.15rem 0 0;
+}
+
+.etapas-ficha { margin: 0.4rem 0 1rem; }
+.timeline-etapas {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  list-style: none;
+  border-left: 2px solid var(--verde);
+}
+.timeline-etapas li {
+  position: relative;
+  padding: 0.25rem 0 0.55rem 1rem;
+}
+.timeline-etapas li::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 0.55rem;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--verde);
+}
+.etapa-data {
+  display: inline-block;
+  min-width: 4.2rem;
+  font-weight: 700;
+  color: var(--verde-escuro);
+}
+
+.calendario-cta {
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  padding: 1rem 1.1rem 1.15rem;
+  margin: 1.4rem 0;
+  box-shadow: var(--sombra);
+}
+.calendario-cta .section-title { margin-top: 0; }
+.ajuda-calendario {
+  margin: 0.7rem 0 0;
+  color: var(--tinta-suave);
+  font-size: 0.9rem;
+  max-width: 70ch;
+}
+.contagem-filtro { font-weight: 700; color: var(--verde-escuro); }
+.indice-links { margin-bottom: 1.2rem; }
 [data-tema="escuro"] .badge-encerrado,
 [data-tema="escuro"] .badge-hoje { background: #3a1818; color: #f3b4b4; }
 [data-tema="escuro"] .badge-proximo { background: #3a2e10; color: #f0d48a; }
@@ -691,6 +777,16 @@ a.btn-ghost:hover { background: var(--verde-claro); color: var(--verde-escuro); 
 [data-tema="escuro"] .chip-nav {
   color: #d7f3e1;
 }
+[data-tema="escuro"] .badge-prorrogado { background: #3a2e10; color: #f0d48a; }
+[data-tema="escuro"] .selo-verificado { color: #c4c0b6; border-color: #2e382c; }
+[data-tema="escuro"] .selo-verificado.is-antigo {
+  color: #f0d48a;
+  border-color: #e8b923;
+  background: #3a2e10;
+}
+[data-tema="escuro"] .ficha-op > div { background: #12160f; }
+[data-tema="escuro"] .etapa-data,
+[data-tema="escuro"] .contagem-filtro { color: #9be4b3; }
 
 @media (min-width: 821px) {
   .header-inner {

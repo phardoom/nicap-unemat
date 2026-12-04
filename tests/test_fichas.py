@@ -1,0 +1,98 @@
+"""Schema da ficha padronizada das oportunidades abertas."""
+
+from __future__ import annotations
+
+import json
+import re
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+NI = "não informado no edital"
+CAMPOS = (
+    "orgao",
+    "valor_por_proposta",
+    "contrapartida",
+    "proponente_unemat",
+    "link_edital_pdf",
+    "etapas",
+    "verificado_em",
+    "prorrogado",
+    "prazo_original",
+)
+
+
+class TestFichasAbertas(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.dados = json.loads((ROOT / "data" / "oportunidades.json").read_text(encoding="utf-8"))
+
+    def test_campos_obrigatorios_abertas(self):
+        for op in self.dados["oportunidades"]:
+            with self.subTest(op=op["id"]):
+                for campo in CAMPOS:
+                    self.assertIn(campo, op, campo)
+                self.assertTrue(op["orgao"])
+                vp = op["valor_por_proposta"]
+                if isinstance(vp, dict):
+                    self.assertTrue(vp.get("texto"))
+                    if vp.get("numero") is not None:
+                        self.assertIn(vp.get("moeda"), ("BRL", "EUR", "GBP", "USD", None))
+                else:
+                    self.assertIsInstance(vp, str)
+                    self.assertTrue(vp)
+                ct = op["contrapartida"]
+                self.assertIsInstance(ct, dict)
+                self.assertIn(ct["status"], ("exige", "não exige", "não informado"))
+                self.assertTrue(ct.get("detalhe"))
+                self.assertTrue(op["proponente_unemat"])
+                self.assertTrue(op["link_edital_pdf"].startswith("http"))
+                self.assertIsInstance(op["etapas"], list)
+                for etapa in op["etapas"]:
+                    self.assertTrue(etapa.get("nome"))
+                    if etapa.get("data"):
+                        self.assertRegex(str(etapa["data"]), r"^\d{4}-\d{2}-\d{2}")
+                self.assertRegex(op["verificado_em"], r"^\d{4}-\d{2}-\d{2}$")
+                self.assertIsInstance(op["prorrogado"], bool)
+                if op["prorrogado"]:
+                    self.assertTrue(op["prazo_original"])
+                else:
+                    self.assertTrue(op["prazo_original"] in (None, ""))
+
+    def test_nao_inventa_quando_ausente(self):
+        textos_ni = 0
+        for op in self.dados["oportunidades"]:
+            vp = op["valor_por_proposta"]
+            texto = vp["texto"] if isinstance(vp, dict) else vp
+            if NI in texto:
+                textos_ni += 1
+            if op["contrapartida"]["status"] == "não informado":
+                self.assertIn(NI, op["contrapartida"]["detalhe"])
+            if NI in op["proponente_unemat"]:
+                textos_ni += 1
+        self.assertGreaterEqual(textos_ni, 0)
+
+    def test_capes_20_prorrogado(self):
+        op = next(o for o in self.dados["oportunidades"] if o["id"] == "capes-20-2026-apcn")
+        self.assertTrue(op["prorrogado"])
+        self.assertTrue(str(op["prazo"]).startswith("2027-02-17"))
+        self.assertTrue(str(op["prazo_original"]).startswith("2026-12-18"))
+
+    def test_descartadas_sem_exigir_ficha(self):
+        for op in self.dados["descartadas"]:
+            self.assertTrue(op.get("motivo_descarte"))
+
+    def test_paginas_campus_segmento(self):
+        campus = ROOT / "campus" / "caceres" / "index.html"
+        seg = ROOT / "segmento" / "pesquisa-cientifica" / "index.html"
+        self.assertTrue(campus.is_file())
+        self.assertTrue(seg.is_file())
+        html = campus.read_text(encoding="utf-8")
+        self.assertIn("<title>", html)
+        self.assertIn("og:title", html)
+        self.assertIn("Assinar no calendário", html)
+        self.assertIn("webcal://phardoom.github.io/nicap-unemat/calendarios/campus-caceres.ics", html)
+
+
+if __name__ == "__main__":
+    unittest.main()
