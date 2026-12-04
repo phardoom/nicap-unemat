@@ -115,4 +115,4 @@ Se o secret não existir, o workflow imprime um aviso e sai 0 (o site continua n
 
 ## Identidade visual
 
-Cores institucionais da UNEMAT (manual de identidade): verde Pantone 349 C (`#1C4C0D`), azul-marinho da bandeira de Mato Grosso e amarelo Pantone 116 C (`#FFCB05`). O site é HTML, CSS e JavaScript puros, sem dependências pesadas.
+O site usa o **brasão oficial da UNEMAT** (`assets/brasao-unemat.png`) e a paleta lida nele: verde institucional (`#0B8A3C`), vermelho da faixa (`#D32027`), ouro da estrela (`#E8B923`) e o azul da bandeira de Mato Grosso (`#002776`). Tipografia: Inter no texto e Source Serif 4 nos títulos. Há tema claro e escuro. O rodapé de todas as páginas traz o crédito: *Desenvolvido por Me. Raphael Monteiro Pires - Agente Universitário*. O site é HTML, CSS e JavaScript puros, sem dependências pesadas.

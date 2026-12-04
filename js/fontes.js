@@ -23,10 +23,22 @@
     );
   }
 
+  function renderToc(dados, filtro) {
+    var blocos = NICAP.blocosTematicos(dados.metadados);
+    document.getElementById("toc-blocos").innerHTML = blocos.map(function (bloco) {
+      var ativo = filtro === bloco.bloco ? " is-ativo" : "";
+      var current = filtro === bloco.bloco ? ' aria-current="true"' : "";
+      return '<a class="chip-nav' + ativo + '" href="#bloco-' + NICAP.escapeHtml(bloco.bloco) + '"' + current +
+        ' data-bloco="' + NICAP.escapeHtml(bloco.bloco) + '">' +
+        NICAP.escapeHtml(bloco.bloco) + " · " + NICAP.escapeHtml(bloco.nome) + "</a>";
+    }).join("");
+  }
+
   function renderPortais(dados) {
     var filtro = document.getElementById("filtro-bloco").value;
     var blocos = NICAP.blocosTematicos(dados.metadados);
     var portais = dados.metadados.portais_monitorados || [];
+    renderToc(dados, filtro);
     var html = blocos.map(function (bloco) {
       if (filtro && filtro !== bloco.bloco) return "";
       var itens = portais.filter(function (p) {
@@ -58,8 +70,10 @@
         var fontes = (g.fontes || []).map(function (f) { return "<li>" + NICAP.escapeHtml(f) + "</li>"; }).join("");
         var lista = NICAP.ordenarPorPrazo(ops, agora).map(function (op) {
           var p = NICAP.classificarPrazo(op.prazo, agora, op);
+          var origem = NICAP.origemDe(op);
           return "<li><a href='radar.html#" + encodeURIComponent(op.id) + "'>" + NICAP.escapeHtml(op.titulo) +
-            "</a> <span class='badge badge-" + p.chave + "'>" + NICAP.escapeHtml(p.rotulo) + "</span></li>";
+            "</a> <span class='badge badge-" + p.chave + "'>" + NICAP.escapeHtml(p.rotulo) + "</span> " +
+            "<span class='badge badge-" + origem.chave + "'>" + NICAP.escapeHtml(origem.rotulo) + "</span></li>";
         }).join("") || "<li>Nenhuma oportunidade aberta neste grupo nesta atualização.</li>";
         return (
           '<section class="card" id="' + NICAP.slugify(g.nome) + '">' +
@@ -81,6 +95,15 @@
         }).join("");
       document.getElementById("filtro-bloco").addEventListener("change", function () {
         renderPortais(dados);
+      });
+      document.getElementById("toc-blocos").addEventListener("click", function (e) {
+        var chip = e.target.closest("[data-bloco]");
+        if (!chip) return;
+        e.preventDefault();
+        document.getElementById("filtro-bloco").value = chip.getAttribute("data-bloco");
+        renderPortais(dados);
+        var alvo = document.getElementById("bloco-" + chip.getAttribute("data-bloco"));
+        if (alvo) alvo.scrollIntoView({ block: "start" });
       });
       renderPortais(dados);
 

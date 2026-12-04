@@ -1,5 +1,7 @@
 (function () {
   var root = document.getElementById("conteudo");
+  var idsFiltro = ["q", "filtro-origem", "filtro-segmento", "filtro-campus", "filtro-grupo", "filtro-bloco", "filtro-prazo", "filtro-status"];
+  var hashDetalheAberto = false;
 
   function options(lista, valueFn, labelFn) {
     return lista.map(function (item) {
@@ -10,6 +12,7 @@
   function lerFiltros() {
     return {
       busca: document.getElementById("q").value,
+      origem: document.getElementById("filtro-origem").value,
       segmento: document.getElementById("filtro-segmento").value,
       campus: document.getElementById("filtro-campus").value,
       grupo: document.getElementById("filtro-grupo").value,
@@ -19,19 +22,50 @@
     };
   }
 
+  function rotuloSelect(id) {
+    var el = document.getElementById(id);
+    if (!el || !el.value) return "";
+    var opt = el.options[el.selectedIndex];
+    return opt ? opt.textContent : el.value;
+  }
+
+  function chipsAtivos() {
+    var filtros = lerFiltros();
+    var chips = [];
+    if (filtros.busca) chips.push({ id: "q", label: "Busca: " + filtros.busca });
+    if (filtros.origem) chips.push({ id: "filtro-origem", label: rotuloSelect("filtro-origem") });
+    if (filtros.segmento) chips.push({ id: "filtro-segmento", label: rotuloSelect("filtro-segmento") });
+    if (filtros.campus) chips.push({ id: "filtro-campus", label: rotuloSelect("filtro-campus") });
+    if (filtros.grupo) chips.push({ id: "filtro-grupo", label: rotuloSelect("filtro-grupo") });
+    if (filtros.bloco) chips.push({ id: "filtro-bloco", label: rotuloSelect("filtro-bloco") });
+    if (filtros.prazo) chips.push({ id: "filtro-prazo", label: rotuloSelect("filtro-prazo") });
+    if (filtros.status) chips.push({ id: "filtro-status", label: rotuloSelect("filtro-status") });
+    var host = document.getElementById("chips-ativos");
+    host.innerHTML = chips.map(function (c) {
+      return '<button type="button" class="chip-ativo" data-limpar-filtro="' + NICAP.escapeHtml(c.id) + '">' +
+        NICAP.escapeHtml(c.label) + " ×</button>";
+    }).join("");
+  }
+
   function render(dados) {
     var agora = new Date();
     var filtradas = NICAP.ordenarPorPrazo(NICAP.filtrar(dados.oportunidades, lerFiltros(), agora), agora);
     var meta = document.getElementById("resultado-meta");
     meta.textContent = filtradas.length + " oportunidade(s) encontrada(s) · prazos classificados em " + agora.toLocaleString("pt-BR");
+    chipsAtivos();
     document.getElementById("lista").innerHTML = filtradas.map(function (op) {
-      return NICAP.cartaoOportunidade(op, agora);
+      return NICAP.cartaoOportunidade(op, agora, { compacto: true });
     }).join("") || '<p class="aviso aviso-info">Nenhuma oportunidade com esses filtros.</p>';
 
     var hash = decodeURIComponent((location.hash || "").replace(/^#/, ""));
     if (hash) {
       var alvo = document.getElementById(hash);
       if (alvo) alvo.scrollIntoView({ block: "start" });
+      if (!hashDetalheAberto) {
+        hashDetalheAberto = true;
+        var opHash = (dados.oportunidades || []).filter(function (op) { return op.id === hash; })[0];
+        if (opHash) NICAP.abrirDetalhe(opHash, agora);
+      }
     }
   }
 
@@ -53,31 +87,35 @@
         options(NICAP.blocosTematicos(meta), function (b) { return b.bloco; }, function (b) { return b.bloco + " · " + b.nome; });
 
       var params = new URLSearchParams(location.search);
-      ["segmento", "campus", "grupo", "bloco", "prazo", "status", "q"].forEach(function (chave) {
-        var mapa = {
-          segmento: "filtro-segmento",
-          campus: "filtro-campus",
-          grupo: "filtro-grupo",
-          bloco: "filtro-bloco",
-          prazo: "filtro-prazo",
-          status: "filtro-status",
-          q: "q",
-        };
+      var mapa = {
+        segmento: "filtro-segmento",
+        campus: "filtro-campus",
+        grupo: "filtro-grupo",
+        bloco: "filtro-bloco",
+        prazo: "filtro-prazo",
+        status: "filtro-status",
+        origem: "filtro-origem",
+        q: "q",
+      };
+      ["segmento", "campus", "grupo", "bloco", "prazo", "status", "origem", "q"].forEach(function (chave) {
         if (params.get(chave)) document.getElementById(mapa[chave]).value = params.get(chave);
       });
 
-      ["q", "filtro-segmento", "filtro-campus", "filtro-grupo", "filtro-bloco", "filtro-prazo", "filtro-status"].forEach(function (id) {
+      idsFiltro.forEach(function (id) {
         document.getElementById(id).addEventListener("input", function () { render(dados); });
         document.getElementById(id).addEventListener("change", function () { render(dados); });
       });
       document.getElementById("limpar").addEventListener("click", function () {
-        document.getElementById("q").value = "";
-        document.getElementById("filtro-segmento").value = "";
-        document.getElementById("filtro-campus").value = "";
-        document.getElementById("filtro-grupo").value = "";
-        document.getElementById("filtro-bloco").value = "";
-        document.getElementById("filtro-prazo").value = "";
-        document.getElementById("filtro-status").value = "";
+        idsFiltro.forEach(function (id) { document.getElementById(id).value = ""; });
+        if (history.replaceState) history.replaceState(null, "", "radar.html");
+        render(dados);
+      });
+      document.getElementById("chips-ativos").addEventListener("click", function (e) {
+        var btn = e.target.closest("[data-limpar-filtro]");
+        if (!btn) return;
+        var id = btn.getAttribute("data-limpar-filtro");
+        var el = document.getElementById(id);
+        if (el) el.value = "";
         render(dados);
       });
 

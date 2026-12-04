@@ -5,38 +5,67 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT</title>
   <meta name="description" content="Radar público de financiamento externo da UNEMAT: oportunidades, prazos, segmentos estratégicos e câmpus.">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/brasao-unemat.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/brasao-unemat.png">
+  <meta property="og:image" content="https://phardoom.github.io/nicap-unemat/assets/brasao-unemat.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("nicap-tema");
+        if (t === "escuro" || (!t && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-tema", "escuro");
+        }
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
   <div data-nicap-header></div>
   <noscript><p class="wrap aviso aviso-alerta">Ative o JavaScript para carregar o radar a partir de <code>data/oportunidades.json</code>.</p></noscript>
   <main id="conteudo">
     <section class="hero">
-      <div class="wrap">
-        <p class="kicker">Universidade do Estado de Mato Grosso</p>
-        <h1>Prospectar, articular e conectar a UNEMAT a recursos externos.</h1>
-        <p class="lede">O NICAP — Núcleo de Inteligência e Captação de Recursos — prospecta, identifica, analisa e articula oportunidades de financiamento externo, conectando as potencialidades institucionais da UNEMAT às demandas da sociedade e às políticas públicas regionais, estaduais, nacionais e internacionais.</p>
-        <p class="hero-meta">
-          <span>Última atualização do radar: <strong id="data-atualizacao">—</strong></span>
-          <span>Fonte: <code>data/oportunidades.json</code></span>
-        </p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="radar.html">Abrir o radar</a>
-          <a class="btn btn-ghost" href="https://t.me/NicapUnemat_bot" rel="noopener noreferrer" target="_blank">Receber alertas no Telegram</a>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">Universidade do Estado de Mato Grosso</p>
+          <h1>Prospectar, articular e conectar a UNEMAT a recursos externos.</h1>
+          <p class="lede">O NICAP — Núcleo de Inteligência e Captação de Recursos — prospecta, identifica, analisa e articula oportunidades de financiamento externo, conectando as potencialidades institucionais da UNEMAT às demandas da sociedade e às políticas públicas regionais, estaduais, nacionais e internacionais.</p>
+          <p class="hero-meta">
+            <span>Última atualização do radar: <strong id="data-atualizacao">—</strong></span>
+            <span>Fonte: <code>data/oportunidades.json</code></span>
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="radar.html">Abrir o radar</a>
+            <a class="btn btn-ghost" href="https://t.me/NicapUnemat_bot" rel="noopener noreferrer" target="_blank">Receber alertas no Telegram</a>
+          </div>
         </div>
+        <div class="hero-marca">
+          <img src="assets/brasao-unemat.png" width="280" height="300" alt="Brasão da Universidade do Estado de Mato Grosso — UNEMAT">
+        </div>
+      </div>
+      <div class="wrap">
+        <section class="stats" aria-label="Números deste radar">
+          <div class="stat"><b id="stat-ops">—</b><span>oportunidades abertas</span></div>
+          <div class="stat stat-destaque"><b id="stat-proximos">—</b><span>vencem em breve</span></div>
+          <div class="stat"><b id="stat-portais">—</b><span>portais monitorados</span></div>
+          <div class="stat"><b id="stat-confirmar">—</b><span>a confirmar na fonte</span></div>
+          <div class="stat"><b id="stat-segmentos">—</b><span>segmentos estratégicos</span></div>
+          <div class="stat"><b id="stat-campus">—</b><span>câmpus com vocações</span></div>
+        </section>
       </div>
     </section>
     <div class="wrap">
-      <section class="stats" aria-label="Números deste radar">
-        <div class="stat"><b id="stat-ops">—</b><span>oportunidades abertas</span></div>
-        <div class="stat"><b id="stat-confirmar">—</b><span>a confirmar na fonte</span></div>
-        <div class="stat"><b id="stat-segmentos">—</b><span>segmentos estratégicos</span></div>
-        <div class="stat"><b id="stat-campus">—</b><span>câmpus com vocações</span></div>
-        <div class="stat"><b id="stat-portais">—</b><span>portais monitorados</span></div>
-      </section>
-      <h2 class="section-title">Prazos mais urgentes</h2>
-      <p class="section-lead">Destaques ordenados pela data de encerramento, classificados com a data atual deste navegador. Itens em âmbar encerram em até 7 dias; fluxo contínuo fica por último no radar. O selo <strong>A confirmar</strong> indica checagem pendente na fonte oficial.</p>
+      <div class="vence-head">
+        <h2 class="section-title">Vence em breve</h2>
+        <a href="radar.html?prazo=urgentes">Ver todos os prazos urgentes</a>
+      </div>
+      <p class="section-lead">Chamadas que encerram hoje ou nos próximos 7 dias, no fuso de Mato Grosso. Toque em <strong>Ver detalhe</strong> para o papel da UNEMAT, câmpus e o resumo completo.</p>
+      <div id="vence-em-breve" class="faixa-cards"></div>
+      <h2 class="section-title">Destaques do radar</h2>
+      <p class="section-lead">Itens ordenados pela data de encerramento. O selo <strong>A confirmar</strong> indica checagem pendente na fonte oficial. Ouro marca prazos próximos; vermelho, o que vence hoje.</p>
       <div id="destaques" class="grid grid-2"></div>
       <p class="nota" id="nota-prazos"></p>
     </div>
