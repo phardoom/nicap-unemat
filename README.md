@@ -73,11 +73,13 @@ Não coloque tokens, chaves de API nem senhas neste repositório. A inscrição 
 
 O workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) usa `actions/configure-pages`, `actions/upload-pages-artifact` e `actions/deploy-pages`, disparado na branch `main`.
 
-Se a publicação não começar sozinha:
+Se a publicação não começar sozinha, ou se o primeiro run falhar em *Setup Pages* com `Get Pages site failed`:
 
 1. Abra **Settings → Pages**.
 2. Em **Build and deployment → Source**, escolha **GitHub Actions**.
-3. Faça um push na `main` ou rode o workflow manualmente em **Actions**.
+3. Em **Actions**, reexecute o workflow *Deploy static content to Pages* (ou faça um push na `main`).
+
+O `GITHUB_TOKEN` do Actions não consegue criar o site de Pages; essa escolha em Settings precisa ser feita uma vez.
 
 URL esperada: `https://phardoom.github.io/nicap-unemat/`.
 
