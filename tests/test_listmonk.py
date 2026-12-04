@@ -65,18 +65,46 @@ class TestListmonkListas(unittest.TestCase):
         self.assertNotIn("name", so_geral)
 
     def test_sem_credenciais_no_repo(self):
-        for caminho in (
+        caminhos = [
             ROOT / "js" / "config.js",
-            ROOT / "js" / "newsletter.js",
             ROOT / "newsletter.html",
             ROOT / "README.md",
             ROOT / "data" / "listmonk-lists.json",
-        ):
+            ROOT / "scripts" / "gerar_digest.py",
+        ]
+        for caminho in caminhos:
+            self.assertTrue(caminho.exists(), caminho)
             texto = caminho.read_text(encoding="utf-8").lower()
             self.assertNotIn("buttondown", texto)
             self.assertNotIn("api_key", texto)
             self.assertNotIn("smtp_password", texto)
             self.assertNotIn("listmonk_api", texto)
+
+    def test_site_nao_chama_listmonk(self):
+        arquivos = list((ROOT / "js").glob("*.js"))
+        arquivos += list(ROOT.glob("*.html"))
+        arquivos += list((ROOT / ".github" / "workflows").glob("*.yml"))
+        for caminho in arquivos:
+            texto = caminho.read_text(encoding="utf-8")
+            self.assertNotIn("hstgr.cloud", texto, caminho.name)
+            self.assertNotIn("form-newsletter", texto, caminho.name)
+        self.assertFalse((ROOT / "js" / "newsletter.js").exists())
+        nav = (ROOT / "js" / "nicap.js").read_text(encoding="utf-8")
+        self.assertNotIn('label: "Newsletter"', nav)
+        self.assertNotIn('href="newsletter.html">Newsletter', nav)
+        home = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn("Assinar a newsletter", home)
+        self.assertIn("t.me/NicapUnemat_bot", home)
+        pagina = (ROOT / "newsletter.html").read_text(encoding="utf-8")
+        self.assertNotIn("<form", pagina)
+        self.assertIn("t.me/NicapUnemat_bot", pagina)
+        self.assertIn("desativada", pagina.lower())
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("desativada", readme.lower())
+        self.assertIn("scripts/gerar_digest.py", readme)
+        self.assertIn("data/listmonk-lists.json", readme)
+        for yml in (ROOT / ".github" / "workflows").glob("*.yml"):
+            self.assertNotIn("gerar_digest", yml.read_text(encoding="utf-8"))
 
 
 class TestRadarV2NoSite(unittest.TestCase):

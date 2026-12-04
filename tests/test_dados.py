@@ -58,7 +58,8 @@ class TestDadosRadar(unittest.TestCase):
     def test_config_sem_segredo(self):
         texto = (ROOT / "js" / "config.js").read_text(encoding="utf-8")
         self.assertIn("t.me/NicapUnemat_bot", texto)
-        self.assertIn("nicap.srv1910845.hstgr.cloud/api/public/subscription", texto)
+        self.assertNotIn("hstgr.cloud", texto)
+        self.assertNotIn("LISTMONK_SUBSCRIBE", texto)
         self.assertNotIn("buttondown", texto.lower())
         self.assertNotIn("BUTTONDOWN", texto)
         self.assertNotIn("sk-", texto)

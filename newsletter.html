@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Newsletter — NICAP/UNEMAT</title>
-  <meta name="description" content="Inscreva-se na newsletter do NICAP e escolha segmentos e câmpus de interesse. Também no Telegram: @NicapUnemat_bot.">
+  <title>Alertas no Telegram — NICAP/UNEMAT</title>
+  <meta name="description" content="A newsletter por e-mail está desativada. Receba o radar do NICAP no Telegram: @NicapUnemat_bot.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -13,40 +13,26 @@
   <main id="conteudo" class="wrap">
     <header class="page-head">
       <p class="kicker">Acompanhamento</p>
-      <h1>Newsletter inteligente</h1>
-      <p>Receba recortes do radar por e-mail. A lista <strong>Geral</strong> entra sempre; marque também os segmentos e os câmpus de interesse. A inscrição usa o listmonk do NICAP (opt-in duplo: é preciso confirmar pelo e-mail). Sem tokens no site.</p>
+      <h1>Alertas no Telegram</h1>
+      <p>A newsletter por e-mail está desativada por enquanto. O único canal de alertas é o bot <strong>@NicapUnemat_bot</strong>.</p>
     </header>
-    <form id="form-newsletter" class="form">
-      <label for="nome"><strong>Nome</strong> (opcional)</label>
-      <p>
-        <input id="nome" type="text" name="name" placeholder="Seu nome" autocomplete="name">
+    <section class="card">
+      <h2>Receba o radar no Telegram</h2>
+      <p>Abra <a href="https://t.me/NicapUnemat_bot" rel="noopener noreferrer" target="_blank">t.me/NicapUnemat_bot</a> e envie <code>/start</code>. Escolha segmentos e câmpus com <code>/segmentos</code> e <code>/campus</code>, veja prazos urgentes com <code>/prazos</code> e saia com <code>/parar</code>.</p>
+      <p class="cta-row">
+        <a class="btn btn-primary" href="https://t.me/NicapUnemat_bot" rel="noopener noreferrer" target="_blank">Abrir @NicapUnemat_bot</a>
       </p>
-      <label for="email"><strong>E-mail</strong></label>
-      <p>
-        <input id="email" type="email" name="email" required placeholder="voce@unemat.br" autocomplete="email">
-      </p>
-      <fieldset>
-        <legend>Segmentos de interesse</legend>
-        <div class="check-grid" id="tags-segmentos"></div>
-      </fieldset>
-      <fieldset>
-        <legend>Câmpus de interesse</legend>
-        <div class="check-grid" id="tags-campus"></div>
-      </fieldset>
-      <p>
-        <button class="btn btn-primary" type="submit">Inscrever-se</button>
-      </p>
-      <div id="status-newsletter" class="aviso" hidden tabindex="-1" role="status" aria-live="polite"></div>
-      <p class="nota">A lista Geral é incluída automaticamente. Se o envio pelo site falhar, use o <a href="https://nicap.srv1910845.hstgr.cloud/subscription/form" rel="noopener noreferrer" target="_blank">formulário do listmonk</a>. O digest em Markdown (<code>scripts/gerar_digest.py</code>) vira campanha no listmonk.</p>
-    </form>
-    <section class="card" style="margin-top:1.5rem">
-      <h2>Bot no Telegram</h2>
-      <p>Receba o radar no Telegram: <a href="https://t.me/NicapUnemat_bot" rel="noopener noreferrer" target="_blank">t.me/NicapUnemat_bot</a> (@NicapUnemat_bot). Envie /start, escolha segmentos e câmpus com /segmentos e /campus, veja prazos urgentes com /prazos e saia com /parar.</p>
+      <p class="nota">A newsletter por e-mail pode voltar depois. Enquanto isso, use só o Telegram.</p>
     </section>
   </main>
   <div data-nicap-footer></div>
   <script src="js/config.js"></script>
   <script src="js/nicap.js"></script>
-  <script src="js/newsletter.js"></script>
+  <script>
+    NICAP.carregarDados().then(NICAP.iniciarLayout).catch(function (erro) {
+      NICAP.iniciarLayout();
+      NICAP.mostrarErro(document.getElementById("conteudo"), erro);
+    });
+  </script>
 </body>
 </html>

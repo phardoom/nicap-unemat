@@ -13,7 +13,7 @@ Todo o conteúdo está em português do Brasil. As oportunidades, valores, prazo
 | Segmentos estratégicos | `segmentos.html` |
 | Câmpus e vocações | `campus.html` |
 | Fontes, portais temáticos (por bloco) e lacunas | `fontes.html` |
-| Newsletter (listmonk) e link do Telegram | `newsletter.html` |
+| Alertas (convite do Telegram; a newsletter está desativada) | `newsletter.html` |
 
 O bot do Telegram está em [t.me/NicapUnemat_bot](https://t.me/NicapUnemat_bot) (@NicapUnemat_bot).
 
@@ -34,14 +34,12 @@ python3 -m unittest discover -s tests -v
 python3 -m bot --dry-run
 ```
 
-Gerar rascunhos da newsletter:
+A newsletter por e-mail está **desativada**. Não há workflow agendado de digest. O script e as listas ficam no repositório para uma retomada:
 
 ```bash
 python3 scripts/gerar_digest.py --saida drafts/
 python3 scripts/gerar_digest.py --tag campus-caceres
 ```
-
-Cole o Markdown correspondente numa **campanha do listmonk** e envie à lista certa (`Geral – todas as oportunidades`, um segmento ou um câmpus). Os identificadores (`segmento-pesquisa-cientifica`, `campus-caceres`) batem com as 30 listas em [`data/listmonk-lists.json`](data/listmonk-lists.json). Não use a API autenticada do listmonk a partir deste repositório.
 
 ## Atualizar os dados
 
@@ -51,15 +49,16 @@ Cole o Markdown correspondente numa **campanha do listmonk** e envie à lista ce
 4. Rode os testes e, se quiser, `python3 scripts/gerar_digest.py`.
 5. Faça commit na `main` (ou via pull request). O workflow publica o site.
 
-## Newsletter (listmonk)
+## Newsletter (desativada)
 
-O formulário em `newsletter.html` faz `POST` público para `https://nicap.srv1910845.hstgr.cloud/api/public/subscription` com `{"email","name","list_uuids"}`. A lista **Geral** entra sempre; segmentos e câmpus são opcionais. O CORS já libera `https://phardoom.github.io`. Não há token no site.
+O único canal de alertas no ar é o Telegram: [t.me/NicapUnemat_bot](https://t.me/NicapUnemat_bot). Não há formulário de inscrição por e-mail no site nem chamada ao listmonk a partir das páginas.
 
-O opt-in é duplo: a mensagem de sucesso pede para confirmar pelo e-mail. O SMTP do listmonk ainda pode não estar configurado — nesse caso o endpoint grava o inscrito e responde 500; o site mostra um aviso e aponta o formulário alternativo [`/subscription/form`](https://nicap.srv1910845.hstgr.cloud/subscription/form). Em `127.0.0.1` o CORS do listmonk não libera o POST (só `https://phardoom.github.io`); use o site publicado ou o formulário do listmonk para testar de verdade.
+A newsletter **pode voltar depois**. Por isso permanecem no repositório, sem workflow agendado:
 
-UUIDs das 30 listas (1 geral, 16 segmentos, 13 câmpus): [`data/listmonk-lists.json`](data/listmonk-lists.json). São identificadores públicos da inscrição, não credenciais. Não coloque senha SMTP, token de API nem chave de admin neste repositório.
+- [`scripts/gerar_digest.py`](scripts/gerar_digest.py) — rascunhos Markdown por lista
+- [`data/listmonk-lists.json`](data/listmonk-lists.json) — 30 listas públicas (1 geral, 16 segmentos, 13 câmpus)
 
-Para enviar o digest: gere os Markdown com `python3 scripts/gerar_digest.py`, crie uma campanha no listmonk, cole o recorte e dispare para a lista correspondente.
+Não coloque senha, token de API nem chave de admin neste repositório.
 
 ## Ativar o GitHub Pages
 
