@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Gera rascunhos Markdown do digest NICAP por tag, a partir do JSON.
+"""Gera rascunhos Markdown do digest NICAP por lista, a partir do JSON.
 
 Uso:
   python3 scripts/gerar_digest.py
   python3 scripts/gerar_digest.py --json data/oportunidades.json --saida drafts/
   python3 scripts/gerar_digest.py --tag campus-caceres
 
-Os arquivos gerados podem ser colados no Buttondown. As tags coincidem com
-as enviadas pelo formulário de inscrição (campo HTML `tag`).
+Cole cada arquivo numa campanha do listmonk e envie à lista correspondente
+(Geral, um segmento ou um câmpus). Os identificadores (`segmento-pesquisa-cientifica`,
+`campus-caceres`) batem com as 30 listas em `data/listmonk-lists.json`.
 """
 
 from __future__ import annotations
@@ -60,7 +61,19 @@ def parse_prazo(prazo: str | None, agora: dt.datetime | None = None) -> dt.datet
     return valor
 
 
-def classificar_prazo(prazo: str | None, agora: dt.datetime) -> dict[str, Any]:
+def classificar_prazo(
+    prazo: str | None,
+    agora: dt.datetime,
+    fluxo_continuo: bool = False,
+) -> dict[str, Any]:
+    if fluxo_continuo:
+        return {
+            "chave": "continuo",
+            "rotulo": "Fluxo contínuo",
+            "urgente": False,
+            "encerrado": False,
+            "dias": None,
+        }
     data = parse_prazo(prazo, agora)
     if data is None:
         return {
@@ -109,6 +122,8 @@ def classificar_prazo(prazo: str | None, agora: dt.datetime) -> dict[str, Any]:
 
 def _ordenar(oportunidades: list[dict[str, Any]], agora: dt.datetime) -> list[dict[str, Any]]:
     def chave(op: dict[str, Any]) -> tuple:
+        if op.get("fluxo_continuo"):
+            return (2, dt.datetime.max.replace(tzinfo=agora.tzinfo))
         data = parse_prazo(op.get("prazo"), agora)
         if data is None:
             return (1, dt.datetime.max.replace(tzinfo=agora.tzinfo))
@@ -118,7 +133,7 @@ def _ordenar(oportunidades: list[dict[str, Any]], agora: dt.datetime) -> list[di
 
 
 def _bloco_oportunidade(op: dict[str, Any], agora: dt.datetime) -> str:
-    prazo = classificar_prazo(op.get("prazo"), agora)
+    prazo = classificar_prazo(op.get("prazo"), agora, bool(op.get("fluxo_continuo")))
     status = op.get("status_verificacao") or "verificado"
     status_txt = "a confirmar" if status == "a_confirmar" else "verificado"
     segmentos = ", ".join(s["nome"] for s in op.get("segmentos") or [])
@@ -160,7 +175,9 @@ def _cabecalho(titulo: str, tag: str | None, dados: dict[str, Any], agora: dt.da
         "",
     ]
     if tag:
-        linhas.append(f"**Tag Buttondown:** `{tag}`")
+        linhas.append(
+            f"**Lista listmonk:** cole este recorte numa campanha e envie à lista `{tag}`."
+        )
         linhas.append("")
     linhas.append(f"{n} oportunidade(s) neste recorte.")
     linhas.append("")
@@ -220,7 +237,7 @@ def gerar_digests(
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        description="Gera rascunhos Markdown do digest NICAP para colar no Buttondown."
+        description="Gera rascunhos Markdown do digest NICAP para colar numa campanha do listmonk."
     )
     parser.add_argument(
         "--json",

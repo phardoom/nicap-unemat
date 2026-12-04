@@ -61,6 +61,21 @@ class TestFormatador(unittest.TestCase):
         self.assertIn("&lt;teste&gt;", texto)
         self.assertNotIn("<teste>", texto)
 
+    def test_fluxo_continuo(self):
+        agora = dt.datetime(2026, 12, 4, 12, 0, tzinfo=FUSO)
+        texto = formatar_oportunidade(
+            _op(
+                prazo=None,
+                prazo_texto="Fluxo contínuo: sem prazo, candidaturas o ano todo",
+                fluxo_continuo=True,
+            ),
+            agora,
+            prefixo="Nova no radar",
+        )
+        self.assertIn("Fluxo contínuo", texto)
+        self.assertNotIn("Encerra hoje", texto)
+        self.assertNotIn("a confirmar", texto.lower())
+
     def test_prefixo_opcional(self):
         agora = dt.datetime(2026, 12, 4, 12, 0, tzinfo=FUSO)
         texto = formatar_oportunidade(_op(), agora, prefixo="Nova no radar")

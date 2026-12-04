@@ -17,7 +17,7 @@ def escape_html(texto: str) -> str:
 
 
 def formatar_oportunidade(op: dict[str, Any], agora, prefixo: str | None = None) -> str:
-    prazo = classificar_prazo(op.get("prazo"), agora)
+    prazo = classificar_prazo(op.get("prazo"), agora, bool(op.get("fluxo_continuo")))
     linhas: list[str] = []
     if prefixo:
         linhas.append(escape_html(prefixo))

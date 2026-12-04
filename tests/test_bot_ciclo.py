@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import datetime as dt
+import json
 import sys
 import unittest
 from copy import deepcopy
@@ -93,6 +94,52 @@ class TestCiclo(unittest.TestCase):
         self.assertEqual(estado["offset"], 51)
         self.assertTrue(saidas)
         self.assertIn("3", estado["inscritos"])
+
+
+NOVOS_V2 = [
+    "daad-study-visits-artistas-arquitetos-2027",
+    "erasmus-plus-2027-ka171",
+    "fundo-ecos-54-2026-urubu-branco",
+    "iki-large-grants-2026",
+    "iki-medium-grants-2026",
+    "iki-small-grants-call8",
+    "rufford-small-grants-continuo",
+]
+
+
+class TestRadarV2Novidades(unittest.TestCase):
+    def test_sete_novos_avisados_uma_unica_vez(self):
+        agora = dt.datetime(2026, 12, 4, 12, 0, tzinfo=FUSO)
+        dados = json.loads((ROOT / "data" / "oportunidades.json").read_text(encoding="utf-8"))
+        ids = [op["id"] for op in dados["oportunidades"]]
+        self.assertTrue(set(NOVOS_V2) <= set(ids))
+        estado = estado_inicial()
+        estado["conhecidos"] = [oid for oid in ids if oid not in NOVOS_V2]
+        estado["inscritos"]["11"] = {
+            "segmentos": [],
+            "campus": [],
+            "enviados": [],
+            "lembretes": {},
+        }
+        estado, saidas = despachar_radar(estado, dados, agora)
+        avisos = [s for s in saidas if "Nova no radar" in s["texto"]]
+        textos = "\n".join(s["texto"] for s in avisos)
+        self.assertEqual(len(avisos), 7)
+        self.assertEqual({s["chat_id"] for s in avisos}, {11})
+        titulos = {
+            op["titulo"]
+            for op in dados["oportunidades"]
+            if op["id"] in NOVOS_V2
+        }
+        for titulo in titulos:
+            self.assertIn(titulo.replace("<", "&lt;"), textos)
+        self.assertIn("Rufford", textos)
+        self.assertIn("Fluxo contínuo", textos)
+        self.assertNotIn("Prazo próximo", textos)
+        estado2, saidas2 = despachar_radar(deepcopy(estado), dados, agora)
+        self.assertEqual(saidas2, [])
+        enviados = estado2["inscritos"]["11"]["enviados"]
+        self.assertEqual(sorted(NOVOS_V2), sorted(e for e in enviados if e in NOVOS_V2))
 
 
 if __name__ == "__main__":

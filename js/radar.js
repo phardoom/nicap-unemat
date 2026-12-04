@@ -13,6 +13,7 @@
       segmento: document.getElementById("filtro-segmento").value,
       campus: document.getElementById("filtro-campus").value,
       grupo: document.getElementById("filtro-grupo").value,
+      bloco: document.getElementById("filtro-bloco").value,
       prazo: document.getElementById("filtro-prazo").value,
       status: document.getElementById("filtro-status").value,
     };
@@ -47,14 +48,25 @@
       document.getElementById("filtro-grupo").innerHTML =
         '<option value="">Todos os grupos</option>' +
         options(meta.grupos_fonte, function (g) { return g.nome; }, function (g) { return g.nome; });
+      document.getElementById("filtro-bloco").innerHTML =
+        '<option value="">Todos os blocos</option>' +
+        options(NICAP.blocosTematicos(meta), function (b) { return b.bloco; }, function (b) { return b.bloco + " · " + b.nome; });
 
       var params = new URLSearchParams(location.search);
-      ["segmento", "campus", "grupo", "prazo", "status", "q"].forEach(function (chave) {
-        var mapa = { segmento: "filtro-segmento", campus: "filtro-campus", grupo: "filtro-grupo", prazo: "filtro-prazo", status: "filtro-status", q: "q" };
+      ["segmento", "campus", "grupo", "bloco", "prazo", "status", "q"].forEach(function (chave) {
+        var mapa = {
+          segmento: "filtro-segmento",
+          campus: "filtro-campus",
+          grupo: "filtro-grupo",
+          bloco: "filtro-bloco",
+          prazo: "filtro-prazo",
+          status: "filtro-status",
+          q: "q",
+        };
         if (params.get(chave)) document.getElementById(mapa[chave]).value = params.get(chave);
       });
 
-      ["q", "filtro-segmento", "filtro-campus", "filtro-grupo", "filtro-prazo", "filtro-status"].forEach(function (id) {
+      ["q", "filtro-segmento", "filtro-campus", "filtro-grupo", "filtro-bloco", "filtro-prazo", "filtro-status"].forEach(function (id) {
         document.getElementById(id).addEventListener("input", function () { render(dados); });
         document.getElementById(id).addEventListener("change", function () { render(dados); });
       });
@@ -63,6 +75,7 @@
         document.getElementById("filtro-segmento").value = "";
         document.getElementById("filtro-campus").value = "";
         document.getElementById("filtro-grupo").value = "";
+        document.getElementById("filtro-bloco").value = "";
         document.getElementById("filtro-prazo").value = "";
         document.getElementById("filtro-status").value = "";
         render(dados);

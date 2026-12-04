@@ -15,7 +15,7 @@
     <header class="page-head">
       <p class="kicker">Radar</p>
       <h1>Oportunidades de financiamento externo</h1>
-      <p>Pesquise e filtre por segmento, câmpus, grupo de fonte, prazo e status de verificação. Cada item aponta para o link oficial. Prazos encerrados, “encerra hoje” e os próximos 7 dias usam o instante atual deste navegador, no fuso de Mato Grosso (<code>America/Cuiaba</code>). O selo <strong>A confirmar</strong> sinaliza dado ainda não fechado na fonte.</p>
+      <p>Pesquise e filtre por segmento, câmpus, grupo de fonte, bloco temático, prazo e status de verificação. Cada item aponta para o link oficial. Prazos encerrados, “encerra hoje” e os próximos 7 dias usam o instante atual deste navegador, no fuso de Mato Grosso (<code>America/Cuiaba</code>). Itens de <strong>fluxo contínuo</strong> ficam por último. O selo <strong>A confirmar</strong> sinaliza dado ainda não fechado na fonte.</p>
     </header>
     <form class="filters" role="search" aria-label="Filtros do radar" onsubmit="return false">
       <label>Busca
@@ -30,6 +30,9 @@
       <label>Grupo de fonte
         <select id="filtro-grupo"></select>
       </label>
+      <label>Bloco temático
+        <select id="filtro-bloco"></select>
+      </label>
       <label>Prazo
         <select id="filtro-prazo">
           <option value="">Todos os prazos</option>
@@ -37,6 +40,7 @@
           <option value="urgentes">Urgentes (hoje ou 7 dias)</option>
           <option value="hoje">Encerram hoje</option>
           <option value="proximos">Próximos 7 dias</option>
+          <option value="continuo">Fluxo contínuo</option>
           <option value="encerrados">Já encerrados</option>
         </select>
       </label>

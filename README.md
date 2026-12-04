@@ -12,8 +12,8 @@ Todo o conteúdo está em português do Brasil. As oportunidades, valores, prazo
 | Radar filtrável e pesquisável | `radar.html` |
 | Segmentos estratégicos | `segmentos.html` |
 | Câmpus e vocações | `campus.html` |
-| Fontes, portais monitorados e lacunas | `fontes.html` |
-| Newsletter (Buttondown) e link do Telegram | `newsletter.html` |
+| Fontes, portais temáticos (por bloco) e lacunas | `fontes.html` |
+| Newsletter (listmonk) e link do Telegram | `newsletter.html` |
 
 O bot do Telegram está em [t.me/NicapUnemat_bot](https://t.me/NicapUnemat_bot) (@NicapUnemat_bot).
 
@@ -41,7 +41,7 @@ python3 scripts/gerar_digest.py --saida drafts/
 python3 scripts/gerar_digest.py --tag campus-caceres
 ```
 
-Cole o Markdown correspondente no Buttondown. As tags coincidem com as do formulário (`segmento-pesquisa-cientifica`, `campus-caceres`, etc.).
+Cole o Markdown correspondente numa **campanha do listmonk** e envie à lista certa (`Geral – todas as oportunidades`, um segmento ou um câmpus). Os identificadores (`segmento-pesquisa-cientifica`, `campus-caceres`) batem com as 30 listas em [`data/listmonk-lists.json`](data/listmonk-lists.json). Não use a API autenticada do listmonk a partir deste repositório.
 
 ## Atualizar os dados
 
@@ -51,24 +51,15 @@ Cole o Markdown correspondente no Buttondown. As tags coincidem com as do formul
 4. Rode os testes e, se quiser, `python3 scripts/gerar_digest.py`.
 5. Faça commit na `main` (ou via pull request). O workflow publica o site.
 
-## Configurar o Buttondown
+## Newsletter (listmonk)
 
-O username ainda não existe. Há **um único ponto de configuração**:
+O formulário em `newsletter.html` faz `POST` público para `https://nicap.srv1910845.hstgr.cloud/api/public/subscription` com `{"email","name","list_uuids"}`. A lista **Geral** entra sempre; segmentos e câmpus são opcionais. O CORS já libera `https://phardoom.github.io`. Não há token no site.
 
-```js
-// js/config.js
-window.NICAP_CONFIG = {
-  BUTTONDOWN_USERNAME: "NICAP_BUTTONDOWN_USERNAME",
-  ...
-};
-```
+O opt-in é duplo: a mensagem de sucesso pede para confirmar pelo e-mail. O SMTP do listmonk ainda pode não estar configurado — nesse caso o endpoint grava o inscrito e responde 500; o site mostra um aviso e aponta o formulário alternativo [`/subscription/form`](https://nicap.srv1910845.hstgr.cloud/subscription/form). Em `127.0.0.1` o CORS do listmonk não libera o POST (só `https://phardoom.github.io`); use o site publicado ou o formulário do listmonk para testar de verdade.
 
-1. Crie a newsletter em [buttondown.com](https://buttondown.com).
-2. Troque `NICAP_BUTTONDOWN_USERNAME` pelo username (o trecho depois de `https://buttondown.com/`).
-3. O formulário usa o embed oficial `https://buttondown.com/api/emails/embed-subscribe/<USERNAME>`, com `email`, `embed=1` e um ou mais campos `tag`.
-4. Enquanto o placeholder permanecer, o envio fica bloqueado no site para não criar cadastros inválidos.
+UUIDs das 30 listas (1 geral, 16 segmentos, 13 câmpus): [`data/listmonk-lists.json`](data/listmonk-lists.json). São identificadores públicos da inscrição, não credenciais. Não coloque senha SMTP, token de API nem chave de admin neste repositório.
 
-Não coloque tokens, chaves de API nem senhas neste repositório. A inscrição é um POST HTML do próprio Buttondown.
+Para enviar o digest: gere os Markdown com `python3 scripts/gerar_digest.py`, crie uma campanha no listmonk, cole o recorte e dispare para a lista correspondente.
 
 ## Ativar o GitHub Pages
 

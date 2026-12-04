@@ -9,7 +9,7 @@
           return (op.segmentos || []).some(function (s) { return s.numero === seg.numero; });
         });
         var lista = NICAP.ordenarPorPrazo(ops, agora).map(function (op) {
-          var p = NICAP.classificarPrazo(op.prazo, agora);
+          var p = NICAP.classificarPrazo(op.prazo, agora, op);
           var verif = NICAP.statusVerificacao(op);
           return (
             "<li>" +

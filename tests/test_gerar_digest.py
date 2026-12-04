@@ -18,6 +18,7 @@ from gerar_digest import (  # noqa: E402
     slugify,
     tag_campus,
     tag_segmento,
+    _ordenar,
 )
 
 
@@ -49,6 +50,21 @@ class TestPrazo(unittest.TestCase):
         self.assertEqual(aberto["chave"], "aberto")
         sem = classificar_prazo(None, agora)
         self.assertEqual(sem["chave"], "sem_prazo")
+        continuo = classificar_prazo(None, agora, fluxo_continuo=True)
+        self.assertEqual(continuo["chave"], "continuo")
+        self.assertEqual(continuo["rotulo"], "Fluxo contínuo")
+        self.assertFalse(continuo["urgente"])
+        self.assertFalse(continuo["encerrado"])
+
+    def test_continuo_vai_por_ultimo(self):
+        agora = dt.datetime(2026, 12, 4, 12, 0, tzinfo=dt.timezone(dt.timedelta(hours=-4)))
+        ops = [
+            {"id": "c", "prazo": None, "fluxo_continuo": True},
+            {"id": "a", "prazo": "2026-12-08"},
+            {"id": "b", "prazo": "2027-03-01"},
+        ]
+        ids = [op["id"] for op in _ordenar(ops, agora)]
+        self.assertEqual(ids, ["a", "b", "c"])
 
 
 class TestDigestArquivoReal(unittest.TestCase):
@@ -73,7 +89,15 @@ class TestDigestArquivoReal(unittest.TestCase):
             )
             self.assertIn("CNPq Chamada 34/2026", geral)
             self.assertIn("a confirmar", geral.lower())
+            self.assertIn("Fluxo contínuo", geral)
+            self.assertIn("Rufford Small Grants", geral)
             self.assertNotIn("R$ 999", geral)
+            self.assertNotIn("Buttondown", geral)
+            campus = next(p for p in arquivos if p.name == "campus-caceres.md").read_text(
+                encoding="utf-8"
+            )
+            self.assertIn("listmonk", campus.lower())
+            self.assertNotIn("Buttondown", campus)
 
 
 if __name__ == "__main__":
