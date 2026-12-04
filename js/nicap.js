@@ -1,0 +1,338 @@
+(function (global) {
+  "use strict";
+
+  var CONFIG = global.NICAP_CONFIG || {};
+  var DIAS_PROXIMO = CONFIG.DIAS_PRAZO_PROXIMO || 7;
+  var TOTAL_CAMPUS = CONFIG.TOTAL_CAMPUS || 13;
+  var FUSO_PADRAO = "America/Cuiaba";
+
+  var cache = null;
+  var fusoAtivo = FUSO_PADRAO;
+
+  function dataNoFuso(date, tz) {
+    return new Intl.DateTimeFormat("en-CA", {
+      timeZone: tz || fusoAtivo || FUSO_PADRAO,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).format(date);
+  }
+
+  function slugify(texto) {
+    return String(texto || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  }
+
+  function tagSegmento(nome) {
+    return "segmento-" + slugify(nome);
+  }
+
+  function tagCampus(nome) {
+    return "campus-" + slugify(nome);
+  }
+
+  function parsePrazo(prazo) {
+    if (!prazo) return null;
+    if (/^\d{4}-\d{2}-\d{2}$/.test(prazo)) {
+      return new Date(prazo + "T23:59:59-04:00");
+    }
+    var data = new Date(prazo);
+    return isNaN(data.getTime()) ? null : data;
+  }
+
+  function classificarPrazo(prazo, agora) {
+    agora = agora || new Date();
+    var tz = fusoAtivo || FUSO_PADRAO;
+    var data = parsePrazo(prazo);
+    if (!data) {
+      return { chave: "sem_prazo", rotulo: "Sem prazo informado", urgente: false, encerrado: false, dias: null };
+    }
+    if (data.getTime() < agora.getTime()) {
+      return { chave: "encerrado", rotulo: "Prazo encerrado", urgente: false, encerrado: true, dias: 0 };
+    }
+    var diaAgora = dataNoFuso(agora, tz);
+    var diaPrazo = dataNoFuso(data, tz);
+    if (diaAgora === diaPrazo) {
+      return { chave: "hoje", rotulo: "Encerra hoje", urgente: true, encerrado: false, dias: 0 };
+    }
+    var dias = Math.round(
+      (new Date(diaPrazo + "T00:00:00Z").getTime() - new Date(diaAgora + "T00:00:00Z").getTime()) / 86400000
+    );
+    if (dias <= DIAS_PROXIMO) {
+      return {
+        chave: "proximo",
+        rotulo: "Encerra em " + dias + (dias === 1 ? " dia" : " dias"),
+        urgente: true,
+        encerrado: false,
+        dias: dias,
+      };
+    }
+    return {
+      chave: "aberto",
+      rotulo: "Aberto · " + dias + " dias",
+      urgente: false,
+      encerrado: false,
+      dias: dias,
+    };
+  }
+
+  function formatarDataISO(iso) {
+    if (!iso) return "—";
+    var p = String(iso).slice(0, 10).split("-");
+    if (p.length !== 3) return iso;
+    var meses = [
+      "janeiro", "fevereiro", "março", "abril", "maio", "junho",
+      "julho", "agosto", "setembro", "outubro", "novembro", "dezembro",
+    ];
+    return p[2].replace(/^0/, "") + " de " + meses[Number(p[1]) - 1] + " de " + p[0];
+  }
+
+  function campusTexto(lista) {
+    lista = lista || [];
+    if (!lista.length) return "—";
+    if (lista.length >= TOTAL_CAMPUS) return "Todos os câmpus";
+    return lista.join(", ");
+  }
+
+  function statusVerificacao(op) {
+    return op.status_verificacao === "a_confirmar"
+      ? { chave: "a_confirmar", rotulo: "A confirmar" }
+      : { chave: "verificado", rotulo: "Verificado" };
+  }
+
+  function escapeHtml(valor) {
+    return String(valor == null ? "" : valor)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function ordenarPorPrazo(lista, agora) {
+    agora = agora || new Date();
+    return lista.slice().sort(function (a, b) {
+      var da = parsePrazo(a.prazo);
+      var db = parsePrazo(b.prazo);
+      if (!da && !db) return 0;
+      if (!da) return 1;
+      if (!db) return -1;
+      return da.getTime() - db.getTime();
+    });
+  }
+
+  function carregarDados() {
+    if (cache) return Promise.resolve(cache);
+    return fetch(CONFIG.DATA_URL || "data/oportunidades.json", { cache: "no-cache" })
+      .then(function (res) {
+        if (!res.ok) throw new Error("Não foi possível carregar o radar.");
+        return res.json();
+      })
+      .then(function (dados) {
+        cache = dados;
+        if (dados.metadados && dados.metadados.fuso_usuario) {
+          fusoAtivo = dados.metadados.fuso_usuario;
+        }
+        return dados;
+      });
+  }
+
+  function filtrar(oportunidades, filtros, agora) {
+    filtros = filtros || {};
+    agora = agora || new Date();
+    var busca = (filtros.busca || "").trim().toLowerCase();
+    return oportunidades.filter(function (op) {
+      var prazo = classificarPrazo(op.prazo, agora);
+      if (filtros.segmento) {
+        var temSeg = (op.segmentos || []).some(function (s) {
+          return String(s.numero) === String(filtros.segmento) || s.nome === filtros.segmento;
+        });
+        if (!temSeg) return false;
+      }
+      if (filtros.campus && (op.campus || []).indexOf(filtros.campus) === -1) return false;
+      if (filtros.grupo && op.grupo_fonte !== filtros.grupo) return false;
+      if (filtros.status) {
+        var st = op.status_verificacao === "a_confirmar" ? "a_confirmar" : "verificado";
+        if (st !== filtros.status) return false;
+      }
+      if (filtros.prazo) {
+        if (filtros.prazo === "abertos" && prazo.encerrado) return false;
+        if (filtros.prazo === "encerrados" && !prazo.encerrado) return false;
+        if (filtros.prazo === "urgentes" && !prazo.urgente) return false;
+        if (filtros.prazo === "hoje" && prazo.chave !== "hoje") return false;
+        if (filtros.prazo === "proximos" && prazo.chave !== "proximo" && prazo.chave !== "hoje") return false;
+      }
+      if (busca) {
+        var blob = [
+          op.titulo, op.orgao, op.resumo, op.elegibilidade, op.valor_texto, op.grupo_fonte,
+          (op.segmentos || []).map(function (s) { return s.nome; }).join(" "),
+          (op.campus || []).join(" "),
+        ].join(" ").toLowerCase();
+        if (blob.indexOf(busca) === -1) return false;
+      }
+      return true;
+    });
+  }
+
+  function chipsSegmentos(segmentos) {
+    return (segmentos || [])
+      .map(function (s) {
+        return '<a class="chip" href="segmentos.html#' + encodeURIComponent(slugify(s.nome)) + '">' +
+          escapeHtml(s.nome) + "</a>";
+      })
+      .join("");
+  }
+
+  function cartaoOportunidade(op, agora, opcoes) {
+    opcoes = opcoes || {};
+    agora = agora || new Date();
+    var prazo = classificarPrazo(op.prazo, agora);
+    var verif = statusVerificacao(op);
+    var classes = ["card", "card-op"];
+    if (prazo.urgente) classes.push("is-urgente");
+    if (prazo.encerrado) classes.push("is-encerrado");
+    if (verif.chave === "a_confirmar") classes.push("is-confirmar");
+    var prioridade = op.prioridade ? '<span class="badge badge-prio">' + escapeHtml(op.prioridade) + "</span>" : "";
+    var corpoExtra = opcoes.compacto
+      ? ""
+      : '<p class="card-resumo">' + escapeHtml(op.resumo || "") + "</p>" +
+        '<p class="meta-line"><strong>Elegibilidade:</strong> ' + escapeHtml(op.elegibilidade || "—") + "</p>" +
+        '<p class="meta-line"><strong>Câmpus:</strong> ' + escapeHtml(campusTexto(op.campus)) + "</p>";
+    return (
+      '<article class="' + classes.join(" ") + '" id="' + escapeHtml(op.id) + '" data-id="' + escapeHtml(op.id) + '">' +
+        '<div class="card-top">' +
+          '<span class="badge badge-' + prazo.chave + '">' + escapeHtml(prazo.rotulo) + "</span>" +
+          '<span class="badge badge-' + verif.chave + '">' + escapeHtml(verif.rotulo) + "</span>" +
+          prioridade +
+        "</div>" +
+        "<h3>" + escapeHtml(op.titulo) + "</h3>" +
+        '<p class="card-org">' + escapeHtml(op.orgao || "") + " · " + escapeHtml(op.grupo_fonte || "") + "</p>" +
+        '<p class="card-prazo"><strong>Prazo:</strong> ' + escapeHtml(op.prazo_texto || "não informado") + "</p>" +
+        '<p class="card-valor"><strong>Valor:</strong> ' + escapeHtml(op.valor_texto || "não publicado neste radar") + "</p>" +
+        '<div class="chip-row">' + chipsSegmentos(op.segmentos) + "</div>" +
+        corpoExtra +
+        '<p class="card-actions">' +
+          '<a class="btn btn-primary" href="' + escapeHtml(op.link_oficial) + '" rel="noopener noreferrer" target="_blank">Link oficial</a>' +
+          (opcoes.compacto ? '<a class="btn btn-ghost" href="radar.html#' + encodeURIComponent(op.id) + '">Ver no radar</a>' : "") +
+        "</p>" +
+      "</article>"
+    );
+  }
+
+  function navLinks() {
+    return [
+      { href: "index.html", id: "inicio", label: "Início" },
+      { href: "radar.html", id: "radar", label: "Radar" },
+      { href: "segmentos.html", id: "segmentos", label: "Segmentos" },
+      { href: "campus.html", id: "campus", label: "Câmpus" },
+      { href: "fontes.html", id: "fontes", label: "Fontes" },
+      { href: "newsletter.html", id: "newsletter", label: "Newsletter" },
+    ];
+  }
+
+  function paginaAtual() {
+    var file = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+    if (!file || file === "") return "inicio";
+    if (file === "index.html" || file === "/") return "inicio";
+    return file.replace(".html", "");
+  }
+
+  function montarCabecalho() {
+    var atual = paginaAtual();
+    var links = navLinks()
+      .map(function (l) {
+        var ativo = l.id === atual ? ' aria-current="page"' : "";
+        return '<a href="' + l.href + '"' + ativo + ">" + l.label + "</a>";
+      })
+      .join("");
+    return (
+      '<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>' +
+      '<header class="site-header">' +
+        '<div class="flag-bar" aria-hidden="true"></div>' +
+        '<div class="header-inner">' +
+          '<a class="brand" href="index.html">' +
+            '<span class="brand-mark" aria-hidden="true">' +
+              '<svg viewBox="0 0 48 48" width="40" height="40" focusable="false">' +
+                '<circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2"/>' +
+                '<circle cx="24" cy="24" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/>' +
+                '<circle cx="24" cy="24" r="4" fill="#FFCB05"/>' +
+                '<path d="M24 6v6M24 36v6M6 24h6M36 24h6" stroke="currentColor" stroke-width="2"/>' +
+              "</svg>" +
+            "</span>" +
+            '<span class="brand-text">' +
+              "<strong>NICAP</strong>" +
+              "<small>Núcleo de Inteligência e Captação de Recursos · UNEMAT</small>" +
+            "</span>" +
+          "</a>" +
+          '<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>' +
+          '<nav id="menu-principal" class="site-nav" aria-label="Principal">' + links + "</nav>" +
+        "</div>" +
+      "</header>"
+    );
+  }
+
+  function montarRodape(dados) {
+    var data = dados && dados.metadados ? formatarDataISO(dados.metadados.data_referencia) : "";
+    var telegram = CONFIG.TELEGRAM_URL || "https://t.me/NicapUnemat_bot";
+    return (
+      '<footer class="site-footer">' +
+        '<div class="footer-inner">' +
+          "<p><strong>NICAP</strong> — Núcleo de Inteligência e Captação de Recursos da Universidade do Estado de Mato Grosso (UNEMAT).</p>" +
+          "<p>Conteúdo em português do Brasil. Atualização do radar: " + escapeHtml(data) + ".</p>" +
+          '<p><a href="' + escapeHtml(telegram) + '" rel="noopener noreferrer" target="_blank">Bot no Telegram</a> <span class="em-breve">em breve</span> · ' +
+          '<a href="newsletter.html">Newsletter</a> · ' +
+          '<a href="https://www.unemat.br/" rel="noopener noreferrer" target="_blank">unemat.br</a></p>' +
+        "</div>" +
+      "</footer>"
+    );
+  }
+
+  function ligarMenu() {
+    var btn = document.querySelector(".nav-toggle");
+    var nav = document.getElementById("menu-principal");
+    if (!btn || !nav) return;
+    btn.addEventListener("click", function () {
+      var aberto = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", String(!aberto));
+      nav.classList.toggle("is-open", !aberto);
+    });
+  }
+
+  function iniciarLayout(dados) {
+    var headerHost = document.querySelector("[data-nicap-header]");
+    var footerHost = document.querySelector("[data-nicap-footer]");
+    if (headerHost) headerHost.outerHTML = montarCabecalho();
+    if (footerHost) footerHost.outerHTML = montarRodape(dados);
+    ligarMenu();
+  }
+
+  function mostrarErro(el, erro) {
+    if (!el) return;
+    el.innerHTML =
+      '<div class="aviso aviso-erro" role="alert">Não foi possível carregar <code>data/oportunidades.json</code>. ' +
+      escapeHtml(erro && erro.message ? erro.message : "Tente recarregar a página.") +
+      "</div>";
+  }
+
+  global.NICAP = {
+    CONFIG: CONFIG,
+    slugify: slugify,
+    tagSegmento: tagSegmento,
+    tagCampus: tagCampus,
+    parsePrazo: parsePrazo,
+    classificarPrazo: classificarPrazo,
+    formatarDataISO: formatarDataISO,
+    campusTexto: campusTexto,
+    statusVerificacao: statusVerificacao,
+    escapeHtml: escapeHtml,
+    ordenarPorPrazo: ordenarPorPrazo,
+    carregarDados: carregarDados,
+    filtrar: filtrar,
+    cartaoOportunidade: cartaoOportunidade,
+    iniciarLayout: iniciarLayout,
+    mostrarErro: mostrarErro,
+  };
+})(window);

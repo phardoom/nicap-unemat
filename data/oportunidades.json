@@ -1,0 +1,1736 @@
+{
+  "metadados": {
+    "titulo": "Radar de financiamento externo da UNEMAT",
+    "orgao_proponente": "NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT",
+    "data_referencia": "2026-12-04",
+    "fuso_usuario": "America/Cuiaba",
+    "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital.",
+    "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
+    "contagens": {
+      "oportunidades": 21,
+      "descartadas": 15,
+      "oportunidades_verificadas": 19,
+      "oportunidades_a_confirmar": 2,
+      "segmentos": 16,
+      "campus": 13,
+      "grupos_fonte": 7,
+      "portais_monitorados": 14
+    },
+    "segmentos": [
+      {
+        "numero": 1,
+        "nome": "Ensino de graduação"
+      },
+      {
+        "numero": 2,
+        "nome": "Pesquisa científica"
+      },
+      {
+        "numero": 3,
+        "nome": "Pós-graduação"
+      },
+      {
+        "numero": 4,
+        "nome": "Extensão universitária"
+      },
+      {
+        "numero": 5,
+        "nome": "Infraestrutura"
+      },
+      {
+        "numero": 6,
+        "nome": "Tecnologia e inovação"
+      },
+      {
+        "numero": 7,
+        "nome": "Agronegócio"
+      },
+      {
+        "numero": 8,
+        "nome": "Agricultura familiar"
+      },
+      {
+        "numero": 9,
+        "nome": "Meio ambiente"
+      },
+      {
+        "numero": 10,
+        "nome": "Saúde"
+      },
+      {
+        "numero": 11,
+        "nome": "Educação básica"
+      },
+      {
+        "numero": 12,
+        "nome": "Cultura e patrimônio"
+      },
+      {
+        "numero": 13,
+        "nome": "Assistência estudantil"
+      },
+      {
+        "numero": 14,
+        "nome": "Internacionalização"
+      },
+      {
+        "numero": 15,
+        "nome": "Gestão pública"
+      },
+      {
+        "numero": 16,
+        "nome": "Desenvolvimento regional"
+      }
+    ],
+    "campus": [
+      {
+        "nome": "Cáceres",
+        "vocacoes": [
+          "Pantanal",
+          "saúde",
+          "fronteira",
+          "educação",
+          "gestão pública"
+        ]
+      },
+      {
+        "nome": "Sinop",
+        "vocacoes": [
+          "agronegócio",
+          "engenharias",
+          "tecnologia",
+          "educação"
+        ]
+      },
+      {
+        "nome": "Tangará da Serra",
+        "vocacoes": [
+          "agricultura",
+          "biotecnologia",
+          "saúde",
+          "desenvolvimento econômico"
+        ]
+      },
+      {
+        "nome": "Alta Floresta",
+        "vocacoes": [
+          "Amazônia",
+          "recursos florestais",
+          "biodiversidade",
+          "agricultura"
+        ]
+      },
+      {
+        "nome": "Nova Xavantina",
+        "vocacoes": [
+          "Cerrado",
+          "Araguaia",
+          "biotecnologia",
+          "conservação"
+        ]
+      },
+      {
+        "nome": "Barra do Bugres",
+        "vocacoes": [
+          "engenharias",
+          "computação",
+          "produção industrial",
+          "educação indígena"
+        ]
+      },
+      {
+        "nome": "Colíder",
+        "vocacoes": [
+          "tecnologia",
+          "educação",
+          "desenvolvimento regional"
+        ]
+      },
+      {
+        "nome": "Juara",
+        "vocacoes": [
+          "agricultura familiar",
+          "educação",
+          "desenvolvimento rural"
+        ]
+      },
+      {
+        "nome": "Pontes e Lacerda",
+        "vocacoes": [
+          "pecuária",
+          "produção animal",
+          "educação",
+          "fronteira"
+        ]
+      },
+      {
+        "nome": "Alto Araguaia",
+        "vocacoes": [
+          "comunicação",
+          "tecnologia",
+          "educação"
+        ]
+      },
+      {
+        "nome": "Luciara",
+        "vocacoes": [
+          "educação",
+          "comunidades tradicionais",
+          "desenvolvimento territorial"
+        ]
+      },
+      {
+        "nome": "Diamantino",
+        "vocacoes": [
+          "saúde",
+          "direito",
+          "gestão",
+          "desenvolvimento social"
+        ]
+      },
+      {
+        "nome": "Nova Mutum",
+        "vocacoes": [
+          "agronegócio",
+          "administração",
+          "inovação produtiva"
+        ]
+      }
+    ],
+    "grupos_fonte": [
+      {
+        "nome": "Agências de fomento",
+        "fontes": [
+          "CAPES",
+          "CNPq",
+          "Finep",
+          "FAPEMAT",
+          "CONFAP"
+        ]
+      },
+      {
+        "nome": "Governo Federal",
+        "fontes": [
+          "MEC",
+          "MCTI",
+          "Ministério da Saúde",
+          "MMA",
+          "MAPA",
+          "MDA",
+          "Ministério da Cultura"
+        ]
+      },
+      {
+        "nome": "Governo Estadual",
+        "fontes": [
+          "SECITECI",
+          "SEDUC",
+          "SES",
+          "SEMA",
+          "SEDEC",
+          "SETASC"
+        ]
+      },
+      {
+        "nome": "Fundos de financiamento",
+        "fontes": [
+          "Fundo Amazônia",
+          "FNDCT",
+          "Fundo Nacional do Meio Ambiente",
+          "fundos estaduais"
+        ]
+      },
+      {
+        "nome": "Setor privado",
+        "fontes": [
+          "Petrobras",
+          "Vale",
+          "Energisa",
+          "Itaú Social",
+          "Fundação Banco do Brasil",
+          "Instituto Serrapilheira"
+        ]
+      },
+      {
+        "nome": "Organismos internacionais",
+        "fontes": [
+          "UNESCO",
+          "PNUD",
+          "FAO",
+          "BID",
+          "Banco Mundial",
+          "União Europeia",
+          "GIZ"
+        ]
+      },
+      {
+        "nome": "Recursos parlamentares",
+        "fontes": [
+          "Emendas individuais, de bancada e de comissão, estaduais e federais"
+        ]
+      }
+    ],
+    "portais_monitorados": [
+      {
+        "nome": "Finep",
+        "prioridade": "Muito alta",
+        "url": "https://www.finep.gov.br/oportunidades",
+        "acesso": "parcial",
+        "observacao": "A listagem de oportunidades é dinâmica e não renderiza fora do navegador. Foram lidas as páginas individuais de COOPERAMAIS, PRONINC e pesquisa para o SUS; pode haver outras não listadas."
+      },
+      {
+        "nome": "FAPEMAT",
+        "prioridade": "Muito alta",
+        "url": "https://www.fapemat.mt.gov.br/pt/editais_1",
+        "acesso": "carregou",
+        "observacao": "Os 3 editais listados como abertos estão com prazos vencidos: PIETec 05/2026 (04/09), Centelha 3 (fases encerradas) e Laboratórios Multiusuários 009/2022 (só rerratificação de execução). Nenhuma chamada aberta."
+      },
+      {
+        "nome": "Transferegov",
+        "prioridade": "Muito alta",
+        "url": "https://www.gov.br/transferegov/pt-br",
+        "acesso": "parcial",
+        "observacao": "Lidos os programas discricionários de MT pela API pública de dados abertos (inclusive janelas de emenda). Cronogramas de emendas do portal carregam por script e não foram lidos; o módulo de transferências especiais não foi consultado."
+      },
+      {
+        "nome": "CAPES",
+        "prioridade": "Muito alta",
+        "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+        "acesso": "carregou",
+        "observacao": "Lista de editais abertos e páginas dos programas lidas; só 2 têm prazo futuro aderente (APCN e Cátedra Jorge Amado)."
+      },
+      {
+        "nome": "CNPq",
+        "prioridade": "Muito alta",
+        "url": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
+        "acesso": "carregou",
+        "observacao": "Chamadas abertas lidas: 7 aderentes no radar; as demais foram para a lista de descartadas por elegibilidade ou baixa aderência."
+      },
+      {
+        "nome": "SIGFAPEMAT",
+        "prioridade": "Muito alta",
+        "url": "http://sigfap.fapemat.mt.gov.br/",
+        "acesso": "nao_carregou",
+        "observacao": "O endereço http devolve erro 500; no https só aparece a tela de login. Chamadas internas não foram consultadas."
+      },
+      {
+        "nome": "SUDECO",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/sudeco/pt-br/assuntos/projetos-para-o-desenvolvimento-local",
+        "acesso": "carregou",
+        "observacao": "A página é institucional (banco de projetos e como solicitar apoio), sem chamada com prazo. Banco de projetos e fluxo de solicitação não foram varridos."
+      },
+      {
+        "nome": "Fundo Amazônia",
+        "prioridade": "Alta",
+        "url": "https://www.fundoamazonia.gov.br/pt/como-apresentar-projetos/chamadas-publicas/",
+        "acesso": "carregou",
+        "observacao": "4 chamadas de 2026 lidas: só o Desafios da Amazônia tem prazo futuro; Prospera Amazônia, Amazônia Viva e Sanear Indígena já encerraram e miram organizações da sociedade civil."
+      },
+      {
+        "nome": "BNDES",
+        "prioridade": "Alta",
+        "url": "https://www.bndes.gov.br/",
+        "acesso": "parcial",
+        "observacao": "Página inicial carregou, sem varredura de chamadas. Oportunidades do Fundo Amazônia vieram do portal do Fundo."
+      },
+      {
+        "nome": "Diário Oficial da União",
+        "prioridade": "Alta",
+        "url": "https://www.in.gov.br/",
+        "acesso": "parcial",
+        "observacao": "Página inicial carregou, mas não foi feita busca por termos nas edições. Lacuna a fechar."
+      },
+      {
+        "nome": "CONFAP",
+        "prioridade": "Alta",
+        "url": "https://confap.org.br/",
+        "acesso": "carregou",
+        "observacao": "6 chamadas lidas; todas com pré-propostas ou submissão encerradas. FAPEMAT não aparece entre as FAPs listadas nas páginas lidas."
+      },
+      {
+        "nome": "União Europeia (Funding & Tenders)",
+        "prioridade": "Estratégica",
+        "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
+        "acesso": "nao_carregou",
+        "observacao": "O portal entrega só a casca em JavaScript, sem dados. As datas vieram das páginas da REA, do Erasmus+ e do CONFAP."
+      },
+      {
+        "nome": "Energisa",
+        "prioridade": "Setor privado",
+        "url": "https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-chamada-publica-para-selecao-de-projetos-de",
+        "acesso": "parcial",
+        "observacao": "O edital em PDF bloqueou o download (acesso negado); a notícia oficial carregou por outra ferramenta."
+      },
+      {
+        "nome": "EUR-Lex (Diário Oficial da UE)",
+        "prioridade": "Apoio",
+        "url": "https://eur-lex.europa.eu/",
+        "acesso": "nao_carregou",
+        "observacao": "Sem resposta; o prazo do Erasmus+ CBHE ficou a confirmar."
+      }
+    ],
+    "lacunas": [
+      "SIGFAPEMAT: http retorna erro 500 e https mostra só a tela de login; chamadas internas não foram consultadas.",
+      "Portal Funding & Tenders da União Europeia não entrega dados fora do navegador; datas da MSCA e do Erasmus+ vieram de páginas da REA e do Erasmus+.",
+      "EUR-Lex não carregou; o prazo do Erasmus+ CBHE (09/02/2027) permanece a confirmar.",
+      "A lista de oportunidades da Finep não renderiza fora do navegador; foram lidas 3 chamadas nas páginas individuais e pode haver outras.",
+      "Transferegov: cronogramas de emendas do portal e o módulo de transferências especiais não foram lidos.",
+      "Edital em PDF da Energisa MT bloqueou o download; o valor da concessionária de MT fica a confirmar.",
+      "Diário Oficial da União e BNDES: só a página inicial carregou, sem varredura de chamadas.",
+      "FAPEMAT não tem chamada com submissão aberta (os 3 itens listados como abertos estão vencidos).",
+      "Fontes sem pesquisa específica nesta rodada: SEDEC, SETASC, BID, Banco Mundial e a janela de emendas federais de 2027.",
+      "Setor privado (Itaú Social, Vale, Fundação Banco do Brasil e Petrobras Socioambiental): checados só por busca na web, sem confirmação em cada portal.",
+      "Janela de emendas da ALMT ao PLOA 2027 veio de notícia que reproduz o Ato 023/2026; a data de 07/12/2026 está a confirmar na fonte oficial da Assembleia."
+    ]
+  },
+  "oportunidades": [
+    {
+      "id": "cnpq-34-2026-arc",
+      "titulo": "CNPq Chamada 34/2026 — Auxílio à promoção de eventos científicos (ARC)",
+      "orgao": "CNPq",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "R$ 20 mi global; até R$ 200 mil (linhas 1 e 2) ou R$ 150 mil (linha 3)",
+      "prazo": "2026-12-04T23:59:00-03:00",
+      "prazo_texto": "04/12/2026, 23h59 (horário de Brasília). Encerra hoje.",
+      "elegibilidade": "Doutor coordenador com vínculo formal à instituição de execução e na comissão organizadora do evento; IES elegível.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+      "resumo": "Auxílio a eventos científicos com teto de R$ 150 mil a R$ 200 mil por proposta. O prazo encerra em 04/12/2026, às 23h59.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "almt-emendas-ploa-2027",
+      "titulo": "Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026)",
+      "orgao": "Assembleia Legislativa de MT",
+      "grupo_fonte": "Recursos parlamentares",
+      "segmentos": [
+        {
+          "numero": 5,
+          "nome": "Infraestrutura"
+        },
+        {
+          "numero": 1,
+          "nome": "Ensino de graduação"
+        },
+        {
+          "numero": 13,
+          "nome": "Assistência estudantil"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Não publicado (depende de cada emenda)",
+      "prazo": "2026-12-07",
+      "prazo_texto": "07/12/2026",
+      "elegibilidade": "Não é edital: a indicação é feita por deputado estadual na LOA 2027. A UNEMAT depende de articulação política com os gabinetes.",
+      "prioridade": "Muito alta",
+      "status_verificacao": "a_confirmar",
+      "link_oficial": "https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas",
+      "resumo": "Janela para deputados estaduais apresentarem emendas ao orçamento de 2027, útil para infraestrutura, laboratórios e permanência estudantil. A data veio de notícia que reproduz o Ato 023/2026 da ALMT e permanece a confirmar.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "cnpq-petrobras-31-2026-inspiracao",
+      "titulo": "CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO",
+      "orgao": "CNPq / Petrobras",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        },
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "R$ 30,24 mi global (bolsas ATP-B, três ciclos de 36 meses)",
+      "prazo": "2026-12-08T23:59:00-03:00",
+      "prazo_texto": "08/12/2026, 23h59 (horário de Brasília)",
+      "elegibilidade": "IES/ICT elegível. Proponente é o(a) Pró-Reitor(a) de Extensão ou indicado(a) por ofício (Anexo II). Exige indicar escolas parceiras.",
+      "prioridade": "Muito alta",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
+      "resumo": "Chamada institucional de bolsas para jovens negras do ensino médio, apresentada pela Pró-Reitoria de Extensão. O orçamento global é de R$ 30,24 milhões, com prazo em 08/12/2026.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "finep-cooperamais-tecnologia-ict",
+      "titulo": "Finep COOPERAMAIS Tecnologia — ICT (agricultura familiar)",
+      "orgao": "Finep / FNDCT (CT-Agro)",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 8,
+          "nome": "Agricultura familiar"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        }
+      ],
+      "campus": [
+        "Juara",
+        "Tangará da Serra",
+        "Alta Floresta"
+      ],
+      "valor_texto": "R$ 100 mi global; R$ 3 a 15 mi por proposta (até 36 meses)",
+      "prazo": "2026-12-08T18:00:00-03:00",
+      "prazo_texto": "08/12/2026, 18h (horário de Brasília)",
+      "elegibilidade": "ICT pública elegível. Exige parceria formal prévia (mínimo 1 ano) com cooperativa da agricultura familiar com CAF ativo (70% dos associados) e TRL inicial 3 ou superior. Sem a parceria, não há como submeter.",
+      "prioridade": "Alta",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.finep.gov.br/l/1060260",
+      "resumo": "P,D&I para a agricultura familiar, com R$ 3 a 15 milhões por proposta. Só pode submeter quem já tem parceria formal de pelo menos um ano com cooperativa com CAF ativo.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "desafios-da-amazonia-propostas-finais",
+      "titulo": "Programa Desafios da Amazônia — propostas finais (Amazônia+10, Fundo Amazônia, CONFAP)",
+      "orgao": "Fundo Amazônia / BNDES, CONFAP",
+      "grupo_fonte": "Fundos de financiamento",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        },
+        {
+          "numero": 8,
+          "nome": "Agricultura familiar"
+        }
+      ],
+      "campus": [
+        "Alta Floresta",
+        "Juara",
+        "Nova Xavantina"
+      ],
+      "valor_texto": "R$ 107,1 mi global; R$ 6 a 8 mi do Fundo Amazônia por projeto (até R$ 10 mi com FAPs)",
+      "prazo": "2026-12-08T18:00:00-03:00",
+      "prazo_texto": "08/12/2026, 18h (SIGCONFAP, horário de Brasília)",
+      "elegibilidade": "Redes de ICT e organizações socioprodutivas da Amazônia Legal. Propostas finais só de quem passou na fase de pré-propostas (prazo 01/09, resultado 13/10/2026). Participação da UNEMAT: a confirmar.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.amazoniamaisdez.org.br/chamadas-abertas",
+      "resumo": "Fase final de propostas de redes da Amazônia Legal, com R$ 6 a 8 milhões do Fundo Amazônia por projeto. Só entra quem foi aprovado na pré-proposta em 13/10/2026; a participação da UNEMAT está a confirmar.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "energisa-mt-cpp-001-2026",
+      "titulo": "Energisa MT — Chamada pública de eficiência energética (CPP 001/2026, PEE/ANEEL)",
+      "orgao": "Energisa",
+      "grupo_fonte": "Setor privado",
+      "segmentos": [
+        {
+          "numero": 5,
+          "nome": "Infraestrutura"
+        },
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Cerca de R$ 31 mi no Grupo Energisa; valor da Energisa MT a confirmar",
+      "prazo": "2026-12-09T17:00:00-04:00",
+      "prazo_texto": "09/12/2026, 17h (horário de Mato Grosso, a confirmar no edital)",
+      "elegibilidade": "Aberta a clientes das áreas de concessão (a edição anterior atendeu escolas, hospitais e órgãos públicos). Regras para a UNEMAT como unidade consumidora: a confirmar no edital.",
+      "prioridade": "Alta",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-chamada-publica-para-selecao-de-projetos-de",
+      "resumo": "Chamada de eficiência energética (climatização, iluminação e solar) para clientes da concessão. O prazo e o valor do Grupo vieram da notícia oficial; o edital em PDF não pôde ser baixado e o valor da Energisa MT fica a confirmar.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "cnpq-capes-30-2026-mai-dai",
+      "titulo": "CNPq/CAPES Chamada 30/2026 — Mestrado e Doutorado Acadêmico para Inovação (MAI/DAI)",
+      "orgao": "CNPq / CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Sinop",
+        "Barra do Bugres",
+        "Tangará da Serra",
+        "Cáceres"
+      ],
+      "valor_texto": "R$ 62,44 mi global",
+      "prazo": "2026-12-11",
+      "prazo_texto": "11/12/2026",
+      "elegibilidade": "A ICT submete por um Representante Institucional (pode ser o pró-reitor de pesquisa ou pós). A Linha 1 exige histórico consolidado de parcerias com empresas ou governo.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+      "resumo": "Bolsas de mestrado e doutorado em pesquisa com empresas, com R$ 62,44 milhões no total. Quem submete é o Representante Institucional da ICT, até 11/12/2026.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "capes-20-2026-apcn",
+      "titulo": "CAPES Edital 20/2026 — Chamada para propostas de curso novo (APCN)",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Sem recurso direto (autoriza novos mestrados e doutorados)",
+      "prazo": "2026-12-18T18:00:00-03:00",
+      "prazo_texto": "18/12/2026, 18h (horário de Brasília)",
+      "elegibilidade": "IES proponente submete pelo coordenador na Plataforma Sucupira, com PDI e regimentos. Não é financiamento, mas abre a porta para bolsas e fomento da pós.",
+      "prioridade": "Alta",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2844920.pdf/@@display-file/file",
+      "resumo": "Chamada para autorização de cursos novos de mestrado e doutorado na Plataforma Sucupira. Não traz recurso direto, mas habilita a pós-graduação a bolsas e fomento posteriores.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "capes-11-2026-catedra-jorge-amado",
+      "titulo": "CAPES — Programa Cátedra Jorge Amado (Cuba), Edital 11/2026",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Bolsa individual (valores não lidos)",
+      "prazo": "2026-12-30T17:00:00-03:00",
+      "prazo_texto": "30/12/2026, 17h (horário de Brasília)",
+      "elegibilidade": "Bolsas de cátedra, pós-doutorado, doutorado-sanduíche e professor visitante; o pesquisador se inscreve e a instituição precisa estar cadastrada na CAPES.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/cuba/programa-catedra-jorge-amado",
+      "resumo": "Programa individual de bolsas na Cátedra Jorge Amado, em Cuba, com inscrição até 30/12/2026. A aderência institucional é baixa, mas exige cadastro da IES na CAPES.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "transferegov-56585-ms-telessaude",
+      "titulo": "Emenda parlamentar — MS: Saúde digital, telessaúde e inovação no SUS (Transferegov 56585)",
+      "orgao": "Ministério da Saúde via Transferegov",
+      "grupo_fonte": "Recursos parlamentares",
+      "segmentos": [
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Diamantino",
+        "Tangará da Serra"
+      ],
+      "valor_texto": "Não publicado (depende da emenda)",
+      "prazo": "2026-12-30",
+      "prazo_texto": "30/12/2026",
+      "elegibilidade": "Aceita Estados, municípios e entidades privadas sem fins lucrativos; propostas só pelo InvestSUS e com emenda parlamentar. Enquadramento da UNEMAT: a confirmar.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56585",
+      "resumo": "Janela de emenda parlamentar para saúde digital e telessaúde no SUS, aberta até 30/12/2026. Só anda com indicação parlamentar; o enquadramento da UNEMAT está a confirmar.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "transferegov-55942-mec-fnde-ies-nao-federais",
+      "titulo": "Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensino superior não federais (Transferegov 55942)",
+      "orgao": "MEC / FNDE via Transferegov",
+      "grupo_fonte": "Recursos parlamentares",
+      "segmentos": [
+        {
+          "numero": 5,
+          "nome": "Infraestrutura"
+        },
+        {
+          "numero": 1,
+          "nome": "Ensino de graduação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Não publicado (depende da emenda)",
+      "prazo": "2026-12-31",
+      "prazo_texto": "31/12/2026",
+      "elegibilidade": "Auxílio a instituições públicas não federais de ensino superior para construção, ampliação e manutenção. Natureza 'Administração Pública Estadual'; exige emenda indicada. Enquadramento da UNEMAT: a confirmar.",
+      "prioridade": "Muito alta",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=55942",
+      "resumo": "Programa do MEC/FNDE para obras e manutenção em IES públicas não federais, com janela até 31/12/2026. Depende de emenda indicada e de a UNEMAT se enquadrar como Administração Pública Estadual.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "transferegov-56088-mapa-agropecuario",
+      "titulo": "Emenda de comissão — MAPA: Fomento ao setor agropecuário (Transferegov 56088)",
+      "orgao": "MAPA via Transferegov",
+      "grupo_fonte": "Recursos parlamentares",
+      "segmentos": [
+        {
+          "numero": 7,
+          "nome": "Agronegócio"
+        },
+        {
+          "numero": 5,
+          "nome": "Infraestrutura"
+        }
+      ],
+      "campus": [
+        "Sinop",
+        "Nova Mutum",
+        "Pontes e Lacerda",
+        "Tangará da Serra",
+        "Juara"
+      ],
+      "valor_texto": "Não publicado (depende da emenda)",
+      "prazo": "2026-12-31",
+      "prazo_texto": "31/12/2026",
+      "elegibilidade": "Exige emenda de comissão já indicada em favor do proponente. Aderência à UNEMAT: baixa, a confirmar.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56088",
+      "resumo": "Janela de emenda de comissão do MAPA para fomento agropecuário, aberta até 31/12/2026. A aderência da UNEMAT é baixa e depende de emenda já indicada.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "transferegov-56526-minc-emenda-comissao",
+      "titulo": "Emenda de comissão — MinC (Transferegov 56526)",
+      "orgao": "Ministério da Cultura via Transferegov",
+      "grupo_fonte": "Recursos parlamentares",
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Não publicado",
+      "prazo": "2026-12-04",
+      "prazo_texto": "04/12/2026. Encerra hoje.",
+      "elegibilidade": "Executado só por entes públicos; exige emenda de comissão indicada. Encerra hoje.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56526",
+      "resumo": "Emenda de comissão do Ministério da Cultura executada apenas por entes públicos. O prazo encerra em 04/12/2026.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "cnpq-33-2026-bolsas-produtividade",
+      "titulo": "CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ, PQ Sênior e DT)",
+      "orgao": "CNPq",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Bolsas individuais (valores não lidos)",
+      "prazo": "2027-01-07",
+      "prazo_texto": "07/01/2027",
+      "elegibilidade": "Bolsas individuais para pesquisadores; critérios por comitê no Anexo I (atualizado em 09/11/2026).",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+      "resumo": "Chamada individual de bolsas de produtividade em pesquisa e desenvolvimento tecnológico, com prazo em 07/01/2027. Os critérios estão no Anexo I, atualizado em 09/11/2026.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "finep-proninc-2026",
+      "titulo": "Finep PRONINC/2026 — Incubadoras tecnológicas de cooperativas populares (economia solidária)",
+      "orgao": "Finep / FNDCT",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        },
+        {
+          "numero": 8,
+          "nome": "Agricultura familiar"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Juara",
+        "Luciara",
+        "Diamantino"
+      ],
+      "valor_texto": "R$ 100 mi global (mínimo 30% para Norte, Nordeste e Centro-Oeste)",
+      "prazo": "2027-01-14T17:00:00-03:00",
+      "prazo_texto": "14/01/2027, 17h (horário de Brasília)",
+      "elegibilidade": "ICT pública estadual elegível como executora, com ITCP e NIT atuando juntos; até 2 propostas por ICT. O cadastro institucional na Finep venceu em 17/11/2026 e condiciona o acesso ao formulário: confirmar se a UNEMAT já está cadastrada.",
+      "prioridade": "Alta",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.finep.gov.br/l/1057230",
+      "resumo": "R$ 100 milhões para tecnologias com cooperativas populares, com prazo em 14/01/2027. O cadastro institucional na Finep venceu em 17/11/2026 e precisa ser confirmado antes da submissão.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "erasmus-plus-2027-cbhe",
+      "titulo": "Erasmus+ 2027 — Capacity Building in Higher Education (CBHE)",
+      "orgao": "Comissão Europeia",
+      "grupo_fonte": "Organismos internacionais",
+      "segmentos": [
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        },
+        {
+          "numero": 1,
+          "nome": "Ensino de graduação"
+        },
+        {
+          "numero": 15,
+          "nome": "Gestão pública"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "De € 200 mil a € 1 mi por projeto, conforme a linha",
+      "prazo": "2027-02-09",
+      "prazo_texto": "09/02/2027 (a confirmar)",
+      "elegibilidade": "Brasil está na região 10 (América Latina). Parceria mínima de 4 organizações, com pelo menos 2 IES de países não associados; candidatura pelo portal Funding & Tenders.",
+      "prioridade": "Média",
+      "status_verificacao": "a_confirmar",
+      "link_oficial": "https://erasmus-plus.ec.europa.eu/resources-and-tools/documents-and-guidelines/call-for-proposals-2027-erasmus-programme",
+      "resumo": "Chamada europeia de capacitação em ensino superior, com valores de € 200 mil a € 1 milhão. O prazo de 09/02/2027 veio de fonte secundária, porque o EUR-Lex não carregou.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "cnpq-23-2026-lelia-gonzalez",
+      "titulo": "CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desigualdades étnico-raciais)",
+      "orgao": "CNPq / Ministério da Igualdade Racial",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [
+        "Luciara",
+        "Barra do Bugres",
+        "Cáceres"
+      ],
+      "valor_texto": "R$ 4 mi global; até R$ 400 mil por projeto",
+      "prazo": "2027-03-01",
+      "prazo_texto": "01/03/2027",
+      "elegibilidade": "Coordenador com título de doutor e vínculo formal com a instituição de execução; linhas em ciência, sociedade e educação.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+      "resumo": "Apoio a projetos sobre desigualdades étnico-raciais, com teto de R$ 400 mil e prazo em 01/03/2027. O coordenador precisa ser doutor com vínculo formal na instituição de execução.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "cnpq-38-2026-feminicidio",
+      "titulo": "CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminicídio e às violências de gênero",
+      "orgao": "CNPq",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 15,
+          "nome": "Gestão pública"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Diamantino",
+        "Cáceres",
+        "Sinop"
+      ],
+      "valor_texto": "R$ 3 mi global (teto por projeto não lido)",
+      "prazo": "2027-03-02",
+      "prazo_texto": "02/03/2027",
+      "elegibilidade": "Coordenador com título de doutor e vínculo formal; três linhas (evidências, soluções digitais, redes de atendimento).",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+      "resumo": "Chamada de CT&I contra o feminicídio e as violências de gênero, com R$ 3 milhões no total e prazo em 02/03/2027. Há linhas de evidências, soluções digitais e redes de atendimento.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "finep-pesquisa-clinica-sus",
+      "titulo": "Finep — Pesquisa não clínica e clínica estratégica para o SUS",
+      "orgao": "Finep / FNDCT, Ministério da Saúde",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Diamantino",
+        "Tangará da Serra"
+      ],
+      "valor_texto": "R$ 120 mi global; mínimo R$ 5 mi por proposta (máximo R$ 15, 20 ou 10 mi conforme o grupo)",
+      "prazo": "2027-03-04T18:00:00-03:00",
+      "prazo_texto": "04/03/2027, 18h (horário de Brasília); cadastro até 15/01/2027",
+      "elegibilidade": "ICTs públicas e privadas sem fins lucrativos; pelo menos 30% dos recursos de cada grupo vão para Norte, Nordeste e Centro-Oeste. Exige capacidade de ensaios clínicos ou plataformas tecnológicas.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.finep.gov.br/l/1171625",
+      "resumo": "Chamada de pesquisa estratégica para o SUS, com mínimo de R$ 5 milhões por proposta e prazo em 04/03/2027. O cadastro institucional vai até 15/01/2027 e há reserva de 30% para Norte, Nordeste e Centro-Oeste.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "cnpq-anr-32-2026-brasil-franca",
+      "titulo": "MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil–França",
+      "orgao": "CNPq / ANR (França)",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        },
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Sinop",
+        "Barra do Bugres",
+        "Cáceres"
+      ],
+      "valor_texto": "R$ 6 mi pelo CNPq; até R$ 1,5 mi por proposta (só custeio); até 4 projetos",
+      "prazo": "2027-03-31",
+      "prazo_texto": "31/03/2027",
+      "elegibilidade": "Coordenador brasileiro em ICT, com grupo francês parceiro. Áreas: Saúde/Uma Só Saúde e Contínuo Digital (computação de alto desempenho, IA, quântica).",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+      "resumo": "Projetos conjuntos Brasil–França nas áreas de Saúde/Uma Só Saúde e Contínuo Digital, com até R$ 1,5 milhão de custeio por proposta. O prazo é 31/03/2027 e exige grupo parceiro na França.",
+      "data_atualizacao": "2026-12-04"
+    },
+    {
+      "id": "msca-staff-exchanges-2027",
+      "titulo": "MSCA Staff Exchanges 2027 (Horizon Europe)",
+      "orgao": "União Europeia / REA",
+      "grupo_fonte": "Organismos internacionais",
+      "segmentos": [
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "95,15 milhões de orçamento indicativo geral da chamada",
+      "prazo": "2027-04-13",
+      "prazo_texto": "13/04/2027 (abre em 15/12/2026)",
+      "elegibilidade": "Consórcio europeu submete no portal Funding & Tenders; organizações brasileiras entram como parceiras e, no ciclo 2026, dependiam de cofinanciamento das FAPs via CONFAP. Regra de 2027 e posição da FAPEMAT: a confirmar.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-curie-actions/msca-staff-exchanges_en",
+      "resumo": "Chamada de intercâmbio de equipes do Horizon Europe, com abertura em 15/12/2026 e prazo em 13/04/2027. A UNEMAT entraria como parceira de um consórcio europeu; o cofinanciamento da FAPEMAT em 2027 está a confirmar.",
+      "data_atualizacao": "2026-12-04"
+    }
+  ],
+  "descartadas": [
+    {
+      "id": "cnpq-36-2026-cfbba",
+      "titulo": "CNPq Chamada 36/2026 — cursos de biodiversidade (CFBBA)",
+      "orgao": "CNPq",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": null,
+      "prazo_texto": "Prazo não incorporado: instituição fora da área elegível",
+      "elegibilidade": "Restrito a instituições do Amapá, Amazonas, Pará e Roraima.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-36-2026/chamada-publica-cnpq-N-36-2026",
+      "resumo": "Chamada de cursos de biodiversidade restrita a quatro estados da Amazônia. A UNEMAT, em Mato Grosso, não é elegível.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Restrito a instituições do Amapá, Amazonas, Pará e Roraima."
+    },
+    {
+      "id": "cnpq-embrapii-39-2026-mai-dai",
+      "titulo": "CNPq/Embrapii Chamada 39/2026 — MAI/DAI Embrapii",
+      "orgao": "CNPq / Embrapii",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": null,
+      "prazo_texto": "Prazo não incorporado: UNEMAT não é unidade Embrapii",
+      "elegibilidade": "Somente unidades e centros credenciados pela Embrapii.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-39-2026/chamada-publica-cnpq-N-39-2026",
+      "resumo": "Linha MAI/DAI restrita a unidades e centros Embrapii. A UNEMAT não está credenciada e não pode submeter.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Só unidades e centros credenciados pela Embrapii."
+    },
+    {
+      "id": "cnpq-37-2026-brasil-suecia",
+      "titulo": "CNPq Chamada 37/2026 — Brasil–Suécia",
+      "orgao": "CNPq",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Bolsas individuais (valores não lidos)",
+      "prazo": "2027-03-12",
+      "prazo_texto": "12/03/2027",
+      "elegibilidade": "Bolsas individuais de doutorado e pós-doutorado.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-37-2026/chamada-publica-cnpq-N-37-2026",
+      "resumo": "Bolsas individuais de doutorado e pós-doutorado no eixo Brasil–Suécia, com inscrição até 12/03/2027. A aderência institucional é baixa.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Bolsas individuais de doutorado e pós-doc; inscrição até 12/03/2027. Aderência institucional baixa."
+    },
+    {
+      "id": "capes-6-2026-rede-pesquisa-amazonia-legal",
+      "titulo": "CAPES Rede de Pesquisa da Amazônia Legal (Edital 6/2026)",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        }
+      ],
+      "campus": [
+        "Alta Floresta",
+        "Juara",
+        "Nova Xavantina",
+        "Cáceres"
+      ],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": "2026-10-02",
+      "prazo_texto": "Submissão encerrou em 02/10/2026",
+      "elegibilidade": "Chamada já encerrada.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+      "resumo": "Edital de redes de pesquisa da Amazônia Legal cuja submissão encerrou em 02/10/2026.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Submissão encerrou em 02/10/2026."
+    },
+    {
+      "id": "capes-paep-25-2026-e-paep-eb",
+      "titulo": "CAPES PAEP (Edital 25/2026) e PAEP-EB",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        },
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": "2026-11-04",
+      "prazo_texto": "Inscrições encerraram em 20/10/2026 (PAEP) e 04/11/2026 (PAEP-EB)",
+      "elegibilidade": "Janelas de inscrição já encerradas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+      "resumo": "Apoio a eventos da pós-graduação (PAEP) e da educação básica (PAEP-EB). As inscrições encerraram em 20/10 e 04/11/2026.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Inscrições encerraram em 20/10 e 04/11/2026."
+    },
+    {
+      "id": "capes-parfor",
+      "titulo": "CAPES Parfor",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 1,
+          "nome": "Ensino de graduação"
+        },
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": "2026-11-17",
+      "prazo_texto": "Envio de propostas das IES encerrou em 17/11/2026; resultado preliminar em 08/12/2026",
+      "elegibilidade": "Janela de propostas das IES já encerrada.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+      "resumo": "Programa de formação de professores da educação básica. A IES já não pode enviar proposta; o resultado preliminar sai em 08/12/2026.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Envio de propostas das IES encerrou em 17/11/2026; resultado preliminar em 08/12."
+    },
+    {
+      "id": "capes-pdse",
+      "titulo": "CAPES PDSE",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Bolsa individual (valores não lidos)",
+      "prazo": "2026-11-18",
+      "prazo_texto": "Candidaturas encerraram em 18/11/2026; homologação interna de 7 a 18/12/2026",
+      "elegibilidade": "Candidaturas já encerradas. De 7 a 18/12 a Pró-Reitoria de Pós-Graduação apenas homologa inscrições já feitas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+      "resumo": "Doutorado-sanduíche no exterior com candidaturas encerradas em 18/11/2026. Resta só a homologação interna pela Pró-Reitoria de Pós-Graduação, de 7 a 18/12.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Candidaturas encerraram em 18/11; de 7 a 18/12 a Pró-Reitoria de Pós-Graduação homologa as inscrições (tarefa interna)."
+    },
+    {
+      "id": "capes-23-2026-pdai",
+      "titulo": "CAPES PDAI (Edital 23/2026)",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 13,
+          "nome": "Assistência estudantil"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": "2026-12-04",
+      "prazo_texto": "Seleção de estudantes pelos programas até 04/12/2026",
+      "elegibilidade": "Não é janela de captação institucional; a seleção é interna aos programas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+      "resumo": "Seleção de estudantes pelos programas de pós-graduação, com prazo em 04/12/2026. Não é uma janela de captação de recursos para a universidade.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Seleção de estudantes pelos programas, até 04/12; não é janela de captação."
+    },
+    {
+      "id": "capes-programas-internacionais-encerrados",
+      "titulo": "CAPES MES-Cuba, Probral, Cofecub, Purdue, Maison du Brésil, Amefricanos e Aurora",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": null,
+      "prazo_texto": "Prazos vencidos ou ciclos encerrados",
+      "elegibilidade": "Ciclos de inscrição já encerrados.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
+      "resumo": "Conjunto de programas internacionais da CAPES cujos prazos ou ciclos de inscrição já se encerraram.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Prazos vencidos ou ciclos encerrados."
+    },
+    {
+      "id": "confap-chamadas-pre-propostas-encerradas",
+      "titulo": "CONFAP: FOREST, Biodiversa+, Water4All, Economia Azul e MSCA Doctoral Networks",
+      "orgao": "CONFAP",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": "2026-12-02",
+      "prazo_texto": "Pré-propostas encerraram entre 10/11 e 02/12/2026",
+      "elegibilidade": "Janelas de pré-proposta já encerradas. FAPEMAT não apareceu entre as FAPs listadas nas páginas lidas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://confap.org.br/pt/editais/",
+      "resumo": "Chamadas internacionais intermediadas pelo CONFAP com pré-propostas encerradas entre 10/11 e 02/12/2026. A FAPEMAT não constava nas páginas lidas.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Pré-propostas encerraram entre 10/11 e 02/12/2026."
+    },
+    {
+      "id": "fundo-amazonia-prospera-amazonia-viva-sanear",
+      "titulo": "Fundo Amazônia: Prospera Amazônia, Amazônia Viva e Sanear Indígena",
+      "orgao": "Fundo Amazônia / BNDES",
+      "grupo_fonte": "Fundos de financiamento",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        },
+        {
+          "numero": 8,
+          "nome": "Agricultura familiar"
+        }
+      ],
+      "campus": [
+        "Alta Floresta",
+        "Juara",
+        "Nova Xavantina"
+      ],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": "2026-12-01",
+      "prazo_texto": "Encerradas em 01/12/2026 (Prospera), 06/05/2026 (Amazônia Viva) e 31/08/2026 (Sanear Indígena)",
+      "elegibilidade": "Voltadas a organizações da sociedade civil; prazos já encerrados.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.fundoamazonia.gov.br/pt/como-apresentar-projetos/chamadas-publicas/",
+      "resumo": "Três chamadas do Fundo Amazônia já encerradas e voltadas a organizações da sociedade civil, não a universidades como proponentes principais.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Encerradas (01/12/2026, 06/05/2026 e 31/08/2026) e voltadas a organizações da sociedade civil."
+    },
+    {
+      "id": "fapemat-pietec-centelha-laboratorios",
+      "titulo": "FAPEMAT: PIETec 05/2026, Centelha 3 e Laboratórios Multiusuários 009/2022",
+      "orgao": "FAPEMAT",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 5,
+          "nome": "Infraestrutura"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": "2026-09-04",
+      "prazo_texto": "PIETec 05/2026 encerrou em 04/09/2026; Centelha 3 com fases encerradas; Laboratórios Multiusuários 009/2022 só em rerratificação de execução",
+      "elegibilidade": "Sem janela de submissão aberta.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.fapemat.mt.gov.br/pt/editais_1",
+      "resumo": "Os três editais que o site da FAPEMAT ainda lista como abertos já estão com prazos vencidos ou em fase de execução. Não há chamada aberta para nova submissão.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Sem janela de submissão aberta."
+    },
+    {
+      "id": "serrapilheira-chamada-colaborativa-2026",
+      "titulo": "Serrapilheira — Chamada colaborativa 2026",
+      "orgao": "Instituto Serrapilheira",
+      "grupo_fonte": "Setor privado",
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": "2027-01-08",
+      "prazo_texto": "08/01/2027, apenas para grantees",
+      "elegibilidade": "Somente para quem já é grantee do Serrapilheira, em grupos de 2 ou 3.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://serrapilheira.org/",
+      "resumo": "Chamada colaborativa aberta até 08/01/2027, mas restrita a pesquisadores que já são grantees do instituto.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Só para grantees do Serrapilheira, em grupos de 2 ou 3."
+    },
+    {
+      "id": "fundacao-bb-petrobras-socioambiental-itau-social",
+      "titulo": "Fundação BB (Reflorestar e Rio Doce), Petrobras Socioambiental OGR e Itaú Social Educação e Trabalho",
+      "orgao": "Fundação Banco do Brasil / Petrobras / Itaú Social",
+      "grupo_fonte": "Setor privado",
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não publicado neste radar",
+      "prazo": null,
+      "prazo_texto": "Seleções encerradas",
+      "elegibilidade": "Seleções encerradas, com foco regional ou temático fora de Mato Grosso.",
+      "prioridade": "Baixa",
+      "status_verificacao": "a_confirmar",
+      "link_oficial": null,
+      "resumo": "Seleções do setor privado já encerradas e com recorte geográfico ou temático fora de Mato Grosso. A verificação foi feita por busca na web, sem confirmação em cada portal.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Todos encerrados e com foco regional ou temático fora de MT."
+    },
+    {
+      "id": "transferegov-proner-integracao-justica-diea-uab",
+      "titulo": "Transferegov: PRONER, Ministério da Integração, Ministério da Justiça e programas DIEA/UAB da CAPES",
+      "orgao": "Transferegov",
+      "grupo_fonte": "Governo Federal",
+      "segmentos": [
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        },
+        {
+          "numero": 15,
+          "nome": "Gestão pública"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não publicado (depende do programa)",
+      "prazo": null,
+      "prazo_texto": "Programas abertos no Transferegov, porém com baixa aderência à UNEMAT",
+      "elegibilidade": "Voltados a municípios, organizações da sociedade civil ou entes de segurança.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://portal.transferegov.sistema.gov.br/portal/home",
+      "resumo": "Programas discricionários lidos na API do Transferegov, mas destinados a municípios, organizações da sociedade civil ou segurança pública, com baixa aderência à UNEMAT.",
+      "data_atualizacao": "2026-12-04",
+      "motivo_descarte": "Voltados a municípios, organizações da sociedade civil ou entes de segurança; baixa aderência à UNEMAT."
+    }
+  ]
+}

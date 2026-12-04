@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      var base = "/";
+      if (/\.github\.io$/i.test(location.hostname)) {
+        var primeiro = location.pathname.split("/").filter(Boolean)[0];
+        if (primeiro) base = "/" + primeiro + "/";
+      }
+      document.write('<base href="' + location.origin + base + '">');
+    })();
+  </script>
+  <title>Página não encontrada — NICAP/UNEMAT</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div data-nicap-header></div>
+  <main id="conteudo" class="wrap">
+    <header class="page-head">
+      <p class="kicker">404</p>
+      <h1>Esta página não existe no site do NICAP.</h1>
+      <p>Volte ao <a href="index.html">início</a> ou abra o <a href="radar.html">radar de oportunidades</a>.</p>
+    </header>
+  </main>
+  <div data-nicap-footer></div>
+  <script src="js/config.js"></script>
+  <script src="js/nicap.js"></script>
+  <script>
+    NICAP.carregarDados().then(function (d) { NICAP.iniciarLayout(d); }).catch(function () { NICAP.iniciarLayout(); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Newsletter — NICAP/UNEMAT</title>
+  <meta name="description" content="Inscreva-se na newsletter do NICAP e escolha segmentos e câmpus de interesse. Em breve, também no Telegram.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div data-nicap-header></div>
+  <main id="conteudo" class="wrap">
+    <header class="page-head">
+      <p class="kicker">Acompanhamento</p>
+      <h1>Newsletter inteligente</h1>
+      <p>Receba recortes do radar por e-mail. Escolha os segmentos e os câmpus de interesse; eles são enviados como tags do Buttondown para que o digest possa ser segmentado. O formulário é o embed HTML padrão do Buttondown (sem tokens no site).</p>
+    </header>
+    <div class="aviso aviso-alerta" id="aviso-buttondown" hidden tabindex="-1">
+      A newsletter ainda não tem username do Buttondown. Substitua <code>NICAP_BUTTONDOWN_USERNAME</code> em <code>js/config.js</code> para ativar as inscrições. Enquanto isso, o envio fica desativado para não gerar cadastros inválidos.
+    </div>
+    <form id="form-newsletter" class="form embeddable-buttondown-form" method="post" action="https://buttondown.com/api/emails/embed-subscribe/NICAP_BUTTONDOWN_USERNAME">
+      <label for="email"><strong>E-mail</strong></label>
+      <p>
+        <input id="email" type="email" name="email" required placeholder="voce@unemat.br" autocomplete="email">
+      </p>
+      <input type="hidden" name="embed" value="1">
+      <fieldset>
+        <legend>Segmentos de interesse</legend>
+        <div class="check-grid" id="tags-segmentos"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Câmpus de interesse</legend>
+        <div class="check-grid" id="tags-campus"></div>
+      </fieldset>
+      <p>
+        <button class="btn btn-primary" type="submit">Inscrever-se</button>
+      </p>
+      <p class="nota">Powered by <a href="https://buttondown.com" rel="noopener noreferrer" target="_blank">Buttondown</a>. As tags usam o mesmo padrão do script <code>scripts/gerar_digest.py</code> (ex.: <code>segmento-pesquisa-cientifica</code>, <code>campus-caceres</code>).</p>
+    </form>
+    <section class="card" style="margin-top:1.5rem">
+      <h2>Bot no Telegram</h2>
+      <p>O canal conversacional do NICAP será publicado em <a href="https://t.me/NicapUnemat_bot" rel="noopener noreferrer" target="_blank">t.me/NicapUnemat_bot</a>. <span class="em-breve">em breve</span></p>
+    </section>
+  </main>
+  <div data-nicap-footer></div>
+  <script src="js/config.js"></script>
+  <script src="js/nicap.js"></script>
+  <script src="js/newsletter.js"></script>
+</body>
+</html>
