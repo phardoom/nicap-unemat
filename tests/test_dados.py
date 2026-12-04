@@ -73,6 +73,9 @@ class TestDadosRadar(unittest.TestCase):
             html = (ROOT / nome).read_text(encoding="utf-8")
             self.assertIn("data-nicap-footer", html, nome)
             self.assertIn("brasao-unemat.png", html, nome)
+        inicio = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertNotIn("hero-marca", inicio)
+        self.assertNotIn('<img src="assets/brasao-unemat.png"', inicio)
 
     def test_config_sem_segredo(self):
         texto = (ROOT / "js" / "config.js").read_text(encoding="utf-8")
