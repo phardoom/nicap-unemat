@@ -6,3 +6,5 @@ drafts/
 _site/
 .idea/
 .vscode/
+*.enc
+tests/_tmp_state.enc

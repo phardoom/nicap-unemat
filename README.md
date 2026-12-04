@@ -15,7 +15,7 @@ Todo o conteúdo está em português do Brasil. As oportunidades, valores, prazo
 | Fontes, portais monitorados e lacunas | `fontes.html` |
 | Newsletter (Buttondown) e link do Telegram | `newsletter.html` |
 
-O bot do Telegram está em [t.me/NicapUnemat_bot](https://t.me/NicapUnemat_bot) (ainda **em breve**).
+O bot do Telegram está em [t.me/NicapUnemat_bot](https://t.me/NicapUnemat_bot) (@NicapUnemat_bot).
 
 ## Rodar localmente
 
@@ -27,10 +27,11 @@ python3 scripts/servir.py --porta 8080
 
 Abra [http://127.0.0.1:8080/](http://127.0.0.1:8080/). O JSON é lido pelo navegador; não use `file://` (o `fetch` é bloqueado). O script também devolve `404.html` para caminhos inexistentes (o `python3 -m http.server` não faz isso; no GitHub Pages o `404.html` vale automaticamente).
 
-Testes do digest e do JSON:
+Testes do digest, do JSON e do bot:
 
 ```bash
 python3 -m unittest discover -s tests -v
+python3 -m bot --dry-run
 ```
 
 Gerar rascunhos da newsletter:
@@ -82,6 +83,45 @@ Se a publicação não começar sozinha, ou se o primeiro run falhar em *Setup P
 O `GITHUB_TOKEN` do Actions não consegue criar o site de Pages; essa escolha em Settings precisa ser feita uma vez.
 
 URL esperada: `https://phardoom.github.io/nicap-unemat/`.
+
+## Bot do Telegram (@NicapUnemat_bot)
+
+O bot **não tem servidor próprio**. A cada **10 minutos** (cron `*/10 * * * *`), e também quando `data/oportunidades.json` muda na `main`, o workflow [`.github/workflows/telegram-bot.yml`](.github/workflows/telegram-bot.yml) chama `getUpdates`, responde aos comandos e envia novidades/lembretes. O atraso máximo de um `/start` é portanto cerca de 10 minutos.
+
+Comandos: `/start`, `/segmentos`, `/campus`, `/prazos`, `/radar`, `/parar`, `/ajuda`. Sem preferência, a pessoa recebe tudo; com segmentos e/ou câmpus, só o que combinar. Itens já enviados não são reenviados. Lembretes saem quando o prazo entra nos 7 dias ou no dia do encerramento (fuso `America/Cuiaba`).
+
+O estado dos inscritos (chat IDs, preferências, o que já foi enviado) fica **criptografado** (AES-256-GCM, chave derivada do token) no branch `bot-state` (`state.enc`). Esse branch é público, mas o conteúdo não está em texto puro. Não commite `*.enc` na `main`. Os logs do Actions só imprimem contagens, nunca chat IDs.
+
+### Passos manuais (dono do repositório)
+
+1. No [@BotFather](https://t.me/BotFather), copie o token de `@NicapUnemat_bot`. **Nunca** cole o token no código, no README nem em issue.
+2. No GitHub: **Settings → Secrets and variables → Actions → New repository secret**
+   - Nome: `TELEGRAM_BOT_TOKEN`
+   - Valor: o token do BotFather
+3. Permissão para o workflow gravar o branch `bot-state`: **Settings → Actions → General → Workflow permissions → Read and write permissions** (e salvar). Sem isso o ciclo roda, mas o estado não persiste.
+4. **Actions → Bot Telegram NICAP → Run workflow** uma vez (`workflow_dispatch`). O cron só passa a valer depois que o Actions já rodou no repositório.
+5. No BotFather, opcional: *Edit Bot → Edit Commands*:
+
+```
+start - começar a receber o radar
+segmentos - escolher segmentos de interesse
+campus - escolher câmpus
+prazos - prazos mais urgentes
+radar - abrir o site público
+parar - encerrar a inscrição
+ajuda - lista de comandos
+```
+
+6. Abra [t.me/NicapUnemat_bot](https://t.me/NicapUnemat_bot), envie `/start` e aguarde o próximo ciclo (até 10 minutos, ou dispare o workflow de novo).
+
+Teste local (o token fica só no ambiente da sua máquina):
+
+```bash
+export TELEGRAM_BOT_TOKEN="…"   # não grave isso em arquivo do repositório
+python3 -m bot --once --estado /tmp/nicap-telegram-state.enc
+```
+
+Se o secret não existir, o workflow imprime um aviso e sai 0 (o site continua no ar). Depois de cadastrar o token, reexecute o workflow.
 
 ## Identidade visual
 

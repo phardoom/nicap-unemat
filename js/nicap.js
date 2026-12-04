@@ -282,7 +282,7 @@
         '<div class="footer-inner">' +
           "<p><strong>NICAP</strong> — Núcleo de Inteligência e Captação de Recursos da Universidade do Estado de Mato Grosso (UNEMAT).</p>" +
           "<p>Conteúdo em português do Brasil. Atualização do radar: " + escapeHtml(data) + ".</p>" +
-          '<p><a href="' + escapeHtml(telegram) + '" rel="noopener noreferrer" target="_blank">Bot no Telegram</a> <span class="em-breve">em breve</span> · ' +
+          '<p><a href="' + escapeHtml(telegram) + '" rel="noopener noreferrer" target="_blank">Bot no Telegram @NicapUnemat_bot</a> · ' +
           '<a href="newsletter.html">Newsletter</a> · ' +
           '<a href="https://www.unemat.br/" rel="noopener noreferrer" target="_blank">unemat.br</a></p>' +
         "</div>" +
