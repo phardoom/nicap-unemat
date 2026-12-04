@@ -94,6 +94,13 @@ class TestFichasAbertas(unittest.TestCase):
         cbhe = por_id["erasmus-plus-2027-cbhe"]
         self.assertEqual(cbhe["status_verificacao"], "verificado")
         self.assertEqual(cbhe["prazo"], "2027-02-09T17:00:00+01:00")
+        pdi = por_id["transferegov-56580-ms-pdi-saude-emenda"]
+        self.assertEqual(pdi["prazo"], "2026-12-31")
+        self.assertEqual(pdi["status_verificacao"], "verificado")
+        self.assertEqual(pdi["grupos_fonte"], ["Recursos parlamentares", "Governo Federal"])
+        self.assertEqual(pdi["orgao_vinculado"][0]["nome"], "Ministério da Saúde")
+        self.assertEqual(pdi["valor_por_proposta"]["texto"], NI)
+        self.assertEqual(pdi["contrapartida"]["status"], "não informado")
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:

@@ -7,14 +7,14 @@
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 30,
+      "oportunidades": 31,
       "descartadas": 39,
-      "oportunidades_verificadas": 29,
+      "oportunidades_verificadas": 30,
       "oportunidades_a_confirmar": 1,
       "segmentos": 16,
       "campus": 13,
       "grupos_fonte": 7,
-      "portais_monitorados": 102,
+      "portais_monitorados": 115,
       "oportunidades_fluxo_continuo": 1,
       "novas_por_bloco": {
         "t12u": 6,
@@ -23,12 +23,13 @@
         "t9u": 0,
         "t10u": 0,
         "t11u": 0,
-        "varredura_2026-12-04_manual": 2
+        "varredura_2026-12-04_manual": 2,
+        "varredura_gov_2026-12-04": 1
       },
       "portais_por_acesso": {
-        "parcial": 17,
-        "carregou": 75,
-        "nao_carregou": 10
+        "parcial": 21,
+        "carregou": 85,
+        "nao_carregou": 9
       }
     },
     "segmentos": [
@@ -313,7 +314,18 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/transferegov/pt-br",
         "acesso": "parcial",
-        "observacao": "Lidos os programas discricionários de MT pela API pública de dados abertos (inclusive janelas de emenda). Cronogramas de emendas do portal carregam por script e não foram lidos; o módulo de transferências especiais não foi consultado.",
+        "observacao": "Lidos os programas discricionários de MT pela API pública de dados abertos (inclusive janelas de emenda). Cronogramas de emendas do portal carregam por script e não foram lidos; o módulo de transferências especiais não foi consultado. A API pública está listada à parte para a rotina diária.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
+      },
+      {
+        "nome": "Transferegov (API pública)",
+        "prioridade": "Muito alta",
+        "url": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?uf_programa=MT&natureza_juridica_programa=Administração Pública Estadual ou do Distrito Federal&sit_programa=DISPONIBILIZADO",
+        "acesso": "parcial",
+        "observacao": "Permite varrer por órgão superior, UF e natureza jurídica; é a forma de a rotina diária ver emendas e programas de MEC/MS/MAPA/MDA/MinC/MMA de uma vez (rodar com tamanho_da_pagina<=50; as descrições são grandes).",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -342,11 +354,33 @@
         "chamada_aberta_aderente": null
       },
       {
+        "nome": "MCTI",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/mcti/pt-br/centrais-de-conteudo/comunicados-mcti",
+        "acesso": "carregou",
+        "observacao": "MCTI não publica chamadas próprias aqui (último item de 2025); as chamadas saem por CNPq e Finep, já monitorados.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
+      },
+      {
         "nome": "SIGFAPEMAT",
         "prioridade": "Muito alta",
-        "url": "http://sigfap.fapemat.mt.gov.br/",
-        "acesso": "nao_carregou",
-        "observacao": "O endereço http devolve erro 500; no https só aparece a tela de login. Chamadas internas não foram consultadas.",
+        "url": "https://sigfap.fapemat.mt.gov.br/",
+        "acesso": "parcial",
+        "observacao": "http retorna 500; https carrega (tela de login). Chamadas internas não foram consultadas.",
+        "grupo_tematico": "Portais prioritários (fontes gerais)",
+        "idioma": "pt",
+        "bloco": "t2u",
+        "chamada_aberta_aderente": null
+      },
+      {
+        "nome": "SECITECI",
+        "prioridade": "Alta",
+        "url": "https://www.secitec.mt.gov.br/editais",
+        "acesso": "carregou",
+        "observacao": "O domínio oficial é secitec.mt.gov.br (sem o 'i'); seciteci.mt.gov.br não responde (erro TLS). Páginas úteis: /editais e /licitacoes.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -639,6 +673,39 @@
         "chamada_aberta_aderente": false
       },
       {
+        "nome": "SEMA — editais de aquisições e contratos",
+        "prioridade": "Alta",
+        "url": "https://www.sema.mt.gov.br/site/index.php/unidades-administrativas/aquisicoes-e-contratos/editais",
+        "acesso": "parcial",
+        "observacao": "Site com cadeia de certificado incompleta (curl falha sem -k; navegador costuma abrir). Lista de editais vazia/JS. O Programa REM permanece listado à parte.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "MMA — chamamentos públicos",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/mma/pt-br/acesso-a-informacao/participacao-social/3-5-editais-de-chamamento-publico",
+        "acesso": "carregou",
+        "observacao": "Chamamentos do MMA. Nenhuma chamada nova, aberta e elegível para a UNEMAT como proponente nesta varredura.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Fundo Nacional do Meio Ambiente (FNMA)",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/mma/pt-br/composicao/secex/dfre/fundo-nacional-do-meio-ambiente/editais-e-termos-de-referencia-1",
+        "acesso": "carregou",
+        "observacao": "Editais do FNMA. Nenhuma chamada nova, aberta e elegível para a UNEMAT como proponente nesta varredura.",
+        "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+        "idioma": "pt",
+        "bloco": "t8u",
+        "chamada_aberta_aderente": false
+      },
+      {
         "nome": "Instituto Serrapilheira",
         "prioridade": "Alta",
         "url": "https://serrapilheira.org/todas-as-chamadas/",
@@ -831,6 +898,17 @@
         "url": "https://www.gov.br/mda/pt-br/acesso-a-informacao/participacao-social/Editais-de-chamamento-publico/2026",
         "acesso": "carregou",
         "observacao": "10 editais de 2026 lidos; todos em fase de resultado (submissões encerradas).",
+        "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
+        "idioma": "pt",
+        "bloco": "t9u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "SEDEC",
+        "prioridade": "Média",
+        "url": "https://www.sedec.mt.gov.br/editais",
+        "acesso": "carregou",
+        "observacao": "Carrega; só pregões e chamamentos do Artesanato.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1046,11 +1124,77 @@
         "chamada_aberta_aderente": false
       },
       {
+        "nome": "MEC",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/mec/pt-br/centrais-de-conteudo/editais",
+        "acesso": "carregou",
+        "observacao": "Página oficial de editais do MEC (hoje só seleção de consultores UNESCO). Para fomento, a fonte útil é o Transferegov (programas do MEC/FNDE/CAPES).",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Ministério da Cultura",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-abertas",
+        "acesso": "carregou",
+        "observacao": "Editais abertos do MinC (hoje só Biblioteca Comunitária, para sociedade civil).",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "SEDUC",
+        "prioridade": "Alta",
+        "url": "https://www3.seduc.mt.gov.br/editais",
+        "acesso": "carregou",
+        "observacao": "www.seduc.mt.gov.br é só uma tela de entrada; os editais estão no www3.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "SETASC",
+        "prioridade": "Média",
+        "url": "https://www.setasc.mt.gov.br/editais",
+        "acesso": "carregou",
+        "observacao": "Carrega; só chamamentos para OSC e conselhos.",
+        "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
+        "idioma": "pt",
+        "bloco": "t10u",
+        "chamada_aberta_aderente": false
+      },
+      {
         "nome": "Ministério da Saúde – DECIT",
         "prioridade": "Alta",
         "url": "https://www.gov.br/saude/pt-br/composicao/sectics/decit/fomento-a-pesquisa-em-saude",
         "acesso": "carregou",
-        "observacao": "Páginas institucionais; chamadas do DECIT saem via CNPq/Finep (a Finep pesquisa clínica no SUS já está no radar).",
+        "observacao": "A página do Decit carrega, mas não lista chamadas. A lista de chamamentos do ano é a página de Participação Social. Chamadas do DECIT também saem via CNPq/Finep (a Finep pesquisa clínica no SUS já está no radar).",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "pt",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "Ministério da Saúde — chamamentos públicos",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026",
+        "acesso": "carregou",
+        "observacao": "A página do Decit carrega, mas não lista chamadas. A lista de chamamentos do ano é a página de Participação Social.",
+        "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
+        "idioma": "pt",
+        "bloco": "t11u",
+        "chamada_aberta_aderente": false
+      },
+      {
+        "nome": "SES",
+        "prioridade": "Alta",
+        "url": "https://saude.mt.gov.br/",
+        "acesso": "parcial",
+        "observacao": "www.saude.mt.gov.br dá erro TLS; o endereço sem 'www' carrega. Sem listagem de editais de fomento; chamadas de pesquisa (PPSUS) saem pela FAPEMAT.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1410,7 +1554,7 @@
       }
     ],
     "lacunas": [
-      "SIGFAPEMAT: http retorna erro 500 e https mostra só a tela de login; chamadas internas não foram consultadas.",
+      "SIGFAPEMAT: o https carrega (tela de login); chamadas internas não foram consultadas.",
       "Portal Funding & Tenders da União Europeia não entrega dados fora do navegador; datas da MSCA e do Erasmus+ vieram de páginas da REA e do Erasmus+.",
       "EUR-Lex não carregou; o prazo do Erasmus+ CBHE (09/02/2027) permanece a confirmar.",
       "A lista de oportunidades da Finep não renderiza fora do navegador; foram lidas 3 chamadas nas páginas individuais e pode haver outras.",
@@ -1418,7 +1562,7 @@
       "Edital em PDF da Energisa MT bloqueou o download; o valor da concessionária de MT fica a confirmar.",
       "Diário Oficial da União e BNDES: só a página inicial carregou, sem varredura de chamadas.",
       "FAPEMAT não tem chamada com submissão aberta (os 3 itens listados como abertos estão vencidos).",
-      "Fontes sem pesquisa específica nesta rodada: SEDEC, SETASC, BID, Banco Mundial e a janela de emendas federais de 2027.",
+      "Fontes sem pesquisa específica nesta rodada: BID, Banco Mundial e a janela de emendas federais de 2027.",
       "Setor privado (Itaú Social, Vale, Fundação Banco do Brasil e Petrobras Socioambiental): checados só por busca na web, sem confirmação em cada portal.",
       "Janela de emendas da ALMT ao PLOA 2027 veio de notícia que reproduz o Ato 023/2026; a data de 07/12/2026 está a confirmar na fonte oficial da Assembleia.",
       "Não carregaram nesta rodada: SENAI Plataforma de Inovação, SEBRAE, Embrapa, SENAR-MT, Instituto Unibanco, PNUD Brasil, NIH Grants e o domínio amazoniamais10.org.br (o cronograma veio do domínio amazoniamaisdez.org.br via busca).",
@@ -1462,6 +1606,10 @@
       {
         "data": "2026-12-04",
         "descricao": "Ampliação com 90 portais temáticos dos blocos t7u a t12u, lidos em português, inglês, espanhol e alemão (sites franceses consultados: IDRC e CEPF têm versão em francês, com o mesmo conteúdo)."
+      },
+      {
+        "data": "2026-12-04",
+        "descricao": "Fontes de governo: grupos_fonte/orgao_vinculado, portais de MEC/MCTI/MMA/MinC/SECITECI/SEDUC/SES/SEDEC/SETASC e a emenda Transferegov 56580 (MS PDI em saúde)."
       }
     ]
   },
@@ -1471,6 +1619,16 @@
       "titulo": "CNPq Chamada 34/2026 — Auxílio à promoção de eventos científicos (ARC)",
       "orgao": "CNPq",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPq)",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 2,
@@ -1537,6 +1695,16 @@
       "titulo": "Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026)",
       "orgao": "Assembleia Legislativa de MT",
       "grupo_fonte": "Recursos parlamentares",
+      "grupos_fonte": [
+        "Recursos parlamentares",
+        "Governo Estadual"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Assembleia Legislativa de MT (Poder Legislativo)",
+          "grupo": "Governo Estadual"
+        }
+      ],
       "segmentos": [
         {
           "numero": 5,
@@ -1607,6 +1775,21 @@
       "titulo": "CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO",
       "orgao": "CNPq / Petrobras",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal",
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPq)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "Petrobras (financiadora)",
+          "grupo": "Setor privado"
+        }
+      ],
       "segmentos": [
         {
           "numero": 4,
@@ -1685,6 +1868,21 @@
       "titulo": "Finep COOPERAMAIS Tecnologia — ICT (agricultura familiar)",
       "orgao": "Finep / FNDCT (CT-Agro)",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via Finep)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "FNDCT / CT-Agro",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 8,
@@ -1741,6 +1939,25 @@
       "titulo": "Programa Desafios da Amazônia — propostas finais (Amazônia+10, Fundo Amazônia, CONFAP)",
       "orgao": "Fundo Amazônia / BNDES, CONFAP",
       "grupo_fonte": "Fundos de financiamento",
+      "grupos_fonte": [
+        "Fundos de financiamento",
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Fundo Amazônia / BNDES",
+          "grupo": "Fundos de financiamento"
+        },
+        {
+          "nome": "CONFAP",
+          "grupo": "Agências de fomento"
+        },
+        {
+          "nome": "MMA (Comitê Orientador do Fundo Amazônia)",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 9,
@@ -1809,6 +2026,15 @@
       "titulo": "Energisa MT — Chamada pública de eficiência energética (CPP 001/2026, PEE/ANEEL)",
       "orgao": "Energisa",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Energisa MT (concessionária; ANEEL regula o PEE)",
+          "grupo": "Setor privado"
+        }
+      ],
       "segmentos": [
         {
           "numero": 5,
@@ -1871,6 +2097,20 @@
       "titulo": "CNPq/CAPES Chamada 30/2026 — Mestrado e Doutorado Acadêmico para Inovação (MAI/DAI)",
       "orgao": "CNPq / CAPES",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPq)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "MEC (via CAPES)",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 3,
@@ -1924,6 +2164,16 @@
       "titulo": "CAPES Edital 20/2026 — Chamada para propostas de curso novo (APCN)",
       "orgao": "CAPES",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MEC (via CAPES)",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 3,
@@ -1994,6 +2244,16 @@
       "titulo": "CAPES — Programa Cátedra Jorge Amado (Cuba), Edital 11/2026",
       "orgao": "CAPES",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MEC (via CAPES)",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 14,
@@ -2072,6 +2332,16 @@
       "titulo": "Emenda parlamentar — MS: Saúde digital, telessaúde e inovação no SUS (Transferegov 56585)",
       "orgao": "Ministério da Saúde via Transferegov",
       "grupo_fonte": "Recursos parlamentares",
+      "grupos_fonte": [
+        "Recursos parlamentares",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério da Saúde",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 10,
@@ -2120,10 +2390,91 @@
       "prazo_original": null
     },
     {
+      "id": "transferegov-56580-ms-pdi-saude-emenda",
+      "titulo": "Emenda parlamentar — MS: Pesquisa, desenvolvimento, inovação e avaliação de tecnologias em saúde (Transferegov 56580)",
+      "orgao": "Ministério da Saúde via Transferegov",
+      "grupo_fonte": "Recursos parlamentares",
+      "grupos_fonte": [
+        "Recursos parlamentares",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério da Saúde",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Tangará da Serra",
+        "Diamantino"
+      ],
+      "valor_texto": "Não publicado (depende da emenda)",
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "prazo": "2026-12-31",
+      "prazo_texto": "31/12/2026 (fim da janela de emenda parlamentar no Transferegov; horário não informado no programa)",
+      "elegibilidade": "Programa do Ministério da Saúde para realização e fomento do desenvolvimento científico e tecnológico em saúde (CT&IS). Natureza jurídica aceita para MT: Administração Pública Estadual (e outras). Só são aceitas propostas de emenda parlamentar, cadastradas no Portal do Fundo Nacional de Saúde (PORTALFNS). Enquadramento da UNEMAT como proponente: a confirmar.",
+      "proponente_unemat": "Proposta cadastrada no Portal do Fundo Nacional de Saúde, com indicação de emenda parlamentar. Enquadramento da UNEMAT (fundação pública estadual): a confirmar no Transferegov / Fundo Nacional de Saúde.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56580",
+      "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56580",
+      "resumo": "Janela de emenda parlamentar do Ministério da Saúde para pesquisa, inovação e avaliação de tecnologias em saúde, aberta de 19/05 a 31/12/2026. Só anda com indicação de um parlamentar; o enquadramento da UNEMAT está a confirmar. Programa irmão do 56585 (telessaúde), já no radar.",
+      "data_atualizacao": "2026-12-04",
+      "verificado_em": "2026-12-04",
+      "bloco": "varredura_gov_2026-12-04",
+      "fluxo_continuo": false,
+      "prorrogado": false,
+      "prazo_original": null,
+      "etapas": [
+        {
+          "nome": "Início da janela para propostas com emenda",
+          "data": "2026-05-19"
+        },
+        {
+          "nome": "Fim da janela para propostas com emenda",
+          "data": "2026-12-31"
+        }
+      ],
+      "fonte_consulta": "API pública do Transferegov (discricionárias/todos-programas), consultada em 04/12/2026"
+    },
+    {
       "id": "transferegov-55942-mec-fnde-ies-nao-federais",
       "titulo": "Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensino superior não federais (Transferegov 55942)",
       "orgao": "MEC / FNDE via Transferegov",
       "grupo_fonte": "Recursos parlamentares",
+      "grupos_fonte": [
+        "Recursos parlamentares",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MEC / FNDE",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 5,
@@ -2186,6 +2537,16 @@
       "titulo": "Emenda de comissão — MAPA: Fomento ao setor agropecuário (Transferegov 56088)",
       "orgao": "MAPA via Transferegov",
       "grupo_fonte": "Recursos parlamentares",
+      "grupos_fonte": [
+        "Recursos parlamentares",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MAPA",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 7,
@@ -2240,6 +2601,16 @@
       "titulo": "Emenda de comissão — MinC (Transferegov 56526)",
       "orgao": "Ministério da Cultura via Transferegov",
       "grupo_fonte": "Recursos parlamentares",
+      "grupos_fonte": [
+        "Recursos parlamentares",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério da Cultura",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 12,
@@ -2298,6 +2669,16 @@
       "titulo": "CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ, PQ Sênior e DT)",
       "orgao": "CNPq",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPq)",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 2,
@@ -2356,6 +2737,21 @@
       "titulo": "Finep PRONINC/2026 — Incubadoras tecnológicas de cooperativas populares (economia solidária)",
       "orgao": "Finep / FNDCT",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via Finep)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "FNDCT",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 16,
@@ -2420,6 +2816,21 @@
       "titulo": "CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil)",
       "orgao": "CNPq / MCTI / FNDCT (CT-HIDRO)",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPq)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "FNDCT / CT-HIDRO",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 2,
@@ -2515,6 +2926,15 @@
       "titulo": "Erasmus+ 2027 — Jean Monnet, ações de ensino e pesquisa em estudos da União Europeia (Modules, Chairs e Centres of Excellence)",
       "orgao": "Comissão Europeia (EACEA)",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Comissão Europeia (EACEA)",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "segmentos": [
         {
           "numero": 1,
@@ -2582,6 +3002,15 @@
       "titulo": "Erasmus+ 2027 — Capacity Building in Higher Education (CBHE)",
       "orgao": "Comissão Europeia",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Comissão Europeia",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "segmentos": [
         {
           "numero": 14,
@@ -2648,6 +3077,20 @@
       "titulo": "CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desigualdades étnico-raciais)",
       "orgao": "CNPq / Ministério da Igualdade Racial",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPq)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "Ministério da Igualdade Racial",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 2,
@@ -2704,6 +3147,16 @@
       "titulo": "CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminicídio e às violências de gênero",
       "orgao": "CNPq",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPq)",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 2,
@@ -2760,6 +3213,25 @@
       "titulo": "Finep — Pesquisa não clínica e clínica estratégica para o SUS",
       "orgao": "Finep / FNDCT, Ministério da Saúde",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério da Saúde",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "MCTI (via Finep)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "FNDCT",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 10,
@@ -2820,6 +3292,21 @@
       "titulo": "MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil–França",
       "orgao": "CNPq / ANR (França)",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal",
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPq)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "ANR (França)",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "segmentos": [
         {
           "numero": 2,
@@ -2880,6 +3367,15 @@
       "titulo": "MSCA Staff Exchanges 2027 (Horizon Europe)",
       "orgao": "União Europeia / REA",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "União Europeia / REA",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "segmentos": [
         {
           "numero": 14,
@@ -2946,6 +3442,15 @@
       "titulo": "IKI Medium Grants 2026 — ação climática local e ecossistemas (Alemanha/BMUKN)",
       "orgao": "IKI — Ministério Federal do Meio Ambiente da Alemanha (BMUKN), operado pela ZUG",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "IKI — governo da Alemanha (BMUKN)",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -3008,6 +3513,15 @@
       "titulo": "IKI Large Grants 2026 — concurso de ideias (prioridades temáticas 7 e 8)",
       "orgao": "IKI — BMUKN e Ministério das Relações Exteriores da Alemanha, operado pela ZUG",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "IKI — governo da Alemanha (BMUKN/AA)",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -3069,6 +3583,15 @@
       "titulo": "IKI Small Grants — 8ª chamada internacional (soluções baseadas na natureza)",
       "orgao": "IKI — BMUKN, operado pela GIZ",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "IKI — governo da Alemanha (BMUKN), GIZ",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -3135,6 +3658,15 @@
       "titulo": "Erasmus+ 2027 — Mobilidade internacional de estudantes e servidores (KA171), via universidade europeia parceira",
       "orgao": "Comissão Europeia / agências nacionais Erasmus+",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Comissão Europeia / agências nacionais Erasmus+",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -3201,6 +3733,15 @@
       "titulo": "Fundo Ecos (ISPN) Edital 54º (8º/2026) — pequenos projetos na Terra Indígena Urubu Branco (MT)",
       "orgao": "Fundo Ecos — ISPN",
       "grupo_fonte": "Fundos de financiamento",
+      "grupos_fonte": [
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Fundo Ecos — ISPN",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
       "bloco": "t8u",
       "segmentos": [
         {
@@ -3255,6 +3796,15 @@
       "titulo": "DAAD — Study Visits for Academics: Artists and Architects (estadias na Alemanha a partir de set/2027)",
       "orgao": "DAAD — Serviço Alemão de Intercâmbio Acadêmico",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "DAAD (Alemanha)",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -3311,6 +3861,15 @@
       "titulo": "Rufford Small Grants — conservação da natureza (fluxo contínuo)",
       "orgao": "The Rufford Foundation (Reino Unido)",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "The Rufford Foundation (Reino Unido)",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -3365,6 +3924,15 @@
       "titulo": "CNPq Chamada 36/2026 — cursos de biodiversidade (CFBBA)",
       "orgao": "CNPq",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CNPq",
+          "grupo": "Agências de fomento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 2,
@@ -3397,6 +3965,15 @@
       "titulo": "CNPq/Embrapii Chamada 39/2026 — MAI/DAI Embrapii",
       "orgao": "CNPq / Embrapii",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CNPq / Embrapii",
+          "grupo": "Agências de fomento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 3,
@@ -3425,6 +4002,15 @@
       "titulo": "CNPq Chamada 37/2026 — Brasil–Suécia",
       "orgao": "CNPq",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CNPq",
+          "grupo": "Agências de fomento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 14,
@@ -3471,6 +4057,15 @@
       "titulo": "CAPES Rede de Pesquisa da Amazônia Legal (Edital 6/2026)",
       "orgao": "CAPES",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CAPES",
+          "grupo": "Agências de fomento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 2,
@@ -3508,6 +4103,15 @@
       "titulo": "CAPES PAEP (Edital 25/2026) e PAEP-EB",
       "orgao": "CAPES",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CAPES",
+          "grupo": "Agências de fomento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 3,
@@ -3554,6 +4158,15 @@
       "titulo": "CAPES Parfor",
       "orgao": "CAPES",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CAPES",
+          "grupo": "Agências de fomento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 1,
@@ -3596,6 +4209,15 @@
       "titulo": "CAPES PDSE",
       "orgao": "CAPES",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CAPES",
+          "grupo": "Agências de fomento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 3,
@@ -3638,6 +4260,15 @@
       "titulo": "CAPES PDAI (Edital 23/2026)",
       "orgao": "CAPES",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CAPES",
+          "grupo": "Agências de fomento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 3,
@@ -3680,6 +4311,15 @@
       "titulo": "CAPES MES-Cuba, Probral, Cofecub, Purdue, Maison du Brésil, Amefricanos e Aurora",
       "orgao": "CAPES",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CAPES",
+          "grupo": "Agências de fomento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 14,
@@ -3722,6 +4362,15 @@
       "titulo": "CONFAP: FOREST, Biodiversa+, Water4All, Economia Azul e MSCA Doctoral Networks",
       "orgao": "CONFAP",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CONFAP",
+          "grupo": "Agências de fomento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 2,
@@ -3768,6 +4417,15 @@
       "titulo": "Fundo Amazônia: Prospera Amazônia, Amazônia Viva e Sanear Indígena",
       "orgao": "Fundo Amazônia / BNDES",
       "grupo_fonte": "Fundos de financiamento",
+      "grupos_fonte": [
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Fundo Amazônia / BNDES",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 9,
@@ -3804,6 +4462,15 @@
       "titulo": "FAPEMAT: PIETec 05/2026, Centelha 3 e Laboratórios Multiusuários 009/2022",
       "orgao": "FAPEMAT",
       "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "FAPEMAT",
+          "grupo": "Agências de fomento"
+        }
+      ],
       "segmentos": [
         {
           "numero": 6,
@@ -3850,6 +4517,15 @@
       "titulo": "Serrapilheira — Chamada colaborativa 2026",
       "orgao": "Instituto Serrapilheira",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Instituto Serrapilheira",
+          "grupo": "Setor privado"
+        }
+      ],
       "segmentos": [
         {
           "numero": 2,
@@ -3874,6 +4550,15 @@
       "titulo": "Fundação BB (Reflorestar e Rio Doce), Petrobras Socioambiental OGR e Itaú Social Educação e Trabalho",
       "orgao": "Fundação Banco do Brasil / Petrobras / Itaú Social",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Fundação Banco do Brasil / Petrobras / Itaú Social",
+          "grupo": "Setor privado"
+        }
+      ],
       "segmentos": [
         {
           "numero": 9,
@@ -3906,6 +4591,15 @@
       "titulo": "Transferegov: PRONER, Ministério da Integração, Ministério da Justiça e programas DIEA/UAB da CAPES",
       "orgao": "Transferegov",
       "grupo_fonte": "Governo Federal",
+      "grupos_fonte": [
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Transferegov",
+          "grupo": "Governo Federal"
+        }
+      ],
       "segmentos": [
         {
           "numero": 11,
@@ -3938,6 +4632,15 @@
       "titulo": "Itaú Social — Edital Educação e Trabalho 2026 (Escola e Território)",
       "orgao": "Itaú Social / Fundação Itaú",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Itaú Social / Fundação Itaú",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t10u",
       "segmentos": [
         {
@@ -3966,6 +4669,15 @@
       "titulo": "Itaú Social — Fomento a estudos sobre Educação Integral nos anos finais do EF",
       "orgao": "Itaú Social",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Itaú Social",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t10u",
       "segmentos": [
         {
@@ -3994,6 +4706,15 @@
       "titulo": "Itaú Social — Edital Fundos da Infância e da Adolescência (FIA) 2026",
       "orgao": "Itaú Social",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Itaú Social",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t10u",
       "segmentos": [
         {
@@ -4022,6 +4743,15 @@
       "titulo": "Fundação Maria Emília — FME Transforma nº 02/2026 (saúde e educação, até R$ 1 milhão)",
       "orgao": "Fundação Maria Emília",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Fundação Maria Emília",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t10u",
       "segmentos": [
         {
@@ -4050,6 +4780,15 @@
       "titulo": "Seleção Pública Petrobras Cultural 2026",
       "orgao": "Petrobras",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t7u",
       "segmentos": [
         {
@@ -4074,6 +4813,15 @@
       "titulo": "RNP — Chamada PD&I em infraestrutura computacional para o Projeto LibrasNET",
       "orgao": "RNP",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "RNP",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t7u",
       "segmentos": [
         {
@@ -4102,6 +4850,15 @@
       "titulo": "Embrapii/Petrobras — Chamada 02/2026 Projetos de Alto Impacto em Economia Circular",
       "orgao": "Embrapii / Petrobras",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Embrapii / Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t7u",
       "segmentos": [
         {
@@ -4126,6 +4883,15 @@
       "titulo": "Embrapii/MEC — credenciamento de Unidades Embrapii em Institutos Federais",
       "orgao": "Embrapii / MEC",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Embrapii / MEC",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t7u",
       "segmentos": [
         {
@@ -4150,6 +4916,15 @@
       "titulo": "Fundação Agrisus — 2º Edital de 2026",
       "orgao": "Fundação Agrisus",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Fundação Agrisus",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t9u",
       "segmentos": [
         {
@@ -4178,6 +4953,15 @@
       "titulo": "Programa REM MT — Editais AFPCT e Terras Indígenas 2026 (FAS)",
       "orgao": "Programa REM MT / FAS",
       "grupo_fonte": "Fundos de financiamento",
+      "grupos_fonte": [
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Programa REM MT / FAS",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
       "bloco": "t8u",
       "segmentos": [
         {
@@ -4206,6 +4990,15 @@
       "titulo": "Fundo Ecos Edital 55º (9º/2026) — microprojetos TIs Xerente e Funil (TO)",
       "orgao": "Fundo Ecos — ISPN",
       "grupo_fonte": "Fundos de financiamento",
+      "grupos_fonte": [
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Fundo Ecos — ISPN",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
       "bloco": "t8u",
       "segmentos": [
         {
@@ -4230,6 +5023,15 @@
       "titulo": "FUNBIO Chamada 11/2026 — Articulação Institucional (TAJ Litoral Paraná)",
       "orgao": "FUNBIO",
       "grupo_fonte": "Fundos de financiamento",
+      "grupos_fonte": [
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "FUNBIO",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
       "bloco": "t8u",
       "segmentos": [
         {
@@ -4254,6 +5056,15 @@
       "titulo": "Serrapilheira — Formação em Ecologia Quantitativa 2027",
       "orgao": "Instituto Serrapilheira",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Instituto Serrapilheira",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t8u",
       "segmentos": [
         {
@@ -4282,6 +5093,15 @@
       "titulo": "Fundação Abrinq — Edital 2027 Programa Creche para Todas as Crianças",
       "orgao": "Fundação Abrinq",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Fundação Abrinq",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t10u",
       "segmentos": [
         {
@@ -4306,6 +5126,15 @@
       "titulo": "Fundo Brasil — Edital Fortalecendo Trabalhadores Informais 2027",
       "orgao": "Fundo Brasil de Direitos Humanos",
       "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Fundo Brasil de Direitos Humanos",
+          "grupo": "Setor privado"
+        }
+      ],
       "bloco": "t10u",
       "segmentos": [
         {
@@ -4330,6 +5159,15 @@
       "titulo": "Darwin Initiative — Round 32 (Main e Capability & Capacity)",
       "orgao": "Darwin Initiative / Defra (Reino Unido)",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Darwin Initiative / Defra (Reino Unido)",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -4358,6 +5196,15 @@
       "titulo": "Wellcome — Discovery, Career Development e Early-Career Awards",
       "orgao": "Wellcome Trust",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Wellcome Trust",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t11u",
       "segmentos": [
         {
@@ -4386,6 +5233,15 @@
       "titulo": "CEPF — chamadas abertas (GEF SGP Turcomenistão e Montanhas da Ásia Central)",
       "orgao": "CEPF",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CEPF",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -4410,6 +5266,15 @@
       "titulo": "TWAS — ANSO-CAS-TWAS PhD (28/02/2027) e TWAS-FAPESP Postdoc (01/04/2027)",
       "orgao": "TWAS / UNESCO",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "TWAS / UNESCO",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -4438,6 +5303,15 @@
       "titulo": "DAAD — Research Grants in Germany 2027 e auxílio para doutorandos com bolsa nacional",
       "orgao": "DAAD",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "DAAD",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -4466,6 +5340,15 @@
       "titulo": "British Council — TNE Exploratory Grants 2026 (Reino Unido–Brasil)",
       "orgao": "British Council",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "British Council",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -4490,6 +5373,15 @@
       "titulo": "Ministério da Saúde — Chamamento 82/2026 Vivências no SUS (modalidade docente, para IES)",
       "orgao": "Ministério da Saúde / SGTES",
       "grupo_fonte": "Governo Federal",
+      "grupos_fonte": [
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério da Saúde / SGTES",
+          "grupo": "Governo Federal"
+        }
+      ],
       "bloco": "t11u",
       "segmentos": [
         {
@@ -4518,6 +5410,15 @@
       "titulo": "IDRC (Canadá) — chamadas abertas",
       "orgao": "IDRC",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "IDRC",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t12u",
       "segmentos": [
         {
@@ -4546,6 +5447,15 @@
       "titulo": "Gates Foundation — Global Grand Challenges",
       "orgao": "Gates Foundation",
       "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Gates Foundation",
+          "grupo": "Organismos internacionais"
+        }
+      ],
       "bloco": "t11u",
       "segmentos": [
         {

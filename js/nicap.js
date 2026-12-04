@@ -200,8 +200,18 @@
       : { chave: "verificado", rotulo: "Verificado" };
   }
 
+  function gruposFonte(op) {
+    var lista = op && op.grupos_fonte;
+    if (Array.isArray(lista) && lista.length) return lista;
+    return op && op.grupo_fonte ? [op.grupo_fonte] : [];
+  }
+
+  function pertenceAoGrupo(op, nome) {
+    return gruposFonte(op).indexOf(nome) !== -1;
+  }
+
   function origemDe(op) {
-    var grupo = String(op && op.grupo_fonte || "").toLowerCase();
+    var grupo = gruposFonte(op).join(" ").toLowerCase();
     var bloco = String(op && op.bloco || "").toLowerCase();
     if (grupo.indexOf("internacional") !== -1 || bloco.indexOf("t12u") !== -1) {
       return { chave: "internacional", rotulo: "Internacional" };
@@ -267,7 +277,7 @@
         if (!temSeg) return false;
       }
       if (filtros.campus && (op.campus || []).indexOf(filtros.campus) === -1) return false;
-      if (filtros.grupo && op.grupo_fonte !== filtros.grupo) return false;
+      if (filtros.grupo && !pertenceAoGrupo(op, filtros.grupo)) return false;
       if (filtros.bloco) {
         var blocosOp = String(op.bloco || "").split(",").map(function (s) { return s.trim(); });
         if (blocosOp.indexOf(filtros.bloco) === -1) return false;
@@ -288,6 +298,8 @@
       if (busca) {
         var blob = [
           op.titulo, op.orgao, op.resumo, op.elegibilidade, op.valor_texto, op.grupo_fonte,
+          gruposFonte(op).join(" "),
+          (op.orgao_vinculado || []).map(function (ov) { return ov.nome; }).join(" "),
           (op.segmentos || []).map(function (s) { return s.nome; }).join(" "),
           (op.campus || []).join(" "),
         ].join(" ").toLowerCase();
@@ -334,7 +346,7 @@
           htmlSeloVerificado(op, agora) +
         "</div>" +
         "<h3>" + escapeHtml(op.titulo) + "</h3>" +
-        '<p class="card-org">' + escapeHtml(op.orgao || "") + " · " + escapeHtml(op.grupo_fonte || "") + "</p>" +
+        '<p class="card-org">' + escapeHtml(op.orgao || "") + " · " + escapeHtml(gruposFonte(op).join(" · ")) + "</p>" +
         '<p class="card-prazo"><strong>Prazo:</strong> ' + escapeHtml(op.prazo_texto || "não informado") + "</p>" +
         '<p class="card-valor"><strong>Valor:</strong> ' + escapeHtml(op.valor_texto || "não publicado neste radar") + "</p>" +
         '<div class="chip-row">' + chipsSegmentos(op.segmentos) + "</div>" +
@@ -577,6 +589,8 @@
     tagCampus: tagCampus,
     parsePrazo: parsePrazo,
     classificarPrazo: classificarPrazo,
+    gruposFonte: gruposFonte,
+    pertenceAoGrupo: pertenceAoGrupo,
     origemDe: origemDe,
     blocosDe: function (valor) {
       return String(valor || "")
