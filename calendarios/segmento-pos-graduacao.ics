@@ -71,17 +71,17 @@ DTSTAMP:20261204T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
- o (APCN) — Cadastro da instituição proponente
+ o (APCN) — Cadastro ou atualização cadastral da IES
 DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (autoriza novos mestr
  ados e doutorados)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-con
  teudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/
- @@display-file/file\nEtapa: Cadastro da instituição proponente
+ @@display-file/file\nEtapa: Cadastro ou atualização cadastral da IES
 URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931
  284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CAPES Edital 20/2026 — Chamada para proposta
- s de curso novo (APCN) — Cadastro da instituição proponente
+ s de curso novo (APCN) — Cadastro ou atualização cadastral da IES
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

@@ -121,6 +121,164 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil)
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Lançamento da Ch
+ amada (DOU e página do CNPq)
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Lançamento da Chamada (DOU e p
+ ágina do CNPq)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Lan
+ çamento da Chamada (DOU e página do CNPq)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Prazo para impugn
+ ação da Chamada
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Prazo para impugnação da Chama
+ da
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Pra
+ zo para impugnação da Chamada
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-3@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Data limite para 
+ submissão das propostas (18h30 de Brasília)
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Data limite para submissão das 
+ propostas (18h30 de Brasília)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Dat
+ a limite para submissão das propostas (18h30 de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-5@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Resultado prelimi
+ nar (DOU e página do CNPq)
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Resultado preliminar (DOU e pág
+ ina do CNPq)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Res
+ ultado preliminar (DOU e página do CNPq)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-6@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Prazo final para 
+ recurso administrativo
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Prazo final para recurso adminis
+ trativo
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Pra
+ zo final para recurso administrativo
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-7@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Decisão final (D
+ OU e página do CNPq)
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Decisão final (DOU e página do
+  CNPq)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Dec
+ isão final (DOU e página do CNPq)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:iki-medium-grants-2026@nicap.unemat.br
 DTSTAMP:20261204T120000Z
 DTSTART;VALUE=DATE:20270112

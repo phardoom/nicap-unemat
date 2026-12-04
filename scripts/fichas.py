@@ -121,7 +121,7 @@ FICHAS: dict[str, dict[str, Any]] = {
         "proponente_unemat": "A instituição, via coordenador(a) do curso proposto na Plataforma Sucupira, com PDI e regimentos.",
         "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
         "etapas": et(
-            ("Cadastro da instituição proponente", "2027-01-18"),
+            ("Cadastro ou atualização cadastral da IES", "2027-01-18"),
             ("Submissão de propostas de cursos novos", "2027-02-17"),
             ("Análise documental e de mérito (a partir de março de 2027)", None),
             ("Divulgação dos resultados (a partir do 2º semestre de 2027)", None),
@@ -129,7 +129,7 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prorrogado": True,
         "prazo_original": "2026-12-18T18:00:00-03:00",
         "prazo": "2027-02-17T18:00:00-03:00",
-        "prazo_texto": "17/02/2027, 18h (horário de Brasília). Prazo original 18/12/2026, 18h, prorrogado pela alteração do Edital 20/2026 (SEI 2930362).",
+        "prazo_texto": "17/02/2027, 18h (horário de Brasília) = 17h em Cuiabá",
     },
     "capes-11-2026-catedra-jorge-amado": {
         "valor_por_proposta": vp(NI),
@@ -209,6 +209,40 @@ FICHAS: dict[str, dict[str, Any]] = {
         "proponente_unemat": "A UNEMAT entra como parceira de país terceiro num consórcio liderado por instituição europeia (Capacity Building in Higher Education). Quem submete é o coordenador europeu no Funding & Tenders.",
         "link_edital_pdf": "https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng",
         "etapas": et(("Submissão (17h, horário de Bruxelas)", "2027-02-09")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "cnpq-27-2026-ct-hidro-vulnerabilidades": {
+        "valor_por_proposta": vp("R$ 2.000.000,00 a R$ 5.000.000,00 (itens 4.5 da Chamada)"),
+        "contrapartida": ct(
+            "não exige",
+            "Não exige contrapartida financeira. Obras civis e despesas de rotina (luz, água, telefone) são contrapartida obrigatória da instituição de execução (item 5.5, alíneas b e e).",
+        ),
+        "proponente_unemat": "Docente doutor da UNEMAT como coordenador, com a UNEMAT como instituição de execução; a confirmar o cadastro da UNEMAT no Diretório de Instituições do CNPq. Precisa de 1 parceira de PD&I e 1 prefeitura ou consórcio municipal.",
+        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf",
+        "etapas": [
+            {"nome": "Lançamento da Chamada (DOU e página do CNPq)", "data": "2026-12-04"},
+            {"nome": "Prazo para impugnação da Chamada", "data": "2026-12-14"},
+            {"nome": "Data limite para submissão das propostas (18h30 de Brasília)", "data": "2027-02-01"},
+            {"nome": "Período de julgamento", "data": "2027-03-22/2027-03-26"},
+            {"nome": "Resultado preliminar (DOU e página do CNPq)", "data": "2027-04-08"},
+            {"nome": "Prazo final para recurso administrativo", "data": "2027-04-19"},
+            {"nome": "Decisão final (DOU e página do CNPq)", "data": "2027-05-25"},
+        ],
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "erasmus-plus-2027-jean-monnet-ensino-superior": {
+        "valor_por_proposta": vp(
+            "Máximo de € 35.000 (Module), € 60.000 (Chair) ou € 100.000 (Centre of Excellence), em montante fixo conforme tabela de país e horas do Guia"
+        ),
+        "contrapartida": ct(
+            "não informado",
+            "não informado no edital (o Guia descreve financiamento por montante fixo, sem citar percentual de contrapartida)",
+        ),
+        "proponente_unemat": "A UNEMAT como candidata única, por meio de docente que ministre ou coordene a ação em estudos da União Europeia",
+        "link_edital_pdf": "https://erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme-guide-erasmus-27_en.pdf",
+        "etapas": et(("Submissão de propostas no portal Funding & Tenders (17h de Bruxelas)", "2027-02-03T17:00:00+01:00")),
         "prorrogado": False,
         "prazo_original": None,
     },

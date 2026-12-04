@@ -13,6 +13,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from ics import (  # noqa: E402
     fold_ics_line,
     montar_calendario,
+    parse_data_evento,
     uid_etapa,
     uid_prazo,
     validar_ics,
@@ -41,7 +42,7 @@ class TestIcs(unittest.TestCase):
                 continue
             self.assertIn("UID:" + uid_prazo(op["id"]), texto)
             for i, etapa in enumerate(op.get("etapas") or [], start=1):
-                if etapa.get("data"):
+                if parse_data_evento(etapa.get("data")):
                     self.assertIn("UID:" + uid_etapa(op["id"], i), texto)
 
     def test_fold_rfc5545(self):

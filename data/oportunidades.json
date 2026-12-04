@@ -7,9 +7,9 @@
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 28,
+      "oportunidades": 30,
       "descartadas": 39,
-      "oportunidades_verificadas": 27,
+      "oportunidades_verificadas": 29,
       "oportunidades_a_confirmar": 1,
       "segmentos": 16,
       "campus": 13,
@@ -22,7 +22,8 @@
         "t7u": 0,
         "t9u": 0,
         "t10u": 0,
-        "t11u": 0
+        "t11u": 0,
+        "varredura_2026-12-04_manual": 2
       },
       "portais_por_acesso": {
         "parcial": 17,
@@ -1946,7 +1947,7 @@
       ],
       "valor_texto": "Sem recurso direto (autoriza novos mestrados e doutorados)",
       "prazo": "2027-02-17T18:00:00-03:00",
-      "prazo_texto": "17/02/2027, 18h (horário de Brasília). Prazo original 18/12/2026, 18h, prorrogado pela alteração do Edital 20/2026 (SEI 2930362).",
+      "prazo_texto": "17/02/2027, 18h (horário de Brasília) = 17h em Cuiabá",
       "elegibilidade": "IES proponente submete pelo coordenador na Plataforma Sucupira, com PDI e regimentos. Não é financiamento, mas abre a porta para bolsas e fomento da pós.",
       "prioridade": "Alta",
       "status_verificacao": "verificado",
@@ -1968,7 +1969,7 @@
       "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
       "etapas": [
         {
-          "nome": "Cadastro da instituição proponente",
+          "nome": "Cadastro ou atualização cadastral da IES",
           "data": "2027-01-18"
         },
         {
@@ -2408,6 +2409,168 @@
         {
           "nome": "Envio da proposta",
           "data": "2027-01-14"
+        }
+      ],
+      "verificado_em": "2026-12-04",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "cnpq-27-2026-ct-hidro-vulnerabilidades",
+      "titulo": "CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil)",
+      "orgao": "CNPq / MCTI / FNDCT (CT-HIDRO)",
+      "grupo_fonte": "Agências de fomento",
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        },
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 15,
+          "nome": "Gestão pública"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "R$ 150,9 mi globais; de R$ 2 mi a R$ 5 mi por projeto; mínimo de 30% dos recursos para instituições do Norte, Nordeste e Centro-Oeste",
+      "prazo": "2027-02-01T18:30:00-03:00",
+      "prazo_texto": "01/02/2027, 18h30 (horário de Brasília) = 17h30 em Cuiabá",
+      "elegibilidade": "Coordenador doutor, com Lattes atualizado e vínculo celetista ou estatutário com a instituição de execução (ICT cadastrada no Diretório de Instituições do CNPq). A proposta exige pelo menos 1 outra instituição de PD&I parceira e 1 prefeitura ou consórcio de municípios, com Termo de Anuência Prévia assinado. Uma proposta por proponente.",
+      "prioridade": "Alta",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/chamada-publica-cnpq-N-27-2026",
+      "resumo": "Financia projetos de PD&I em consórcio entre universidade, outra instituição de pesquisa e município, para medir vulnerabilidades locais a eventos climáticos extremos e propor soluções. Publicada em 04/12/2026 e aberta até 01/02/2027. Aderente ao Pantanal, Cerrado e Amazônia mato-grossenses.",
+      "data_atualizacao": "2026-12-04",
+      "bloco": "varredura_2026-12-04_manual",
+      "fluxo_continuo": false,
+      "orgao_financiador": "CNPq / MCTI / FNDCT (CT-HIDRO)",
+      "valor_por_proposta": {
+        "texto": "R$ 2.000.000,00 a R$ 5.000.000,00 (itens 4.5 da Chamada)",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não exige",
+        "detalhe": "Não exige contrapartida financeira. Obras civis e despesas de rotina (luz, água, telefone) são contrapartida obrigatória da instituição de execução (item 5.5, alíneas b e e)."
+      },
+      "proponente_unemat": "Docente doutor da UNEMAT como coordenador, com a UNEMAT como instituição de execução; a confirmar o cadastro da UNEMAT no Diretório de Instituições do CNPq. Precisa de 1 parceira de PD&I e 1 prefeitura ou consórcio municipal.",
+      "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf",
+      "etapas": [
+        {
+          "nome": "Lançamento da Chamada (DOU e página do CNPq)",
+          "data": "2026-12-04"
+        },
+        {
+          "nome": "Prazo para impugnação da Chamada",
+          "data": "2026-12-14"
+        },
+        {
+          "nome": "Data limite para submissão das propostas (18h30 de Brasília)",
+          "data": "2027-02-01"
+        },
+        {
+          "nome": "Período de julgamento",
+          "data": "2027-03-22/2027-03-26"
+        },
+        {
+          "nome": "Resultado preliminar (DOU e página do CNPq)",
+          "data": "2027-04-08"
+        },
+        {
+          "nome": "Prazo final para recurso administrativo",
+          "data": "2027-04-19"
+        },
+        {
+          "nome": "Decisão final (DOU e página do CNPq)",
+          "data": "2027-05-25"
+        }
+      ],
+      "verificado_em": "2026-12-04",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "erasmus-plus-2027-jean-monnet-ensino-superior",
+      "titulo": "Erasmus+ 2027 — Jean Monnet, ações de ensino e pesquisa em estudos da União Europeia (Modules, Chairs e Centres of Excellence)",
+      "orgao": "Comissão Europeia (EACEA)",
+      "grupo_fonte": "Organismos internacionais",
+      "segmentos": [
+        {
+          "numero": 1,
+          "nome": "Ensino de graduação"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Montante fixo (lump sum): até € 35 mil (Module), € 60 mil (Chair) e € 100 mil (Centre of Excellence); o valor efetivo por país e carga horária está na tabela do Guia",
+      "prazo": "2027-02-03T17:00:00+01:00",
+      "prazo_texto": "03/02/2027, 17h (horário de Bruxelas) = 13h em Brasília / 12h em Cuiabá",
+      "elegibilidade": "Qualquer instituição de ensino superior sediada em país terceiro não associado ao Programa, incluindo o Brasil. Candidatura individual (uma única instituição). O certificado ECHE só é exigido de IES da UE e de países associados. Os projetos duram em geral 36 meses. Um Module exige no mínimo 40 horas de ensino por ano sobre estudos da UE.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme-guide-erasmus-27_en.pdf",
+      "resumo": "Apoia disciplinas, cátedras e centros de excelência sobre a União Europeia (políticas, história, instituições) em universidades de todo o mundo. Os códigos de chamada são ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE, -CHAIR e -COE. Candidatura pelo portal Funding & Tenders.",
+      "data_atualizacao": "2026-12-04",
+      "bloco": "varredura_2026-12-04_manual",
+      "fluxo_continuo": false,
+      "orgao_financiador": "Comissão Europeia, via Agência Executiva EACEA (programa Erasmus+)",
+      "valor_por_proposta": {
+        "texto": "Máximo de € 35.000 (Module), € 60.000 (Chair) ou € 100.000 (Centre of Excellence), em montante fixo conforme tabela de país e horas do Guia",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital (o Guia descreve financiamento por montante fixo, sem citar percentual de contrapartida)"
+      },
+      "proponente_unemat": "A UNEMAT como candidata única, por meio de docente que ministre ou coordene a ação em estudos da União Europeia",
+      "link_edital_pdf": "https://erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme-guide-erasmus-27_en.pdf",
+      "etapas": [
+        {
+          "nome": "Submissão de propostas no portal Funding & Tenders (17h de Bruxelas)",
+          "data": "2027-02-03T17:00:00+01:00"
         }
       ],
       "verificado_em": "2026-12-04",

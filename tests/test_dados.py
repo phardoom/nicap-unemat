@@ -16,9 +16,9 @@ class TestDadosRadar(unittest.TestCase):
 
     def test_contagens(self):
         c = self.dados["metadados"]["contagens"]
-        self.assertEqual(len(self.dados["oportunidades"]), 28)
+        self.assertEqual(len(self.dados["oportunidades"]), 30)
         self.assertEqual(len(self.dados["descartadas"]), 39)
-        self.assertEqual(c["oportunidades"], 28)
+        self.assertEqual(c["oportunidades"], 30)
         self.assertEqual(c["descartadas"], 39)
         self.assertEqual(len(self.dados["metadados"]["segmentos"]), 16)
         self.assertEqual(len(self.dados["metadados"]["campus"]), 13)
@@ -32,7 +32,12 @@ class TestDadosRadar(unittest.TestCase):
         continuo = sum(1 for op in self.dados["oportunidades"] if op.get("fluxo_continuo"))
         self.assertEqual(a_confirmar, c["oportunidades_a_confirmar"])
         self.assertEqual(continuo, 1)
-        self.assertEqual(c["oportunidades_verificadas"] + c["oportunidades_a_confirmar"], 28)
+        self.assertEqual(c["oportunidades_verificadas"] + c["oportunidades_a_confirmar"], 30)
+        ids = {op["id"] for op in self.dados["oportunidades"]}
+        self.assertIn("cnpq-27-2026-ct-hidro-vulnerabilidades", ids)
+        self.assertIn("erasmus-plus-2027-jean-monnet-ensino-superior", ids)
+        self.assertIn("cnpq-34-2026-arc", ids)
+        self.assertIn("transferegov-56526-minc-emenda-comissao", ids)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
