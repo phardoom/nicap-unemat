@@ -1,0 +1,498 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NICAP UNEMAT//Radar de prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICAP UNEMAT — Pesquisa científica
+X-WR-TIMEZONE:America/Cuiaba
+BEGIN:VEVENT
+UID:cnpq-34-2026-arc@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Prazo: CNPq Chamada 34/2026 — Auxílio à promoção de eventos c
+ ientíficos (ARC)
+DESCRIPTION:Órgão: CNPq\nValor: Até R$ 200.000\,00 (linhas 1 e 2) ou R$ 
+ 150.000\,00 (linha 3)\; orçamento global R$ 20 milhões\nEdital: https://
+ www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-
+ 34-2026/Chamada_ARC_34_2026.pdf
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-34-2026/Chamada_ARC_34_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 34/2026 — Auxílio à promoçã
+ o de eventos científicos (ARC)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-34-2026-arc-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Prazo: CNPq Chamada 34/2026 — Auxílio à promoção de eventos c
+ ientíficos (ARC) — Submissão da proposta
+DESCRIPTION:Órgão: CNPq\nValor: Até R$ 200.000\,00 (linhas 1 e 2) ou R$ 
+ 150.000\,00 (linha 3)\; orçamento global R$ 20 milhões\nEdital: https://
+ www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-
+ 34-2026/Chamada_ARC_34_2026.pdf\nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-34-2026/Chamada_ARC_34_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 34/2026 — Auxílio à promoçã
+ o de eventos científicos (ARC) — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-34-2026-arc-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Prazo: CNPq Chamada 34/2026 — Auxílio à promoção de eventos c
+ ientíficos (ARC) — Resultado preliminar
+DESCRIPTION:Órgão: CNPq\nValor: Até R$ 200.000\,00 (linhas 1 e 2) ou R$ 
+ 150.000\,00 (linha 3)\; orçamento global R$ 20 milhões\nEdital: https://
+ www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-
+ 34-2026/Chamada_ARC_34_2026.pdf\nEtapa: Resultado preliminar
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-34-2026/Chamada_ARC_34_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 34/2026 — Auxílio à promoçã
+ o de eventos científicos (ARC) — Resultado preliminar
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finep-cooperamais-tecnologia-ict@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Prazo: Finep COOPERAMAIS Tecnologia — ICT (agricultura familiar)
+DESCRIPTION:Órgão: Finep / FNDCT (CT-Agro)\nValor: R$ 3 milhões a R$ 15 
+ milhões por proposta (até 36 meses)\nEdital: https://www.finep.gov.br/l/
+ 1060260
+URL:https://www.finep.gov.br/l/1060260
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Finep COOPERAMAIS Tecnologia — ICT (agricult
+ ura familiar)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finep-cooperamais-tecnologia-ict-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Prazo: Finep COOPERAMAIS Tecnologia — ICT (agricultura familiar) 
+ — Envio da proposta
+DESCRIPTION:Órgão: Finep / FNDCT (CT-Agro)\nValor: R$ 3 milhões a R$ 15 
+ milhões por proposta (até 36 meses)\nEdital: https://www.finep.gov.br/l/
+ 1060260\nEtapa: Envio da proposta
+URL:https://www.finep.gov.br/l/1060260
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Finep COOPERAMAIS Tecnologia — ICT (agricult
+ ura familiar) — Envio da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:desafios-da-amazonia-propostas-finais@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
+ ia+10\, Fundo Amazônia\, CONFAP)
+DESCRIPTION:Órgão: Fundo Amazônia / BNDES\, CONFAP\nValor: R$ 6 milhões
+  a R$ 8 milhões do Fundo Amazônia por projeto (até R$ 10 milhões com F
+ APs)\nEdital: https://www.amazoniamaisdez.org.br/chamadas-abertas
+URL:https://www.amazoniamaisdez.org.br/chamadas-abertas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Programa Desafios da Amazônia — propostas f
+ inais (Amazônia+10\, Fundo Amazônia\, CONFAP)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:desafios-da-amazonia-propostas-finais-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
+ ia+10\, Fundo Amazônia\, CONFAP) — Pré-propostas (encerrado)
+DESCRIPTION:Órgão: Fundo Amazônia / BNDES\, CONFAP\nValor: R$ 6 milhões
+  a R$ 8 milhões do Fundo Amazônia por projeto (até R$ 10 milhões com F
+ APs)\nEdital: https://www.amazoniamaisdez.org.br/chamadas-abertas\nEtapa: 
+ Pré-propostas (encerrado)
+URL:https://www.amazoniamaisdez.org.br/chamadas-abertas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Programa Desafios da Amazônia — propostas f
+ inais (Amazônia+10\, Fundo Amazônia\, CONFAP) — Pré-propostas (encerr
+ ado)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:desafios-da-amazonia-propostas-finais-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
+ ia+10\, Fundo Amazônia\, CONFAP) — Resultado das pré-propostas
+DESCRIPTION:Órgão: Fundo Amazônia / BNDES\, CONFAP\nValor: R$ 6 milhões
+  a R$ 8 milhões do Fundo Amazônia por projeto (até R$ 10 milhões com F
+ APs)\nEdital: https://www.amazoniamaisdez.org.br/chamadas-abertas\nEtapa: 
+ Resultado das pré-propostas
+URL:https://www.amazoniamaisdez.org.br/chamadas-abertas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Programa Desafios da Amazônia — propostas f
+ inais (Amazônia+10\, Fundo Amazônia\, CONFAP) — Resultado das pré-pro
+ postas
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:desafios-da-amazonia-propostas-finais-etapa-3@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
+ ia+10\, Fundo Amazônia\, CONFAP) — Propostas finais
+DESCRIPTION:Órgão: Fundo Amazônia / BNDES\, CONFAP\nValor: R$ 6 milhões
+  a R$ 8 milhões do Fundo Amazônia por projeto (até R$ 10 milhões com F
+ APs)\nEdital: https://www.amazoniamaisdez.org.br/chamadas-abertas\nEtapa: 
+ Propostas finais
+URL:https://www.amazoniamaisdez.org.br/chamadas-abertas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Programa Desafios da Amazônia — propostas f
+ inais (Amazônia+10\, Fundo Amazônia\, CONFAP) — Propostas finais
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-33-2026-bolsas-produtividade@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Prazo: CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ\, PQ S
+ ênior e DT)
+DESCRIPTION:Órgão: CNPq\nValor: Bolsa de produtividade em pesquisa (valor
+ es da tabela vigente do CNPq\; não lidos neste ciclo)\nEdital: https://ww
+ w.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33
+ -2026/chamada-publica-cnpq-N-33-2026
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-33-2026/chamada-publica-cnpq-N-33-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 33/2026 — Bolsas de Produtivida
+ de (PQ\, PQ Sênior e DT)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-33-2026-bolsas-produtividade-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Prazo: CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ\, PQ S
+ ênior e DT) — Submissão da proposta
+DESCRIPTION:Órgão: CNPq\nValor: Bolsa de produtividade em pesquisa (valor
+ es da tabela vigente do CNPq\; não lidos neste ciclo)\nEdital: https://ww
+ w.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33
+ -2026/chamada-publica-cnpq-N-33-2026\nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-33-2026/chamada-publica-cnpq-N-33-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 33/2026 — Bolsas de Produtivida
+ de (PQ\, PQ Sênior e DT) — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-23-2026-lelia-gonzalez@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desiguald
+ ades étnico-raciais)
+DESCRIPTION:Órgão: CNPq / Ministério da Igualdade Racial\nValor: não in
+ formado no edital\nEdital: https://www.gov.br/cnpq/pt-br/chamadas/todas-as
+ -chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-23-2026/chamada-publica-cnpq-N-23-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonza
+ lez (desigualdades étnico-raciais)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-23-2026-lelia-gonzalez-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desiguald
+ ades étnico-raciais) — Submissão da proposta
+DESCRIPTION:Órgão: CNPq / Ministério da Igualdade Racial\nValor: não in
+ formado no edital\nEdital: https://www.gov.br/cnpq/pt-br/chamadas/todas-as
+ -chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026\
+ nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-23-2026/chamada-publica-cnpq-N-23-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonza
+ lez (desigualdades étnico-raciais) — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-38-2026-feminicidio@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminic
+ ídio e às violências de gênero
+DESCRIPTION:Órgão: CNPq\nValor: não informado no edital\nEdital: https:/
+ /www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no
+ -38-2026/chamada-publica-cnpq-N-38-2026
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-38-2026/chamada-publica-cnpq-N-38-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamen
+ to ao feminicídio e às violências de gênero
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-38-2026-feminicidio-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminic
+ ídio e às violências de gênero — Submissão da proposta
+DESCRIPTION:Órgão: CNPq\nValor: não informado no edital\nEdital: https:/
+ /www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no
+ -38-2026/chamada-publica-cnpq-N-38-2026\nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-38-2026/chamada-publica-cnpq-N-38-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamen
+ to ao feminicídio e às violências de gênero — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finep-pesquisa-clinica-sus@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
+ a o SUS
+DESCRIPTION:Órgão: Finep / FNDCT\, Ministério da Saúde\nValor: Mínimo 
+ de R$ 5.000.000\,00 por proposta\; máximo conforme o grupo de município/
+ UF no edital. Orçamento global R$ 120 milhões.\nEdital: https://www.fine
+ p.gov.br/l/1171625
+URL:https://www.finep.gov.br/l/1171625
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Finep — Pesquisa não clínica e clínica es
+ tratégica para o SUS
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finep-pesquisa-clinica-sus-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
+ a o SUS — Cadastro «Básico de Pessoa Jurídica» e documentos instituc
+ ionais
+DESCRIPTION:Órgão: Finep / FNDCT\, Ministério da Saúde\nValor: Mínimo 
+ de R$ 5.000.000\,00 por proposta\; máximo conforme o grupo de município/
+ UF no edital. Orçamento global R$ 120 milhões.\nEdital: https://www.fine
+ p.gov.br/l/1171625\nEtapa: Cadastro «Básico de Pessoa Jurídica» e docu
+ mentos institucionais
+URL:https://www.finep.gov.br/l/1171625
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Finep — Pesquisa não clínica e clínica es
+ tratégica para o SUS — Cadastro «Básico de Pessoa Jurídica» e docum
+ entos institucionais
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:finep-pesquisa-clinica-sus-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
+ a o SUS — Envio da proposta (18h\, horário de Brasília)
+DESCRIPTION:Órgão: Finep / FNDCT\, Ministério da Saúde\nValor: Mínimo 
+ de R$ 5.000.000\,00 por proposta\; máximo conforme o grupo de município/
+ UF no edital. Orçamento global R$ 120 milhões.\nEdital: https://www.fine
+ p.gov.br/l/1171625\nEtapa: Envio da proposta (18h\, horário de Brasília)
+URL:https://www.finep.gov.br/l/1171625
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Finep — Pesquisa não clínica e clínica es
+ tratégica para o SUS — Envio da proposta (18h\, horário de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-anr-32-2026-brasil-franca@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
+ –França
+DESCRIPTION:Órgão: CNPq / ANR (França)\nValor: Até R$ 1\,5 milhão de c
+ usteio por proposta (até 4 projetos)\nEdital: https://www.gov.br/cnpq/pt-
+ br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-pub
+ lica-cnpq-N-32-2026
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-32-2026/chamada-publica-cnpq-N-32-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos con
+ juntos Brasil–França
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-anr-32-2026-brasil-franca-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
+ –França — Submissão da proposta
+DESCRIPTION:Órgão: CNPq / ANR (França)\nValor: Até R$ 1\,5 milhão de c
+ usteio por proposta (até 4 projetos)\nEdital: https://www.gov.br/cnpq/pt-
+ br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-pub
+ lica-cnpq-N-32-2026\nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-32-2026/chamada-publica-cnpq-N-32-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos con
+ juntos Brasil–França — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:msca-staff-exchanges-2027@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe)
+DESCRIPTION:Órgão: União Europeia / REA\nValor: não informado no edital
+  (orçamento indicativo geral da chamada: € 95\,15 milhões)\nEdital: ht
+ tps://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-
+ curie-actions/msca-staff-exchanges_en
+URL:https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodo
+ wska-curie-actions/msca-staff-exchanges_en
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MSCA Staff Exchanges 2027 (Horizon Europe)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:msca-staff-exchanges-2027-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) — Abertura da c
+ hamada
+DESCRIPTION:Órgão: União Europeia / REA\nValor: não informado no edital
+  (orçamento indicativo geral da chamada: € 95\,15 milhões)\nEdital: ht
+ tps://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-
+ curie-actions/msca-staff-exchanges_en\nEtapa: Abertura da chamada
+URL:https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodo
+ wska-curie-actions/msca-staff-exchanges_en
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) —
+  Abertura da chamada
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:msca-staff-exchanges-2027-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) — Prazo de subm
+ issão (17h\, horário de Bruxelas)
+DESCRIPTION:Órgão: União Europeia / REA\nValor: não informado no edital
+  (orçamento indicativo geral da chamada: € 95\,15 milhões)\nEdital: ht
+ tps://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-
+ curie-actions/msca-staff-exchanges_en\nEtapa: Prazo de submissão (17h\, h
+ orário de Bruxelas)
+URL:https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodo
+ wska-curie-actions/msca-staff-exchanges_en
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) —
+  Prazo de submissão (17h\, horário de Bruxelas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-medium-grants-2026@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
+ temas (Alemanha/BMUKN)
+DESCRIPTION:Órgão: IKI — Ministério Federal do Meio Ambiente da Aleman
+ ha (BMUKN)\, operado pela ZUG\nValor: € 300.000 a € 800.000 por projet
+ o\nEdital: https://www.international-climate-initiative.com/en/find-fundin
+ g/medium-grants/medium-grants-2026/
+URL:https://www.international-climate-initiative.com/en/find-funding/medium
+ -grants/medium-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Medium Grants 2026 — ação climática l
+ ocal e ecossistemas (Alemanha/BMUKN)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-medium-grants-2026-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
+ temas (Alemanha/BMUKN) — Envio do esboço (outline)\, 11h59 CET
+DESCRIPTION:Órgão: IKI — Ministério Federal do Meio Ambiente da Aleman
+ ha (BMUKN)\, operado pela ZUG\nValor: € 300.000 a € 800.000 por projet
+ o\nEdital: https://www.international-climate-initiative.com/en/find-fundin
+ g/medium-grants/medium-grants-2026/\nEtapa: Envio do esboço (outline)\, 1
+ 1h59 CET
+URL:https://www.international-climate-initiative.com/en/find-funding/medium
+ -grants/medium-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Medium Grants 2026 — ação climática l
+ ocal e ecossistemas (Alemanha/BMUKN) — Envio do esboço (outline)\, 11h5
+ 9 CET
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

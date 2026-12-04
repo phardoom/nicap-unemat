@@ -1,0 +1,315 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NICAP UNEMAT//Radar de prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICAP UNEMAT — Meio ambiente
+X-WR-TIMEZONE:America/Cuiaba
+BEGIN:VEVENT
+UID:desafios-da-amazonia-propostas-finais@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
+ ia+10\, Fundo Amazônia\, CONFAP)
+DESCRIPTION:Órgão: Fundo Amazônia / BNDES\, CONFAP\nValor: R$ 6 milhões
+  a R$ 8 milhões do Fundo Amazônia por projeto (até R$ 10 milhões com F
+ APs)\nEdital: https://www.amazoniamaisdez.org.br/chamadas-abertas
+URL:https://www.amazoniamaisdez.org.br/chamadas-abertas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Programa Desafios da Amazônia — propostas f
+ inais (Amazônia+10\, Fundo Amazônia\, CONFAP)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:desafios-da-amazonia-propostas-finais-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
+ ia+10\, Fundo Amazônia\, CONFAP) — Pré-propostas (encerrado)
+DESCRIPTION:Órgão: Fundo Amazônia / BNDES\, CONFAP\nValor: R$ 6 milhões
+  a R$ 8 milhões do Fundo Amazônia por projeto (até R$ 10 milhões com F
+ APs)\nEdital: https://www.amazoniamaisdez.org.br/chamadas-abertas\nEtapa: 
+ Pré-propostas (encerrado)
+URL:https://www.amazoniamaisdez.org.br/chamadas-abertas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Programa Desafios da Amazônia — propostas f
+ inais (Amazônia+10\, Fundo Amazônia\, CONFAP) — Pré-propostas (encerr
+ ado)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:desafios-da-amazonia-propostas-finais-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
+ ia+10\, Fundo Amazônia\, CONFAP) — Resultado das pré-propostas
+DESCRIPTION:Órgão: Fundo Amazônia / BNDES\, CONFAP\nValor: R$ 6 milhões
+  a R$ 8 milhões do Fundo Amazônia por projeto (até R$ 10 milhões com F
+ APs)\nEdital: https://www.amazoniamaisdez.org.br/chamadas-abertas\nEtapa: 
+ Resultado das pré-propostas
+URL:https://www.amazoniamaisdez.org.br/chamadas-abertas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Programa Desafios da Amazônia — propostas f
+ inais (Amazônia+10\, Fundo Amazônia\, CONFAP) — Resultado das pré-pro
+ postas
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:desafios-da-amazonia-propostas-finais-etapa-3@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
+ ia+10\, Fundo Amazônia\, CONFAP) — Propostas finais
+DESCRIPTION:Órgão: Fundo Amazônia / BNDES\, CONFAP\nValor: R$ 6 milhões
+  a R$ 8 milhões do Fundo Amazônia por projeto (até R$ 10 milhões com F
+ APs)\nEdital: https://www.amazoniamaisdez.org.br/chamadas-abertas\nEtapa: 
+ Propostas finais
+URL:https://www.amazoniamaisdez.org.br/chamadas-abertas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Programa Desafios da Amazônia — propostas f
+ inais (Amazônia+10\, Fundo Amazônia\, CONFAP) — Propostas finais
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:energisa-mt-cpp-001-2026@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
+ (CPP 001/2026\, PEE/ANEEL)
+DESCRIPTION:Órgão: Energisa\nValor: não informado no edital\nEdital: htt
+ ps://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-cha
+ mada-publica-para-selecao-de-projetos-de
+URL:https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-ab
+ re-chamada-publica-para-selecao-de-projetos-de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
+ a energética (CPP 001/2026\, PEE/ANEEL)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:energisa-mt-cpp-001-2026-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
+ (CPP 001/2026\, PEE/ANEEL) — Envio de projetos
+DESCRIPTION:Órgão: Energisa\nValor: não informado no edital\nEdital: htt
+ ps://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-cha
+ mada-publica-para-selecao-de-projetos-de\nEtapa: Envio de projetos
+URL:https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-ab
+ re-chamada-publica-para-selecao-de-projetos-de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
+ a energética (CPP 001/2026\, PEE/ANEEL) — Envio de projetos
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-medium-grants-2026@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
+ temas (Alemanha/BMUKN)
+DESCRIPTION:Órgão: IKI — Ministério Federal do Meio Ambiente da Aleman
+ ha (BMUKN)\, operado pela ZUG\nValor: € 300.000 a € 800.000 por projet
+ o\nEdital: https://www.international-climate-initiative.com/en/find-fundin
+ g/medium-grants/medium-grants-2026/
+URL:https://www.international-climate-initiative.com/en/find-funding/medium
+ -grants/medium-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Medium Grants 2026 — ação climática l
+ ocal e ecossistemas (Alemanha/BMUKN)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-medium-grants-2026-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
+ temas (Alemanha/BMUKN) — Envio do esboço (outline)\, 11h59 CET
+DESCRIPTION:Órgão: IKI — Ministério Federal do Meio Ambiente da Aleman
+ ha (BMUKN)\, operado pela ZUG\nValor: € 300.000 a € 800.000 por projet
+ o\nEdital: https://www.international-climate-initiative.com/en/find-fundin
+ g/medium-grants/medium-grants-2026/\nEtapa: Envio do esboço (outline)\, 1
+ 1h59 CET
+URL:https://www.international-climate-initiative.com/en/find-funding/medium
+ -grants/medium-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Medium Grants 2026 — ação climática l
+ ocal e ecossistemas (Alemanha/BMUKN) — Envio do esboço (outline)\, 11h5
+ 9 CET
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-large-grants-2026@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: IKI Large Grants 2026 — concurso de ideias (prioridades te
+ máticas 7 e 8)
+DESCRIPTION:Órgão: IKI — BMUKN e Ministério das Relações Exteriores 
+ da Alemanha\, operado pela ZUG\nValor: € 7 milhões a € 15 milhões po
+ r projeto\nEdital: https://www.international-climate-initiative.com/en/fin
+ d-funding/large-grants/large-grants-2026/
+URL:https://www.international-climate-initiative.com/en/find-funding/large-
+ grants/large-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Large Grants 2026 — concurso de ideias (
+ prioridades temáticas 7 e 8)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-large-grants-2026-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: IKI Large Grants 2026 — concurso de ideias (prioridades te
+ máticas 7 e 8) — Envio de outlines\, 14h CET
+DESCRIPTION:Órgão: IKI — BMUKN e Ministério das Relações Exteriores 
+ da Alemanha\, operado pela ZUG\nValor: € 7 milhões a € 15 milhões po
+ r projeto\nEdital: https://www.international-climate-initiative.com/en/fin
+ d-funding/large-grants/large-grants-2026/\nEtapa: Envio de outlines\, 14h 
+ CET
+URL:https://www.international-climate-initiative.com/en/find-funding/large-
+ grants/large-grants-2026/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Large Grants 2026 — concurso de ideias (
+ prioridades temáticas 7 e 8) — Envio de outlines\, 14h CET
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-small-grants-call8@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
+ aseadas na natureza)
+DESCRIPTION:Órgão: IKI — BMUKN\, operado pela GIZ\nValor: € 60.000 a 
+ € 200.000 por projeto (1 a 2 anos)\nEdital: https://iki-small-grants.de/
+ funding/
+URL:https://iki-small-grants.de/funding/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Small Grants — 8ª chamada internacional
+  (soluções baseadas na natureza)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-small-grants-call8-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
+ aseadas na natureza) — Verificação de elegibilidade
+DESCRIPTION:Órgão: IKI — BMUKN\, operado pela GIZ\nValor: € 60.000 a 
+ € 200.000 por projeto (1 a 2 anos)\nEdital: https://iki-small-grants.de/
+ funding/\nEtapa: Verificação de elegibilidade
+URL:https://iki-small-grants.de/funding/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Small Grants — 8ª chamada internacional
+  (soluções baseadas na natureza) — Verificação de elegibilidade
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-small-grants-call8-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
+ aseadas na natureza) — Convite às elegíveis
+DESCRIPTION:Órgão: IKI — BMUKN\, operado pela GIZ\nValor: € 60.000 a 
+ € 200.000 por projeto (1 a 2 anos)\nEdital: https://iki-small-grants.de/
+ funding/\nEtapa: Convite às elegíveis
+URL:https://iki-small-grants.de/funding/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Small Grants — 8ª chamada internacional
+  (soluções baseadas na natureza) — Convite às elegíveis
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iki-small-grants-call8-etapa-3@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
+ aseadas na natureza) — Proposta completa
+DESCRIPTION:Órgão: IKI — BMUKN\, operado pela GIZ\nValor: € 60.000 a 
+ € 200.000 por projeto (1 a 2 anos)\nEdital: https://iki-small-grants.de/
+ funding/\nEtapa: Proposta completa
+URL:https://iki-small-grants.de/funding/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: IKI Small Grants — 8ª chamada internacional
+  (soluções baseadas na natureza) — Proposta completa
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fundo-ecos-54-2026-urubu-branco@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Prazo: Fundo Ecos (ISPN) Edital 54º (8º/2026) — pequenos projet
+ os na Terra Indígena Urubu Branco (MT)
+DESCRIPTION:Órgão: Fundo Ecos — ISPN\nValor: não informado no edital\n
+ Edital: https://fundoecos.org.br/editais/
+URL:https://fundoecos.org.br/editais/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Fundo Ecos (ISPN) Edital 54º (8º/2026) — p
+ equenos projetos na Terra Indígena Urubu Branco (MT)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fundo-ecos-54-2026-urubu-branco-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Prazo: Fundo Ecos (ISPN) Edital 54º (8º/2026) — pequenos projet
+ os na Terra Indígena Urubu Branco (MT) — Inscrições (18h\, horário d
+ e Brasília)
+DESCRIPTION:Órgão: Fundo Ecos — ISPN\nValor: não informado no edital\n
+ Edital: https://fundoecos.org.br/editais/\nEtapa: Inscrições (18h\, hor
+ ário de Brasília)
+URL:https://fundoecos.org.br/editais/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Fundo Ecos (ISPN) Edital 54º (8º/2026) — p
+ equenos projetos na Terra Indígena Urubu Branco (MT) — Inscrições (18
+ h\, horário de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

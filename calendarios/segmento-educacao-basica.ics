@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NICAP UNEMAT//Radar de prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICAP UNEMAT — Educação básica
+X-WR-TIMEZONE:America/Cuiaba
+BEGIN:VEVENT
+UID:cnpq-petrobras-31-2026-inspiracao@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO
+DESCRIPTION:Órgão: CNPq / Petrobras\nValor: não informado no edital (or
+ çamento global R$ 30\,24 milhões em bolsas ATP-B\, três ciclos de 36 me
+ ses)\nEdital: https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/cha
+ madas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projeto
+ inspirAO_2825317.pdf
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_28
+ 25317.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto Ins
+ pirAÇÃO
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-petrobras-31-2026-inspiracao-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO — 
+ Submissão da proposta
+DESCRIPTION:Órgão: CNPq / Petrobras\nValor: não informado no edital (or
+ çamento global R$ 30\,24 milhões em bolsas ATP-B\, três ciclos de 36 me
+ ses)\nEdital: https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/cha
+ madas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projeto
+ inspirAO_2825317.pdf\nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_28
+ 25317.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto Ins
+ pirAÇÃO — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-23-2026-lelia-gonzalez@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desiguald
+ ades étnico-raciais)
+DESCRIPTION:Órgão: CNPq / Ministério da Igualdade Racial\nValor: não in
+ formado no edital\nEdital: https://www.gov.br/cnpq/pt-br/chamadas/todas-as
+ -chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-23-2026/chamada-publica-cnpq-N-23-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonza
+ lez (desigualdades étnico-raciais)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-23-2026-lelia-gonzalez-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desiguald
+ ades étnico-raciais) — Submissão da proposta
+DESCRIPTION:Órgão: CNPq / Ministério da Igualdade Racial\nValor: não in
+ formado no edital\nEdital: https://www.gov.br/cnpq/pt-br/chamadas/todas-as
+ -chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026\
+ nEtapa: Submissão da proposta
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-23-2026/chamada-publica-cnpq-N-23-2026
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonza
+ lez (desigualdades étnico-raciais) — Submissão da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

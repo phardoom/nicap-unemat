@@ -1,0 +1,163 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NICAP UNEMAT//Radar de prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICAP UNEMAT — Ensino de graduação
+X-WR-TIMEZONE:America/Cuiaba
+BEGIN:VEVENT
+UID:almt-emendas-ploa-2027@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
+ )
+DESCRIPTION:Órgão: Assembleia Legislativa de MT\nValor: não informado no
+  edital\nEdital: https://mtagora.com.br/noticia/192392/almt-publica-calend
+ ario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emenda
+ s
+URL:https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramit
+ acao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
+ LOA 1.144/2026)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:almt-emendas-ploa-2027-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
+ ) — Prazo para emendas à PLOA 2027
+DESCRIPTION:Órgão: Assembleia Legislativa de MT\nValor: não informado no
+  edital\nEdital: https://mtagora.com.br/noticia/192392/almt-publica-calend
+ ario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emenda
+ s\nEtapa: Prazo para emendas à PLOA 2027
+URL:https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramit
+ acao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
+ LOA 1.144/2026) — Prazo para emendas à PLOA 2027
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-55942-mec-fnde-ies-nao-federais@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
+ no superior não federais (Transferegov 55942)
+DESCRIPTION:Órgão: MEC / FNDE via Transferegov\nValor: não informado no 
+ edital\nEdital: https://api-publica.transferegov.gestao.gov.br/discriciona
+ rias/todos-programas?id_programa=55942
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=55942
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MEC/FNDE: Apoio às ent
+ idades de ensino superior não federais (Transferegov 55942)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-55942-mec-fnde-ies-nao-federais-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
+ no superior não federais (Transferegov 55942) — Janela para propostas c
+ om emenda
+DESCRIPTION:Órgão: MEC / FNDE via Transferegov\nValor: não informado no 
+ edital\nEdital: https://api-publica.transferegov.gestao.gov.br/discriciona
+ rias/todos-programas?id_programa=55942\nEtapa: Janela para propostas com e
+ menda
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=55942
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MEC/FNDE: Apoio às ent
+ idades de ensino superior não federais (Transferegov 55942) — Janela pa
+ ra propostas com emenda
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-cbhe@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: Erasmus+ 2027 — Capacity Building in Higher Education (CBH
+ E)
+DESCRIPTION:Órgão: Comissão Europeia\nValor: não informado no edital\nE
+ dital: https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Capacity Building in Higher 
+ Education (CBHE)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-cbhe-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Prazo: Erasmus+ 2027 — Capacity Building in Higher Education (CBH
+ E) — Submissão (17h\, horário de Bruxelas)
+DESCRIPTION:Órgão: Comissão Europeia\nValor: não informado no edital\nE
+ dital: https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng\nEtapa: Submissão
+  (17h\, horário de Bruxelas)
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Capacity Building in Higher 
+ Education (CBHE) — Submissão (17h\, horário de Bruxelas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-ka171@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Prazo: Erasmus+ 2027 — Mobilidade internacional de estudantes e s
+ ervidores (KA171)\, via universidade europeia parceira
+DESCRIPTION:Órgão: Comissão Europeia / agências nacionais Erasmus+\nVal
+ or: não informado no edital\nEdital: https://eur-lex.europa.eu/eli/C/2026
+ /6148/oj/eng
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Mobilidade internacional de 
+ estudantes e servidores (KA171)\, via universidade europeia parceira
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-ka171-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Prazo: Erasmus+ 2027 — Mobilidade internacional de estudantes e s
+ ervidores (KA171)\, via universidade europeia parceira — Submissão pela
+  universidade europeia (12h\, horário de Bruxelas)
+DESCRIPTION:Órgão: Comissão Europeia / agências nacionais Erasmus+\nVal
+ or: não informado no edital\nEdital: https://eur-lex.europa.eu/eli/C/2026
+ /6148/oj/eng\nEtapa: Submissão pela universidade europeia (12h\, horário
+  de Bruxelas)
+URL:https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Mobilidade internacional de 
+ estudantes e servidores (KA171)\, via universidade europeia parceira — S
+ ubmissão pela universidade europeia (12h\, horário de Bruxelas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

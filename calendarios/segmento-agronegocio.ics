@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NICAP UNEMAT//Radar de prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICAP UNEMAT — Agronegócio
+X-WR-TIMEZONE:America/Cuiaba
+BEGIN:VEVENT
+UID:transferegov-56088-mapa-agropecuario@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Emenda de comissão — MAPA: Fomento ao setor agropecuário
+  (Transferegov 56088)
+DESCRIPTION:Órgão: MAPA via Transferegov\nValor: não informado no edital
+ \nEdital: https://api-publica.transferegov.gestao.gov.br/discricionarias/t
+ odos-programas?id_programa=56088
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56088
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emenda de comissão — MAPA: Fomento ao setor
+  agropecuário (Transferegov 56088)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56088-mapa-agropecuario-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Emenda de comissão — MAPA: Fomento ao setor agropecuário
+  (Transferegov 56088) — Janela para propostas com emenda de comissão
+DESCRIPTION:Órgão: MAPA via Transferegov\nValor: não informado no edital
+ \nEdital: https://api-publica.transferegov.gestao.gov.br/discricionarias/t
+ odos-programas?id_programa=56088\nEtapa: Janela para propostas com emenda 
+ de comissão
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56088
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emenda de comissão — MAPA: Fomento ao setor
+  agropecuário (Transferegov 56088) — Janela para propostas com emenda d
+ e comissão
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

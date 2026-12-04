@@ -52,6 +52,10 @@ class TestDadosRadar(unittest.TestCase):
             self.assertTrue(op["titulo"])
             self.assertTrue(op["link_oficial"].startswith("http"))
             self.assertIn(op["status_verificacao"], ("verificado", "a_confirmar"))
+            self.assertIn("verificado_em", op)
+            self.assertIn("prorrogado", op)
+            self.assertIn("proponente_unemat", op)
+            self.assertIn("link_edital_pdf", op)
         for op in self.dados["descartadas"]:
             self.assertTrue(op["motivo_descarte"])
 

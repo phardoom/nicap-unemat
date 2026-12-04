@@ -1,0 +1,406 @@
+"""Aplica a ficha padronizada às oportunidades abertas, sem inventar valores."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parents[1]
+DADOS = ROOT / "data" / "oportunidades.json"
+NI = "não informado no edital"
+HOJE = "2026-12-04"
+
+
+def vp(texto: str, numero: float | int | None = None, moeda: str | None = None) -> dict[str, Any]:
+    return {"texto": texto, "numero": numero, "moeda": moeda}
+
+
+def ct(status: str, detalhe: str = NI) -> dict[str, str]:
+    if status not in ("exige", "não exige", "não informado"):
+        raise ValueError(status)
+    return {"status": status, "detalhe": detalhe}
+
+
+def et(*pares: tuple[str, str | None]) -> list[dict[str, Any]]:
+    return [{"nome": nome, "data": data} for nome, data in pares]
+
+
+FICHAS: dict[str, dict[str, Any]] = {
+    "cnpq-34-2026-arc": {
+        "valor_por_proposta": vp(
+            "Até R$ 200.000,00 (linhas 1 e 2) ou R$ 150.000,00 (linha 3); orçamento global R$ 20 milhões",
+            200000,
+            "BRL",
+        ),
+        "contrapartida": ct(
+            "exige",
+            "A Chamada 34/2026 exige contrapartida da instituição de execução, nos termos do edital.",
+        ),
+        "proponente_unemat": "Docente doutor(a) com vínculo formal à UNEMAT, coordenador(a) do evento e membro da comissão organizadora; a instituição de execução é a UNEMAT.",
+        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/Chamada_ARC_34_2026.pdf",
+        "etapas": et(
+            ("Submissão da proposta", "2026-12-04"),
+            ("Resultado preliminar", "2027-03-15"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "almt-emendas-ploa-2027": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Não é edital: a indicação é feita por deputado estadual na LOA 2027. A UNEMAT depende de articulação política com os gabinetes (Reitoria / NICAP).",
+        "link_edital_pdf": "https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas",
+        "etapas": et(("Prazo para emendas à PLOA 2027", "2026-12-07")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "cnpq-petrobras-31-2026-inspiracao": {
+        "valor_por_proposta": vp(
+            "não informado no edital (orçamento global R$ 30,24 milhões em bolsas ATP-B, três ciclos de 36 meses)"
+        ),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "A instituição, via Pró-Reitor(a) de Extensão ou pessoa indicada por ofício (Anexo II da chamada).",
+        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
+        "etapas": et(
+            ("Submissão da proposta", "2026-12-08"),
+            ("Julgamento (janeiro de 2027)", None),
+            ("Resultado final (fevereiro de 2027)", None),
+            ("Implementação (março de 2027)", None),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "finep-cooperamais-tecnologia-ict": {
+        "valor_por_proposta": vp("R$ 3 milhões a R$ 15 milhões por proposta (até 36 meses)", 3000000, "BRL"),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "ICT pública (UNEMAT) com parceria formal prévia de no mínimo 1 ano com cooperativa da agricultura familiar com CAF ativo.",
+        "link_edital_pdf": "https://www.finep.gov.br/l/1060260",
+        "etapas": et(("Envio da proposta", "2026-12-08")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "desafios-da-amazonia-propostas-finais": {
+        "valor_por_proposta": vp(
+            "R$ 6 milhões a R$ 8 milhões do Fundo Amazônia por projeto (até R$ 10 milhões com FAPs)",
+            6000000,
+            "BRL",
+        ),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Redes de ICT da Amazônia Legal aprovadas na fase de pré-propostas; participação da UNEMAT a confirmar (só quem passou em 13/10/2026).",
+        "link_edital_pdf": "https://www.amazoniamaisdez.org.br/chamadas-abertas",
+        "etapas": et(
+            ("Pré-propostas (encerrado)", "2026-09-01"),
+            ("Resultado das pré-propostas", "2026-10-13"),
+            ("Propostas finais", "2026-12-08"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "energisa-mt-cpp-001-2026": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "A UNEMAT como unidade consumidora / cliente da concessão da Energisa MT; regras específicas a confirmar no edital em PDF.",
+        "link_edital_pdf": "https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-chamada-publica-para-selecao-de-projetos-de",
+        "etapas": et(("Envio de projetos", "2026-12-09")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "cnpq-capes-30-2026-mai-dai": {
+        "valor_por_proposta": vp("não informado no edital (orçamento global R$ 62,44 milhões)"),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "A ICT (UNEMAT) submete por Representante Institucional (pró-reitor de pesquisa ou pós-graduação). Linha 1 exige histórico de parcerias com empresas ou governo.",
+        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+        "etapas": et(("Submissão da proposta", "2026-12-11")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "capes-20-2026-apcn": {
+        "valor_por_proposta": vp("Sem recurso direto (autoriza novos mestrados e doutorados)"),
+        "contrapartida": ct("não exige", "O edital autoriza cursos novos; não prevê financiamento nem contrapartida financeira."),
+        "proponente_unemat": "A instituição, via coordenador(a) do curso proposto na Plataforma Sucupira, com PDI e regimentos.",
+        "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file",
+        "etapas": et(
+            ("Cadastro da instituição proponente", "2027-01-18"),
+            ("Submissão de propostas de cursos novos", "2027-02-17"),
+            ("Análise documental e de mérito (a partir de março de 2027)", None),
+            ("Divulgação dos resultados (a partir do 2º semestre de 2027)", None),
+        ),
+        "prorrogado": True,
+        "prazo_original": "2026-12-18T18:00:00-03:00",
+        "prazo": "2027-02-17T18:00:00-03:00",
+        "prazo_texto": "17/02/2027, 18h (horário de Brasília). Prazo original 18/12/2026, 18h, prorrogado pela alteração do Edital 20/2026 (SEI 2930362).",
+    },
+    "capes-11-2026-catedra-jorge-amado": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Pesquisador(a) individual (cátedra, pós-doutorado, doutorado-sanduíche); a UNEMAT precisa estar cadastrada no Sistema de Inscrições da CAPES.",
+        "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file",
+        "etapas": et(
+            ("Cadastro de instituição no Sistema de Inscrições da CAPES", "2026-12-21"),
+            ("Dúvidas e questionamentos", "2026-12-28"),
+            ("Inscrição das propostas", "2026-12-30"),
+            ("Divulgação do resultado final (até 30 de junho de 2027)", "2027-06-30"),
+            ("Início das atividades (a partir de setembro de 2027)", None),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "transferegov-56585-ms-telessaude": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Propostas pelo InvestSUS, com emenda parlamentar. Enquadramento da UNEMAT: não informado no edital / a confirmar no Transferegov.",
+        "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56585",
+        "etapas": et(("Janela para propostas com emenda", "2026-12-30")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "transferegov-55942-mec-fnde-ies-nao-federais": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "A instituição via Reitoria, como Administração Pública Estadual, com emenda indicada no Transferegov. Enquadramento da UNEMAT: a confirmar.",
+        "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=55942",
+        "etapas": et(("Janela para propostas com emenda", "2026-12-31")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "transferegov-56088-mapa-agropecuario": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Exige emenda de comissão já indicada em favor do proponente. Aderência da UNEMAT: não informado no edital / baixa, a confirmar.",
+        "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56088",
+        "etapas": et(("Janela para propostas com emenda de comissão", "2026-12-31")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "transferegov-56526-minc-emenda-comissao": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Emenda de comissão no Transferegov; quem propõe pela UNEMAT não está detalhado no programa. Enquadramento: a confirmar.",
+        "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56526",
+        "etapas": et(("Janela para propostas com emenda de comissão", "2026-12-04")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "cnpq-33-2026-bolsas-produtividade": {
+        "valor_por_proposta": vp("Bolsa de produtividade em pesquisa (valores da tabela vigente do CNPq; não lidos neste ciclo)"),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Docente/pesquisador(a) individual com vínculo à UNEMAT, nas modalidades PQ e demais linhas da Chamada 33/2026.",
+        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-33-2026/chamada-publica-cnpq-N-33-2026",
+        "etapas": et(("Submissão da proposta", "2027-01-07")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "finep-proninc-2026": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "A instituição (ICT) no SISGON; cadastro institucional e envio da proposta pela UNEMAT / fundação de apoio, nos termos do edital.",
+        "link_edital_pdf": "https://www.finep.gov.br/l/1057230",
+        "etapas": et(
+            ("Cadastro SISGON", "2026-11-17"),
+            ("Envio da proposta", "2027-01-14"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "erasmus-plus-2027-cbhe": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "A UNEMAT entra como parceira de país terceiro num consórcio liderado por instituição europeia (Capacity Building in Higher Education). Quem submete é o coordenador europeu no Funding & Tenders.",
+        "link_edital_pdf": "https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng",
+        "etapas": et(("Submissão (17h, horário de Bruxelas)", "2027-02-09")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "cnpq-23-2026-lelia-gonzalez": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Docente/pesquisador(a) da UNEMAT nas condições da Chamada 23/2026 (Lélia Gonzalez); detalhes de titularidade não lidos além do que consta na página da chamada.",
+        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-23-2026/chamada-publica-cnpq-N-23-2026",
+        "etapas": et(("Submissão da proposta", "2027-03-01")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "cnpq-38-2026-feminicidio": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Docente/pesquisador(a) da UNEMAT nas condições da Chamada 38/2026; detalhes de titularidade não lidos além do que consta na página da chamada.",
+        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-38-2026/chamada-publica-cnpq-N-38-2026",
+        "etapas": et(("Submissão da proposta", "2027-03-02")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "finep-pesquisa-clinica-sus": {
+        "valor_por_proposta": vp(
+            "Mínimo de R$ 5.000.000,00 por proposta; máximo conforme o grupo de município/UF no edital. Orçamento global R$ 120 milhões.",
+            5000000,
+            "BRL",
+        ),
+        "contrapartida": ct(
+            "exige",
+            "ICT estadual/municipal e entidades convenentes devem prever contrapartida financeira (faixas de 0,1% a 20% conforme vulnerabilidade e ente). Entidade federal: ver item de contrapartida do edital.",
+        ),
+        "proponente_unemat": "ICT pública estadual (UNEMAT) como proponente/convenente, podendo atuar com fundação de apoio credenciada. Cadastro em https://cadastro.finep.gov.br/.",
+        "link_edital_pdf": "https://www.finep.gov.br/l/1171625",
+        "etapas": et(
+            ("Cadastro «Básico de Pessoa Jurídica» e documentos institucionais", "2027-01-15"),
+            ("Envio da proposta (18h, horário de Brasília)", "2027-03-04"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "cnpq-anr-32-2026-brasil-franca": {
+        "valor_por_proposta": vp("Até R$ 1,5 milhão de custeio por proposta (até 4 projetos)", 1500000, "BRL"),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Coordenador(a) brasileiro(a) em ICT (UNEMAT), com grupo francês parceiro, nas áreas Saúde/Uma Só Saúde e Contínuo Digital.",
+        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-32-2026/chamada-publica-cnpq-N-32-2026",
+        "etapas": et(("Submissão da proposta", "2027-03-31")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "msca-staff-exchanges-2027": {
+        "valor_por_proposta": vp(
+            "não informado no edital (orçamento indicativo geral da chamada: € 95,15 milhões)",
+            None,
+            "EUR",
+        ),
+        "contrapartida": ct(
+            "não informado",
+            "não informado no edital. No ciclo 2026 organizações brasileiras dependiam de cofinanciamento das FAPs via CONFAP. Regra de 2027 e posição da FAPEMAT: não informado no edital.",
+        ),
+        "proponente_unemat": "A UNEMAT entra como organização parceira de um consórcio europeu; quem submete é o coordenador no portal Funding & Tenders.",
+        "link_edital_pdf": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-curie-actions/msca-staff-exchanges_en",
+        "etapas": et(
+            ("Abertura da chamada", "2026-12-15"),
+            ("Prazo de submissão (17h, horário de Bruxelas)", "2027-04-13"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "iki-medium-grants-2026": {
+        "valor_por_proposta": vp("€ 300.000 a € 800.000 por projeto", 300000, "EUR"),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Proponente líder: OSC, instituição acadêmica ou entidade sem fins lucrativos sediada na Alemanha. A UNEMAT entra como parceira de implementação no Brasil.",
+        "link_edital_pdf": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/medium-grants-2026/",
+        "etapas": et(("Envio do esboço (outline), 11h59 CET", "2027-01-12")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "iki-large-grants-2026": {
+        "valor_por_proposta": vp("€ 7 milhões a € 15 milhões por projeto", 7000000, "EUR"),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Consórcio liderado por organização internacional ou alemã; a UNEMAT atua como parceira técnico-científica.",
+        "link_edital_pdf": "https://www.international-climate-initiative.com/en/find-funding/large-grants/large-grants-2026/",
+        "etapas": et(("Envio de outlines, 14h CET", "2027-02-09")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "iki-small-grants-call8": {
+        "valor_por_proposta": vp("€ 60.000 a € 200.000 por projeto (1 a 2 anos)", 60000, "EUR"),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "A UNEMAT não se enquadra como proponente (OSC local com receita anual média entre € 60 mil e € 500 mil). Pode apoiar OSC parceira como parceira técnica.",
+        "link_edital_pdf": "https://iki-small-grants.de/funding/",
+        "etapas": et(
+            ("Verificação de elegibilidade", "2027-01-08"),
+            ("Convite às elegíveis", "2027-02-02"),
+            ("Proposta completa", "2027-03-16"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "erasmus-plus-2027-ka171": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Quem submete é a universidade europeia com Carta Erasmus (ECHE). A UNEMAT participa como parceira de país terceiro, com acordo interinstitucional prévio.",
+        "link_edital_pdf": "https://eur-lex.europa.eu/eli/C/2026/6148/oj/eng",
+        "etapas": et(("Submissão pela universidade europeia (12h, horário de Bruxelas)", "2027-02-18")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "fundo-ecos-54-2026-urubu-branco": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "A UNEMAT não é proponente; o edital é restrito a organizações da Terra Indígena Urubu Branco (MT). A universidade pode apoiar como parceira técnica ou em extensão.",
+        "link_edital_pdf": "https://fundoecos.org.br/editais/",
+        "etapas": et(("Inscrições (18h, horário de Brasília)", "2027-01-29")),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "daad-study-visits-artistas-arquitetos-2027": {
+        "valor_por_proposta": vp(
+            "Bolsa mensal de cerca de € 2.000 (assistentes/lecturers) ou € 2.150 (professores), mais auxílio de viagem; estadias de 1 a 3 meses",
+            2000,
+            "EUR",
+        ),
+        "contrapartida": ct("não exige", "Bolsa individual do DAAD; o anúncio não exige contrapartida da IES de origem."),
+        "proponente_unemat": "Docente universitário(a) de arquitetura, artes, cinema, design, comunicação visual, artes cênicas, dança ou música, com anfitrião na Alemanha. Candidatura individual no portal do DAAD.",
+        "link_edital_pdf": "https://www.daad-brasil.org/pt/2026/02/09/estadias-de-pesquisa-na-alemanha-para-professores-universitarios-de-artes-e-arquitetura/",
+        "etapas": et(
+            ("Candidatura (estadias a partir de setembro de 2027)", "2027-03-11"),
+            ("Decisão de seleção (junho de 2027)", None),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "rufford-small-grants-continuo": {
+        "valor_por_proposta": vp(
+            "1º RSG £ 7.000; 2º RSG £ 8.000; Booster £ 12.000; Completion £ 18.000",
+            7000,
+            "GBP",
+        ),
+        "contrapartida": ct(
+            "não informado",
+            "não informado no edital. A fundação pede evidência de cofinanciamento se não for a única fonte; a Completion Grant espera matching. Não há exigência explícita de contrapartida da UNEMAT no 1º RSG.",
+        ),
+        "proponente_unemat": "Candidatura individual do(a) conservacionista (mestrando, doutorando ou recém-formado), não da instituição.",
+        "link_edital_pdf": "https://apply.ruffordsmallgrants.org/",
+        "etapas": [],
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+}
+
+CAMPOS_FICHA = (
+    "valor_por_proposta",
+    "contrapartida",
+    "proponente_unemat",
+    "link_edital_pdf",
+    "etapas",
+    "verificado_em",
+    "prorrogado",
+    "prazo_original",
+)
+
+
+def aplicar(dados: dict[str, Any], verificado_em: str = HOJE) -> dict[str, Any]:
+    ids_abertos = {op["id"] for op in dados["oportunidades"]}
+    faltando = ids_abertos - set(FICHAS)
+    extra = set(FICHAS) - ids_abertos
+    if faltando:
+        raise SystemExit(f"Fichas ausentes para: {sorted(faltando)}")
+    if extra:
+        raise SystemExit(f"Fichas órfãs (não estão abertas): {sorted(extra)}")
+    for op in dados["oportunidades"]:
+        ficha = FICHAS[op["id"]]
+        for campo in CAMPOS_FICHA:
+            if campo == "verificado_em":
+                op[campo] = verificado_em
+            else:
+                op[campo] = ficha[campo]
+        if ficha.get("prazo"):
+            op["prazo"] = ficha["prazo"]
+        if ficha.get("prazo_texto"):
+            op["prazo_texto"] = ficha["prazo_texto"]
+        op["data_atualizacao"] = verificado_em
+    return dados
+
+
+def main() -> None:
+    dados = json.loads(DADOS.read_text(encoding="utf-8"))
+    aplicar(dados)
+    DADOS.write_text(json.dumps(dados, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Atualizado {DADOS} com {len(dados['oportunidades'])} fichas.")
+
+
+if __name__ == "__main__":
+    main()

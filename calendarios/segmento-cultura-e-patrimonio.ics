@@ -1,0 +1,91 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//NICAP UNEMAT//Radar de prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NICAP UNEMAT — Cultura e patrimônio
+X-WR-TIMEZONE:America/Cuiaba
+BEGIN:VEVENT
+UID:transferegov-56526-minc-emenda-comissao@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Prazo: Emenda de comissão — MinC (Transferegov 56526)
+DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
+ nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
+ /discricionarias/todos-programas?id_programa=56526
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56526
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emenda de comissão — MinC (Transferegov 565
+ 26)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56526-minc-emenda-comissao-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Prazo: Emenda de comissão — MinC (Transferegov 56526) — Janela
+  para propostas com emenda de comissão
+DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
+ nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
+ /discricionarias/todos-programas?id_programa=56526\nEtapa: Janela para pro
+ postas com emenda de comissão
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56526
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emenda de comissão — MinC (Transferegov 565
+ 26) — Janela para propostas com emenda de comissão
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:daad-study-visits-artistas-arquitetos-2027@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Prazo: DAAD — Study Visits for Academics: Artists and Architects 
+ (estadias na Alemanha a partir de set/2027)
+DESCRIPTION:Órgão: DAAD — Serviço Alemão de Intercâmbio Acadêmico\n
+ Valor: Bolsa mensal de cerca de € 2.000 (assistentes/lecturers) ou € 2
+ .150 (professores)\, mais auxílio de viagem\; estadias de 1 a 3 meses\nEd
+ ital: https://www.daad-brasil.org/pt/2026/02/09/estadias-de-pesquisa-na-al
+ emanha-para-professores-universitarios-de-artes-e-arquitetura/
+URL:https://www.daad-brasil.org/pt/2026/02/09/estadias-de-pesquisa-na-alema
+ nha-para-professores-universitarios-de-artes-e-arquitetura/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: DAAD — Study Visits for Academics: Artists a
+ nd Architects (estadias na Alemanha a partir de set/2027)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:daad-study-visits-artistas-arquitetos-2027-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Prazo: DAAD — Study Visits for Academics: Artists and Architects 
+ (estadias na Alemanha a partir de set/2027) — Candidatura (estadias a pa
+ rtir de setembro de 2027)
+DESCRIPTION:Órgão: DAAD — Serviço Alemão de Intercâmbio Acadêmico\n
+ Valor: Bolsa mensal de cerca de € 2.000 (assistentes/lecturers) ou € 2
+ .150 (professores)\, mais auxílio de viagem\; estadias de 1 a 3 meses\nEd
+ ital: https://www.daad-brasil.org/pt/2026/02/09/estadias-de-pesquisa-na-al
+ emanha-para-professores-universitarios-de-artes-e-arquitetura/\nEtapa: Can
+ didatura (estadias a partir de setembro de 2027)
+URL:https://www.daad-brasil.org/pt/2026/02/09/estadias-de-pesquisa-na-alema
+ nha-para-professores-universitarios-de-artes-e-arquitetura/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: DAAD — Study Visits for Academics: Artists a
+ nd Architects (estadias na Alemanha a partir de set/2027) — Candidatura 
+ (estadias a partir de setembro de 2027)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

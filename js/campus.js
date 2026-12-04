@@ -16,16 +16,20 @@
         }).slice(0, 4);
         var lista = (urgentes.length ? urgentes : NICAP.ordenarPorPrazo(ops, agora).slice(0, 4)).map(function (op) {
           var p = NICAP.classificarPrazo(op.prazo, agora, op);
-          return "<li><a href='radar.html#" + encodeURIComponent(op.id) + "'>" + NICAP.escapeHtml(op.titulo) +
+          return "<li><a href='" + NICAP.urlSite("radar.html#" + encodeURIComponent(op.id)) + "'>" + NICAP.escapeHtml(op.titulo) +
             "</a> <span class='badge badge-" + p.chave + "'>" + NICAP.escapeHtml(p.rotulo) + "</span></li>";
         }).join("");
+        var slug = NICAP.slugify(campus.nome);
         return (
-          '<article class="card" id="' + NICAP.slugify(campus.nome) + '">' +
+          '<article class="card" id="' + slug + '">' +
             "<h2>" + NICAP.escapeHtml(campus.nome) + "</h2>" +
             "<p><strong>Vocações:</strong> " + vocacoes + "</p>" +
             "<p>" + ops.length + " oportunidade(s) aderentes neste radar.</p>" +
             "<ul>" + lista + "</ul>" +
-            '<p><a class="btn btn-ghost" href="radar.html?campus=' + encodeURIComponent(campus.nome) + '">Ver no radar</a></p>' +
+            '<p class="card-actions">' +
+              '<a class="btn btn-primary" href="' + NICAP.urlSite("campus/" + slug + "/") + '">Página do câmpus</a>' +
+              '<a class="btn btn-ghost" href="' + NICAP.urlSite("radar.html?campus=" + encodeURIComponent(campus.nome)) + '">Ver no radar</a>' +
+            "</p>" +
           "</article>"
         );
       }).join("");

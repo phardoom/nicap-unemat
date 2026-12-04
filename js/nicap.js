@@ -12,6 +12,95 @@
   var fusoAtivo = FUSO_PADRAO;
   var dadosLayout = { oportunidades: [] };
   var cartoesLigados = false;
+  var SITE_URL = (CONFIG.SITE_URL || "https://phardoom.github.io/nicap-unemat").replace(/\/+$/, "");
+
+  function urlSite(path) {
+    var alvo = String(path || "").replace(/^\/+/, "");
+    var base = String(CONFIG.BASE || "").replace(/\/+$/, "");
+    if (!base) return alvo;
+    return base + "/" + alvo;
+  }
+
+  function formatarDataCurta(iso) {
+    if (!iso) return "";
+    var p = String(iso).slice(0, 10).split("-");
+    if (p.length !== 3) return "";
+    return p[2] + "/" + p[1];
+  }
+
+  function diasDesde(iso, agora) {
+    if (!iso) return null;
+    agora = agora || new Date();
+    var dia = String(iso).slice(0, 10);
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(dia)) return null;
+    var a = dataNoFuso(agora, fusoAtivo);
+    var da = new Date(a + "T00:00:00Z").getTime();
+    var db = new Date(dia + "T00:00:00Z").getTime();
+    return Math.round((da - db) / 86400000);
+  }
+
+  function htmlSeloVerificado(op, agora) {
+    if (!op || !op.verificado_em) return "";
+    var rotulo = formatarDataCurta(op.verificado_em);
+    if (!rotulo) return "";
+    var dias = diasDesde(op.verificado_em, agora);
+    var antigo = dias !== null && dias > 7;
+    return '<span class="selo-verificado' + (antigo ? " is-antigo" : "") + '">Verificado em ' + escapeHtml(rotulo) + "</span>";
+  }
+
+  function htmlBadgeProrrogado(op) {
+    if (!op || !op.prorrogado) return "";
+    var antes = formatarDataCurta(op.prazo_original);
+    return '<span class="badge badge-prorrogado">Prorrogado' +
+      (antes ? " · antes: " + escapeHtml(antes) : "") + "</span>";
+  }
+
+  function valorFicha(op) {
+    var vp = op && op.valor_por_proposta;
+    if (vp && typeof vp === "object" && vp.texto) return vp.texto;
+    if (typeof vp === "string" && vp) return vp;
+    return op && op.valor_texto ? op.valor_texto : "não informado no edital";
+  }
+
+  function contrapartidaFicha(op) {
+    var c = op && op.contrapartida;
+    if (!c) return "não informado no edital";
+    if (typeof c === "string") return c;
+    var status = c.status || "não informado";
+    var detalhe = c.detalhe || "";
+    if (detalhe && detalhe !== status) return status + " — " + detalhe;
+    return status;
+  }
+
+  function htmlEtapas(etapas) {
+    etapas = etapas || [];
+    if (!etapas.length) {
+      return '<p class="meta-line"><strong>Etapas:</strong> não informado no edital</p>';
+    }
+    var itens = etapas.map(function (e) {
+      var data = e && e.data ? formatarDataCurta(e.data) : "sem data no edital";
+      return "<li><span class=\"etapa-data\">" + escapeHtml(data) + "</span> " +
+        escapeHtml((e && e.nome) || "Etapa") + "</li>";
+    }).join("");
+    return '<div class="etapas-ficha"><strong>Etapas</strong><ol class="timeline-etapas">' + itens + "</ol></div>";
+  }
+
+  function htmlCalendario(relPath) {
+    var rel = String(relPath || "calendarios/prazos.ics").replace(/^\/+/, "");
+    var ics = SITE_URL + "/" + rel;
+    var webcal = ics.replace(/^https:/, "webcal:");
+    var gcal = "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(webcal);
+    return (
+      '<aside class="calendario-cta" aria-label="Assinar calendário de prazos">' +
+        '<div class="cta-row">' +
+          '<a class="btn btn-primary" href="' + escapeHtml(webcal) + '">Assinar no calendário</a>' +
+          '<a class="btn btn-ghost" href="' + escapeHtml(gcal) + '" rel="noopener noreferrer" target="_blank">Google Calendar</a>' +
+          '<a class="btn btn-ghost" href="' + escapeHtml(urlSite(rel)) + '">Baixar .ics</a>' +
+        "</div>" +
+        '<p class="ajuda-calendario">O feed inclui os prazos e as etapas com data como eventos de dia inteiro, com lembrete 7 dias antes. No Apple Calendar e no Outlook, use «Assinar no calendário». No Google, use o botão correspondente.</p>' +
+      "</aside>"
+    );
+  }
 
   function dataNoFuso(date, tz) {
     return new Intl.DateTimeFormat("en-CA", {
@@ -211,7 +300,7 @@
   function chipsSegmentos(segmentos) {
     return (segmentos || [])
       .map(function (s) {
-        return '<a class="chip" href="segmentos.html#' + encodeURIComponent(slugify(s.nome)) + '">' +
+        return '<a class="chip" href="' + urlSite("segmento/" + slugify(s.nome) + "/") + '">' +
           escapeHtml(s.nome) + "</a>";
       })
       .join("");
@@ -240,7 +329,9 @@
           '<span class="badge badge-' + prazo.chave + '">' + escapeHtml(prazo.rotulo) + "</span>" +
           '<span class="badge badge-' + origem.chave + '">' + escapeHtml(origem.rotulo) + "</span>" +
           '<span class="badge badge-' + verif.chave + '">' + escapeHtml(verif.rotulo) + "</span>" +
+          htmlBadgeProrrogado(op) +
           prioridade +
+          htmlSeloVerificado(op, agora) +
         "</div>" +
         "<h3>" + escapeHtml(op.titulo) + "</h3>" +
         '<p class="card-org">' + escapeHtml(op.orgao || "") + " · " + escapeHtml(op.grupo_fonte || "") + "</p>" +
@@ -251,7 +342,7 @@
         '<p class="card-actions">' +
           '<button type="button" class="btn btn-ghost" data-detalhe="' + escapeHtml(op.id) + '">Ver detalhe</button>' +
           '<a class="btn btn-primary" href="' + escapeHtml(op.link_oficial) + '" rel="noopener noreferrer" target="_blank">Link oficial</a>' +
-          (opcoes.verRadar ? '<a class="btn btn-ghost" href="radar.html#' + encodeURIComponent(op.id) + '">Ver no radar</a>' : "") +
+          (opcoes.verRadar ? '<a class="btn btn-ghost" href="' + urlSite("radar.html#" + encodeURIComponent(op.id)) + '">Ver no radar</a>' : "") +
         "</p>" +
       "</article>"
     );
@@ -263,6 +354,7 @@
     var verif = statusVerificacao(op);
     var origem = origemDe(op);
     var prioridade = op.prioridade ? '<span class="badge badge-prio">' + escapeHtml(op.prioridade) + "</span>" : "";
+    var pdf = op.link_edital_pdf || op.link_oficial;
     return (
       '<div class="modal-inner">' +
         '<div class="modal-topo">' +
@@ -270,21 +362,29 @@
             '<span class="badge badge-' + prazo.chave + '">' + escapeHtml(prazo.rotulo) + "</span>" +
             '<span class="badge badge-' + origem.chave + '">' + escapeHtml(origem.rotulo) + "</span>" +
             '<span class="badge badge-' + verif.chave + '">' + escapeHtml(verif.rotulo) + "</span>" +
+            htmlBadgeProrrogado(op) +
             prioridade +
+            htmlSeloVerificado(op, agora) +
           "</div>" +
           '<button type="button" class="modal-fechar" data-fechar aria-label="Fechar detalhe">×</button>' +
         "</div>" +
         "<h2 id=\"titulo-detalhe\">" + escapeHtml(op.titulo) + "</h2>" +
-        '<p class="card-org">' + escapeHtml(op.orgao || "") + " · " + escapeHtml(op.grupo_fonte || "") + "</p>" +
-        '<p class="card-prazo"><strong>Prazo:</strong> ' + escapeHtml(op.prazo_texto || "não informado") + "</p>" +
-        '<p class="card-valor"><strong>Valor:</strong> ' + escapeHtml(op.valor_texto || "não publicado neste radar") + "</p>" +
+        '<dl class="ficha-op">' +
+          "<div><dt>Órgão</dt><dd>" + escapeHtml(op.orgao || "não informado no edital") + "</dd></div>" +
+          "<div><dt>Valor por proposta</dt><dd>" + escapeHtml(valorFicha(op)) + "</dd></div>" +
+          "<div><dt>Contrapartida</dt><dd>" + escapeHtml(contrapartidaFicha(op)) + "</dd></div>" +
+          "<div><dt>Quem propõe pela UNEMAT</dt><dd>" + escapeHtml(op.proponente_unemat || "não informado no edital") + "</dd></div>" +
+          "<div><dt>Prazo</dt><dd>" + escapeHtml(op.prazo_texto || "não informado") + "</dd></div>" +
+        "</dl>" +
+        htmlEtapas(op.etapas) +
         '<p class="card-resumo">' + escapeHtml(op.resumo || "") + "</p>" +
         '<p class="meta-line"><strong>Papel da UNEMAT:</strong> ' + escapeHtml(op.elegibilidade || "—") + "</p>" +
         '<p class="meta-line"><strong>Câmpus:</strong> ' + escapeHtml(campusTexto(op.campus)) + "</p>" +
         '<div class="chip-row">' + chipsSegmentos(op.segmentos) + "</div>" +
         '<p class="card-actions">' +
-          '<a class="btn btn-primary" href="' + escapeHtml(op.link_oficial) + '" rel="noopener noreferrer" target="_blank">Link oficial</a>' +
-          '<a class="btn btn-ghost" href="radar.html#' + encodeURIComponent(op.id) + '">Abrir no radar</a>' +
+          '<a class="btn btn-primary" href="' + escapeHtml(pdf) + '" rel="noopener noreferrer" target="_blank">Abrir edital (PDF)</a>' +
+          '<a class="btn btn-ghost" href="' + escapeHtml(op.link_oficial) + '" rel="noopener noreferrer" target="_blank">Página oficial</a>' +
+          '<a class="btn btn-ghost" href="' + urlSite("radar.html#" + encodeURIComponent(op.id)) + '">Abrir no radar</a>' +
         "</p>" +
       "</div>"
     );
@@ -322,17 +422,20 @@
   function navLinks() {
     var telegram = CONFIG.TELEGRAM_URL || "https://t.me/NicapUnemat_bot";
     return [
-      { href: "index.html", id: "inicio", label: "Início" },
-      { href: "radar.html", id: "radar", label: "Radar" },
-      { href: "segmentos.html", id: "segmentos", label: "Segmentos" },
-      { href: "campus.html", id: "campus", label: "Câmpus" },
-      { href: "fontes.html", id: "fontes", label: "Fontes" },
+      { href: urlSite("index.html"), id: "inicio", label: "Início" },
+      { href: urlSite("radar.html"), id: "radar", label: "Radar" },
+      { href: urlSite("segmentos.html"), id: "segmentos", label: "Segmentos" },
+      { href: urlSite("campus.html"), id: "campus", label: "Câmpus" },
+      { href: urlSite("fontes.html"), id: "fontes", label: "Fontes" },
       { href: telegram, id: "telegram", label: "Telegram", externo: true, destaque: true },
     ];
   }
 
   function paginaAtual() {
-    var file = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+    var path = (location.pathname || "").toLowerCase();
+    if (path.indexOf("/campus/") !== -1) return "campus";
+    if (path.indexOf("/segmento/") !== -1) return "segmentos";
+    var file = (path.split("/").pop() || "index.html");
     if (!file || file === "") return "inicio";
     if (file === "index.html" || file === "/") return "inicio";
     return file.replace(".html", "");
@@ -354,8 +457,8 @@
       '<header class="site-header">' +
         '<div class="flag-bar" aria-hidden="true"></div>' +
         '<div class="header-inner">' +
-          '<a class="brand" href="index.html">' +
-            '<img class="brand-brasao" src="assets/brasao-unemat.png" width="52" height="56" alt="Brasão da Universidade do Estado de Mato Grosso">' +
+          '<a class="brand" href="' + urlSite("index.html") + '">' +
+            '<img class="brand-brasao" src="' + urlSite("assets/brasao-unemat.png") + '" width="52" height="56" alt="Brasão da Universidade do Estado de Mato Grosso">' +
             '<span class="brand-text">' +
               "<strong>NICAP</strong>" +
               "<small>Núcleo de Inteligência e Captação de Recursos · UNEMAT</small>" +
@@ -381,7 +484,7 @@
       '<footer class="site-footer">' +
         '<div class="footer-inner">' +
           '<div class="footer-marca">' +
-            '<img src="assets/brasao-unemat.png" width="48" height="52" alt="">' +
+            '<img src="' + urlSite("assets/brasao-unemat.png") + '" width="48" height="52" alt="">' +
             "<p><strong>NICAP</strong> — Núcleo de Inteligência e Captação de Recursos da Universidade do Estado de Mato Grosso (UNEMAT).</p>" +
           "</div>" +
           "<p>Conteúdo em português do Brasil. Atualização do radar: " + escapeHtml(data) + ".</p>" +
@@ -502,6 +605,9 @@
       return lista;
     },
     formatarDataISO: formatarDataISO,
+    formatarDataCurta: formatarDataCurta,
+    urlSite: urlSite,
+    htmlCalendario: htmlCalendario,
     campusTexto: campusTexto,
     statusVerificacao: statusVerificacao,
     escapeHtml: escapeHtml,
