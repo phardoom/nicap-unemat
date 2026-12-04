@@ -155,6 +155,21 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prorrogado": False,
         "prazo_original": None,
     },
+    "transferegov-56580-ms-pdi-saude-emenda": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": (
+            "Proposta cadastrada no Portal do Fundo Nacional de Saúde, com indicação de emenda parlamentar. "
+            "Enquadramento da UNEMAT (fundação pública estadual): a confirmar no Transferegov / Fundo Nacional de Saúde."
+        ),
+        "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56580",
+        "etapas": et(
+            ("Início da janela para propostas com emenda", "2026-05-19"),
+            ("Fim da janela para propostas com emenda", "2026-12-31"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
     "transferegov-55942-mec-fnde-ies-nao-federais": {
         "valor_por_proposta": vp(NI),
         "contrapartida": ct("não informado"),

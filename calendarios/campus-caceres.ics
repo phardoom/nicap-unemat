@@ -428,6 +428,70 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:transferegov-56580-ms-pdi-saude-emenda@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
+ ação e avaliação de tecnologias em saúde (Transferegov 56580)
+DESCRIPTION:Órgão: Ministério da Saúde via Transferegov\nValor: não in
+ formado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br/
+ discricionarias/todos-programas?id_programa=56580
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56580
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MS: Pesquisa\, desenvol
+ vimento\, inovação e avaliação de tecnologias em saúde (Transferegov 
+ 56580)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56580-ms-pdi-saude-emenda-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20260519
+DTEND;VALUE=DATE:20260520
+SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
+ ação e avaliação de tecnologias em saúde (Transferegov 56580) — In
+ ício da janela para propostas com emenda
+DESCRIPTION:Órgão: Ministério da Saúde via Transferegov\nValor: não in
+ formado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br/
+ discricionarias/todos-programas?id_programa=56580\nEtapa: Início da janel
+ a para propostas com emenda
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56580
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MS: Pesquisa\, desenvol
+ vimento\, inovação e avaliação de tecnologias em saúde (Transferegov 
+ 56580) — Início da janela para propostas com emenda
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56580-ms-pdi-saude-emenda-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
+ ação e avaliação de tecnologias em saúde (Transferegov 56580) — Fim
+  da janela para propostas com emenda
+DESCRIPTION:Órgão: Ministério da Saúde via Transferegov\nValor: não in
+ formado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br/
+ discricionarias/todos-programas?id_programa=56580\nEtapa: Fim da janela pa
+ ra propostas com emenda
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56580
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MS: Pesquisa\, desenvol
+ vimento\, inovação e avaliação de tecnologias em saúde (Transferegov 
+ 56580) — Fim da janela para propostas com emenda
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:transferegov-55942-mec-fnde-ies-nao-federais@nicap.unemat.br
 DTSTAMP:20261204T120000Z
 DTSTART;VALUE=DATE:20261231

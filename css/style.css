@@ -455,6 +455,12 @@ main {
 [data-tema="escuro"] .badge-sem_prazo { background: #2a2a2a; color: #ddd; }
 [data-tema="escuro"] .badge-prio { background: #1a3a7a; }
 
+.orgaos-grupo { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; margin: 0.55rem 0; }
+.orgaos-grupo .badge {
+  font-weight: 600;
+  text-transform: none;
+  letter-spacing: 0;
+}
 .chip-row { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.55rem 0; }
 .chip,
 .chip-nav,

@@ -66,20 +66,40 @@
       NICAP.iniciarLayout(dados);
       var agora = new Date();
       var grupos = dados.metadados.grupos_fonte.map(function (g) {
-        var ops = (dados.oportunidades || []).filter(function (op) { return op.grupo_fonte === g.nome; });
+        var ops = (dados.oportunidades || []).filter(function (op) {
+          return NICAP.pertenceAoGrupo(op, g.nome);
+        });
         var fontes = (g.fontes || []).map(function (f) { return "<li>" + NICAP.escapeHtml(f) + "</li>"; }).join("");
-        var lista = NICAP.ordenarPorPrazo(ops, agora).map(function (op) {
-          var p = NICAP.classificarPrazo(op.prazo, agora, op);
-          var origem = NICAP.origemDe(op);
-          return "<li><a href='radar.html#" + encodeURIComponent(op.id) + "'>" + NICAP.escapeHtml(op.titulo) +
-            "</a> <span class='badge badge-" + p.chave + "'>" + NICAP.escapeHtml(p.rotulo) + "</span> " +
-            "<span class='badge badge-" + origem.chave + "'>" + NICAP.escapeHtml(origem.rotulo) + "</span></li>";
-        }).join("") || "<li>Nenhuma oportunidade aberta neste grupo nesta atualização.</li>";
+        var orgaos = (g.fontes || []).map(function (fonte) {
+          var n = ops.filter(function (op) {
+            return (op.orgao_vinculado || []).some(function (ov) {
+              var nome = String(ov.nome || "").toLowerCase();
+              var alvo = String(fonte || "").toLowerCase();
+              return nome.indexOf(alvo) !== -1 || alvo.indexOf(nome) !== -1;
+            });
+          }).length;
+          return n ? { fonte: fonte, n: n } : null;
+        }).filter(Boolean);
+        var orgaosHtml = orgaos.length
+          ? '<p class="orgaos-grupo">Órgãos neste grupo: ' + orgaos.map(function (item) {
+              return '<span class="badge">' + NICAP.escapeHtml(item.fonte) + " (" + item.n + ")</span>";
+            }).join(" ") + "</p>"
+          : "";
+        var lista = ops.length
+          ? NICAP.ordenarPorPrazo(ops, agora).map(function (op) {
+              var p = NICAP.classificarPrazo(op.prazo, agora, op);
+              var origem = NICAP.origemDe(op);
+              return "<li><a href='radar.html#" + encodeURIComponent(op.id) + "'>" + NICAP.escapeHtml(op.titulo) +
+                "</a> <span class='badge badge-" + p.chave + "'>" + NICAP.escapeHtml(p.rotulo) + "</span> " +
+                "<span class='badge badge-" + origem.chave + "'>" + NICAP.escapeHtml(origem.rotulo) + "</span></li>";
+            }).join("")
+          : "<li>Nenhuma oportunidade aberta neste grupo nesta atualização.</li>";
         return (
           '<section class="card" id="' + NICAP.slugify(g.nome) + '">' +
             "<h2>" + NICAP.escapeHtml(g.nome) + "</h2>" +
             "<p>Fontes acompanhadas:</p><ul>" + fontes + "</ul>" +
             "<p>" + ops.length + " oportunidade(s) no radar.</p>" +
+            orgaosHtml +
             '<p><a href="radar.html?grupo=' + encodeURIComponent(g.nome) + '">Filtrar no radar</a></p>' +
             "<ul>" + lista + "</ul>" +
           "</section>"
