@@ -5,8 +5,22 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Radar de financiamento — NICAP/UNEMAT</title>
   <meta name="description" content="Radar filtrável de oportunidades de financiamento externo da UNEMAT, com prazos, segmentos, câmpus e status de verificação.">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/brasao-unemat.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/brasao-unemat.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("nicap-tema");
+        if (t === "escuro" || (!t && window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches)) {
+          document.documentElement.setAttribute("data-tema", "escuro");
+        }
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
   <div data-nicap-header></div>
@@ -15,11 +29,18 @@
     <header class="page-head">
       <p class="kicker">Radar</p>
       <h1>Oportunidades de financiamento externo</h1>
-      <p>Pesquise e filtre por segmento, câmpus, grupo de fonte, bloco temático, prazo e status de verificação. Cada item aponta para o link oficial. Prazos encerrados, “encerra hoje” e os próximos 7 dias usam o instante atual deste navegador, no fuso de Mato Grosso (<code>America/Cuiaba</code>). Itens de <strong>fluxo contínuo</strong> ficam por último. O selo <strong>A confirmar</strong> sinaliza dado ainda não fechado na fonte.</p>
+      <p>Pesquise e filtre por origem, segmento, câmpus, grupo de fonte, bloco temático, prazo e status de verificação. Cada cartão abre o detalhe (papel da UNEMAT, resumo e câmpus) e aponta para o link oficial. Prazos encerrados, “encerra hoje” e os próximos 7 dias usam o instante atual deste navegador, no fuso de Mato Grosso (<code>America/Cuiaba</code>). Itens de <strong>fluxo contínuo</strong> ficam por último. O selo <strong>A confirmar</strong> sinaliza dado ainda não fechado na fonte.</p>
     </header>
     <form class="filters" role="search" aria-label="Filtros do radar" onsubmit="return false">
       <label>Busca
         <input id="q" type="search" placeholder="Título, órgão, resumo…" autocomplete="off">
+      </label>
+      <label>Origem
+        <select id="filtro-origem">
+          <option value="">Nacional e internacional</option>
+          <option value="nacional">Nacional</option>
+          <option value="internacional">Internacional</option>
+        </select>
       </label>
       <label>Segmento
         <select id="filtro-segmento"></select>
@@ -55,8 +76,9 @@
         <button class="btn btn-ghost" type="button" id="limpar">Limpar filtros</button>
       </div>
     </form>
+    <div id="chips-ativos" class="chip-row chips-ativos" aria-label="Filtros ativos"></div>
     <p class="resultado-meta" id="resultado-meta" aria-live="polite"></p>
-    <div id="lista" class="grid"></div>
+    <div id="lista" class="grid grid-2"></div>
     <section class="lista-descartes">
       <details>
         <summary>Oportunidades descartadas nesta rodada (<span id="count-descartes">0</span>)</summary>

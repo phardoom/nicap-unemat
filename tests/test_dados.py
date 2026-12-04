@@ -55,6 +55,25 @@ class TestDadosRadar(unittest.TestCase):
         for op in self.dados["descartadas"]:
             self.assertTrue(op["motivo_descarte"])
 
+    def test_credito_rodape_e_brasao(self):
+        credito = "Desenvolvido por Me. Raphael Monteiro Pires - Agente Universitário"
+        nicap = (ROOT / "js" / "nicap.js").read_text(encoding="utf-8")
+        self.assertIn(credito, nicap)
+        self.assertTrue((ROOT / "assets" / "brasao-unemat.png").is_file())
+        paginas = [
+            "index.html",
+            "radar.html",
+            "segmentos.html",
+            "campus.html",
+            "fontes.html",
+            "newsletter.html",
+            "404.html",
+        ]
+        for nome in paginas:
+            html = (ROOT / nome).read_text(encoding="utf-8")
+            self.assertIn("data-nicap-footer", html, nome)
+            self.assertIn("brasao-unemat.png", html, nome)
+
     def test_config_sem_segredo(self):
         texto = (ROOT / "js" / "config.js").read_text(encoding="utf-8")
         self.assertIn("t.me/NicapUnemat_bot", texto)

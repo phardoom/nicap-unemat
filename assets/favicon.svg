@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="NICAP">
-  <rect width="48" height="48" rx="10" fill="#0f2c08"/>
-  <circle cx="24" cy="24" r="16" fill="none" stroke="#ffcb05" stroke-width="2"/>
-  <circle cx="24" cy="24" r="8" fill="none" stroke="#e7f0e2" stroke-width="1.5"/>
-  <circle cx="24" cy="24" r="3" fill="#1c4c0d"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="NICAP UNEMAT">
+  <rect width="48" height="48" rx="10" fill="#05461e"/>
+  <circle cx="24" cy="24" r="16" fill="none" stroke="#e8b923" stroke-width="2"/>
+  <circle cx="24" cy="24" r="8" fill="none" stroke="#0b8a3c" stroke-width="1.5"/>
+  <circle cx="24" cy="24" r="3.5" fill="#d32027"/>
 </svg>

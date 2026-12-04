@@ -5,9 +5,13 @@
   var DIAS_PROXIMO = CONFIG.DIAS_PRAZO_PROXIMO || 7;
   var TOTAL_CAMPUS = CONFIG.TOTAL_CAMPUS || 13;
   var FUSO_PADRAO = "America/Cuiaba";
+  var CREDITO_RODAPE = "Desenvolvido por Me. Raphael Monteiro Pires - Agente Universitário";
+  var TEMA_CHAVE = "nicap-tema";
 
   var cache = null;
   var fusoAtivo = FUSO_PADRAO;
+  var dadosLayout = { oportunidades: [] };
+  var cartoesLigados = false;
 
   function dataNoFuso(date, tz) {
     return new Intl.DateTimeFormat("en-CA", {
@@ -107,6 +111,15 @@
       : { chave: "verificado", rotulo: "Verificado" };
   }
 
+  function origemDe(op) {
+    var grupo = String(op && op.grupo_fonte || "").toLowerCase();
+    var bloco = String(op && op.bloco || "").toLowerCase();
+    if (grupo.indexOf("internacional") !== -1 || bloco.indexOf("t12u") !== -1) {
+      return { chave: "internacional", rotulo: "Internacional" };
+    }
+    return { chave: "nacional", rotulo: "Nacional" };
+  }
+
   function escapeHtml(valor) {
     return String(valor == null ? "" : valor)
       .replace(/&/g, "&amp;")
@@ -170,6 +183,7 @@
         var blocosOp = String(op.bloco || "").split(",").map(function (s) { return s.trim(); });
         if (blocosOp.indexOf(filtros.bloco) === -1) return false;
       }
+      if (filtros.origem && origemDe(op).chave !== filtros.origem) return false;
       if (filtros.status) {
         var st = op.status_verificacao === "a_confirmar" ? "a_confirmar" : "verificado";
         if (st !== filtros.status) return false;
@@ -208,20 +222,23 @@
     agora = agora || new Date();
     var prazo = classificarPrazo(op.prazo, agora, op);
     var verif = statusVerificacao(op);
+    var origem = origemDe(op);
     var classes = ["card", "card-op"];
     if (prazo.urgente) classes.push("is-urgente");
     if (prazo.encerrado) classes.push("is-encerrado");
     if (verif.chave === "a_confirmar") classes.push("is-confirmar");
     var prioridade = op.prioridade ? '<span class="badge badge-prio">' + escapeHtml(op.prioridade) + "</span>" : "";
-    var corpoExtra = opcoes.compacto
+    var compacto = opcoes.compacto || opcoes.faixa;
+    var corpoExtra = compacto
       ? ""
       : '<p class="card-resumo">' + escapeHtml(op.resumo || "") + "</p>" +
-        '<p class="meta-line"><strong>Elegibilidade:</strong> ' + escapeHtml(op.elegibilidade || "—") + "</p>" +
+        '<p class="meta-line"><strong>Papel da UNEMAT:</strong> ' + escapeHtml(op.elegibilidade || "—") + "</p>" +
         '<p class="meta-line"><strong>Câmpus:</strong> ' + escapeHtml(campusTexto(op.campus)) + "</p>";
     return (
       '<article class="' + classes.join(" ") + '" id="' + escapeHtml(op.id) + '" data-id="' + escapeHtml(op.id) + '">' +
         '<div class="card-top">' +
           '<span class="badge badge-' + prazo.chave + '">' + escapeHtml(prazo.rotulo) + "</span>" +
+          '<span class="badge badge-' + origem.chave + '">' + escapeHtml(origem.rotulo) + "</span>" +
           '<span class="badge badge-' + verif.chave + '">' + escapeHtml(verif.rotulo) + "</span>" +
           prioridade +
         "</div>" +
@@ -232,26 +249,85 @@
         '<div class="chip-row">' + chipsSegmentos(op.segmentos) + "</div>" +
         corpoExtra +
         '<p class="card-actions">' +
+          '<button type="button" class="btn btn-ghost" data-detalhe="' + escapeHtml(op.id) + '">Ver detalhe</button>' +
           '<a class="btn btn-primary" href="' + escapeHtml(op.link_oficial) + '" rel="noopener noreferrer" target="_blank">Link oficial</a>' +
-          (opcoes.compacto ? '<a class="btn btn-ghost" href="radar.html#' + encodeURIComponent(op.id) + '">Ver no radar</a>' : "") +
+          (opcoes.verRadar ? '<a class="btn btn-ghost" href="radar.html#' + encodeURIComponent(op.id) + '">Ver no radar</a>' : "") +
         "</p>" +
       "</article>"
     );
   }
 
+  function htmlDetalhe(op, agora) {
+    agora = agora || new Date();
+    var prazo = classificarPrazo(op.prazo, agora, op);
+    var verif = statusVerificacao(op);
+    var origem = origemDe(op);
+    var prioridade = op.prioridade ? '<span class="badge badge-prio">' + escapeHtml(op.prioridade) + "</span>" : "";
+    return (
+      '<div class="modal-inner">' +
+        '<div class="modal-topo">' +
+          '<div class="card-top">' +
+            '<span class="badge badge-' + prazo.chave + '">' + escapeHtml(prazo.rotulo) + "</span>" +
+            '<span class="badge badge-' + origem.chave + '">' + escapeHtml(origem.rotulo) + "</span>" +
+            '<span class="badge badge-' + verif.chave + '">' + escapeHtml(verif.rotulo) + "</span>" +
+            prioridade +
+          "</div>" +
+          '<button type="button" class="modal-fechar" data-fechar aria-label="Fechar detalhe">×</button>' +
+        "</div>" +
+        "<h2 id=\"titulo-detalhe\">" + escapeHtml(op.titulo) + "</h2>" +
+        '<p class="card-org">' + escapeHtml(op.orgao || "") + " · " + escapeHtml(op.grupo_fonte || "") + "</p>" +
+        '<p class="card-prazo"><strong>Prazo:</strong> ' + escapeHtml(op.prazo_texto || "não informado") + "</p>" +
+        '<p class="card-valor"><strong>Valor:</strong> ' + escapeHtml(op.valor_texto || "não publicado neste radar") + "</p>" +
+        '<p class="card-resumo">' + escapeHtml(op.resumo || "") + "</p>" +
+        '<p class="meta-line"><strong>Papel da UNEMAT:</strong> ' + escapeHtml(op.elegibilidade || "—") + "</p>" +
+        '<p class="meta-line"><strong>Câmpus:</strong> ' + escapeHtml(campusTexto(op.campus)) + "</p>" +
+        '<div class="chip-row">' + chipsSegmentos(op.segmentos) + "</div>" +
+        '<p class="card-actions">' +
+          '<a class="btn btn-primary" href="' + escapeHtml(op.link_oficial) + '" rel="noopener noreferrer" target="_blank">Link oficial</a>' +
+          '<a class="btn btn-ghost" href="radar.html#' + encodeURIComponent(op.id) + '">Abrir no radar</a>' +
+        "</p>" +
+      "</div>"
+    );
+  }
+
+  function garantirDialog() {
+    var dlg = document.getElementById("detalhe-op");
+    if (dlg) return dlg;
+    dlg = document.createElement("dialog");
+    dlg.id = "detalhe-op";
+    dlg.className = "modal-op";
+    dlg.setAttribute("aria-labelledby", "titulo-detalhe");
+    document.body.appendChild(dlg);
+    dlg.addEventListener("click", function (e) {
+      if (e.target === dlg && typeof dlg.close === "function") dlg.close();
+    });
+    return dlg;
+  }
+
+  function abrirDetalhe(op, agora) {
+    if (!op) return;
+    var dlg = garantirDialog();
+    dlg.innerHTML = htmlDetalhe(op, agora);
+    var fechar = dlg.querySelector("[data-fechar]");
+    if (fechar) {
+      fechar.addEventListener("click", function () {
+        if (typeof dlg.close === "function") dlg.close();
+        else dlg.removeAttribute("open");
+      });
+    }
+    if (typeof dlg.showModal === "function") dlg.showModal();
+    else dlg.setAttribute("open", "");
+  }
+
   function navLinks() {
+    var telegram = CONFIG.TELEGRAM_URL || "https://t.me/NicapUnemat_bot";
     return [
       { href: "index.html", id: "inicio", label: "Início" },
       { href: "radar.html", id: "radar", label: "Radar" },
       { href: "segmentos.html", id: "segmentos", label: "Segmentos" },
       { href: "campus.html", id: "campus", label: "Câmpus" },
       { href: "fontes.html", id: "fontes", label: "Fontes" },
-      {
-        href: CONFIG.TELEGRAM_URL || "https://t.me/NicapUnemat_bot",
-        id: "telegram",
-        label: "Telegram",
-        externo: true,
-      },
+      { href: telegram, id: "telegram", label: "Telegram", externo: true, destaque: true },
     ];
   }
 
@@ -268,30 +344,31 @@
       .map(function (l) {
         var ativo = !l.externo && l.id === atual ? ' aria-current="page"' : "";
         var extra = l.externo ? ' rel="noopener noreferrer" target="_blank"' : "";
-        return '<a href="' + l.href + '"' + ativo + extra + ">" + l.label + "</a>";
+        var cls = l.destaque ? ' class="nav-cta"' : "";
+        return "<a href=\"" + l.href + "\"" + cls + ativo + extra + ">" + l.label + "</a>";
       })
       .join("");
+    var temaEscuro = document.documentElement.getAttribute("data-tema") === "escuro";
     return (
       '<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>' +
       '<header class="site-header">' +
         '<div class="flag-bar" aria-hidden="true"></div>' +
         '<div class="header-inner">' +
           '<a class="brand" href="index.html">' +
-            '<span class="brand-mark" aria-hidden="true">' +
-              '<svg viewBox="0 0 48 48" width="40" height="40" focusable="false">' +
-                '<circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-width="2"/>' +
-                '<circle cx="24" cy="24" r="14" fill="none" stroke="currentColor" stroke-width="1.5"/>' +
-                '<circle cx="24" cy="24" r="4" fill="#FFCB05"/>' +
-                '<path d="M24 6v6M24 36v6M6 24h6M36 24h6" stroke="currentColor" stroke-width="2"/>' +
-              "</svg>" +
-            "</span>" +
+            '<img class="brand-brasao" src="assets/brasao-unemat.png" width="52" height="56" alt="Brasão da Universidade do Estado de Mato Grosso">' +
             '<span class="brand-text">' +
               "<strong>NICAP</strong>" +
               "<small>Núcleo de Inteligência e Captação de Recursos · UNEMAT</small>" +
             "</span>" +
           "</a>" +
-          '<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>' +
           '<nav id="menu-principal" class="site-nav" aria-label="Principal">' + links + "</nav>" +
+          '<div class="header-actions">' +
+            '<button class="tema-toggle" type="button" aria-pressed="' + (temaEscuro ? "true" : "false") + '" aria-label="' +
+              (temaEscuro ? "Ativar tema claro" : "Ativar tema escuro") + '">' +
+              (temaEscuro ? "Tema claro" : "Tema escuro") +
+            "</button>" +
+            '<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>' +
+          "</div>" +
         "</div>" +
       "</header>"
     );
@@ -303,10 +380,14 @@
     return (
       '<footer class="site-footer">' +
         '<div class="footer-inner">' +
-          "<p><strong>NICAP</strong> — Núcleo de Inteligência e Captação de Recursos da Universidade do Estado de Mato Grosso (UNEMAT).</p>" +
+          '<div class="footer-marca">' +
+            '<img src="assets/brasao-unemat.png" width="48" height="52" alt="">' +
+            "<p><strong>NICAP</strong> — Núcleo de Inteligência e Captação de Recursos da Universidade do Estado de Mato Grosso (UNEMAT).</p>" +
+          "</div>" +
           "<p>Conteúdo em português do Brasil. Atualização do radar: " + escapeHtml(data) + ".</p>" +
           '<p><a href="' + escapeHtml(telegram) + '" rel="noopener noreferrer" target="_blank">Alertas no Telegram @NicapUnemat_bot</a> · ' +
           '<a href="https://www.unemat.br/" rel="noopener noreferrer" target="_blank">unemat.br</a></p>' +
+          '<p class="credito">' + escapeHtml(CREDITO_RODAPE) + "</p>" +
         "</div>" +
       "</footer>"
     );
@@ -321,14 +402,60 @@
       btn.setAttribute("aria-expanded", String(!aberto));
       nav.classList.toggle("is-open", !aberto);
     });
+    nav.addEventListener("click", function (e) {
+      if (e.target.closest("a")) {
+        btn.setAttribute("aria-expanded", "false");
+        nav.classList.remove("is-open");
+      }
+    });
+  }
+
+  function aplicarTema(tema, persistir) {
+    if (tema === "escuro") document.documentElement.setAttribute("data-tema", "escuro");
+    else document.documentElement.removeAttribute("data-tema");
+    if (persistir) {
+      try { localStorage.setItem(TEMA_CHAVE, tema); } catch (e) { /* ignore */ }
+    }
+    var btn = document.querySelector(".tema-toggle");
+    if (btn) {
+      var escuro = tema === "escuro";
+      btn.setAttribute("aria-pressed", escuro ? "true" : "false");
+      btn.setAttribute("aria-label", escuro ? "Ativar tema claro" : "Ativar tema escuro");
+      btn.textContent = escuro ? "Tema claro" : "Tema escuro";
+    }
+  }
+
+  function ligarTema() {
+    var btn = document.querySelector(".tema-toggle");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var atual = document.documentElement.getAttribute("data-tema") === "escuro" ? "escuro" : "claro";
+      aplicarTema(atual === "escuro" ? "claro" : "escuro", true);
+    });
+  }
+
+  function ligarCartoes() {
+    if (cartoesLigados) return;
+    cartoesLigados = true;
+    document.body.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-detalhe]");
+      if (!btn) return;
+      var id = btn.getAttribute("data-detalhe");
+      var lista = (dadosLayout && dadosLayout.oportunidades) || [];
+      var op = lista.filter(function (item) { return item.id === id; })[0];
+      if (op) abrirDetalhe(op);
+    });
   }
 
   function iniciarLayout(dados) {
+    dadosLayout = dados || dadosLayout;
     var headerHost = document.querySelector("[data-nicap-header]");
     var footerHost = document.querySelector("[data-nicap-footer]");
     if (headerHost) headerHost.outerHTML = montarCabecalho();
     if (footerHost) footerHost.outerHTML = montarRodape(dados);
     ligarMenu();
+    ligarTema();
+    ligarCartoes();
   }
 
   function mostrarErro(el, erro) {
@@ -341,11 +468,13 @@
 
   global.NICAP = {
     CONFIG: CONFIG,
+    CREDITO_RODAPE: CREDITO_RODAPE,
     slugify: slugify,
     tagSegmento: tagSegmento,
     tagCampus: tagCampus,
     parsePrazo: parsePrazo,
     classificarPrazo: classificarPrazo,
+    origemDe: origemDe,
     blocosDe: function (valor) {
       return String(valor || "")
         .split(",")
@@ -380,6 +509,7 @@
     carregarDados: carregarDados,
     filtrar: filtrar,
     cartaoOportunidade: cartaoOportunidade,
+    abrirDetalhe: abrirDetalhe,
     iniciarLayout: iniciarLayout,
     mostrarErro: mostrarErro,
   };
