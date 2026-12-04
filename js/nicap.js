@@ -246,7 +246,12 @@
       { href: "segmentos.html", id: "segmentos", label: "Segmentos" },
       { href: "campus.html", id: "campus", label: "Câmpus" },
       { href: "fontes.html", id: "fontes", label: "Fontes" },
-      { href: "newsletter.html", id: "newsletter", label: "Newsletter" },
+      {
+        href: CONFIG.TELEGRAM_URL || "https://t.me/NicapUnemat_bot",
+        id: "telegram",
+        label: "Telegram",
+        externo: true,
+      },
     ];
   }
 
@@ -261,8 +266,9 @@
     var atual = paginaAtual();
     var links = navLinks()
       .map(function (l) {
-        var ativo = l.id === atual ? ' aria-current="page"' : "";
-        return '<a href="' + l.href + '"' + ativo + ">" + l.label + "</a>";
+        var ativo = !l.externo && l.id === atual ? ' aria-current="page"' : "";
+        var extra = l.externo ? ' rel="noopener noreferrer" target="_blank"' : "";
+        return '<a href="' + l.href + '"' + ativo + extra + ">" + l.label + "</a>";
       })
       .join("");
     return (
@@ -299,8 +305,7 @@
         '<div class="footer-inner">' +
           "<p><strong>NICAP</strong> — Núcleo de Inteligência e Captação de Recursos da Universidade do Estado de Mato Grosso (UNEMAT).</p>" +
           "<p>Conteúdo em português do Brasil. Atualização do radar: " + escapeHtml(data) + ".</p>" +
-          '<p><a href="' + escapeHtml(telegram) + '" rel="noopener noreferrer" target="_blank">Bot no Telegram @NicapUnemat_bot</a> · ' +
-          '<a href="newsletter.html">Newsletter</a> · ' +
+          '<p><a href="' + escapeHtml(telegram) + '" rel="noopener noreferrer" target="_blank">Alertas no Telegram @NicapUnemat_bot</a> · ' +
           '<a href="https://www.unemat.br/" rel="noopener noreferrer" target="_blank">unemat.br</a></p>' +
         "</div>" +
       "</footer>"
