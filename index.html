@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT</title>
+  <meta name="description" content="Radar público de financiamento externo da UNEMAT: oportunidades, prazos, segmentos estratégicos e câmpus.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div data-nicap-header></div>
+  <noscript><p class="wrap aviso aviso-alerta">Ative o JavaScript para carregar o radar a partir de <code>data/oportunidades.json</code>.</p></noscript>
+  <main id="conteudo">
+    <section class="hero">
+      <div class="wrap">
+        <p class="kicker">Universidade do Estado de Mato Grosso</p>
+        <h1>Prospectar, articular e conectar a UNEMAT a recursos externos.</h1>
+        <p class="lede">O NICAP — Núcleo de Inteligência e Captação de Recursos — prospecta, identifica, analisa e articula oportunidades de financiamento externo, conectando as potencialidades institucionais da UNEMAT às demandas da sociedade e às políticas públicas regionais, estaduais, nacionais e internacionais.</p>
+        <p class="hero-meta">
+          <span>Última atualização do radar: <strong id="data-atualizacao">—</strong></span>
+          <span>Fonte: <code>data/oportunidades.json</code></span>
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="radar.html">Abrir o radar</a>
+          <a class="btn btn-ghost" href="newsletter.html">Assinar a newsletter</a>
+          <a class="btn btn-ghost" href="https://t.me/NicapUnemat_bot" rel="noopener noreferrer" target="_blank">Telegram <span class="em-breve">em breve</span></a>
+        </div>
+      </div>
+    </section>
+    <div class="wrap">
+      <section class="stats" aria-label="Números deste radar">
+        <div class="stat"><b id="stat-ops">—</b><span>oportunidades abertas</span></div>
+        <div class="stat"><b id="stat-confirmar">—</b><span>a confirmar na fonte</span></div>
+        <div class="stat"><b id="stat-segmentos">—</b><span>segmentos estratégicos</span></div>
+        <div class="stat"><b id="stat-campus">—</b><span>câmpus com vocações</span></div>
+      </section>
+      <h2 class="section-title">Prazos mais urgentes</h2>
+      <p class="section-lead">Destaques ordenados pela data de encerramento, classificados com a data atual deste navegador. Itens em âmbar encerram em até 7 dias; o selo <strong>A confirmar</strong> indica checagem pendente na fonte oficial.</p>
+      <div id="destaques" class="grid grid-2"></div>
+      <p class="nota" id="nota-prazos"></p>
+    </div>
+  </main>
+  <div data-nicap-footer></div>
+  <script src="js/config.js"></script>
+  <script src="js/nicap.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
