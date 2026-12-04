@@ -364,17 +364,17 @@ DTSTAMP:20261204T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
- o (APCN) — Cadastro da instituição proponente
+ o (APCN) — Cadastro ou atualização cadastral da IES
 DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (autoriza novos mestr
  ados e doutorados)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-con
  teudo/editais/edital_2931284_sei_2930362_edital_20_2026___alteracao-1.pdf/
- @@display-file/file\nEtapa: Cadastro da instituição proponente
+ @@display-file/file\nEtapa: Cadastro ou atualização cadastral da IES
 URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2931
  284_sei_2930362_edital_20_2026___alteracao-1.pdf/@@display-file/file
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CAPES Edital 20/2026 — Chamada para proposta
- s de curso novo (APCN) — Cadastro da instituição proponente
+ s de curso novo (APCN) — Cadastro ou atualização cadastral da IES
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
@@ -746,6 +746,211 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Finep PRONINC/2026 — Incubadoras tecnológic
  as de cooperativas populares (economia solidária) — Envio da proposta
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil)
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Lançamento da Ch
+ amada (DOU e página do CNPq)
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Lançamento da Chamada (DOU e p
+ ágina do CNPq)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Lan
+ çamento da Chamada (DOU e página do CNPq)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-2@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Prazo para impugn
+ ação da Chamada
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Prazo para impugnação da Chama
+ da
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Pra
+ zo para impugnação da Chamada
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-3@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Data limite para 
+ submissão das propostas (18h30 de Brasília)
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Data limite para submissão das 
+ propostas (18h30 de Brasília)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Dat
+ a limite para submissão das propostas (18h30 de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-5@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Resultado prelimi
+ nar (DOU e página do CNPq)
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Resultado preliminar (DOU e pág
+ ina do CNPq)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Res
+ ultado preliminar (DOU e página do CNPq)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-6@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Prazo final para 
+ recurso administrativo
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Prazo final para recurso adminis
+ trativo
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Pra
+ zo final para recurso administrativo
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-7@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
+ s em Eventos Climáticos Extremos (SOS Clima Brasil) — Decisão final (D
+ OU e página do CNPq)
+DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
+ 0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
+ pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
+ da_27_2026___Vulnerabilidades.pdf\nEtapa: Decisão final (DOU e página do
+  CNPq)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
+ ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Dec
+ isão final (DOU e página do CNPq)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-jean-monnet-ensino-superior@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Prazo: Erasmus+ 2027 — Jean Monnet\, ações de ensino e pesquisa
+  em estudos da União Europeia (Modules\, Chairs e Centres of Excellence)
+DESCRIPTION:Órgão: Comissão Europeia (EACEA)\nValor: Máximo de € 35.0
+ 00 (Module)\, € 60.000 (Chair) ou € 100.000 (Centre of Excellence)\, e
+ m montante fixo conforme tabela de país e horas do Guia\nEdital: https://
+ erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme-guide-eras
+ mus-27_en.pdf
+URL:https://erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme
+ -guide-erasmus-27_en.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Jean Monnet\, ações de ens
+ ino e pesquisa em estudos da União Europeia (Modules\, Chairs e Centres o
+ f Excellence)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-jean-monnet-ensino-superior-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Prazo: Erasmus+ 2027 — Jean Monnet\, ações de ensino e pesquisa
+  em estudos da União Europeia (Modules\, Chairs e Centres of Excellence) 
+ — Submissão de propostas no portal Funding & Tenders (17h de Bruxelas)
+DESCRIPTION:Órgão: Comissão Europeia (EACEA)\nValor: Máximo de € 35.0
+ 00 (Module)\, € 60.000 (Chair) ou € 100.000 (Centre of Excellence)\, e
+ m montante fixo conforme tabela de país e horas do Guia\nEdital: https://
+ erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme-guide-eras
+ mus-27_en.pdf\nEtapa: Submissão de propostas no portal Funding & Tenders 
+ (17h de Bruxelas)
+URL:https://erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme
+ -guide-erasmus-27_en.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Jean Monnet\, ações de ens
+ ino e pesquisa em estudos da União Europeia (Modules\, Chairs e Centres o
+ f Excellence) — Submissão de propostas no portal Funding & Tenders (17h
+  de Bruxelas)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

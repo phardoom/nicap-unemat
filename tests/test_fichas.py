@@ -77,6 +77,23 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertTrue(op["prorrogado"])
         self.assertTrue(str(op["prazo"]).startswith("2027-02-17"))
         self.assertTrue(str(op["prazo_original"]).startswith("2026-12-18"))
+        self.assertEqual(op["prazo_texto"], "17/02/2027, 18h (horário de Brasília) = 17h em Cuiabá")
+        cadastro = [e for e in op["etapas"] if e.get("data") == "2027-01-18"]
+        self.assertTrue(cadastro)
+        self.assertIn("IES", cadastro[0]["nome"])
+
+    def test_novas_do_delta(self):
+        por_id = {op["id"]: op for op in self.dados["oportunidades"]}
+        hidro = por_id["cnpq-27-2026-ct-hidro-vulnerabilidades"]
+        self.assertEqual(hidro["prazo"], "2027-02-01T18:30:00-03:00")
+        self.assertEqual(hidro["status_verificacao"], "verificado")
+        self.assertTrue(hidro["link_edital_pdf"].endswith("Chamada_27_2026___Vulnerabilidades.pdf"))
+        jm = por_id["erasmus-plus-2027-jean-monnet-ensino-superior"]
+        self.assertEqual(jm["prazo"], "2027-02-03T17:00:00+01:00")
+        self.assertEqual(jm["status_verificacao"], "verificado")
+        cbhe = por_id["erasmus-plus-2027-cbhe"]
+        self.assertEqual(cbhe["status_verificacao"], "verificado")
+        self.assertEqual(cbhe["prazo"], "2027-02-09T17:00:00+01:00")
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:

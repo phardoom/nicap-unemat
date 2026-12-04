@@ -107,6 +107,53 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:erasmus-plus-2027-jean-monnet-ensino-superior@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Prazo: Erasmus+ 2027 — Jean Monnet\, ações de ensino e pesquisa
+  em estudos da União Europeia (Modules\, Chairs e Centres of Excellence)
+DESCRIPTION:Órgão: Comissão Europeia (EACEA)\nValor: Máximo de € 35.0
+ 00 (Module)\, € 60.000 (Chair) ou € 100.000 (Centre of Excellence)\, e
+ m montante fixo conforme tabela de país e horas do Guia\nEdital: https://
+ erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme-guide-eras
+ mus-27_en.pdf
+URL:https://erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme
+ -guide-erasmus-27_en.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Jean Monnet\, ações de ens
+ ino e pesquisa em estudos da União Europeia (Modules\, Chairs e Centres o
+ f Excellence)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:erasmus-plus-2027-jean-monnet-ensino-superior-etapa-1@nicap.unemat.br
+DTSTAMP:20261204T120000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Prazo: Erasmus+ 2027 — Jean Monnet\, ações de ensino e pesquisa
+  em estudos da União Europeia (Modules\, Chairs e Centres of Excellence) 
+ — Submissão de propostas no portal Funding & Tenders (17h de Bruxelas)
+DESCRIPTION:Órgão: Comissão Europeia (EACEA)\nValor: Máximo de € 35.0
+ 00 (Module)\, € 60.000 (Chair) ou € 100.000 (Centre of Excellence)\, e
+ m montante fixo conforme tabela de país e horas do Guia\nEdital: https://
+ erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme-guide-eras
+ mus-27_en.pdf\nEtapa: Submissão de propostas no portal Funding & Tenders 
+ (17h de Bruxelas)
+URL:https://erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme
+ -guide-erasmus-27_en.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Erasmus+ 2027 — Jean Monnet\, ações de ens
+ ino e pesquisa em estudos da União Europeia (Modules\, Chairs e Centres o
+ f Excellence) — Submissão de propostas no portal Funding & Tenders (17h
+  de Bruxelas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:erasmus-plus-2027-cbhe@nicap.unemat.br
 DTSTAMP:20261204T120000Z
 DTSTART;VALUE=DATE:20270209
