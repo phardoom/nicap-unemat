@@ -87,7 +87,7 @@ class TestDigestArquivoReal(unittest.TestCase):
             geral = next(p for p in arquivos if p.name == "digest-geral.md").read_text(
                 encoding="utf-8"
             )
-            self.assertIn("CNPq Chamada 34/2026", geral)
+            self.assertIn("CAPES Edital 24/2026", geral)
             self.assertIn("a confirmar", geral.lower())
             self.assertIn("Fluxo contínuo", geral)
             self.assertIn("Rufford Small Grants", geral)

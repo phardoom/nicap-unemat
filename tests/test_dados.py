@@ -16,10 +16,10 @@ class TestDadosRadar(unittest.TestCase):
 
     def test_contagens(self):
         c = self.dados["metadados"]["contagens"]
-        self.assertEqual(len(self.dados["oportunidades"]), 31)
-        self.assertEqual(len(self.dados["descartadas"]), 39)
-        self.assertEqual(c["oportunidades"], 31)
-        self.assertEqual(c["descartadas"], 39)
+        self.assertEqual(len(self.dados["oportunidades"]), 30)
+        self.assertEqual(len(self.dados["descartadas"]), 41)
+        self.assertEqual(c["oportunidades"], 30)
+        self.assertEqual(c["descartadas"], 41)
         self.assertEqual(len(self.dados["metadados"]["segmentos"]), 16)
         self.assertEqual(len(self.dados["metadados"]["campus"]), 13)
         self.assertEqual(len(self.dados["metadados"]["grupos_fonte"]), 7)
@@ -33,14 +33,18 @@ class TestDadosRadar(unittest.TestCase):
         continuo = sum(1 for op in self.dados["oportunidades"] if op.get("fluxo_continuo"))
         self.assertEqual(a_confirmar, c["oportunidades_a_confirmar"])
         self.assertEqual(continuo, 1)
-        self.assertEqual(c["oportunidades_verificadas"] + c["oportunidades_a_confirmar"], 31)
+        self.assertEqual(c["oportunidades_verificadas"] + c["oportunidades_a_confirmar"], 30)
         ids = {op["id"] for op in self.dados["oportunidades"]}
         self.assertIn("cnpq-27-2026-ct-hidro-vulnerabilidades", ids)
         self.assertIn("erasmus-plus-2027-jean-monnet-ensino-superior", ids)
-        self.assertIn("cnpq-34-2026-arc", ids)
-        self.assertIn("transferegov-56526-minc-emenda-comissao", ids)
+        self.assertIn("capes-24-2026-pci-minter-dinter", ids)
         self.assertIn("transferegov-56580-ms-pdi-saude-emenda", ids)
+        self.assertNotIn("cnpq-34-2026-arc", ids)
+        self.assertNotIn("transferegov-56526-minc-emenda-comissao", ids)
         self.assertNotIn("transferegov-56876", ids)
+        descartadas = {op["id"] for op in self.dados["descartadas"]}
+        self.assertIn("cnpq-34-2026-arc", descartadas)
+        self.assertIn("transferegov-56526-minc-emenda-comissao", descartadas)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
@@ -92,10 +96,10 @@ class TestDadosRadar(unittest.TestCase):
             if "Governo Federal" in op["grupos_fonte"]
         )
         self.assertGreater(n, 0)
-        self.assertEqual(n, 19)
+        self.assertEqual(n, 18)
 
     def test_item_dois_grupos_conta_nos_dois(self):
-        op = next(o for o in self.dados["oportunidades"] if o["id"] == "cnpq-34-2026-arc")
+        op = next(o for o in self.dados["oportunidades"] if o["id"] == "capes-24-2026-pci-minter-dinter")
         self.assertEqual(op["grupo_fonte"], "Agências de fomento")
         self.assertEqual(op["grupos_fonte"], ["Agências de fomento", "Governo Federal"])
         por_grupo = {g["nome"]: 0 for g in self.dados["metadados"]["grupos_fonte"]}

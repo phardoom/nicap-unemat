@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — Infraestrutura
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:almt-emendas-ploa-2027@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261205T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
@@ -27,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:almt-emendas-ploa-2027-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261205T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
@@ -42,6 +42,29 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
  LOA 1.144/2026) — Prazo para emendas à PLOA 2027
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:almt-emendas-ploa-2027-etapa-2@nicap.unemat.br
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
+ ) — Audiência pública da CFAEO sobre a LOA 2027 (agenda oficial da ALM
+ T)
+DESCRIPTION:Órgão: Assembleia Legislativa de MT\nValor: não informado no
+  edital\nEdital: https://mtagora.com.br/noticia/192392/almt-publica-calend
+ ario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emenda
+ s\nEtapa: Audiência pública da CFAEO sobre a LOA 2027 (agenda oficial da
+  ALMT)
+URL:https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramit
+ acao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
+ LOA 1.144/2026) — Audiência pública da CFAEO sobre a LOA 2027 (agenda 
+ oficial da ALMT)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

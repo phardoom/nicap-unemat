@@ -101,6 +101,15 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(pdi["orgao_vinculado"][0]["nome"], "Ministério da Saúde")
         self.assertEqual(pdi["valor_por_proposta"]["texto"], NI)
         self.assertEqual(pdi["contrapartida"]["status"], "não informado")
+        pci = por_id["capes-24-2026-pci-minter-dinter"]
+        self.assertEqual(pci["prazo"], "2026-12-17T18:00:00-03:00")
+        self.assertEqual(pci["status_verificacao"], "verificado")
+        self.assertEqual(pci["grupos_fonte"], ["Agências de fomento", "Governo Federal"])
+        self.assertIn("pci", pci["link_edital_pdf"])
+        almt = por_id["almt-emendas-ploa-2027"]
+        self.assertEqual(almt["status_verificacao"], "a_confirmar")
+        self.assertEqual(almt["prazo"], "2026-12-07")
+        self.assertTrue(any(e.get("data") == "2026-12-10" for e in almt["etapas"]))
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:

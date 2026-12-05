@@ -9,7 +9,7 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 DADOS = ROOT / "data" / "oportunidades.json"
 NI = "não informado no edital"
-HOJE = "2026-12-04"
+HOJE = "2026-12-05"
 
 
 def vp(texto: str, numero: float | int | None = None, moeda: str | None = None) -> dict[str, Any]:
@@ -27,31 +27,15 @@ def et(*pares: tuple[str, str | None]) -> list[dict[str, Any]]:
 
 
 FICHAS: dict[str, dict[str, Any]] = {
-    "cnpq-34-2026-arc": {
-        "valor_por_proposta": vp(
-            "Até R$ 200.000,00 (linhas 1 e 2) ou R$ 150.000,00 (linha 3); orçamento global R$ 20 milhões",
-            200000,
-            "BRL",
-        ),
-        "contrapartida": ct(
-            "exige",
-            "A Chamada 34/2026 exige contrapartida da instituição de execução, nos termos do edital.",
-        ),
-        "proponente_unemat": "Docente doutor(a) com vínculo formal à UNEMAT, coordenador(a) do evento e membro da comissão organizadora; a instituição de execução é a UNEMAT.",
-        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/Chamada_ARC_34_2026.pdf",
-        "etapas": et(
-            ("Submissão da proposta", "2026-12-04"),
-            ("Resultado preliminar", "2027-03-15"),
-        ),
-        "prorrogado": False,
-        "prazo_original": None,
-    },
     "almt-emendas-ploa-2027": {
         "valor_por_proposta": vp(NI),
         "contrapartida": ct("não informado"),
         "proponente_unemat": "Não é edital: a indicação é feita por deputado estadual na LOA 2027. A UNEMAT depende de articulação política com os gabinetes (Reitoria / NICAP).",
         "link_edital_pdf": "https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas",
-        "etapas": et(("Prazo para emendas à PLOA 2027", "2026-12-07")),
+        "etapas": et(
+            ("Prazo para emendas à PLOA 2027", "2026-12-07"),
+            ("Audiência pública da CFAEO sobre a LOA 2027 (agenda oficial da ALMT)", "2026-12-10"),
+        ),
         "prorrogado": False,
         "prazo_original": None,
     },
@@ -185,15 +169,6 @@ FICHAS: dict[str, dict[str, Any]] = {
         "proponente_unemat": "Exige emenda de comissão já indicada em favor do proponente. Aderência da UNEMAT: não informado no edital / baixa, a confirmar.",
         "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56088",
         "etapas": et(("Janela para propostas com emenda de comissão", "2026-12-31")),
-        "prorrogado": False,
-        "prazo_original": None,
-    },
-    "transferegov-56526-minc-emenda-comissao": {
-        "valor_por_proposta": vp(NI),
-        "contrapartida": ct("não informado"),
-        "proponente_unemat": "Emenda de comissão no Transferegov; quem propõe pela UNEMAT não está detalhado no programa. Enquadramento: a confirmar.",
-        "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56526",
-        "etapas": et(("Janela para propostas com emenda de comissão", "2026-12-04")),
         "prorrogado": False,
         "prazo_original": None,
     },
@@ -387,6 +362,27 @@ FICHAS: dict[str, dict[str, Any]] = {
         "etapas": et(
             ("Candidatura (estadias a partir de setembro de 2027)", "2027-03-11"),
             ("Decisão de seleção (junho de 2027)", None),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
+    "capes-24-2026-pci-minter-dinter": {
+        "valor_por_proposta": vp(
+            "Sem recurso direto (a aprovação não implica apoio orçamentário para implantação, item 6.1 do edital)"
+        ),
+        "contrapartida": ct(
+            "não exige",
+            "O edital não prevê financiamento nem contrapartida financeira; com instituição pública envolvida, é obrigatório enviar os termos de ciência sobre gratuidade (Anexos II e III) e é vedada a cobrança de mensalidades ou taxas dos discentes.",
+        ),
+        "proponente_unemat": "Como receptora: coordenador(a) da UNEMAT (docente, pesquisador ou pós-doutor vinculado) e anuência institucional, com a proposta submetida pelo PPG promotor parceiro. Como promotora: coordenação de PPG da UNEMAT com nota mínima 4 (Minter) ou 5 (Dinter), com homologação da Pró-Reitoria de Pesquisa e Pós-Graduação (PRPPG).",
+        "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878169_edital_24_2026___pci.pdf/@@display-file/file",
+        "etapas": et(
+            ("Cadastro de instituições na Plataforma Sucupira (até 18h de Brasília)", "2026-12-10"),
+            ("Submissão dos projetos (de 14/09 até 18h de Brasília)", "2026-12-17"),
+            ("Análise documental e de mérito (a partir de)", "2027-01-11"),
+            ("Divulgação dos resultados (a partir de)", "2027-05-03"),
+            ("Interposição de recursos (20 dias após o resultado)", None),
+            ("Prazo para início da turma (24 meses após o resultado)", None),
         ),
         "prorrogado": False,
         "prazo_original": None,

@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — Desenvolvimento regional
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:almt-emendas-ploa-2027@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261205T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
@@ -27,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:almt-emendas-ploa-2027-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261205T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
@@ -46,8 +46,31 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:almt-emendas-ploa-2027-etapa-2@nicap.unemat.br
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
+ ) — Audiência pública da CFAEO sobre a LOA 2027 (agenda oficial da ALM
+ T)
+DESCRIPTION:Órgão: Assembleia Legislativa de MT\nValor: não informado no
+  edital\nEdital: https://mtagora.com.br/noticia/192392/almt-publica-calend
+ ario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emenda
+ s\nEtapa: Audiência pública da CFAEO sobre a LOA 2027 (agenda oficial da
+  ALMT)
+URL:https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramit
+ acao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
+ LOA 1.144/2026) — Audiência pública da CFAEO sobre a LOA 2027 (agenda 
+ oficial da ALMT)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261205T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO
@@ -68,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261205T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO — 
@@ -325,6 +348,118 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Fundo Ecos (ISPN) Edital 54º (8º/2026) — p
  equenos projetos na Terra Indígena Urubu Branco (MT) — Inscrições (18
  h\, horário de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-24-2026-pci-minter-dinter@nicap.unemat.br
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
+ ituições (PCI): turmas de Minter e Dinter
+DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (a aprovação não i
+ mplica apoio orçamentário para implantação\, item 6.1 do edital)\nEdit
+ al: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_287
+ 8169_edital_24_2026___pci.pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878
+ 169_edital_24_2026___pci.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES Edital 24/2026 — Projetos de Cooperaç
+ ão entre Instituições (PCI): turmas de Minter e Dinter
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-24-2026-pci-minter-dinter-etapa-1@nicap.unemat.br
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
+ ituições (PCI): turmas de Minter e Dinter — Cadastro de instituições
+  na Plataforma Sucupira (até 18h de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (a aprovação não i
+ mplica apoio orçamentário para implantação\, item 6.1 do edital)\nEdit
+ al: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_287
+ 8169_edital_24_2026___pci.pdf/@@display-file/file\nEtapa: Cadastro de inst
+ ituições na Plataforma Sucupira (até 18h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878
+ 169_edital_24_2026___pci.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES Edital 24/2026 — Projetos de Cooperaç
+ ão entre Instituições (PCI): turmas de Minter e Dinter — Cadastro de 
+ instituições na Plataforma Sucupira (até 18h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-24-2026-pci-minter-dinter-etapa-2@nicap.unemat.br
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
+ ituições (PCI): turmas de Minter e Dinter — Submissão dos projetos (d
+ e 14/09 até 18h de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (a aprovação não i
+ mplica apoio orçamentário para implantação\, item 6.1 do edital)\nEdit
+ al: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_287
+ 8169_edital_24_2026___pci.pdf/@@display-file/file\nEtapa: Submissão dos p
+ rojetos (de 14/09 até 18h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878
+ 169_edital_24_2026___pci.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES Edital 24/2026 — Projetos de Cooperaç
+ ão entre Instituições (PCI): turmas de Minter e Dinter — Submissão d
+ os projetos (de 14/09 até 18h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-24-2026-pci-minter-dinter-etapa-3@nicap.unemat.br
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
+ ituições (PCI): turmas de Minter e Dinter — Análise documental e de m
+ érito (a partir de)
+DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (a aprovação não i
+ mplica apoio orçamentário para implantação\, item 6.1 do edital)\nEdit
+ al: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_287
+ 8169_edital_24_2026___pci.pdf/@@display-file/file\nEtapa: Análise documen
+ tal e de mérito (a partir de)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878
+ 169_edital_24_2026___pci.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES Edital 24/2026 — Projetos de Cooperaç
+ ão entre Instituições (PCI): turmas de Minter e Dinter — Análise doc
+ umental e de mérito (a partir de)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-24-2026-pci-minter-dinter-etapa-4@nicap.unemat.br
+DTSTAMP:20261205T120000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
+ ituições (PCI): turmas de Minter e Dinter — Divulgação dos resultado
+ s (a partir de)
+DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (a aprovação não i
+ mplica apoio orçamentário para implantação\, item 6.1 do edital)\nEdit
+ al: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_287
+ 8169_edital_24_2026___pci.pdf/@@display-file/file\nEtapa: Divulgação dos
+  resultados (a partir de)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878
+ 169_edital_24_2026___pci.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES Edital 24/2026 — Projetos de Cooperaç
+ ão entre Instituições (PCI): turmas de Minter e Dinter — Divulgação
+  dos resultados (a partir de)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
