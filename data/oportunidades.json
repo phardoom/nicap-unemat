@@ -2,14 +2,14 @@
   "metadados": {
     "titulo": "Radar de financiamento externo da UNEMAT",
     "orgao_proponente": "NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT",
-    "data_referencia": "2026-12-04",
+    "data_referencia": "2026-12-05",
     "fuso_usuario": "America/Cuiaba",
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 31,
-      "descartadas": 39,
-      "oportunidades_verificadas": 30,
+      "oportunidades": 30,
+      "descartadas": 41,
+      "oportunidades_verificadas": 29,
       "oportunidades_a_confirmar": 1,
       "segmentos": 16,
       "campus": 13,
@@ -24,12 +24,13 @@
         "t10u": 0,
         "t11u": 0,
         "varredura_2026-12-04_manual": 2,
-        "varredura_gov_2026-12-04": 1
+        "varredura_gov_2026-12-04": 1,
+        "varredura_2026-12-04_1800": 1
       },
       "portais_por_acesso": {
         "parcial": 21,
-        "carregou": 85,
-        "nao_carregou": 9
+        "carregou": 86,
+        "nao_carregou": 8
       }
     },
     "segmentos": [
@@ -336,7 +337,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
         "acesso": "carregou",
-        "observacao": "Lista de editais abertos e páginas dos programas lidas; só 2 têm prazo futuro aderente (APCN e Cátedra Jorge Amado).",
+        "observacao": "Lista de editais abertos e páginas dos programas lidas; 3 têm prazo futuro aderente: APCN 20/2026, Cátedra Jorge Amado e PCI 24/2026 (Minter/Dinter, até 17/12/2026, incluído na rodada das 18h de 04/12). AMSUD, AUGM, Brafitec, Buffalo, Humboldt, CAPES/CNJ, OBEDUC-EI, PDPG Nutricionistas e Rede Nordeste conferidos às 18h: submissões encerradas.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -786,8 +787,8 @@
         "nome": "Amazônia+10",
         "prioridade": "Alta",
         "url": "https://www.amazoniamaisdez.org.br/chamadas-abertas",
-        "acesso": "nao_carregou",
-        "observacao": "amazoniamais10.org.br não respondeu (timeout/500); o cronograma do Desafios da Amazônia foi lido em amazoniamaisdez.org.br via busca e na FAPESP. Fase 2 (convidados) até 08/12/2026, já no radar.",
+        "acesso": "carregou",
+        "observacao": "amazoniamais10.org.br não respondeu (timeout/500); o cronograma do Desafios da Amazônia foi lido em amazoniamaisdez.org.br via busca e na FAPESP. Fase 2 (convidados) até 08/12/2026, já no radar. Rodada 05/12 6h: a página carregou via curl e confirma propostas finais até 08/12/2026, 18h (Brasília).",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -1570,7 +1571,10 @@
       "EUR-Lex bloqueia acesso direto: prazos do Erasmus+ 2027 (CBHE e KA171) foram lidos no texto do Jornal Oficial via índice de busca e confirmados pelas agências nacionais da Áustria e da Finlândia.",
       "Valor do Edital 54º do Fundo Ecos (TI Urubu Branco) e orçamento do KA171 ficaram a confirmar no edital/na IES europeia parceira.",
       "Itaú Social e Fundação Maria Emília (destaques do usuário) estão sem edital aberto: vale cadastrar a newsletter das duas e monitorar a próxima edição.",
-      "Blocos setorial (t7u), agro (t9u), educação (t10u) e saúde (t11u) não renderam oportunidade nova aberta e aderente nesta data; os principais editais desses portais encerraram entre julho e novembro de 2026."
+      "Blocos setorial (t7u), agro (t9u), educação (t10u) e saúde (t11u) não renderam oportunidade nova aberta e aderente nesta data; os principais editais desses portais encerraram entre julho e novembro de 2026.",
+      "ALMT/LOA 2027: o PLOA 1.144/2026 foi devolvido ao Executivo em 10/11/2026 (SECOM-MT) e o calendário do Ato 023/2026 foi revisto; não foi encontrado ato oficial com a nova janela de emendas (rodada das 18h de 04/12). A agenda da ALMT mostra audiência da CFAEO sobre a LOA em 10/12/2026.",
+      "Rodada das 18h de 04/12: a listagem de editais da FAPEMAT (Liferay) não renderiza fora do navegador; a busca na web e as notícias da fundação não mostram edital novo aberto. SEMA-MT e www.saude.mt.gov.br seguiram sem resposta ao curl (certificado/TLS).",
+      "Rodada das 6h de 05/12: sem item novo. Transferegov (API) não tem programa disponibilizado em 04 e 05/12 (os de 03/12 são só para OSC). ALMT: busca de notícias no site oficial não renderiza fora do navegador; prazo de emendas da LOA 2027 segue a confirmar (calendário original até 07/12/2026). Energisa (403) e SEMA-MT (TLS) seguiram sem resposta ao curl; a Energisa CPP 001/2026 (09/12) fica mantida pela verificação de 04/12."
     ],
     "blocos_tematicos": [
       {
@@ -1610,86 +1614,18 @@
       {
         "data": "2026-12-04",
         "descricao": "Fontes de governo: grupos_fonte/orgao_vinculado, portais de MEC/MCTI/MMA/MinC/SECITECI/SEDUC/SES/SEDEC/SETASC e a emenda Transferegov 56580 (MS PDI em saúde)."
+      },
+      {
+        "data": "2026-12-04",
+        "descricao": "Rodada das 18h: revisão dos prazos até 07/12 (CNPq 34 e Transferegov 56526 sem prorrogação; ALMT com calendário da LOA 2027 a confirmar), varredura dos 44 portais de prioridade alta, ministérios, Governo de MT e da API do Transferegov (programas disponibilizados de 20/11 a 04/12). Nova oportunidade: CAPES Edital 24/2026 (PCI — Minter/Dinter)."
+      },
+      {
+        "data": "2026-12-05",
+        "descricao": "Rodada das 6h: merge da rodada das 18h de 04/12 (CAPES Edital 24/2026 PCI e ALMT); encerradas a CNPq 34/2026 (ARC) e a emenda de comissão do MinC no Transferegov (programa 56526), ambas em 04/12/2026; reverificados CNPq 31, Finep COOPERAMAIS, Amazônia+10 e CAPES 24 (prazos mantidos); varredura dos 44 portais de prioridade alta e da API do Transferegov sem oportunidade nova."
       }
     ]
   },
   "oportunidades": [
-    {
-      "id": "cnpq-34-2026-arc",
-      "titulo": "CNPq Chamada 34/2026 — Auxílio à promoção de eventos científicos (ARC)",
-      "orgao": "CNPq",
-      "grupo_fonte": "Agências de fomento",
-      "grupos_fonte": [
-        "Agências de fomento",
-        "Governo Federal"
-      ],
-      "orgao_vinculado": [
-        {
-          "nome": "MCTI (via CNPq)",
-          "grupo": "Governo Federal"
-        }
-      ],
-      "segmentos": [
-        {
-          "numero": 2,
-          "nome": "Pesquisa científica"
-        },
-        {
-          "numero": 4,
-          "nome": "Extensão universitária"
-        }
-      ],
-      "campus": [
-        "Cáceres",
-        "Sinop",
-        "Tangará da Serra",
-        "Alta Floresta",
-        "Nova Xavantina",
-        "Barra do Bugres",
-        "Colíder",
-        "Juara",
-        "Pontes e Lacerda",
-        "Alto Araguaia",
-        "Luciara",
-        "Diamantino",
-        "Nova Mutum"
-      ],
-      "valor_texto": "R$ 20 mi global; até R$ 200 mil (linhas 1 e 2) ou R$ 150 mil (linha 3)",
-      "prazo": "2026-12-04T23:59:00-03:00",
-      "prazo_texto": "04/12/2026, 23h59 (horário de Brasília). Encerra hoje.",
-      "elegibilidade": "Doutor coordenador com vínculo formal à instituição de execução e na comissão organizadora do evento; IES elegível.",
-      "prioridade": "Baixa",
-      "status_verificacao": "verificado",
-      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
-      "resumo": "Auxílio a eventos científicos com teto de R$ 150 mil a R$ 200 mil por proposta. O prazo encerra em 04/12/2026, às 23h59.",
-      "data_atualizacao": "2026-12-04",
-      "bloco": "radar_inicial",
-      "fluxo_continuo": false,
-      "valor_por_proposta": {
-        "texto": "Até R$ 200.000,00 (linhas 1 e 2) ou R$ 150.000,00 (linha 3); orçamento global R$ 20 milhões",
-        "numero": 200000,
-        "moeda": "BRL"
-      },
-      "contrapartida": {
-        "status": "exige",
-        "detalhe": "A Chamada 34/2026 exige contrapartida da instituição de execução, nos termos do edital."
-      },
-      "proponente_unemat": "Docente doutor(a) com vínculo formal à UNEMAT, coordenador(a) do evento e membro da comissão organizadora; a instituição de execução é a UNEMAT.",
-      "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/Chamada_ARC_34_2026.pdf",
-      "etapas": [
-        {
-          "nome": "Submissão da proposta",
-          "data": "2026-12-04"
-        },
-        {
-          "nome": "Resultado preliminar",
-          "data": "2027-03-15"
-        }
-      ],
-      "verificado_em": "2026-12-04",
-      "prorrogado": false,
-      "prazo_original": null
-    },
     {
       "id": "almt-emendas-ploa-2027",
       "titulo": "Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026)",
@@ -1740,12 +1676,12 @@
       ],
       "valor_texto": "Não publicado (depende de cada emenda)",
       "prazo": "2026-12-07",
-      "prazo_texto": "07/12/2026",
+      "prazo_texto": "07/12/2026 pelo Ato 023/2026 (calendário original). A confirmar: o Executivo retirou o PLOA 1.144/2026 em 10/11/2026 para readequação e o calendário de votação foi revisto; a reabertura do prazo de emendas depende do novo texto e não tem data oficial publicada. A agenda da ALMT prevê audiência pública da CFAEO sobre a LOA 2027 em 10/12/2026, 9h (horário de MT).",
       "elegibilidade": "Não é edital: a indicação é feita por deputado estadual na LOA 2027. A UNEMAT depende de articulação política com os gabinetes.",
       "prioridade": "Muito alta",
       "status_verificacao": "a_confirmar",
       "link_oficial": "https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas",
-      "resumo": "Janela para deputados estaduais apresentarem emendas ao orçamento de 2027, útil para infraestrutura, laboratórios e permanência estudantil. A data veio de notícia que reproduz o Ato 023/2026 da ALMT e permanece a confirmar.",
+      "resumo": "Janela para deputados estaduais apresentarem emendas ao orçamento de 2027, útil para infraestrutura, laboratórios e permanência estudantil. A data de 07/12/2026 veio do Ato 023/2026 (via notícia), mas o Governo de MT devolveu o PLOA para ajustes à reforma administrativa (SECOM-MT, 10/11/2026) e a ALMT remarcou a audiência da LOA para 10/12/2026; o prazo de emendas deve ser reaberto em nova data ainda não publicada.",
       "data_atualizacao": "2026-12-04",
       "bloco": "radar_inicial",
       "fluxo_continuo": false,
@@ -1764,9 +1700,13 @@
         {
           "nome": "Prazo para emendas à PLOA 2027",
           "data": "2026-12-07"
+        },
+        {
+          "nome": "Audiência pública da CFAEO sobre a LOA 2027 (agenda oficial da ALMT)",
+          "data": "2026-12-10"
         }
       ],
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -1859,7 +1799,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -1930,7 +1870,7 @@
           "data": "2026-12-08"
         }
       ],
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -2017,7 +1957,7 @@
           "data": "2026-12-08"
         }
       ],
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-05",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -2590,74 +2530,6 @@
         {
           "nome": "Janela para propostas com emenda de comissão",
           "data": "2026-12-31"
-        }
-      ],
-      "verificado_em": "2026-12-04",
-      "prorrogado": false,
-      "prazo_original": null
-    },
-    {
-      "id": "transferegov-56526-minc-emenda-comissao",
-      "titulo": "Emenda de comissão — MinC (Transferegov 56526)",
-      "orgao": "Ministério da Cultura via Transferegov",
-      "grupo_fonte": "Recursos parlamentares",
-      "grupos_fonte": [
-        "Recursos parlamentares",
-        "Governo Federal"
-      ],
-      "orgao_vinculado": [
-        {
-          "nome": "Ministério da Cultura",
-          "grupo": "Governo Federal"
-        }
-      ],
-      "segmentos": [
-        {
-          "numero": 12,
-          "nome": "Cultura e patrimônio"
-        }
-      ],
-      "campus": [
-        "Cáceres",
-        "Sinop",
-        "Tangará da Serra",
-        "Alta Floresta",
-        "Nova Xavantina",
-        "Barra do Bugres",
-        "Colíder",
-        "Juara",
-        "Pontes e Lacerda",
-        "Alto Araguaia",
-        "Luciara",
-        "Diamantino",
-        "Nova Mutum"
-      ],
-      "valor_texto": "Não publicado",
-      "prazo": "2026-12-04",
-      "prazo_texto": "04/12/2026. Encerra hoje.",
-      "elegibilidade": "Executado só por entes públicos; exige emenda de comissão indicada. Encerra hoje.",
-      "prioridade": "Baixa",
-      "status_verificacao": "verificado",
-      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56526",
-      "resumo": "Emenda de comissão do Ministério da Cultura executada apenas por entes públicos. O prazo encerra em 04/12/2026.",
-      "data_atualizacao": "2026-12-04",
-      "bloco": "radar_inicial",
-      "fluxo_continuo": false,
-      "valor_por_proposta": {
-        "texto": "não informado no edital",
-        "numero": null,
-        "moeda": null
-      },
-      "contrapartida": {
-        "status": "não informado",
-        "detalhe": "não informado no edital"
-      },
-      "proponente_unemat": "Emenda de comissão no Transferegov; quem propõe pela UNEMAT não está detalhado no programa. Enquadramento: a confirmar.",
-      "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56526",
-      "etapas": [
-        {
-          "nome": "Janela para propostas com emenda de comissão",
-          "data": "2026-12-04"
         }
       ],
       "verificado_em": "2026-12-04",
@@ -3914,6 +3786,98 @@
       "link_edital_pdf": "https://apply.ruffordsmallgrants.org/",
       "etapas": [],
       "verificado_em": "2026-12-04",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "capes-24-2026-pci-minter-dinter",
+      "titulo": "CAPES Edital 24/2026 — Projetos de Cooperação entre Instituições (PCI): turmas de Minter e Dinter",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MEC (via CAPES)",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Sem recurso direto (autoriza turmas temporárias de mestrado e doutorado; a aprovação não implica apoio orçamentário)",
+      "prazo": "2026-12-17T18:00:00-03:00",
+      "prazo_texto": "17/12/2026, 18h (horário de Brasília) = 17h em Cuiabá. Cadastro de instituição nova na Plataforma Sucupira até 10/12/2026, 18h (Brasília).",
+      "elegibilidade": "Promotora: IES com PPG stricto sensu reconhecido, já avaliado, com nota mínima 4 (Minter) ou 5 (Dinter). Receptora: instituição pública ou privada, nacional ou estrangeira, em região afastada de centros consolidados de ensino e pesquisa. Submissão exclusiva pela promotora na Plataforma Sucupira; turmas gratuitas quando houver instituição pública.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci/projetos-de-cooperacao-entre-instituicoes-para-qualificacao-de-profissionais-de-nivel-superior-pci",
+      "resumo": "Chamada da CAPES para autorizar turmas temporárias de mestrado (Minter) e doutorado (Dinter) em regiões com menor oferta de pós-graduação. A UNEMAT pode ser instituição receptora nos campi do interior, em parceria com um PPG promotor (nota 4 ou mais para Minter e 5 ou mais para Dinter), ou promotora com os próprios PPGs que tenham essa nota. Não traz recurso: a avaliação é só de mérito acadêmico.",
+      "data_atualizacao": "2026-12-04",
+      "bloco": "varredura_2026-12-04_1800",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "Sem recurso direto (a aprovação não implica apoio orçamentário para implantação, item 6.1 do edital)",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não exige",
+        "detalhe": "O edital não prevê financiamento nem contrapartida financeira; com instituição pública envolvida, é obrigatório enviar os termos de ciência sobre gratuidade (Anexos II e III) e é vedada a cobrança de mensalidades ou taxas dos discentes."
+      },
+      "proponente_unemat": "Como receptora: coordenador(a) da UNEMAT (docente, pesquisador ou pós-doutor vinculado) e anuência institucional, com a proposta submetida pelo PPG promotor parceiro. Como promotora: coordenação de PPG da UNEMAT com nota mínima 4 (Minter) ou 5 (Dinter), com homologação da Pró-Reitoria de Pesquisa e Pós-Graduação (PRPPG).",
+      "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878169_edital_24_2026___pci.pdf/@@display-file/file",
+      "etapas": [
+        {
+          "nome": "Cadastro de instituições na Plataforma Sucupira (até 18h de Brasília)",
+          "data": "2026-12-10"
+        },
+        {
+          "nome": "Submissão dos projetos (de 14/09 até 18h de Brasília)",
+          "data": "2026-12-17"
+        },
+        {
+          "nome": "Análise documental e de mérito (a partir de)",
+          "data": "2027-01-11"
+        },
+        {
+          "nome": "Divulgação dos resultados (a partir de)",
+          "data": "2027-05-03"
+        },
+        {
+          "nome": "Interposição de recursos (20 dias após o resultado)",
+          "data": null
+        },
+        {
+          "nome": "Prazo para início da turma (24 meses após o resultado)",
+          "data": null
+        }
+      ],
+      "verificado_em": "2026-12-05",
       "prorrogado": false,
       "prazo_original": null
     }
@@ -5474,6 +5438,106 @@
       "resumo": "O portal informa que não há oportunidades abertas no momento.",
       "data_atualizacao": "2026-12-04",
       "motivo_descarte": "O portal informa que não há oportunidades abertas no momento."
+    },
+    {
+      "id": "cnpq-34-2026-arc",
+      "titulo": "CNPq Chamada 34/2026 — Auxílio à promoção de eventos científicos (ARC)",
+      "orgao": "CNPq",
+      "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPq)",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "R$ 20 mi global; até R$ 200 mil (linhas 1 e 2) ou R$ 150 mil (linha 3)",
+      "prazo": "2026-12-04T23:59:00-03:00",
+      "prazo_texto": "04/12/2026, 23h59 (horário de Brasília). Encerra hoje.",
+      "elegibilidade": "Doutor coordenador com vínculo formal à instituição de execução e na comissão organizadora do evento; IES elegível.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-34-2026/chamada-publica-cnpq-N-34-2026",
+      "resumo": "Auxílio a eventos científicos com teto de R$ 150 mil a R$ 200 mil por proposta. O prazo encerra em 04/12/2026, às 23h59. Encerrada: Página oficial do CNPq (consultada em 05/12/2026, 6h de Cuiabá) mantém inscrições de 14/10/2026 a 04/12/2026, sem prorrogação ou retificação publicada.",
+      "data_atualizacao": "2026-12-05",
+      "motivo_descarte": "prazo encerrado em 04/12/2026",
+      "bloco": "radar_inicial"
+    },
+    {
+      "id": "transferegov-56526-minc-emenda-comissao",
+      "titulo": "Emenda de comissão — MinC (Transferegov 56526)",
+      "orgao": "Ministério da Cultura via Transferegov",
+      "grupo_fonte": "Recursos parlamentares",
+      "grupos_fonte": [
+        "Recursos parlamentares",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério da Cultura",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Não publicado",
+      "prazo": "2026-12-04",
+      "prazo_texto": "04/12/2026. Encerra hoje.",
+      "elegibilidade": "Executado só por entes públicos; exige emenda de comissão indicada. Encerra hoje.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56526",
+      "resumo": "Emenda de comissão do Ministério da Cultura executada apenas por entes públicos. O prazo encerra em 04/12/2026. Encerrada: API pública do Transferegov (consultada em 05/12/2026) mantém dt_prog_fim_emenda_par = 2026-12-04 para o programa 56526, sem nova janela.",
+      "data_atualizacao": "2026-12-05",
+      "motivo_descarte": "prazo encerrado em 04/12/2026",
+      "bloco": "radar_inicial"
     }
   ]
 }

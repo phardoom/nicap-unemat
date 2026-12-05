@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — Meio ambiente
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:desafios-da-amazonia-propostas-finais@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261205T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
@@ -25,7 +25,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:desafios-da-amazonia-propostas-finais-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261205T120000Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
@@ -45,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:desafios-da-amazonia-propostas-finais-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261205T120000Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
@@ -65,7 +65,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:desafios-da-amazonia-propostas-finais-etapa-3@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261205T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Prazo: Programa Desafios da Amazônia — propostas finais (Amazôn
