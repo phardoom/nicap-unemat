@@ -470,4 +470,76 @@ DESCRIPTION:Lembrete: Prazo: Fundo Ecos (ISPN) Edital 54º (8º/2026) — p
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026@nicap.unemat.br
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
+ des para receber recursos de prestações pecuniárias (Edital 01/2026-202
+ 8/GAB)
+DESCRIPTION:Órgão: TJMT\, Vara Especializada dos Juizados Especiais de Ba
+ rra do Garças\nValor: não informado no edital\nEdital: https://www.tjmt.
+ jus.br/noticias/2026/11/comarca-barra-garcas-abre-edital-para-credenciamen
+ to-entidades-sociais
+URL:https://www.tjmt.jus.br/noticias/2026/11/comarca-barra-garcas-abre-edit
+ al-para-credenciamento-entidades-sociais
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Barra do Garças: credenciam
+ ento de entidades para receber recursos de prestações pecuniárias (Edit
+ al 01/2026-2028/GAB)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unema
+ t.br
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
+ des para receber recursos de prestações pecuniárias (Edital 01/2026-202
+ 8/GAB) — Publicação do Edital 01/2026-2028/GAB no DJE
+DESCRIPTION:Órgão: TJMT\, Vara Especializada dos Juizados Especiais de Ba
+ rra do Garças\nValor: não informado no edital\nEdital: https://www.tjmt.
+ jus.br/noticias/2026/11/comarca-barra-garcas-abre-edital-para-credenciamen
+ to-entidades-sociais\nEtapa: Publicação do Edital 01/2026-2028/GAB no DJ
+ E
+URL:https://www.tjmt.jus.br/noticias/2026/11/comarca-barra-garcas-abre-edit
+ al-para-credenciamento-entidades-sociais
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Barra do Garças: credenciam
+ ento de entidades para receber recursos de prestações pecuniárias (Edit
+ al 01/2026-2028/GAB) — Publicação do Edital 01/2026-2028/GAB no DJE
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unema
+ t.br
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
+ des para receber recursos de prestações pecuniárias (Edital 01/2026-202
+ 8/GAB) — Fim do prazo de credenciamento (30 dias úteis\; contagem do NI
+ CAP\, a confirmar no DJE)
+DESCRIPTION:Órgão: TJMT\, Vara Especializada dos Juizados Especiais de Ba
+ rra do Garças\nValor: não informado no edital\nEdital: https://www.tjmt.
+ jus.br/noticias/2026/11/comarca-barra-garcas-abre-edital-para-credenciamen
+ to-entidades-sociais\nEtapa: Fim do prazo de credenciamento (30 dias útei
+ s\; contagem do NICAP\, a confirmar no DJE)
+URL:https://www.tjmt.jus.br/noticias/2026/11/comarca-barra-garcas-abre-edit
+ al-para-credenciamento-entidades-sociais
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Barra do Garças: credenciam
+ ento de entidades para receber recursos de prestações pecuniárias (Edit
+ al 01/2026-2028/GAB) — Fim do prazo de credenciamento (30 dias úteis\; 
+ contagem do NICAP\, a confirmar no DJE)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
