@@ -7,15 +7,15 @@
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 36,
+      "oportunidades": 37,
       "descartadas": 46,
-      "oportunidades_verificadas": 34,
+      "oportunidades_verificadas": 35,
       "oportunidades_a_confirmar": 2,
       "segmentos": 16,
       "campus": 13,
       "grupos_fonte": 8,
       "portais_monitorados": 177,
-      "oportunidades_fluxo_continuo": 6,
+      "oportunidades_fluxo_continuo": 7,
       "novas_por_bloco": {
         "t12u": 6,
         "t8u": 1,
@@ -26,11 +26,12 @@
         "varredura_2026-12-04_manual": 2,
         "varredura_gov_2026-12-04": 1,
         "varredura_2026-12-04_1800": 1,
-        "t37u": 6
+        "t37u": 6,
+        "varredura_2026-12-07_1200": 1
       },
       "portais_por_acesso": {
-        "parcial": 34,
-        "carregou": 133,
+        "parcial": 33,
+        "carregou": 134,
         "nao_carregou": 10
       },
       "portais_por_lote": {
@@ -315,11 +316,11 @@
         "prioridade": "Muito alta",
         "url": "https://www.finep.gov.br/oportunidades",
         "acesso": "parcial",
-        "observacao": "A listagem de oportunidades é dinâmica e não renderiza fora do navegador. Foram lidas as páginas individuais de COOPERAMAIS, PRONINC e pesquisa para o SUS; pode haver outras não listadas.",
+        "observacao": "Lista de oportunidades segue dinâmica (não renderiza fora do navegador). Em 07/12 (12h) a página da COOPERAMAIS confirmou o prazo de 08/12/2026, 18h; PRONINC e pesquisa clínica para o SUS seguem no radar.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null,
+        "chamada_aberta_aderente": true,
         "lote": 3
       },
       {
@@ -363,11 +364,11 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
         "acesso": "carregou",
-        "observacao": "Lista de editais abertos e páginas dos programas lidas; 3 têm prazo futuro aderente: APCN 20/2026, Cátedra Jorge Amado e PCI 24/2026 (Minter/Dinter, até 17/12/2026, incluído na rodada das 18h de 04/12). AMSUD, AUGM, Brafitec, Buffalo, Humboldt, CAPES/CNJ, OBEDUC-EI, PDPG Nutricionistas e Rede Nordeste conferidos às 18h: submissões encerradas.",
+        "observacao": "Lista de editais abertos lida em 07/12 (12h): APCN 20/2026 (alteração já refletida: submissão até 17/02/2027), Cátedra Jorge Amado e PCI 24/2026 no radar. Itens novos na lista (Pé-de-Meia Licenciaturas, Prêmio CAPES de Tese, Estudos de Ingressantes das Licenciaturas, Política de Novação) são bolsas, prêmios ou provas individuais, sem chamada institucional.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null,
+        "chamada_aberta_aderente": true,
         "lote": 3
       },
       {
@@ -423,11 +424,11 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/sudeco/pt-br/assuntos/projetos-para-o-desenvolvimento-local",
         "acesso": "carregou",
-        "observacao": "A página é institucional (banco de projetos e como solicitar apoio), sem chamada com prazo. Banco de projetos e fluxo de solicitação não foram varridos.",
+        "observacao": "Página institucional (banco de projetos e como solicitar apoio), sem chamada com prazo em 07/12.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null,
+        "chamada_aberta_aderente": false,
         "lote": 3
       },
       {
@@ -531,7 +532,7 @@
         "prioridade": "Média",
         "url": "https://petrobras.com.br/cultural/selecoes-publicas-culturais",
         "acesso": "carregou",
-        "observacao": "Seleção Petrobras Cultural 2026 encerrou em 31/07/2026 (resultado até 15/12). Cadastro de patrocínio fora de seleção existe, sem prazo.",
+        "observacao": "Seleção Petrobras Cultural 2026 encerrada; resultados até 15/12/2026 e contratação a partir de janeiro de 2027 (leitura de 07/12).",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -603,7 +604,7 @@
         "prioridade": "Média",
         "url": "https://plataformainovacao.senai.br/",
         "acesso": "nao_carregou",
-        "observacao": "Sem resposta (timeout no curl e erro 500 no fetch).",
+        "observacao": "Sem resposta em 07/12 (timeout no curl e erro 502 no fetch).",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -615,7 +616,7 @@
         "prioridade": "Baixa",
         "url": "https://www.abdi.com.br/",
         "acesso": "carregou",
-        "observacao": "Só notícias; nenhuma chamada de fomento aberta na página.",
+        "observacao": "Só notícias; nenhuma chamada de fomento aberta na página (07/12).",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -723,7 +724,7 @@
         "prioridade": "Alta",
         "url": "https://rem.sema.mt.gov.br/",
         "acesso": "carregou",
-        "observacao": "Editais de Agricultura Familiar e Terras Indígenas 2026 encerrados (112 propostas inscritas).",
+        "observacao": "Editais de Agricultura Familiar e Territórios Indígenas 2026 encerrados (112 propostas inscritas); sem edital novo em 07/12.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -795,7 +796,7 @@
         "prioridade": "Média",
         "url": "https://www.wwf.org.br/",
         "acesso": "carregou",
-        "observacao": "Sem chamada de financiamento aberta na página inicial.",
+        "observacao": "Sem chamada de financiamento aberta na página inicial (07/12).",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -915,7 +916,7 @@
         "prioridade": "Média",
         "url": "https://www.senarmt.org.br/",
         "acesso": "nao_carregou",
-        "observacao": "Timeout no curl e erro 500 no fetch.",
+        "observacao": "Sem resposta em 07/12 (timeout no curl e erro 500 no fetch).",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -975,7 +976,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mda/pt-br/acesso-a-informacao/participacao-social/Editais-de-chamamento-publico/2026",
         "acesso": "carregou",
-        "observacao": "10 editais de 2026 lidos; todos em fase de resultado (submissões encerradas).",
+        "observacao": "Os mesmos 10 editais de 2026, todos com submissão encerrada (07/12).",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1071,7 +1072,7 @@
         "prioridade": "Média",
         "url": "https://fundacaolemann.org.br/",
         "acesso": "carregou",
-        "observacao": "Sem edital aberto na página.",
+        "observacao": "Sem edital aberto na página (07/12).",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1155,7 +1156,7 @@
         "prioridade": "Baixa",
         "url": "https://www.fundobrasil.org.br/",
         "acesso": "carregou",
-        "observacao": "Edital aberto (Trabalhadores Informais 2027) só para coletivos e OSCs.",
+        "observacao": "Único edital aberto (Fortalecendo Trabalhadores Informais na Luta por Direitos 2027, Labora) é só para coletivos, sindicatos e OSCs (07/12).",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1227,7 +1228,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mec/pt-br/centrais-de-conteudo/editais",
         "acesso": "carregou",
-        "observacao": "Página oficial de editais do MEC (hoje só seleção de consultores UNESCO). Para fomento, a fonte útil é o Transferegov (programas do MEC/FNDE/CAPES).",
+        "observacao": "Página de editais lista anos; a de 2026 (/centrais-de-conteudo/editais/2026, atualizada em 03/12) só traz seleções de consultores UNESCO/SECADI e a eleição do PET. Para fomento, a fonte útil é o Transferegov.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1275,7 +1276,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/saude/pt-br/composicao/sectics/decit/fomento-a-pesquisa-em-saude",
         "acesso": "carregou",
-        "observacao": "A página do Decit carrega, mas não lista chamadas. A lista de chamamentos do ano é a página de Participação Social. Chamadas do DECIT também saem via CNPq/Finep (a Finep pesquisa clínica no SUS já está no radar).",
+        "observacao": "Página do Decit carrega sem lista de chamadas (07/12); chamadas do Decit saem via CNPq/Finep (a Finep pesquisa clínica no SUS está no radar).",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1347,7 +1348,7 @@
         "prioridade": "Baixa",
         "url": "https://www.gov.br/saude/pt-br/se/proadi-sus/projetos",
         "acesso": "carregou",
-        "observacao": "Projetos executados por hospitais filantrópicos de excelência; não há chamada para IES.",
+        "observacao": "Projetos executados por hospitais filantrópicos de excelência; não há chamada para IES (07/12).",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1419,7 +1420,7 @@
         "prioridade": "Alta",
         "url": "https://erasmus-plus.ec.europa.eu/",
         "acesso": "parcial",
-        "observacao": "Página inicial carregou; prazos da chamada 2027 lidos no Jornal Oficial (C/2026/6148) via busca. CBHE 09/02/2027 e KA171 18/02/2027 no radar.",
+        "observacao": "Página inicial carregou (07/12); prazos da chamada 2027 lidos no Jornal Oficial (C/2026/6148). CBHE 09/02/2027, KA171 18/02/2027 e Jean Monnet 03/02/2027 no radar.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1491,7 +1492,7 @@
         "prioridade": "Média",
         "url": "https://www.britishcouncil.org.br/",
         "acesso": "parcial",
-        "observacao": "Curl sem resposta; via fetch só a home (IELTS). TNE Exploratory Grants 2026 encerrou em 06/07/2026.",
+        "observacao": "Curl sem resposta; via fetch só a home (IELTS) em 07/12. Sem chamada de financiamento visível.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "pt/en",
         "bloco": "t12u",
@@ -1563,7 +1564,7 @@
         "prioridade": "Baixa",
         "url": "https://www.unesco.org/en",
         "acesso": "carregou",
-        "observacao": "Sem chamada de financiamento na página inicial.",
+        "observacao": "Sem chamada de financiamento na página inicial (07/12).",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/fr",
         "bloco": "t12u",
@@ -1647,7 +1648,7 @@
         "prioridade": "Baixa",
         "url": "https://www.grants.gov/",
         "acesso": "carregou",
-        "observacao": "Busca na API pública por 'Brazil' (6 resultados): nenhum aderente à UNEMAT.",
+        "observacao": "API pública search2 (07/12): 'Brazil' dá 6 resultados abertos/previstos e 'Amazon' nenhum; nenhum aderente à UNEMAT.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1707,7 +1708,7 @@
         "prioridade": "Muito alta",
         "url": "https://capta.org.br/fontes-de-financiamento/oportunidades/",
         "acesso": "carregou",
-        "observacao": "Lista curada de editais socioambientais (ex.: Instituto Impactarte em fluxo contínuo, Fundo Amazônia Indígenas/MDS). Foco em organizações de base comunitária; a UNEMAT em geral só entra como parceira. Sem chamada própria para universidade nesta leitura.",
+        "observacao": "Lista com os mesmos 2 itens (Impactarte em fluxo contínuo para OSCs; Fundo Amazônia Indígenas/MDS, encerrado em 31/07/2026). Nada novo em 07/12.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1826,12 +1827,12 @@
         "nome": "MPT-MT (PRT 23ª Região) — editais de destinação de recursos ou bens",
         "prioridade": "Alta",
         "url": "https://www.prt23.mpt.mp.br/servicos/editais-de-destinacao-de-recursos-bens",
-        "acesso": "parcial",
-        "observacao": "Página específica de editais de destinação de recursos de TACs e condenações trabalhistas; a tabela carrega por script e não apareceu fora do navegador.",
+        "acesso": "carregou",
+        "observacao": "A tabela vem do serviço de dados da própria página (index.php?option=com_mpt&task=editaisdestinacaorecursosoubens); em 07/12 retornou 0 registros, sem edital de destinação publicado.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
+        "chamada_aberta_aderente": false,
         "lote": 3
       },
       {
@@ -1911,7 +1912,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/esporte/pt-br/acoes-e-programas",
         "acesso": "carregou",
-        "observacao": "Programas (Segundo Tempo, PELC, Paradesporto Brasil em Rede, Lei de Incentivo ao Esporte). O Paradesporto Brasil em Rede é executado por instituições públicas federais de ensino superior (Portaria MESP 38/2024); universidade estadual não está prevista.",
+        "observacao": "Programas (Segundo Tempo, PELC, Paradesporto Brasil em Rede, Lei de Incentivo ao Esporte) sem chamada aberta para universidade estadual (07/12).",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2103,7 +2104,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/mdh/pt-br/navegue-por-temas/cooperacao-internacional/editais-2026",
         "acesso": "carregou",
-        "observacao": "Editais 2026 de consultoria individual (PNUD). Há páginas de editais por tema (educação em direitos humanos, memória e verdade); sem chamada aberta para universidade.",
+        "observacao": "Editais 2026 de consultoria (PNUD), todos com inscrições encerradas (página atualizada em 01/12/2026); sem chamada para universidade.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2175,11 +2176,11 @@
         "prioridade": "Alta",
         "url": "https://api-publica.transferegov.gestao.gov.br/parcerias/programa",
         "acesso": "carregou",
-        "observacao": "Módulo de dados abertos de programas, propostas, parcerias e beneficiários de emendas (endpoints /programa, /proposta, /beneficiario_emenda_parlamentar; OpenAPI em /parcerias/docs). Complementa a API de discricionárias já usada.",
+        "observacao": "Em 07/12 o /parcerias/programa tem 195 programas (103 disponibilizados); as janelas abertas são emendas de Roraima, SUAS e saúde fundo a fundo, sem programa aberto para universidade estadual de MT.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
+        "chamada_aberta_aderente": false,
         "lote": 3
       },
       {
@@ -2211,11 +2212,11 @@
         "prioridade": "Alta",
         "url": "https://belmontforum.org/",
         "acesso": "carregou",
-        "observacao": "Chamadas CRA transdisciplinares sobre clima e sustentabilidade, financiadas pelos membros (no Brasil, FAPESP e CONFAP). Sem CRA aberta aderente nesta leitura (/funding-calls dá 404).",
+        "observacao": "Sem CRA aberta: a última (Ocean 2 CRA) encerrou em 27/08/2026 (07/12).",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
+        "chamada_aberta_aderente": false,
         "lote": 3
       },
       {
@@ -2295,7 +2296,7 @@
         "prioridade": "Média",
         "url": "https://www.jica.go.jp/english/overseas/brazil/",
         "acesso": "carregou",
-        "observacao": "Cooperação técnica Japão–Brasil por acordos de governo (via ABC/MRE); treinamentos (KCCP) são por indicação.",
+        "observacao": "Cooperação técnica Japão–Brasil por acordos de governo (via ABC/MRE); treinamentos (KCCP) são por indicação. Sem chamada aberta (07/12).",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
@@ -2355,11 +2356,11 @@
         "prioridade": "Média",
         "url": "https://cloud.google.com/edu/researchers",
         "acesso": "carregou",
-        "observacao": "Oferece créditos de pesquisa (“Apply for $5,000 in research credits”) e o programa GPAR. A elegibilidade por país não está na página.",
+        "observacao": "Créditos de pesquisa em fluxo contínuo; a central de ajuda (Eligibility e Application guidelines) confirma o Brasil entre os países elegíveis e o teto de US$ 5.000 para docentes. Incluído no radar em 07/12.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "en",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
+        "chamada_aberta_aderente": true,
         "lote": 3
       },
       {
@@ -2427,7 +2428,7 @@
         "prioridade": "Alta",
         "url": "https://lnls.cnpem.br/call-for-proposals-for-commissioning-experiments/",
         "acesso": "carregou",
-        "observacao": "Sirius com quatro linhas em comissionamento científico, propostas em fluxo contínuo pelo SAU Online; mais a Chamada Contínua CNPEM & Biominas (Banco de Moléculas). Ver oportunidades.",
+        "observacao": "Sirius com quatro linhas em comissionamento científico, propostas em fluxo contínuo pelo SAU Online; mais a Chamada Contínua CNPEM & Biominas (Banco de Moléculas). Sem mudança em 07/12.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "en",
         "bloco": "t37u",
@@ -2458,7 +2459,8 @@
       "Rodada das 6h de 05/12: sem item novo. Transferegov (API) não tem programa disponibilizado em 04 e 05/12 (os de 03/12 são só para OSC). ALMT: busca de notícias no site oficial não renderiza fora do navegador; prazo de emendas da LOA 2027 segue a confirmar (calendário original até 07/12/2026). Energisa (403) e SEMA-MT (TLS) seguiram sem resposta ao curl; a Energisa CPP 001/2026 (09/12) fica mantida pela verificação de 04/12.",
       "Bloco t37u: FomentaBR (página única sem conteúdo fora do navegador) e AUF (403) não carregaram; Prosas, FUNIR, IPHAN, MIR, MPI, Ministério das Mulheres, MPT-MT, ICV, IOMAT, PNCP, SALIC, TRF1/SJMT e notícias do TJMT carregam em parte (listas por script).",
       "TJMT Barra do Garças (Edital 01/2026-2028/GAB): o prazo de 23/12/2026 vem da contagem de 30 dias úteis feita pelo NICAP a partir da notícia oficial; o edital completo no DJE de 09/11/2026 não foi lido.",
-      "Várias páginas de editais de ministérios (Esporte, Turismo, MCom, MIDR, MDHC) mudaram de endereço e dão 404; foram usadas as páginas de ações e programas ou de chamamentos que respondem."
+      "Várias páginas de editais de ministérios (Esporte, Turismo, MCom, MIDR, MDHC) mudaram de endereço e dão 404; foram usadas as páginas de ações e programas ou de chamamentos que respondem.",
+      "Rodada das 12h de 07/12 (lote 3): site da ALMT bloqueia acesso fora do navegador (verificação de acesso), e o calendário de emendas da LOA 2027 (fim em 07/12) foi confirmado só pela reportagem do JB News de 05/12; SENAI Plataforma de Inovação e SENAR-MT não carregaram; página da Energisa segue com 403 no curl (lida via fetch)."
     ],
     "blocos_tematicos": [
       {
@@ -2514,6 +2516,10 @@
       {
         "data": "2026-12-07",
         "descricao": "Bloco t37u: 62 fontes novas em 6 grupos temáticos (agregadores; Judiciário, MP e fundos especiais; cultura, esporte, turismo e patrimônio; governo e políticas públicas; internacionais complementares; tecnologia e infraestrutura), com URLs de editais validadas, 2 módulos novos da API do Transferegov, rodízio em 6 lotes diários (campo lote) e 6 oportunidades novas (TJMT Barra do Garças, SINAPAD/SDumont, Sirius, CNPEM & Biominas, AWS e NVIDIA). 5 descartadas."
+      },
+      {
+        "data": "2026-12-07",
+        "descricao": "Rodada das 12h (lote 3): reverificados CNPq 31, Finep COOPERAMAIS, Desafios da Amazônia, Energisa CPP 001/2026 e CAPES APCN (prazos mantidos); ALMT segue com fim das emendas em 07/12/2026 (a confirmar na fonte oficial); varredura dos 30 portais do lote 3. Nova oportunidade: Google Cloud research credits (fluxo contínuo)."
       }
     ],
     "rodizio": {
@@ -2624,13 +2630,13 @@
       ],
       "valor_texto": "Não publicado (depende de cada emenda)",
       "prazo": "2026-12-07",
-      "prazo_texto": "07/12/2026 pelo Ato 023/2026 (calendário original). A confirmar: o Executivo retirou o PLOA 1.144/2026 em 10/11/2026 para readequação e o calendário de votação foi revisto; a reabertura do prazo de emendas depende do novo texto e não tem data oficial publicada. A agenda da ALMT prevê audiência pública da CFAEO sobre a LOA 2027 em 10/12/2026, 9h (horário de MT).",
+      "prazo_texto": "07/12/2026 (período de emendas de 1º a 07/12/2026 do Ato 023/2026). Reportagem do JB News de 05/12/2026 informa que o calendário publicado no Diário Oficial da ALMT de 04/12/2026 mantém o encerramento das emendas em 07/12, com pareceres da CCJR e da CFAEO em 15/12 e segunda votação e redação final em 16/12/2026. A confirmar no site da ALMT, que bloqueia acesso fora do navegador (verificação de acesso). A agenda da ALMT prevê audiência pública da CFAEO sobre a LOA 2027 em 10/12/2026, 9h (horário de MT).",
       "elegibilidade": "Não é edital: a indicação é feita por deputado estadual na LOA 2027. A UNEMAT depende de articulação política com os gabinetes.",
       "prioridade": "Muito alta",
       "status_verificacao": "a_confirmar",
       "link_oficial": "https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas",
-      "resumo": "Janela para deputados estaduais apresentarem emendas ao orçamento de 2027, útil para infraestrutura, laboratórios e permanência estudantil. A data de 07/12/2026 veio do Ato 023/2026 (via notícia), mas o Governo de MT devolveu o PLOA para ajustes à reforma administrativa (SECOM-MT, 10/11/2026) e a ALMT remarcou a audiência da LOA para 10/12/2026; o prazo de emendas deve ser reaberto em nova data ainda não publicada.",
-      "data_atualizacao": "2026-12-04",
+      "resumo": "Janela para deputados estaduais apresentarem emendas ao orçamento de 2027, útil para infraestrutura, laboratórios e permanência estudantil. O Governo de MT devolveu o PLOA para ajustes à reforma administrativa (SECOM-MT, 10/11/2026), mas a reportagem do JB News de 05/12/2026 indica que o calendário publicado no DOE da ALMT em 04/12 manteve o fim do prazo de emendas em 07/12/2026 e a votação final em 16/12. Encerra hoje; se não houver reabertura, sai do radar na próxima rodada.",
+      "data_atualizacao": "2026-12-07",
       "bloco": "radar_inicial",
       "fluxo_continuo": false,
       "valor_por_proposta": {
@@ -2652,9 +2658,17 @@
         {
           "nome": "Audiência pública da CFAEO sobre a LOA 2027 (agenda oficial da ALMT)",
           "data": "2026-12-10"
+        },
+        {
+          "nome": "Pareceres da CCJR e da CFAEO (calendário do DOE da ALMT de 04/12, segundo o JB News)",
+          "data": "2026-12-15"
+        },
+        {
+          "nome": "Segunda votação e redação final (calendário do DOE da ALMT de 04/12, segundo o JB News)",
+          "data": "2026-12-16"
         }
       ],
-      "verificado_em": "2026-12-05",
+      "verificado_em": "2026-12-07",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -2747,7 +2761,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-05",
+      "verificado_em": "2026-12-07",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -2818,7 +2832,7 @@
           "data": "2026-12-08"
         }
       ],
-      "verificado_em": "2026-12-05",
+      "verificado_em": "2026-12-07",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -2905,7 +2919,7 @@
           "data": "2026-12-08"
         }
       ],
-      "verificado_em": "2026-12-05",
+      "verificado_em": "2026-12-07",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -2955,8 +2969,8 @@
       "prioridade": "Alta",
       "status_verificacao": "verificado",
       "link_oficial": "https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-chamada-publica-para-selecao-de-projetos-de",
-      "resumo": "Chamada de eficiência energética (climatização, iluminação e solar) para clientes da concessão. O prazo e o valor do Grupo vieram da notícia oficial; o edital em PDF não pôde ser baixado e o valor da Energisa MT fica a confirmar.",
-      "data_atualizacao": "2026-12-04",
+      "resumo": "Chamada de eficiência energética (climatização, iluminação e solar) para clientes da concessão, aberta até 09/12/2026 e com resultado final em 15/03/2027 (notícia oficial, conferida em 07/12/2026). Inscrição na plataforma energisa.gestaocpp.com.br. O edital em PDF não pôde ser baixado e o valor da Energisa MT fica a confirmar.",
+      "data_atualizacao": "2026-12-07",
       "bloco": "radar_inicial",
       "fluxo_continuo": false,
       "valor_por_proposta": {
@@ -2974,9 +2988,13 @@
         {
           "nome": "Envio de projetos",
           "data": "2026-12-09"
+        },
+        {
+          "nome": "Resultado final dos selecionados",
+          "data": "2027-03-15"
         }
       ],
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-07",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -3123,7 +3141,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-04",
+      "verificado_em": "2026-12-07",
       "prorrogado": true,
       "prazo_original": "2026-12-18T18:00:00-03:00"
     },
@@ -5240,6 +5258,76 @@
       },
       "proponente_unemat": "Docente em tempo integral da UNEMAT, de preferência ligado a programa de pós-graduação, com submissão pelo portal academicgrants.nvidia.com.",
       "link_edital_pdf": "https://dam-cdn.nvd.orangelogic.com/AssetLink/t2pe2vy7b037u3771a88gr5msec1ch5x.pdf",
+      "etapas": [],
+      "verificado_em": "2026-12-07",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "google-cloud-research-credits",
+      "titulo": "Google Cloud research credits: créditos de nuvem para pesquisa acadêmica (fluxo contínuo)",
+      "orgao": "Google Cloud (Google for Education)",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Google (Google Cloud for Education)",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Até US$ 5.000 em créditos para docentes e pós-doutorandos (uma vez); até US$ 1.000 por ano para doutorandos",
+      "prazo": null,
+      "prazo_texto": "Fluxo contínuo: inscrições aceitas a qualquer tempo (\"ongoing basis\"); decisão em geral em 6 a 8 semanas.",
+      "elegibilidade": "Docente, doutorando(a) ou pós-doutorando(a) de instituição acadêmica credenciada ou instituição de pesquisa sem fins lucrativos de país da lista (o Brasil está incluído). Mestrandos não são elegíveis. Exige proposta de pesquisa, estimativa de custos na calculadora de preços e conta de faturamento do Google Cloud criada antes da inscrição. Um proponente por proposta.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://cloud.google.com/edu/researchers",
+      "resumo": "Créditos do Google Cloud para projetos de pesquisa (computação, dados, IA). Docentes e pós-doutorandos recebem uma concessão de até US$ 5.000; doutorandos podem pedir até US$ 1.000 por ano. Complementa AWS, NVIDIA e SDumont no eixo de computação.",
+      "data_atualizacao": "2026-12-07",
+      "bloco": "varredura_2026-12-07_1200",
+      "fluxo_continuo": true,
+      "valor_por_proposta": {
+        "texto": "Docentes e pós-doutorandos: até US$ 5.000 em créditos (uma concessão); doutorandos: até US$ 1.000 por ano",
+        "numero": 5000,
+        "moeda": "USD"
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Docente, pós-doutorando(a) ou doutorando(a) da UNEMAT, em candidatura individual pelo formulário do programa, com conta de faturamento Google Cloud própria do projeto.",
+      "link_edital_pdf": "https://support.google.com/google-cloud-higher-ed/answer/10724468?hl=en",
       "etapas": [],
       "verificado_em": "2026-12-07",
       "prorrogado": false,

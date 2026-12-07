@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — câmpus Alto Araguaia
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:almt-emendas-ploa-2027@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
@@ -27,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:almt-emendas-ploa-2027-etapa-1@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
@@ -47,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:almt-emendas-ploa-2027-etapa-2@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
@@ -69,8 +69,54 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:almt-emendas-ploa-2027-etapa-3@nicap.unemat.br
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
+ ) — Pareceres da CCJR e da CFAEO (calendário do DOE da ALMT de 04/12\, 
+ segundo o JB News)
+DESCRIPTION:Órgão: Assembleia Legislativa de MT\nValor: não informado no
+  edital\nEdital: https://mtagora.com.br/noticia/192392/almt-publica-calend
+ ario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emenda
+ s\nEtapa: Pareceres da CCJR e da CFAEO (calendário do DOE da ALMT de 04/1
+ 2\, segundo o JB News)
+URL:https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramit
+ acao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
+ LOA 1.144/2026) — Pareceres da CCJR e da CFAEO (calendário do DOE da AL
+ MT de 04/12\, segundo o JB News)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:almt-emendas-ploa-2027-etapa-4@nicap.unemat.br
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
+ ) — Segunda votação e redação final (calendário do DOE da ALMT de 0
+ 4/12\, segundo o JB News)
+DESCRIPTION:Órgão: Assembleia Legislativa de MT\nValor: não informado no
+  edital\nEdital: https://mtagora.com.br/noticia/192392/almt-publica-calend
+ ario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emenda
+ s\nEtapa: Segunda votação e redação final (calendário do DOE da ALMT 
+ de 04/12\, segundo o JB News)
+URL:https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramit
+ acao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
+ LOA 1.144/2026) — Segunda votação e redação final (calendário do DO
+ E da ALMT de 04/12\, segundo o JB News)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO
@@ -91,7 +137,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao-etapa-1@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO — 
@@ -113,7 +159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
@@ -132,7 +178,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
@@ -150,8 +196,29 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:energisa-mt-cpp-001-2026-etapa-2@nicap.unemat.br
+DTSTAMP:20261207T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
+ (CPP 001/2026\, PEE/ANEEL) — Resultado final dos selecionados
+DESCRIPTION:Órgão: Energisa\nValor: não informado no edital\nEdital: htt
+ ps://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-cha
+ mada-publica-para-selecao-de-projetos-de\nEtapa: Resultado final dos selec
+ ionados
+URL:https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-ab
+ re-chamada-publica-para-selecao-de-projetos-de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
+ a energética (CPP 001/2026\, PEE/ANEEL) — Resultado final dos seleciona
+ dos
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:capes-20-2026-apcn@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
@@ -171,7 +238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-20-2026-apcn-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
@@ -191,7 +258,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-20-2026-apcn-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
