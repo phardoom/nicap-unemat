@@ -6,6 +6,9 @@ import re
 from datetime import date, datetime, timedelta
 from typing import Any
 from urllib.parse import quote
+from zoneinfo import ZoneInfo
+
+FUSO_CUIABA = ZoneInfo("America/Cuiaba")
 
 SITE_PUBLICO = "https://phardoom.github.io/nicap-unemat"
 PRODID = "-//NICAP UNEMAT//Radar de prazos//PT"
@@ -208,6 +211,91 @@ def url_webcal(rel_ics: str, site: str = SITE_PUBLICO) -> str:
 
 def url_google_calendar(rel_ics: str, site: str = SITE_PUBLICO) -> str:
     return "https://calendar.google.com/calendar/r?cid=" + quote(url_webcal(rel_ics, site), safe="")
+
+
+def _texto_contrapartida(op: dict[str, Any]) -> str:
+    c = op.get("contrapartida")
+    if not c:
+        return "não informado no edital"
+    if isinstance(c, str):
+        return c
+    status = str(c.get("status") or "não informado")
+    detalhe = str(c.get("detalhe") or "")
+    if detalhe and detalhe != status:
+        return f"{status} — {detalhe}"
+    return status
+
+
+def _ficha_url(op: dict[str, Any], site: str = SITE_PUBLICO) -> str:
+    op_id = quote(str(op.get("id") or ""), safe="")
+    return f"{site.rstrip('/')}/radar.html#{op_id}"
+
+
+def _detalhes_google_agenda(op: dict[str, Any], site: str = SITE_PUBLICO) -> str:
+    linhas = [
+        f"Órgão: {op.get('orgao') or 'não informado no edital'}",
+        f"Valor por proposta: {_valor_texto(op)}",
+        f"Contrapartida: {_texto_contrapartida(op)}",
+        f"Proponente UNEMAT: {op.get('proponente_unemat') or 'não informado no edital'}",
+        f"Edital: {op.get('link_edital_pdf') or op.get('link_oficial') or ''}",
+        f"Ficha: {_ficha_url(op, site)}",
+    ]
+    etapas = [e for e in (op.get("etapas") or []) if isinstance(e, dict)]
+    if etapas:
+        linhas.append("")
+        linhas.append("Etapas:")
+        for etapa in etapas:
+            data = etapa.get("data") or "sem data"
+            nome = etapa.get("nome") or "Etapa"
+            linhas.append(f"- {data}: {nome}")
+    return "\n".join(linhas)
+
+
+def _datas_google_agenda(prazo: Any) -> tuple[str, bool] | None:
+    """Retorna (dates=…, timed). timed True inclui ctz=America/Cuiaba."""
+    if not prazo:
+        return None
+    texto = str(prazo).strip()
+    if not texto:
+        return None
+    if re.match(r"^\d{4}-\d{2}-\d{2}$", texto):
+        dia = date.fromisoformat(texto)
+        fim = dia + timedelta(days=1)
+        return f"{dia.strftime('%Y%m%d')}/{fim.strftime('%Y%m%d')}", False
+    if re.match(r"^\d{4}-\d{2}-\d{2}T", texto):
+        try:
+            dt = datetime.fromisoformat(texto)
+        except ValueError:
+            return None
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=FUSO_CUIABA)
+        local = dt.astimezone(FUSO_CUIABA)
+        fim = local + timedelta(hours=1)
+        return f"{local.strftime('%Y%m%dT%H%M%S')}/{fim.strftime('%Y%m%dT%H%M%S')}", True
+    return None
+
+
+def url_google_agenda_evento(op: dict[str, Any], site: str = SITE_PUBLICO) -> str | None:
+    """URL TEMPLATE do Google Agenda para o prazo de submissão, ou None se não houver prazo."""
+    if not op or op.get("fluxo_continuo"):
+        return None
+    datas = _datas_google_agenda(op.get("prazo"))
+    if not datas:
+        return None
+    dates, timed = datas
+    titulo = str(op.get("titulo") or op.get("id") or "Oportunidade NICAP")
+    location = str(op.get("orgao") or op.get("link_oficial") or op.get("link_edital_pdf") or "")
+    params = [
+        ("action", "TEMPLATE"),
+        ("text", titulo),
+        ("dates", dates),
+        ("details", _detalhes_google_agenda(op, site)),
+        ("location", location),
+    ]
+    if timed:
+        params.append(("ctz", "America/Cuiaba"))
+    query = "&".join(f"{k}={quote(str(v), safe='')}" for k, v in params)
+    return "https://calendar.google.com/calendar/render?" + query
 
 
 def validar_ics(texto: str) -> list[str]:

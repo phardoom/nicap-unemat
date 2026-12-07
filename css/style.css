@@ -532,9 +532,17 @@ a.btn-ghost:hover { background: var(--verde-claro); color: var(--verde-escuro); 
   color: var(--azul-bandeira);
 }
 .btn-ouro:hover { background: #f1cc4a; color: var(--azul-bandeira); }
-.btn:disabled {
+.btn:disabled,
+.btn:disabled:hover {
   opacity: 0.55;
   cursor: not-allowed;
+  pointer-events: none;
+}
+[data-tema="escuro"] .btn:disabled,
+[data-tema="escuro"] .btn:disabled:hover {
+  background: transparent;
+  color: #9bb5a4;
+  border-color: #4a7a58;
 }
 
 .filters {

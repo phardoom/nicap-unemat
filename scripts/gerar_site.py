@@ -49,12 +49,12 @@ def html_calendario(rel_ics: str) -> str:
         '<aside class="calendario-cta" aria-label="Assinar calendário de prazos">'
         '<div class="cta-row">'
         f'<a class="btn btn-primary" href="{html_escape(webcal)}">Assinar no calendário</a>'
-        f'<a class="btn btn-ghost" href="{html_escape(gcal)}" rel="noopener noreferrer" target="_blank">Google Calendar</a>'
+        f'<a class="btn btn-ghost" href="{html_escape(gcal)}" rel="noopener noreferrer" target="_blank">Assinar no Google Agenda</a>'
         f'<a class="btn btn-ghost" href="{html_escape("../../" + rel_ics)}">Baixar .ics</a>'
         "</div>"
         '<p class="ajuda-calendario">O feed traz um evento de dia inteiro por prazo e por etapa com data, '
         "com lembrete 7 dias antes. No Apple Calendar e no Outlook, use «Assinar no calendário». "
-        "No Google, use o botão correspondente. O endereço webcal aponta para "
+        "No Google, use «Assinar no Google Agenda». O endereço webcal aponta para "
         f"<code>{html_escape(ics_https)}</code>.</p>"
         "</aside>"
     )
@@ -70,13 +70,13 @@ def html_calendario_raiz() -> str:
         '<h2 class="section-title">Calendário de prazos</h2>'
         '<div class="cta-row">'
         f'<a class="btn btn-primary" href="{html_escape(webcal)}">Assinar no calendário</a>'
-        f'<a class="btn btn-ghost" href="{html_escape(gcal)}" rel="noopener noreferrer" target="_blank">Google Calendar</a>'
+        f'<a class="btn btn-ghost" href="{html_escape(gcal)}" rel="noopener noreferrer" target="_blank">Assinar no Google Agenda</a>'
         f'<a class="btn btn-ghost" href="{html_escape(rel)}">Baixar .ics</a>'
         "</div>"
         '<p class="ajuda-calendario">Assine o feed geral de prazos do radar. Há também um calendário por câmpus '
         "e por segmento nas páginas correspondentes. Cada prazo vira um evento de dia inteiro, "
         "com lembrete 7 dias antes. No Apple Calendar e no Outlook, use «Assinar no calendário». "
-        f"No Google, use o botão correspondente. URL: <code>{html_escape(ics_https)}</code>.</p>"
+        f"No Google, use «Assinar no Google Agenda». URL: <code>{html_escape(ics_https)}</code>.</p>"
         "</aside>"
     )
 
