@@ -94,12 +94,110 @@
       '<aside class="calendario-cta" aria-label="Assinar calendário de prazos">' +
         '<div class="cta-row">' +
           '<a class="btn btn-primary" href="' + escapeHtml(webcal) + '">Assinar no calendário</a>' +
-          '<a class="btn btn-ghost" href="' + escapeHtml(gcal) + '" rel="noopener noreferrer" target="_blank">Google Calendar</a>' +
+          '<a class="btn btn-ghost" href="' + escapeHtml(gcal) + '" rel="noopener noreferrer" target="_blank">Assinar no Google Agenda</a>' +
           '<a class="btn btn-ghost" href="' + escapeHtml(urlSite(rel)) + '">Baixar .ics</a>' +
         "</div>" +
-        '<p class="ajuda-calendario">O feed inclui os prazos e as etapas com data como eventos de dia inteiro, com lembrete 7 dias antes. No Apple Calendar e no Outlook, use «Assinar no calendário». No Google, use o botão correspondente.</p>' +
+        '<p class="ajuda-calendario">O feed inclui os prazos e as etapas com data como eventos de dia inteiro, com lembrete 7 dias antes. No Apple Calendar e no Outlook, use «Assinar no calendário». No Google, use «Assinar no Google Agenda».</p>' +
       "</aside>"
     );
+  }
+
+  function pad2(n) {
+    return String(n).padStart(2, "0");
+  }
+
+  function partesNoFuso(date, tz) {
+    var parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: tz || FUSO_PADRAO,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hourCycle: "h23",
+    }).formatToParts(date);
+    var mapa = {};
+    parts.forEach(function (p) {
+      mapa[p.type] = p.value;
+    });
+    return mapa;
+  }
+
+  function stampLocal(partes) {
+    return partes.year + partes.month + partes.day + "T" + partes.hour + partes.minute + partes.second;
+  }
+
+  function datasGoogleAgenda(prazo) {
+    if (!prazo) return null;
+    var texto = String(prazo).trim();
+    if (!texto) return null;
+    if (/^\d{4}-\d{2}-\d{2}$/.test(texto)) {
+      var p = texto.split("-");
+      var inicio = p[0] + p[1] + p[2];
+      var d = new Date(Date.UTC(Number(p[0]), Number(p[1]) - 1, Number(p[2]) + 1));
+      var fim = String(d.getUTCFullYear()) + pad2(d.getUTCMonth() + 1) + pad2(d.getUTCDate());
+      return { dates: inicio + "/" + fim, timed: false };
+    }
+    if (!/^\d{4}-\d{2}-\d{2}T/.test(texto)) return null;
+    var data = new Date(texto);
+    if (isNaN(data.getTime())) return null;
+    var ini = stampLocal(partesNoFuso(data, FUSO_PADRAO));
+    var fim = stampLocal(partesNoFuso(new Date(data.getTime() + 3600000), FUSO_PADRAO));
+    return { dates: ini + "/" + fim, timed: true };
+  }
+
+  function detalhesGoogleAgenda(op) {
+    var valor = valorFicha(op);
+    var contrapartida = contrapartidaFicha(op);
+    var edital = (op && (op.link_edital_pdf || op.link_oficial)) || "";
+    var ficha = SITE_URL + "/radar.html#" + encodeURIComponent((op && op.id) || "");
+    var linhas = [
+      "Órgão: " + ((op && op.orgao) || "não informado no edital"),
+      "Valor por proposta: " + valor,
+      "Contrapartida: " + contrapartida,
+      "Proponente UNEMAT: " + ((op && op.proponente_unemat) || "não informado no edital"),
+      "Edital: " + edital,
+      "Ficha: " + ficha,
+    ];
+    var etapas = (op && op.etapas) || [];
+    if (etapas.length) {
+      linhas.push("");
+      linhas.push("Etapas:");
+      etapas.forEach(function (e) {
+        if (!e) return;
+        linhas.push("- " + (e.data || "sem data") + ": " + (e.nome || "Etapa"));
+      });
+    }
+    return linhas.join("\n");
+  }
+
+  function urlGoogleAgendaEvento(op) {
+    if (!op || op.fluxo_continuo) return null;
+    var datas = datasGoogleAgenda(op.prazo);
+    if (!datas) return null;
+    var titulo = op.titulo || op.id || "Oportunidade NICAP";
+    var location = op.orgao || op.link_oficial || op.link_edital_pdf || "";
+    var params = [
+      ["action", "TEMPLATE"],
+      ["text", titulo],
+      ["dates", datas.dates],
+      ["details", detalhesGoogleAgenda(op)],
+      ["location", location],
+    ];
+    if (datas.timed) params.push(["ctz", FUSO_PADRAO]);
+    var query = params.map(function (par) {
+      return par[0] + "=" + encodeURIComponent(par[1]);
+    }).join("&");
+    return "https://calendar.google.com/calendar/render?" + query;
+  }
+
+  function htmlBotaoGoogleAgenda(op) {
+    var url = urlGoogleAgendaEvento(op);
+    if (!url) {
+      return '<button type="button" class="btn btn-ghost" disabled title="prazo a confirmar" aria-label="Adicionar ao Google Agenda (prazo a confirmar)">Adicionar ao Google Agenda</button>';
+    }
+    return '<a class="btn btn-ghost" href="' + escapeHtml(url) + '" rel="noopener noreferrer" target="_blank">Adicionar ao Google Agenda</a>';
   }
 
   function dataNoFuso(date, tz) {
@@ -354,6 +452,7 @@
         '<p class="card-actions">' +
           '<button type="button" class="btn btn-ghost" data-detalhe="' + escapeHtml(op.id) + '">Ver detalhe</button>' +
           '<a class="btn btn-primary" href="' + escapeHtml(op.link_oficial) + '" rel="noopener noreferrer" target="_blank">Link oficial</a>' +
+          htmlBotaoGoogleAgenda(op) +
           (opcoes.verRadar ? '<a class="btn btn-ghost" href="' + urlSite("radar.html#" + encodeURIComponent(op.id)) + '">Ver no radar</a>' : "") +
         "</p>" +
       "</article>"
@@ -396,6 +495,7 @@
         '<p class="card-actions">' +
           '<a class="btn btn-primary" href="' + escapeHtml(pdf) + '" rel="noopener noreferrer" target="_blank">Abrir edital (PDF)</a>' +
           '<a class="btn btn-ghost" href="' + escapeHtml(op.link_oficial) + '" rel="noopener noreferrer" target="_blank">Página oficial</a>' +
+          htmlBotaoGoogleAgenda(op) +
           '<a class="btn btn-ghost" href="' + urlSite("radar.html#" + encodeURIComponent(op.id)) + '">Abrir no radar</a>' +
         "</p>" +
       "</div>"
@@ -622,6 +722,8 @@
     formatarDataCurta: formatarDataCurta,
     urlSite: urlSite,
     htmlCalendario: htmlCalendario,
+    urlGoogleAgendaEvento: urlGoogleAgendaEvento,
+    htmlBotaoGoogleAgenda: htmlBotaoGoogleAgenda,
     campusTexto: campusTexto,
     statusVerificacao: statusVerificacao,
     escapeHtml: escapeHtml,
