@@ -117,8 +117,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao@nicap.unemat.br
 DTSTAMP:20261207T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO
 DESCRIPTION:Órgão: CNPq / Petrobras\nValor: não informado no edital (or
  çamento global R$ 30\,24 milhões em bolsas ATP-B\, três ciclos de 36 me
@@ -138,22 +138,24 @@ END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao-etapa-1@nicap.unemat.br
 DTSTAMP:20261207T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO — 
- Submissão da proposta
+ Submissão da proposta (Retificação 01\; prazo original 08/12/2026)
 DESCRIPTION:Órgão: CNPq / Petrobras\nValor: não informado no edital (or
  çamento global R$ 30\,24 milhões em bolsas ATP-B\, três ciclos de 36 me
  ses)\nEdital: https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/cha
  madas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projeto
- inspirAO_2825317.pdf\nEtapa: Submissão da proposta
+ inspirAO_2825317.pdf\nEtapa: Submissão da proposta (Retificação 01\; pr
+ azo original 08/12/2026)
 URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
  chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_28
  25317.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto Ins
- pirAÇÃO — Submissão da proposta
+ pirAÇÃO — Submissão da proposta (Retificação 01\; prazo original 08
+ /12/2026)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
