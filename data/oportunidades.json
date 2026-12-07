@@ -2520,6 +2520,10 @@
       {
         "data": "2026-12-07",
         "descricao": "Rodada das 12h (lote 3): reverificados CNPq 31, Finep COOPERAMAIS, Desafios da Amazônia, Energisa CPP 001/2026 e CAPES APCN (prazos mantidos); ALMT segue com fim das emendas em 07/12/2026 (a confirmar na fonte oficial); varredura dos 30 portais do lote 3. Nova oportunidade: Google Cloud research credits (fluxo contínuo)."
+      },
+      {
+        "data": "2026-12-07",
+        "descricao": "Rodada das 18h (lote 5 + portais de prioridade 'Muito alta'): a Retificação 01 da CNPq/Petrobras 31/2026 (Projeto InspirAÇÃO) prorrogou a submissão de 08/12/2026 para 15/01/2027; Finep COOPERAMAIS e Desafios da Amazônia mantêm 08/12/2026 e a Energisa CPP 001/2026 mantém 09/12/2026; ALMT segue com fim das emendas em 07/12/2026 (a confirmar na fonte oficial) e TJMT Barra do Garças segue a confirmar no DJE. Varredura dos 29 portais do lote 5 e dos 14 de prioridade 'Muito alta', incluindo a API do Transferegov (programas de 2026 para entes estaduais de MT), sem oportunidade nova aberta e aderente."
       }
     ],
     "rodizio": {
@@ -2722,14 +2726,14 @@
         "Nova Mutum"
       ],
       "valor_texto": "R$ 30,24 mi global (bolsas ATP-B, três ciclos de 36 meses)",
-      "prazo": "2026-12-08T23:59:00-03:00",
-      "prazo_texto": "08/12/2026, 23h59 (horário de Brasília)",
+      "prazo": "2027-01-15T23:59:00-03:00",
+      "prazo_texto": "15/01/2027, 23h59 (horário de Brasília) = 22h59 em Cuiabá, conforme a Retificação 01 (assinada em 04/12/2026; o horário limite de 23h59 de Brasília é o do item 7.2 da chamada). O quadro \"Inscrições\" da página do CNPq ainda mostra 26/10/2026 a 08/12/2026.",
       "elegibilidade": "IES/ICT elegível. Proponente é o(a) Pró-Reitor(a) de Extensão ou indicado(a) por ofício (Anexo II). Exige indicar escolas parceiras.",
       "prioridade": "Muito alta",
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamada-publica-cnpq-N-31-2026",
-      "resumo": "Chamada institucional de bolsas para jovens negras do ensino médio, apresentada pela Pró-Reitoria de Extensão. O orçamento global é de R$ 30,24 milhões, com prazo em 08/12/2026.",
-      "data_atualizacao": "2026-12-04",
+      "resumo": "Chamada institucional de bolsas para jovens negras do ensino médio, apresentada pela Pró-Reitoria de Extensão. O orçamento global é de R$ 30,24 milhões, com prazo prorrogado para 15/01/2027 pela Retificação 01 (prazo original 08/12/2026).",
+      "data_atualizacao": "2026-12-07",
       "bloco": "radar_inicial",
       "fluxo_continuo": false,
       "valor_por_proposta": {
@@ -2745,25 +2749,25 @@
       "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-31-2026/chamadapublica31_2026_CNPq_Petrobras_projetoinspirAO_2825317.pdf",
       "etapas": [
         {
-          "nome": "Submissão da proposta",
-          "data": "2026-12-08"
+          "nome": "Submissão da proposta (Retificação 01; prazo original 08/12/2026)",
+          "data": "2027-01-15"
         },
         {
-          "nome": "Julgamento (janeiro de 2027)",
+          "nome": "Julgamento das propostas (janeiro de 2027)",
           "data": null
         },
         {
-          "nome": "Resultado final (fevereiro de 2027)",
+          "nome": "Resultado preliminar e resultado final (fevereiro de 2027)",
           "data": null
         },
         {
-          "nome": "Implementação (março de 2027)",
+          "nome": "Implementação das bolsas (março de 2027)",
           "data": null
         }
       ],
       "verificado_em": "2026-12-07",
-      "prorrogado": false,
-      "prazo_original": null
+      "prorrogado": true,
+      "prazo_original": "2026-12-08T23:59:00-03:00"
     },
     {
       "id": "finep-cooperamais-tecnologia-ict",
