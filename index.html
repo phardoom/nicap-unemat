@@ -10,7 +10,7 @@
   <meta property="og:image" content="https://phardoom.github.io/nicap-unemat/assets/brasao-unemat.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script>
     (function () {
@@ -30,7 +30,6 @@
     <section class="hero">
       <div class="wrap">
         <div class="hero-copy">
-          <p class="kicker">Universidade do Estado de Mato Grosso</p>
           <h1>Prospectar, articular e conectar a UNEMAT a recursos externos.</h1>
           <p class="lede">O NICAP — Núcleo de Inteligência e Captação de Recursos — prospecta, identifica, analisa e articula oportunidades de financiamento externo, conectando as potencialidades institucionais da UNEMAT às demandas da sociedade e às políticas públicas regionais, estaduais, nacionais e internacionais.</p>
           <p class="hero-meta">
@@ -38,28 +37,25 @@
           </p>
           <div class="cta-row">
             <a class="btn btn-primary" href="radar.html">Abrir o radar</a>
+            <a class="btn btn-secondary" href="index.html#calendario-cta">Prazos e agenda</a>
             <a class="btn btn-ghost" href="https://t.me/NicapUnemat_bot" rel="noopener noreferrer" target="_blank">Receber alertas no Telegram</a>
           </div>
+          <ul class="indicadores" aria-label="Indicadores deste radar">
+            <li><b id="stat-ops">—</b><span>oportunidades abertas</span></li>
+            <li><b id="stat-proximos">—</b><span>prazos nos próximos 7 dias</span></li>
+            <li><b id="stat-portais">—</b><span>fontes monitoradas</span></li>
+            <li><b id="stat-atualizacao">—</b><span>última atualização</span></li>
+          </ul>
         </div>
-      </div>
-      <div class="wrap">
-        <section class="stats" aria-label="Números deste radar">
-          <div class="stat"><b id="stat-ops">—</b><span>oportunidades abertas</span></div>
-          <div class="stat stat-destaque"><b id="stat-proximos">—</b><span>vencem em breve</span></div>
-          <div class="stat"><b id="stat-portais">—</b><span>portais monitorados</span></div>
-          <div class="stat"><b id="stat-confirmar">—</b><span>a confirmar na fonte</span></div>
-          <div class="stat"><b id="stat-segmentos">—</b><span>segmentos estratégicos</span></div>
-          <div class="stat"><b id="stat-campus">—</b><span>câmpus com vocações</span></div>
-        </section>
       </div>
     </section>
     <div class="wrap">
       <div class="vence-head">
-        <h2 class="section-title">Vence em breve</h2>
+        <h2 class="section-title">Prazos que vencem em breve</h2>
         <a href="radar.html?prazo=urgentes">Ver todos os prazos urgentes</a>
       </div>
       <p class="section-lead">Chamadas que encerram hoje ou nos próximos 7 dias, no fuso de Mato Grosso. Toque em <strong>Ver detalhe</strong> para o papel da UNEMAT, câmpus e o resumo completo.</p>
-      <div id="vence-em-breve" class="faixa-cards"></div>
+      <div id="vence-em-breve" class="grid grid-2"></div>
       <h2 class="section-title">Destaques do radar</h2>
       <p class="section-lead">Itens ordenados pela data de encerramento. O selo <strong>A confirmar</strong> indica checagem pendente na fonte oficial. Ouro marca prazos próximos; vermelho, o que vence hoje.</p>
       <div id="destaques" class="grid grid-2"></div>
@@ -67,7 +63,7 @@
         <h2 class="section-title">Calendário de prazos</h2>
         <div class="cta-row">
           <a class="btn btn-primary" href="webcal://phardoom.github.io/nicap-unemat/calendarios/prazos.ics">Assinar no calendário</a>
-          <a class="btn btn-ghost" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fphardoom.github.io%2Fnicap-unemat%2Fcalendarios%2Fprazos.ics" rel="noopener noreferrer" target="_blank">Assinar no Google Agenda</a>
+          <a class="btn btn-secondary" href="https://calendar.google.com/calendar/r?cid=webcal%3A%2F%2Fphardoom.github.io%2Fnicap-unemat%2Fcalendarios%2Fprazos.ics" rel="noopener noreferrer" target="_blank">Assinar no Google Agenda</a>
           <a class="btn btn-ghost" href="calendarios/prazos.ics">Baixar .ics</a>
         </div>
         <p class="ajuda-calendario">Assine o feed geral de prazos do radar. Há também um calendário por câmpus e por segmento nas páginas correspondentes. Cada prazo vira um evento de dia inteiro, com lembrete 7 dias antes. No Apple Calendar e no Outlook, use «Assinar no calendário». No Google, use «Assinar no Google Agenda».</p>

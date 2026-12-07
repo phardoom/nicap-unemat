@@ -49,7 +49,7 @@ def html_calendario(rel_ics: str) -> str:
         '<aside class="calendario-cta" aria-label="Assinar calendário de prazos">'
         '<div class="cta-row">'
         f'<a class="btn btn-primary" href="{html_escape(webcal)}">Assinar no calendário</a>'
-        f'<a class="btn btn-ghost" href="{html_escape(gcal)}" rel="noopener noreferrer" target="_blank">Assinar no Google Agenda</a>'
+        f'<a class="btn btn-secondary" href="{html_escape(gcal)}" rel="noopener noreferrer" target="_blank">Assinar no Google Agenda</a>'
         f'<a class="btn btn-ghost" href="{html_escape("../../" + rel_ics)}">Baixar .ics</a>'
         "</div>"
         '<p class="ajuda-calendario">O feed traz um evento de dia inteiro por prazo e por etapa com data, '
@@ -70,7 +70,7 @@ def html_calendario_raiz() -> str:
         '<h2 class="section-title">Calendário de prazos</h2>'
         '<div class="cta-row">'
         f'<a class="btn btn-primary" href="{html_escape(webcal)}">Assinar no calendário</a>'
-        f'<a class="btn btn-ghost" href="{html_escape(gcal)}" rel="noopener noreferrer" target="_blank">Assinar no Google Agenda</a>'
+        f'<a class="btn btn-secondary" href="{html_escape(gcal)}" rel="noopener noreferrer" target="_blank">Assinar no Google Agenda</a>'
         f'<a class="btn btn-ghost" href="{html_escape(rel)}">Baixar .ics</a>'
         "</div>"
         '<p class="ajuda-calendario">Assine o feed geral de prazos do radar. Há também um calendário por câmpus '
@@ -79,6 +79,12 @@ def html_calendario_raiz() -> str:
         f"No Google, use «Assinar no Google Agenda». URL: <code>{html_escape(ics_https)}</code>.</p>"
         "</aside>"
     )
+
+
+FONTE_GOOGLE = (
+    "https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400"
+    "&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap"
+)
 
 
 def pagina_html(
@@ -119,7 +125,7 @@ def pagina_html(
   <meta property="og:locale" content="pt_BR">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link href="{FONTE_GOOGLE}" rel="stylesheet">
   <link rel="stylesheet" href="../../css/style.css">
   <script>
     (function () {{
@@ -135,15 +141,21 @@ def pagina_html(
 <body>
   <div data-nicap-header></div>
   <main id="conteudo" class="wrap">
+    <nav aria-label="Migalha de pão">
+      <ol class="migalha">
+        <li><a href="../../index.html">Início</a></li>
+        <li><a href="../../{tipo if tipo == "campus" else "segmentos"}.html">{"Câmpus" if tipo == "campus" else "Segmentos"}</a></li>
+        <li aria-current="page">{html_escape(nome)}</li>
+      </ol>
+    </nav>
     <header class="page-head">
-      <p class="kicker">{html_escape(kicker)}</p>
       <h1>{html_escape(h1)}</h1>
       <p>{html_escape(lead)}</p>
       <p class="contagem-filtro" id="contagem-filtro">Carregando oportunidades…</p>
     </header>
     {html_calendario(rel_ics)}
     <div id="lista-filtro" class="grid grid-2"></div>
-    <p class="nota">Lista filtrada a partir de <code>data/oportunidades.json</code>. Os selos «Verificado em» referem-se à última checagem na fonte oficial.</p>
+    <p class="nota">Os selos «Verificado em» referem-se à última checagem na fonte oficial.</p>
   </main>
   <div data-nicap-footer></div>
   <script src="../../js/config.js"></script>
@@ -203,7 +215,7 @@ def gerar_paginas(dados: dict) -> None:
         slug = slugify(seg["nome"])
         lead = (
             f"Segmento estratégico {seg['numero']} do radar NICAP: {seg['nome']}. "
-            "Classificação a partir dos metadados institucionais em data/oportunidades.json."
+            "Classificação a partir dos metadados institucionais do radar."
         )
         n = sum(
             1

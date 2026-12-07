@@ -9,7 +9,7 @@
   <link rel="apple-touch-icon" href="assets/brasao-unemat.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
   <script>
     (function () {
@@ -25,8 +25,13 @@
 <body>
   <div data-nicap-header></div>
   <main id="conteudo" class="wrap">
+    <nav aria-label="Migalha de pão">
+      <ol class="migalha">
+        <li><a href="index.html">Início</a></li>
+        <li aria-current="page">Fontes</li>
+      </ol>
+    </nav>
     <header class="page-head">
-      <p class="kicker">Prospecção</p>
       <h1>Fontes e portais monitorados</h1>
       <p>Oito grupos de fontes alimentam o radar — agências de fomento, governos, fundos, setor privado, organismos internacionais, recursos parlamentares e o Poder Judiciário e Ministério Público — junto com os portais temáticos varridos nesta atualização e as lacunas ainda abertas. Use os chips para ir direto a um grupo temático.</p>
     </header>
@@ -35,7 +40,7 @@
     <h2 class="section-title">Portais temáticos</h2>
     <p class="section-lead" id="meta-portais">Portais agrupados por grupo temático, com idioma, prioridade, lote e status de carga (carregou, parcial ou não carregou).</p>
     <nav id="toc-blocos" class="chip-row toc-blocos" aria-label="Grupos temáticos"></nav>
-    <form class="filters" aria-label="Filtro de portais temáticos" onsubmit="return false">
+    <form class="filters filters-inline" aria-label="Filtro de portais temáticos" onsubmit="return false">
       <label>Grupo temático
         <select id="filtro-bloco"></select>
       </label>

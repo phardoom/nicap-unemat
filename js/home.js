@@ -1,5 +1,16 @@
 (function () {
   var root = document.getElementById("conteudo");
+
+  function setText(id, valor) {
+    var el = document.getElementById(id);
+    if (el) el.textContent = valor;
+  }
+
+  function setHtml(id, html) {
+    var el = document.getElementById(id);
+    if (el) el.innerHTML = html;
+  }
+
   NICAP.carregarDados()
     .then(function (dados) {
       NICAP.iniciarLayout(dados);
@@ -17,32 +28,30 @@
       if (!faixa.length) {
         faixa = NICAP.ordenarPorPrazo(abertas, agora).slice(0, 6);
       }
-      document.getElementById("vence-em-breve").innerHTML = faixa.length
+      setHtml("vence-em-breve", faixa.length
         ? faixa.map(function (op) {
             return NICAP.cartaoOportunidade(op, agora, { faixa: true });
           }).join("")
-        : "<p>Nenhum prazo urgente no momento.</p>";
+        : "<p>Nenhum prazo urgente no momento.</p>");
       var cards = urgentes.slice(0, 6).map(function (op) {
         return NICAP.cartaoOportunidade(op, agora, { compacto: true, verRadar: true });
       }).join("");
-      document.getElementById("data-atualizacao").textContent = NICAP.formatarDataISO(meta.data_referencia);
-      document.getElementById("stat-ops").textContent = String(meta.contagens.oportunidades);
-      document.getElementById("stat-proximos").textContent = String(proximos.length);
-      document.getElementById("stat-confirmar").textContent = String(meta.contagens.oportunidades_a_confirmar);
-      document.getElementById("stat-segmentos").textContent = String(meta.contagens.segmentos);
-      document.getElementById("stat-campus").textContent = String(meta.contagens.campus);
-      var statPortais = document.getElementById("stat-portais");
-      if (statPortais) statPortais.textContent = String(meta.contagens.portais_monitorados);
-      document.getElementById("destaques").innerHTML = cards || "<p>Nenhum prazo urgente no momento.</p>";
-      document.getElementById("indice-campus").innerHTML = (meta.campus || []).map(function (campus) {
+      var dataRef = NICAP.formatarDataISO(meta.data_referencia);
+      setText("data-atualizacao", dataRef);
+      setText("stat-ops", String(meta.contagens.oportunidades));
+      setText("stat-proximos", String(proximos.length));
+      setText("stat-portais", String(meta.contagens.portais_monitorados));
+      setText("stat-atualizacao", NICAP.formatarDataCurta(meta.data_referencia) || dataRef);
+      setHtml("destaques", cards || "<p>Nenhum prazo urgente no momento.</p>");
+      setHtml("indice-campus", (meta.campus || []).map(function (campus) {
         return '<a class="chip chip-nav" href="' + NICAP.urlSite("campus/" + NICAP.slugify(campus.nome) + "/") + '">' +
           NICAP.escapeHtml(campus.nome) + "</a>";
-      }).join("");
-      document.getElementById("indice-segmentos").innerHTML = (meta.segmentos || []).map(function (seg) {
+      }).join(""));
+      setHtml("indice-segmentos", (meta.segmentos || []).map(function (seg) {
         return '<a class="chip chip-nav" href="' + NICAP.urlSite("segmento/" + NICAP.slugify(seg.nome) + "/") + '">' +
           NICAP.escapeHtml(seg.numero + ". " + seg.nome) + "</a>";
-      }).join("");
-      document.getElementById("nota-prazos").textContent = meta.nota_prazos || "";
+      }).join(""));
+      setText("nota-prazos", meta.nota_prazos || "");
     })
     .catch(function (erro) {
       NICAP.iniciarLayout();
