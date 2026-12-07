@@ -206,6 +206,7 @@ class TestDadosRadar(unittest.TestCase):
             "fontes.html",
             "newsletter.html",
             "404.html",
+            "sobre.html",
         ]
         for nome in paginas:
             html = (ROOT / nome).read_text(encoding="utf-8")
