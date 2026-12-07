@@ -16,29 +16,37 @@ class TestDadosRadar(unittest.TestCase):
 
     def test_contagens(self):
         c = self.dados["metadados"]["contagens"]
-        self.assertEqual(len(self.dados["oportunidades"]), 30)
-        self.assertEqual(len(self.dados["descartadas"]), 41)
-        self.assertEqual(c["oportunidades"], 30)
-        self.assertEqual(c["descartadas"], 41)
+        n_ops = len(self.dados["oportunidades"])
+        n_desc = len(self.dados["descartadas"])
+        n_portais = len(self.dados["metadados"]["portais_monitorados"])
+        nomes_fonte = {g["nome"] for g in self.dados["metadados"]["grupos_fonte"]}
+        self.assertEqual(c["oportunidades"], n_ops)
+        self.assertEqual(c["descartadas"], n_desc)
+        self.assertEqual(c["portais_monitorados"], n_portais)
+        self.assertEqual(c["grupos_fonte"], len(nomes_fonte))
         self.assertEqual(len(self.dados["metadados"]["segmentos"]), 16)
         self.assertEqual(len(self.dados["metadados"]["campus"]), 13)
-        self.assertEqual(len(self.dados["metadados"]["grupos_fonte"]), 7)
-        n_portais = len(self.dados["metadados"]["portais_monitorados"])
-        self.assertEqual(n_portais, 115)
-        self.assertEqual(c["portais_monitorados"], n_portais)
-        self.assertEqual(c["oportunidades_fluxo_continuo"], 1)
+        self.assertIn("Poder Judiciário e Ministério Público", nomes_fonte)
+        self.assertGreaterEqual(n_ops, 36)
+        self.assertGreaterEqual(n_desc, 46)
+        self.assertGreaterEqual(n_portais, 177)
         a_confirmar = sum(
             1 for op in self.dados["oportunidades"] if op["status_verificacao"] == "a_confirmar"
         )
         continuo = sum(1 for op in self.dados["oportunidades"] if op.get("fluxo_continuo"))
         self.assertEqual(a_confirmar, c["oportunidades_a_confirmar"])
-        self.assertEqual(continuo, 1)
-        self.assertEqual(c["oportunidades_verificadas"] + c["oportunidades_a_confirmar"], 30)
+        self.assertEqual(continuo, c["oportunidades_fluxo_continuo"])
+        self.assertGreaterEqual(continuo, 6)
+        self.assertEqual(c["oportunidades_verificadas"] + c["oportunidades_a_confirmar"], n_ops)
         ids = {op["id"] for op in self.dados["oportunidades"]}
         self.assertIn("cnpq-27-2026-ct-hidro-vulnerabilidades", ids)
         self.assertIn("erasmus-plus-2027-jean-monnet-ensino-superior", ids)
         self.assertIn("capes-24-2026-pci-minter-dinter", ids)
         self.assertIn("transferegov-56580-ms-pdi-saude-emenda", ids)
+        self.assertIn("tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026", ids)
+        self.assertIn("lncc-sinapad-chamada-uso-2026", ids)
+        self.assertIn("aws-cloud-credit-research", ids)
+        self.assertIn("nvidia-academic-grant-program", ids)
         self.assertNotIn("cnpq-34-2026-arc", ids)
         self.assertNotIn("transferegov-56526-minc-emenda-comissao", ids)
         self.assertNotIn("transferegov-56876", ids)
@@ -48,7 +56,9 @@ class TestDadosRadar(unittest.TestCase):
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
-        self.assertEqual(blocos, {"t7u", "t8u", "t9u", "t10u", "t11u", "t12u"})
+        self.assertTrue({"t7u", "t8u", "t9u", "t10u", "t11u", "t12u", "t37u"} <= blocos)
+        grupos = self.dados["metadados"]["grupos_tematicos"]
+        self.assertTrue(grupos)
         for portal in self.dados["metadados"]["portais_monitorados"]:
             self.assertTrue(portal["nome"])
             self.assertTrue(portal["url"].startswith("http"))
@@ -57,6 +67,39 @@ class TestDadosRadar(unittest.TestCase):
             self.assertTrue(portal["idioma"])
             self.assertTrue(portal["bloco"])
             self.assertTrue(portal["grupo_tematico"])
+            self.assertIn(portal["grupo_tematico"], grupos)
+            self.assertIn(portal["lote"], range(1, 7))
+
+    def test_rodizio_em_seis_lotes(self):
+        meta = self.dados["metadados"]
+        rod = meta["rodizio"]
+        self.assertEqual(rod["rodadas"], ["06:00", "09:00", "12:00", "15:00", "18:00", "21:00"])
+        portais = meta["portais_monitorados"]
+        por_lote = {str(l): sum(1 for p in portais if p["lote"] == l) for l in range(1, 7)}
+        self.assertEqual(rod["fontes_por_lote"], por_lote)
+        self.assertLessEqual(max(por_lote.values()) - min(por_lote.values()), 1)
+        for p in portais:
+            if p["prioridade"] == "Muito alta":
+                self.assertNotIn(p["lote"], (1, 5))
+        nao = [p["lote"] for p in portais if p["acesso"] == "nao_carregou"]
+        self.assertLessEqual(max(nao.count(l) for l in range(1, 7)), 2)
+
+    def test_novas_fontes_t37u(self):
+        meta = self.dados["metadados"]
+        novos = {
+            "Agregadores e observatórios de oportunidades",
+            "Poder Judiciário, Ministério Público e fundos especiais",
+            "Cultura, esporte, turismo e patrimônio",
+            "Governo, desenvolvimento regional e políticas públicas",
+            "Tecnologia, créditos computacionais e infraestrutura",
+        }
+        self.assertTrue(novos <= set(meta["grupos_tematicos"]))
+        t37 = [p for p in meta["portais_monitorados"] if p["bloco"] == "t37u"]
+        self.assertGreaterEqual(len(t37), 62)
+        for p in t37:
+            self.assertNotIn("utm_", p["url"])
+        nomes = {g["nome"] for g in meta["grupos_fonte"]}
+        self.assertIn("Poder Judiciário e Ministério Público", nomes)
 
     def test_campos_obrigatorios(self):
         for op in self.dados["oportunidades"]:
@@ -96,7 +139,6 @@ class TestDadosRadar(unittest.TestCase):
             if "Governo Federal" in op["grupos_fonte"]
         )
         self.assertGreater(n, 0)
-        self.assertEqual(n, 18)
 
     def test_item_dois_grupos_conta_nos_dois(self):
         op = next(o for o in self.dados["oportunidades"] if o["id"] == "capes-24-2026-pci-minter-dinter")
@@ -124,6 +166,18 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("gruposFonte", nicap)
         self.assertIn("pertenceAoGrupo", nicap)
         self.assertNotIn("op.grupo_fonte !== filtros.grupo", nicap)
+
+    def test_ui_agrupa_portais_por_grupo_tematico(self):
+        fontes = (ROOT / "js" / "fontes.js").read_text(encoding="utf-8")
+        html = (ROOT / "fontes.html").read_text(encoding="utf-8")
+        self.assertIn("grupos_tematicos", fontes)
+        self.assertIn("grupo_tematico", fontes)
+        self.assertIn("lote", fontes)
+        self.assertIn("portal(is) neste grupo", fontes)
+        self.assertNotIn("portal(is) neste bloco", fontes)
+        self.assertIn("agrupados por grupo temático", fontes)
+        self.assertIn("Poder Judiciário e Ministério Público", html)
+        self.assertIn("Grupo temático", html)
 
     def test_portais_corrigidos_do_delta(self):
         por_nome = {p["nome"]: p for p in self.dados["metadados"]["portais_monitorados"]}

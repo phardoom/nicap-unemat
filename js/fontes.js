@@ -16,6 +16,7 @@
         '<p class="portal-meta">' +
           '<span class="badge badge-idioma">' + NICAP.escapeHtml(idioma || "—") + "</span> " +
           '<span class="badge">' + NICAP.escapeHtml(p.bloco) + "</span>" +
+          (p.lote ? ' <span class="badge" title="Rodada diária de varredura">lote ' + NICAP.escapeHtml(String(p.lote)) + "</span>" : "") +
         "</p>" +
         "<p>" + NICAP.escapeHtml(p.observacao || "") + "</p>" +
         '<p><a href="' + NICAP.escapeHtml(p.url) + '" rel="noopener noreferrer" target="_blank">Abrir portal</a></p>' +
@@ -23,41 +24,58 @@
     );
   }
 
+  function gruposTematicos(dados) {
+    var nomes = (dados.metadados && dados.metadados.grupos_tematicos) || [];
+    if (nomes.length) return nomes.slice();
+    var vistos = {};
+    (dados.metadados.portais_monitorados || []).forEach(function (p) {
+      if (p.grupo_tematico && !vistos[p.grupo_tematico]) {
+        vistos[p.grupo_tematico] = true;
+        nomes.push(p.grupo_tematico);
+      }
+    });
+    return nomes;
+  }
+
+  function idGrupoTematico(nome) {
+    return "grupo-" + NICAP.slugify(nome);
+  }
+
   function renderToc(dados, filtro) {
-    var blocos = NICAP.blocosTematicos(dados.metadados);
-    document.getElementById("toc-blocos").innerHTML = blocos.map(function (bloco) {
-      var ativo = filtro === bloco.bloco ? " is-ativo" : "";
-      var current = filtro === bloco.bloco ? ' aria-current="true"' : "";
-      return '<a class="chip-nav' + ativo + '" href="#bloco-' + NICAP.escapeHtml(bloco.bloco) + '"' + current +
-        ' data-bloco="' + NICAP.escapeHtml(bloco.bloco) + '">' +
-        NICAP.escapeHtml(bloco.bloco) + " · " + NICAP.escapeHtml(bloco.nome) + "</a>";
+    var grupos = gruposTematicos(dados);
+    var portais = dados.metadados.portais_monitorados || [];
+    document.getElementById("toc-blocos").innerHTML = grupos.map(function (nome) {
+      var n = portais.filter(function (p) { return p.grupo_tematico === nome; }).length;
+      var ativo = filtro === nome ? " is-ativo" : "";
+      var current = filtro === nome ? ' aria-current="true"' : "";
+      return '<a class="chip-nav' + ativo + '" href="#' + idGrupoTematico(nome) + '"' + current +
+        ' data-grupo-tematico="' + NICAP.escapeHtml(nome) + '">' +
+        NICAP.escapeHtml(nome) + " · " + n + "</a>";
     }).join("");
   }
 
   function renderPortais(dados) {
     var filtro = document.getElementById("filtro-bloco").value;
-    var blocos = NICAP.blocosTematicos(dados.metadados);
+    var grupos = gruposTematicos(dados);
     var portais = dados.metadados.portais_monitorados || [];
     renderToc(dados, filtro);
-    var html = blocos.map(function (bloco) {
-      if (filtro && filtro !== bloco.bloco) return "";
-      var itens = portais.filter(function (p) {
-        return NICAP.blocosDe(p.bloco).indexOf(bloco.bloco) !== -1;
-      });
+    var html = grupos.map(function (nome) {
+      if (filtro && filtro !== nome) return "";
+      var itens = portais.filter(function (p) { return p.grupo_tematico === nome; });
       if (!itens.length) return "";
       return (
-        '<section class="bloco-portais" id="bloco-' + NICAP.escapeHtml(bloco.bloco) + '">' +
-          "<h3>" + NICAP.escapeHtml(bloco.nome) + " <span class='badge'>" + NICAP.escapeHtml(bloco.bloco) + "</span></h3>" +
-          "<p class='section-lead'>" + itens.length + " portal(is) neste bloco.</p>" +
+        '<section class="bloco-portais" id="' + idGrupoTematico(nome) + '">' +
+          "<h3>" + NICAP.escapeHtml(nome) + " <span class='badge'>" + itens.length + "</span></h3>" +
+          "<p class='section-lead'>" + itens.length + " portal(is) neste grupo.</p>" +
           '<div class="grid grid-3">' + itens.map(cartaoPortal).join("") + "</div>" +
         "</section>"
       );
     }).join("");
     document.getElementById("lista-portais").innerHTML = html ||
-      '<p class="aviso aviso-info">Nenhum portal neste bloco nesta atualização.</p>';
+      '<p class="aviso aviso-info">Nenhum portal neste grupo nesta atualização.</p>';
     var meta = document.getElementById("meta-portais");
     if (meta) {
-      meta.textContent = portais.length + " portais monitorados · agrupados por bloco temático, com idioma, prioridade e status de carga.";
+      meta.textContent = portais.length + " portais monitorados · agrupados por grupo temático, com idioma, prioridade, lote e status de carga.";
     }
   }
 
@@ -108,21 +126,21 @@
       document.getElementById("lista-grupos").innerHTML = grupos;
 
       document.getElementById("filtro-bloco").innerHTML =
-        '<option value="">Todos os blocos</option>' +
-        NICAP.blocosTematicos(dados.metadados).map(function (b) {
-          return '<option value="' + NICAP.escapeHtml(b.bloco) + '">' +
-            NICAP.escapeHtml(b.bloco + " · " + b.nome) + "</option>";
+        '<option value="">Todos os grupos</option>' +
+        gruposTematicos(dados).map(function (nome) {
+          return '<option value="' + NICAP.escapeHtml(nome) + '">' +
+            NICAP.escapeHtml(nome) + "</option>";
         }).join("");
       document.getElementById("filtro-bloco").addEventListener("change", function () {
         renderPortais(dados);
       });
       document.getElementById("toc-blocos").addEventListener("click", function (e) {
-        var chip = e.target.closest("[data-bloco]");
+        var chip = e.target.closest("[data-grupo-tematico]");
         if (!chip) return;
         e.preventDefault();
-        document.getElementById("filtro-bloco").value = chip.getAttribute("data-bloco");
+        document.getElementById("filtro-bloco").value = chip.getAttribute("data-grupo-tematico");
         renderPortais(dados);
-        var alvo = document.getElementById("bloco-" + chip.getAttribute("data-bloco"));
+        var alvo = document.getElementById(idGrupoTematico(chip.getAttribute("data-grupo-tematico")));
         if (alvo) alvo.scrollIntoView({ block: "start" });
       });
       renderPortais(dados);

@@ -2,20 +2,20 @@
   "metadados": {
     "titulo": "Radar de financiamento externo da UNEMAT",
     "orgao_proponente": "NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT",
-    "data_referencia": "2026-12-05",
+    "data_referencia": "2026-12-07",
     "fuso_usuario": "America/Cuiaba",
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 30,
-      "descartadas": 41,
-      "oportunidades_verificadas": 29,
-      "oportunidades_a_confirmar": 1,
+      "oportunidades": 36,
+      "descartadas": 46,
+      "oportunidades_verificadas": 34,
+      "oportunidades_a_confirmar": 2,
       "segmentos": 16,
       "campus": 13,
-      "grupos_fonte": 7,
-      "portais_monitorados": 115,
-      "oportunidades_fluxo_continuo": 1,
+      "grupos_fonte": 8,
+      "portais_monitorados": 177,
+      "oportunidades_fluxo_continuo": 6,
       "novas_por_bloco": {
         "t12u": 6,
         "t8u": 1,
@@ -25,13 +25,23 @@
         "t11u": 0,
         "varredura_2026-12-04_manual": 2,
         "varredura_gov_2026-12-04": 1,
-        "varredura_2026-12-04_1800": 1
+        "varredura_2026-12-04_1800": 1,
+        "t37u": 6
       },
       "portais_por_acesso": {
-        "parcial": 21,
-        "carregou": 86,
-        "nao_carregou": 8
-      }
+        "parcial": 34,
+        "carregou": 133,
+        "nao_carregou": 10
+      },
+      "portais_por_lote": {
+        "1": 30,
+        "2": 30,
+        "3": 30,
+        "4": 29,
+        "5": 29,
+        "6": 29
+      },
+      "grupos_tematicos": 12
     },
     "segmentos": [
       {
@@ -285,6 +295,18 @@
         "fontes": [
           "Emendas individuais, de bancada e de comissão, estaduais e federais"
         ]
+      },
+      {
+        "nome": "Poder Judiciário e Ministério Público",
+        "fontes": [
+          "TJMT (comarcas)",
+          "MPMT",
+          "MPT-MT",
+          "TRF1/SJMT",
+          "MPF",
+          "CNJ",
+          "FDD/MJSP"
+        ]
       }
     ],
     "portais_monitorados": [
@@ -297,7 +319,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 3
       },
       {
         "nome": "FAPEMAT",
@@ -308,7 +331,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 4
       },
       {
         "nome": "Transferegov",
@@ -319,18 +343,20 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 6
       },
       {
         "nome": "Transferegov (API pública)",
         "prioridade": "Muito alta",
         "url": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?uf_programa=MT&natureza_juridica_programa=Administração Pública Estadual ou do Distrito Federal&sit_programa=DISPONIBILIZADO",
         "acesso": "parcial",
-        "observacao": "Permite varrer por órgão superior, UF e natureza jurídica; é a forma de a rotina diária ver emendas e programas de MEC/MS/MAPA/MDA/MinC/MMA de uma vez (rodar com tamanho_da_pagina<=50; as descrições são grandes).",
+        "observacao": "Permite varrer por órgão superior, UF e natureza jurídica; é a forma de a rotina diária ver emendas e programas de MEC/MS/MAPA/MDA/MinC/MMA de uma vez (rodar com tamanho_da_pagina<=50; as descrições são grandes). Verificado em 07/12/2026: a raiz https://api-publica.transferegov.gestao.gov.br/ oferece também os módulos Transferências Especiais (/especiais), Gestão de Parcerias (/parcerias), Fundo a Fundo (/fundoafundo), TED (/ted) e CSVs (/downloads). Especiais e Parcerias foram incluídos como entradas próprias (bloco t37u).",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 2
       },
       {
         "nome": "CAPES",
@@ -341,7 +367,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 3
       },
       {
         "nome": "CNPq",
@@ -352,7 +379,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 4
       },
       {
         "nome": "MCTI",
@@ -363,7 +391,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 5
       },
       {
         "nome": "SIGFAPEMAT",
@@ -374,7 +403,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 6
       },
       {
         "nome": "SECITECI",
@@ -385,7 +415,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 2
       },
       {
         "nome": "SUDECO",
@@ -396,7 +427,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 3
       },
       {
         "nome": "Fundo Amazônia",
@@ -407,7 +439,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 4
       },
       {
         "nome": "BNDES",
@@ -418,7 +451,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 6
       },
       {
         "nome": "Diário Oficial da União",
@@ -429,7 +463,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 1
       },
       {
         "nome": "CONFAP",
@@ -440,7 +475,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 5
       },
       {
         "nome": "União Europeia (Funding & Tenders)",
@@ -451,7 +487,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t2u, t12u",
-        "chamada_aberta_aderente": true
+        "chamada_aberta_aderente": true,
+        "lote": 5
       },
       {
         "nome": "Energisa",
@@ -462,7 +499,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t2u, t7u",
-        "chamada_aberta_aderente": true
+        "chamada_aberta_aderente": true,
+        "lote": 2
       },
       {
         "nome": "EUR-Lex (Diário Oficial da UE)",
@@ -473,7 +511,8 @@
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 2
       },
       {
         "nome": "Petrobras Socioambiental",
@@ -484,7 +523,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "Petrobras Patrocínios / Cultural",
@@ -495,7 +535,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "ANEEL – PDI (chamadas estratégicas)",
@@ -506,7 +547,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "ANEEL – PEE (chamadas públicas)",
@@ -517,7 +559,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "ANP – Investimentos em PD&I",
@@ -528,7 +571,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "EMBRAPII",
@@ -539,7 +583,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 2
       },
       {
         "nome": "RNP",
@@ -550,7 +595,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "SENAI – Plataforma de Inovação",
@@ -561,7 +607,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 3
       },
       {
         "nome": "ABDI",
@@ -572,7 +619,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "SEBRAE",
@@ -583,7 +631,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 4
       },
       {
         "nome": "SOFTEX",
@@ -594,7 +643,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "ENAP – Desafios",
@@ -605,7 +655,8 @@
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "FUNBIO",
@@ -616,7 +667,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "Fundo Casa Socioambiental",
@@ -627,7 +679,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "Fundo Ecos – ISPN",
@@ -638,7 +691,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": true
+        "chamada_aberta_aderente": true,
+        "lote": 6
       },
       {
         "nome": "Fundação Grupo Boticário",
@@ -649,7 +703,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "Fundação Amazônia Sustentável – FAS",
@@ -660,7 +715,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 2
       },
       {
         "nome": "Programa REM Mato Grosso",
@@ -671,7 +727,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "SEMA — editais de aquisições e contratos",
@@ -682,7 +739,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "MMA — chamamentos públicos",
@@ -693,7 +751,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "Fundo Nacional do Meio Ambiente (FNMA)",
@@ -704,7 +763,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "Instituto Serrapilheira",
@@ -715,7 +775,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "FunBEA",
@@ -726,7 +787,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 2
       },
       {
         "nome": "WWF Brasil",
@@ -737,7 +799,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "Conservação Internacional Brasil",
@@ -748,7 +811,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "Fundação SOS Mata Atlântica",
@@ -759,7 +823,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "Instituto Clima e Sociedade – iCS",
@@ -770,7 +835,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "Agência Nacional de Águas – ANA",
@@ -781,7 +847,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "Amazônia+10",
@@ -792,7 +859,8 @@
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
-        "chamada_aberta_aderente": true
+        "chamada_aberta_aderente": true,
+        "lote": 2
       },
       {
         "nome": "Fundação Agrisus",
@@ -803,7 +871,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "Fundação MT",
@@ -814,7 +883,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "Embrapa",
@@ -825,7 +895,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 1
       },
       {
         "nome": "FAMATO",
@@ -836,7 +907,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "SENAR-MT",
@@ -847,7 +919,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 3
       },
       {
         "nome": "APROSOJA-MT",
@@ -858,7 +931,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "AMPA",
@@ -869,7 +943,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 2
       },
       {
         "nome": "Instituto Mato-grossense do Algodão – IMAmt",
@@ -880,7 +955,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "Ministério da Agricultura – MAPA",
@@ -891,7 +967,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "Ministério do Desenvolvimento Agrário – MDA",
@@ -902,7 +979,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "SEDEC",
@@ -913,7 +991,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "CONAB",
@@ -924,7 +1003,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "OCB-MT",
@@ -935,7 +1015,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 2
       },
       {
         "nome": "IICA",
@@ -946,7 +1027,8 @@
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "es",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "Itaú Social",
@@ -957,7 +1039,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "Fundação Banco do Brasil",
@@ -968,7 +1051,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "Fundação Maria Emília",
@@ -979,7 +1063,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 2
       },
       {
         "nome": "Fundação Lemann",
@@ -990,7 +1075,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "Instituto Unibanco",
@@ -1001,7 +1087,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 4
       },
       {
         "nome": "Fundação Abrinq",
@@ -1012,7 +1099,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "Fundação Telefônica Vivo",
@@ -1023,7 +1111,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "Instituto Claro",
@@ -1034,7 +1123,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "Fundação Maria Cecilia Souto Vidigal",
@@ -1045,7 +1135,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "BrazilFoundation",
@@ -1056,7 +1147,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 2
       },
       {
         "nome": "Fundo Brasil de Direitos Humanos",
@@ -1067,7 +1159,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "Instituto ACP",
@@ -1078,7 +1171,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "Fundação Sicredi",
@@ -1089,7 +1183,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "Instituto C&A",
@@ -1100,7 +1195,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "Instituto Votorantim",
@@ -1111,7 +1207,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "Fundação Grupo Volkswagen",
@@ -1122,7 +1219,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 2
       },
       {
         "nome": "MEC",
@@ -1133,7 +1231,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "Ministério da Cultura",
@@ -1144,7 +1243,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "SEDUC",
@@ -1155,7 +1255,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "SETASC",
@@ -1166,7 +1267,8 @@
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "Ministério da Saúde – DECIT",
@@ -1177,7 +1279,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "Ministério da Saúde — chamamentos públicos",
@@ -1188,7 +1291,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "SES",
@@ -1199,7 +1303,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "PPSUS",
@@ -1210,7 +1315,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "Fiocruz",
@@ -1221,7 +1327,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "OPAS",
@@ -1232,7 +1339,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 2
       },
       {
         "nome": "PROADI-SUS",
@@ -1243,7 +1351,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "Wellcome Trust",
@@ -1254,7 +1363,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "Gates Foundation",
@@ -1265,7 +1375,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "NIH Grants",
@@ -1276,7 +1387,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 2
       },
       {
         "nome": "Fogarty International Center",
@@ -1287,7 +1399,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "FIOTEC",
@@ -1298,7 +1411,8 @@
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "Erasmus+",
@@ -1309,7 +1423,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": true
+        "chamada_aberta_aderente": true,
+        "lote": 3
       },
       {
         "nome": "IDRC – Canadá",
@@ -1320,7 +1435,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/fr",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "GIZ – Alemanha",
@@ -1331,7 +1447,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "de/en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "IKI – Alemanha",
@@ -1342,7 +1459,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/de",
         "bloco": "t12u",
-        "chamada_aberta_aderente": true
+        "chamada_aberta_aderente": true,
+        "lote": 6
       },
       {
         "nome": "IKI Small Grants",
@@ -1353,7 +1471,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/de",
         "bloco": "t12u",
-        "chamada_aberta_aderente": true
+        "chamada_aberta_aderente": true,
+        "lote": 2
       },
       {
         "nome": "DAAD",
@@ -1364,7 +1483,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "de/en/pt",
         "bloco": "t12u",
-        "chamada_aberta_aderente": true
+        "chamada_aberta_aderente": true,
+        "lote": 1
       },
       {
         "nome": "British Council",
@@ -1375,7 +1495,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "pt/en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "TWAS",
@@ -1386,7 +1507,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "Banco Mundial",
@@ -1397,7 +1519,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "BID",
@@ -1408,7 +1531,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es/en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 6
       },
       {
         "nome": "BID Lab",
@@ -1419,7 +1543,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es/en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 2
       },
       {
         "nome": "FAO",
@@ -1430,7 +1555,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/es/fr",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "UNESCO",
@@ -1441,7 +1567,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/fr",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "PNUD Brasil",
@@ -1452,7 +1579,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "pt/en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 6
       },
       {
         "nome": "GEF / GEF Small Grants Programme",
@@ -1463,7 +1591,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "Green Climate Fund",
@@ -1474,7 +1603,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 5
       },
       {
         "nome": "Rufford Foundation",
@@ -1485,7 +1615,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": true
+        "chamada_aberta_aderente": true,
+        "lote": 6
       },
       {
         "nome": "CEPF",
@@ -1496,7 +1627,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 2
       },
       {
         "nome": "Darwin Initiative",
@@ -1507,7 +1639,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 1
       },
       {
         "nome": "Grants.gov",
@@ -1518,7 +1651,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 3
       },
       {
         "nome": "UN Global Marketplace",
@@ -1529,7 +1663,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": false
+        "chamada_aberta_aderente": false,
+        "lote": 4
       },
       {
         "nome": "Nature Funding",
@@ -1540,7 +1675,8 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": true
+        "chamada_aberta_aderente": true,
+        "lote": 5
       },
       {
         "nome": "National Geographic Society",
@@ -1551,7 +1687,752 @@
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
-        "chamada_aberta_aderente": null
+        "chamada_aberta_aderente": null,
+        "lote": 6
+      },
+      {
+        "nome": "Prosas — Central de Editais",
+        "prioridade": "Muito alta",
+        "url": "https://produtos.prosas.com.br/editais",
+        "acesso": "parcial",
+        "observacao": "Agregador do terceiro setor (mais de 13 mil oportunidades no histórico). A lista de editais carrega por script e não aparece fora do navegador; usar só para descobrir financiadores e confirmar no site oficial. A maioria dos editais é para OSCs; a UNEMAT entra como parceira técnica.",
+        "grupo_tematico": "Agregadores e observatórios de oportunidades",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 6
+      },
+      {
+        "nome": "Capta (ISPN) — oportunidades e editais abertos",
+        "prioridade": "Muito alta",
+        "url": "https://capta.org.br/fontes-de-financiamento/oportunidades/",
+        "acesso": "carregou",
+        "observacao": "Lista curada de editais socioambientais (ex.: Instituto Impactarte em fluxo contínuo, Fundo Amazônia Indígenas/MDS). Foco em organizações de base comunitária; a UNEMAT em geral só entra como parceira. Sem chamada própria para universidade nesta leitura.",
+        "grupo_tematico": "Agregadores e observatórios de oportunidades",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 3
+      },
+      {
+        "nome": "FomentaBR",
+        "prioridade": "Muito alta",
+        "url": "https://www.fomentabr.org/",
+        "acesso": "nao_carregou",
+        "observacao": "Aplicação de página única: o HTML vem vazio fora do navegador (só o título “Editais de fomento e infraestrutura de pesquisa”). Ler no navegador ou buscar as chamadas nas agências.",
+        "grupo_tematico": "Agregadores e observatórios de oportunidades",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 2
+      },
+      {
+        "nome": "FUNIR — Radar de Oportunidades (Ubá-MG)",
+        "prioridade": "Muito alta",
+        "url": "https://funir.mg.gov.br/servicos/radar-de-oportunidades",
+        "acesso": "parcial",
+        "observacao": "Observatório público da FUNIR (Ubá-MG) com chamadas de fomento, emendas e bolsas. A página carrega, mas a lista vem por alertas por e-mail e o cadastro exige endereço em Ubá-MG. Útil só para descoberta.",
+        "grupo_tematico": "Agregadores e observatórios de oportunidades",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 4
+      },
+      {
+        "nome": "Grant Office Unicamp — chamadas abertas",
+        "prioridade": "Muito alta",
+        "url": "https://prp.unicamp.br/grant-office/oportunidades/chamadas-abertas/",
+        "acesso": "carregou",
+        "observacao": "Curadoria de chamadas nacionais e internacionais com período de inscrição. Em 07/12/2026 listava Finep Pesquisa para o SUS, CNPq 38/2026 (feminicídio), CNPq/MIR 23/2026 (Lélia Gonzalez) e MCTI/CNPq/ANR 32/2026, todas já no radar, além de chamadas FAPESP (só SP) e Serrapilheira (só grantees).",
+        "grupo_tematico": "Agregadores e observatórios de oportunidades",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": true,
+        "lote": 2
+      },
+      {
+        "nome": "EURAXESS Latin America and the Caribbean",
+        "prioridade": "Muito alta",
+        "url": "https://euraxess.ec.europa.eu/worldwide/lac",
+        "acesso": "carregou",
+        "observacao": "Notícias e banco de financiamentos para pesquisadores da América Latina na Europa: DAAD PRIME 2027 (prazo 15/04/2027), CNPq/CISB/SAAB Brasil–Suécia e CONFAP para MSCA Doctoral Networks. São bolsas individuais ou chamadas já monitoradas; portal fora do ar em 08/12/2026, 9h–14h CET, para manutenção.",
+        "grupo_tematico": "Agregadores e observatórios de oportunidades",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 6
+      },
+      {
+        "nome": "FAPESP — chamadas de propostas",
+        "prioridade": "Alta",
+        "url": "https://fapesp.br/chamadas/",
+        "acesso": "carregou",
+        "observacao": "Chamadas da FAPESP, restritas a pesquisadores de instituições de São Paulo. A UNEMAT só participa como parceira em projeto liderado por equipe paulista (ex.: FAPESP/CERN, Biota Síntese).",
+        "grupo_tematico": "Agregadores e observatórios de oportunidades",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 5
+      },
+      {
+        "nome": "FIRJAN",
+        "prioridade": "Alta",
+        "url": "https://www.firjan.com.br/",
+        "acesso": "carregou",
+        "observacao": "A home carrega; a página “Radar de Recursos” não existe mais (404). Conteúdo voltado à indústria fluminense e a editais SENAI/SESI do RJ; baixa aderência à UNEMAT.",
+        "grupo_tematico": "Agregadores e observatórios de oportunidades",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 1
+      },
+      {
+        "nome": "Meu Fomento",
+        "prioridade": "Alta",
+        "url": "https://meufomento.com.br/",
+        "acesso": "carregou",
+        "observacao": "Serviço pago de triagem de editais para startups (análise de elegibilidade com cadastro). Não publica lista aberta de chamadas; serve só como referência.",
+        "grupo_tematico": "Agregadores e observatórios de oportunidades",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 5
+      },
+      {
+        "nome": "TJMT — notícias das comarcas (prestações pecuniárias)",
+        "prioridade": "Muito alta",
+        "url": "https://www.tjmt.jus.br/noticias",
+        "acesso": "parcial",
+        "observacao": "Portal em script: o HTML não traz as notícias; foram lidas pelo indexador de busca. Comarcas publicam editais de credenciamento para recursos de prestações pecuniárias (ex.: Barra do Garças, Edital 01/2026-2028/GAB, aberto a entidades públicas estaduais; Vera, que veda instituições de ensino). Editais completos saem no DJE.",
+        "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": true,
+        "lote": 2
+      },
+      {
+        "nome": "MPMT",
+        "prioridade": "Alta",
+        "url": "https://www.mpmt.mp.br/",
+        "acesso": "carregou",
+        "observacao": "Home do MP de Mato Grosso; não há página de editais de destinação de recursos (/editais dá 404). Monitorar notícias e o portal de transparência para destinações de TACs e fundos.",
+        "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 1
+      },
+      {
+        "nome": "MPT-MT (PRT 23ª Região) — editais de destinação de recursos ou bens",
+        "prioridade": "Alta",
+        "url": "https://www.prt23.mpt.mp.br/servicos/editais-de-destinacao-de-recursos-bens",
+        "acesso": "parcial",
+        "observacao": "Página específica de editais de destinação de recursos de TACs e condenações trabalhistas; a tabela carrega por script e não apareceu fora do navegador.",
+        "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 3
+      },
+      {
+        "nome": "TRF1 — Seção Judiciária de Mato Grosso",
+        "prioridade": "Média",
+        "url": "https://www.trf1.jus.br/sjmt/home/",
+        "acesso": "parcial",
+        "observacao": "Home da SJMT carrega; não há página fixa de seleção de projetos para penas pecuniárias. Monitorar notícias da SJMT e das subseções (Cáceres, Sinop, Rondonópolis, Barra do Garças, Juína e Diamantino).",
+        "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 4
+      },
+      {
+        "nome": "MPF",
+        "prioridade": "Média",
+        "url": "https://www.mpf.mp.br/",
+        "acesso": "carregou",
+        "observacao": "Home carrega (/servicos/editais dá 404). Editais da PFDC e destinações ligadas a acordos aparecem nas notícias; sem chamada aberta aderente.",
+        "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 5
+      },
+      {
+        "nome": "Fundo de Defesa de Direitos Difusos (FDD/MJSP) — seleções em andamento",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/direitos-difusos/selecao-em-andamento",
+        "acesso": "carregou",
+        "observacao": "Página de seleções do FDD (meio ambiente, patrimônio e consumidor), que aceita propostas de entes públicos. Em 07/12/2026: “Não há” seleção em andamento.",
+        "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 6
+      },
+      {
+        "nome": "CNJ",
+        "prioridade": "Média",
+        "url": "https://www.cnj.jus.br/",
+        "acesso": "carregou",
+        "observacao": "Home carrega; a seção de editais é de licitações. Há prêmios (ex.: Prêmio CNJ de Qualidade 2027) voltados a tribunais. Sem chamada aberta para universidades.",
+        "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 2
+      },
+      {
+        "nome": "Ministério da Justiça e Segurança Pública — editais (SAJU)",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/saju/editais-e-convenios",
+        "acesso": "carregou",
+        "observacao": "Índice de editais, convênios, TEDs e termos MROSC da Secretaria Nacional de Acesso à Justiça. Programas como o Pronasci aparecem pelo Transferegov.",
+        "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 1
+      },
+      {
+        "nome": "SECEL-MT — editais de cultura",
+        "prioridade": "Alta",
+        "url": "https://www.secel.mt.gov.br/editais-de-cultura",
+        "acesso": "carregou",
+        "observacao": "Editais 25, 26 e 27/2026 CINEMOTION (Arranjos Regionais FSA, inscrições até 12/02/2027) abertos só a pessoas jurídicas com finalidade cultural principal; a UNEMAT não é proponente elegível (ver descartadas).",
+        "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 1
+      },
+      {
+        "nome": "Ministério do Esporte — ações e programas",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/esporte/pt-br/acoes-e-programas",
+        "acesso": "carregou",
+        "observacao": "Programas (Segundo Tempo, PELC, Paradesporto Brasil em Rede, Lei de Incentivo ao Esporte). O Paradesporto Brasil em Rede é executado por instituições públicas federais de ensino superior (Portaria MESP 38/2024); universidade estadual não está prevista.",
+        "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 3
+      },
+      {
+        "nome": "Ministério do Turismo — ações e programas",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/turismo/pt-br/acesso-a-informacao/acoes-e-programas",
+        "acesso": "carregou",
+        "observacao": "Sem página de editais (as URLs de editais e chamamentos dão 404). Recursos chegam por emendas e programas no Transferegov.",
+        "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 5
+      },
+      {
+        "nome": "IPHAN — editais e seleções",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/editais-e-selecoes",
+        "acesso": "parcial",
+        "observacao": "A lista de editais carrega por script (“Carregando”) e não apareceu fora do navegador; atualizada em 18/11/2026.",
+        "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 6
+      },
+      {
+        "nome": "IBRAM — editais de chamamento público",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/museus/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico",
+        "acesso": "carregou",
+        "observacao": "Só há duas seções (Trabalhe conosco e outras iniciativas); sem chamada de fomento aberta.",
+        "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 2
+      },
+      {
+        "nome": "Funarte — chamadas públicas 2026",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026",
+        "acesso": "carregou",
+        "observacao": "Funarte Aberta (ocupação de espaços), Ibercena, Ibermúsicas, Memória das Artes, Marc Ferrez e Laç(z)os CPLP: voltados a artistas e coletivos, pessoas físicas. Nenhuma para universidade.",
+        "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 4
+      },
+      {
+        "nome": "ANCINE — chamadas públicas do FSA",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/ancine/pt-br/fsa/chamadas-publicas-capa",
+        "acesso": "carregou",
+        "observacao": "Capa das chamadas do Fundo Setorial do Audiovisual; os arranjos regionais de MT são executados pela SECEL-MT (CINEMOTION).",
+        "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 1
+      },
+      {
+        "nome": "SALIC (Lei Rouanet)",
+        "prioridade": "Média",
+        "url": "https://salic.cultura.gov.br/",
+        "acesso": "parcial",
+        "observacao": "Sistema com login gov.br (só a tela de autenticação carrega). Serve para a UNEMAT ou a fundação de apoio inscrever projeto incentivado; não lista editais.",
+        "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 3
+      },
+      {
+        "nome": "Instituto Cultural Vale — editais",
+        "prioridade": "Média",
+        "url": "https://institutoculturalvale.org/editais/",
+        "acesso": "parcial",
+        "observacao": "A lista de editais vem por script. A Chamada ICV 2026 (inscrições de 16/04 a 15/05) já tem resultado; Memorial Vale com edital Novos Artistas (para artistas).",
+        "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 5
+      },
+      {
+        "nome": "IOMAT — Diário Oficial de Mato Grosso",
+        "prioridade": "Alta",
+        "url": "https://iomat.mt.gov.br/",
+        "acesso": "parcial",
+        "observacao": "Home carrega; a busca de edições é dinâmica. Fonte para editais estaduais (FAPEMAT, SECITECI, SECEL, SEMA) e portarias de convênios.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 1
+      },
+      {
+        "nome": "PNCP — Portal Nacional de Contratações Públicas (inteligência)",
+        "prioridade": "Média",
+        "url": "https://pncp.gov.br/app/editais",
+        "acesso": "parcial",
+        "observacao": "Fonte de inteligência, não de editais de fomento: contratações de estudos, pesquisas, capacitações e diagnósticos que a UNEMAT/FAESPE pode atender por dispensa (art. 75 da Lei 14.133) ou licitação. A busca é em script.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 2
+      },
+      {
+        "nome": "Compras.gov.br (inteligência)",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/compras/pt-br",
+        "acesso": "carregou",
+        "observacao": "Fonte de inteligência: demandas federais de serviços técnicos e capacitação; histórico de preços para orçar projetos.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 3
+      },
+      {
+        "nome": "MIDR — chamamentos públicos",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/mdr/pt-br/acesso-a-informacao/licitacoes-e-contratos/chamamentos-publicos",
+        "acesso": "carregou",
+        "observacao": "Chamamentos e sessões públicas (ex.: credenciamento de instituições financeiras para o PNMPO). Sem chamada aberta para universidade; programas regionais (Rotas, Sudeco) também chegam pelo Transferegov.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 4
+      },
+      {
+        "nome": "Ministério das Cidades — editais de chamamento público",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico",
+        "acesso": "carregou",
+        "observacao": "Lista de chamamentos (CITinova II, Cidades Mais Inteligentes, Urgência Climática, Periferia Viva). Em geral voltados a municípios e OSCs; acompanhar as seleções do Novo PAC.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 5
+      },
+      {
+        "nome": "Ministério das Comunicações",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/mcom/pt-br",
+        "acesso": "carregou",
+        "observacao": "Home carrega; não há página de chamamentos (404). Conectividade e inclusão digital aparecem como programas e notícias.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 6
+      },
+      {
+        "nome": "Ministério da Igualdade Racial — editais",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/igualdaderacial/pt-br/assuntos/editais",
+        "acesso": "parcial",
+        "observacao": "Página de editais com lista em script. O MIR cofinancia a CNPq/MIR 23/2026 (Lélia Gonzalez), já no radar.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 1
+      },
+      {
+        "nome": "Ministério dos Povos Indígenas — editais abertos",
+        "prioridade": "Alta",
+        "url": "https://www.gov.br/povosindigenas/pt-br/assuntos/editais/editais-abertos",
+        "acesso": "parcial",
+        "observacao": "Lista em script; os editais visíveis são de contratação de consultor pessoa física (MPI/FLACSO). Relevante para a Faculdade Indígena Intercultural da UNEMAT.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 2
+      },
+      {
+        "nome": "Ministério dos Direitos Humanos e da Cidadania — editais",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/mdh/pt-br/navegue-por-temas/cooperacao-internacional/editais-2026",
+        "acesso": "carregou",
+        "observacao": "Editais 2026 de consultoria individual (PNUD). Há páginas de editais por tema (educação em direitos humanos, memória e verdade); sem chamada aberta para universidade.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 3
+      },
+      {
+        "nome": "Ministério das Mulheres — editais",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/mulheres/pt-br/acesso-a-informacao/editais",
+        "acesso": "parcial",
+        "observacao": "A lista de editais carrega por script; atualizada em 12/06/2026.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 4
+      },
+      {
+        "nome": "Ministério da Gestão e da Inovação — editais de chamamento público",
+        "prioridade": "Média",
+        "url": "https://www.gov.br/gestao/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico",
+        "acesso": "carregou",
+        "observacao": "Chamamentos administrativos (cooperativas de catadores, superintendências). Inovação no setor público entra pelo Programa Nacional de Gestão e Inovação.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 5
+      },
+      {
+        "nome": "Portal da Transparência (inteligência)",
+        "prioridade": "Média",
+        "url": "https://portaldatransparencia.gov.br/",
+        "acesso": "carregou",
+        "observacao": "Fonte de inteligência: histórico de transferências, convênios e emendas para a UNEMAT e os municípios dos câmpus; tem API.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 6
+      },
+      {
+        "nome": "Siga Brasil — Senado (inteligência orçamentária)",
+        "prioridade": "Média",
+        "url": "https://www12.senado.leg.br/orcamento/sigabrasil",
+        "acesso": "carregou",
+        "observacao": "Fonte de inteligência: execução do orçamento federal e emendas por autor e beneficiário, para mapear parlamentares que já destinaram recursos a MT e ao ensino superior.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 1
+      },
+      {
+        "nome": "Transferegov (API pública) — Transferências Especiais",
+        "prioridade": "Média",
+        "url": "https://api-publica.transferegov.gestao.gov.br/especiais/programas-especiais",
+        "acesso": "carregou",
+        "observacao": "Módulo de dados abertos de emendas individuais (“emendas Pix”) para estados e municípios (OpenAPI em /especiais/docs). A UNEMAT não recebe direto, mas mostra o que vai ao Estado de MT e às prefeituras dos câmpus.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 2
+      },
+      {
+        "nome": "Transferegov (API pública) — Gestão de Parcerias",
+        "prioridade": "Alta",
+        "url": "https://api-publica.transferegov.gestao.gov.br/parcerias/programa",
+        "acesso": "carregou",
+        "observacao": "Módulo de dados abertos de programas, propostas, parcerias e beneficiários de emendas (endpoints /programa, /proposta, /beneficiario_emenda_parlamentar; OpenAPI em /parcerias/docs). Complementa a API de discricionárias já usada.",
+        "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 3
+      },
+      {
+        "nome": "Fulbright Brasil — bolsas",
+        "prioridade": "Alta",
+        "url": "https://fulbright.org.br/bolsas-para-brasileiros/",
+        "acesso": "carregou",
+        "observacao": "Bolsas individuais para docentes e estudantes, com aberturas previstas para 2027. A única chamada institucional aberta (Fulbright DAI, até 17/12/2026) é só para Secretarias de Educação (ver descartadas).",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 2
+      },
+      {
+        "nome": "UKRI — funding finder",
+        "prioridade": "Média",
+        "url": "https://www.ukri.org/opportunity/",
+        "acesso": "carregou",
+        "observacao": "Lista de chamadas com abertura e prazo (horário do Reino Unido). A liderança é de instituição britânica; parceiro brasileiro só onde a chamada permite.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 1
+      },
+      {
+        "nome": "Belmont Forum — open opportunities",
+        "prioridade": "Alta",
+        "url": "https://belmontforum.org/",
+        "acesso": "carregou",
+        "observacao": "Chamadas CRA transdisciplinares sobre clima e sustentabilidade, financiadas pelos membros (no Brasil, FAPESP e CONFAP). Sem CRA aberta aderente nesta leitura (/funding-calls dá 404).",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 3
+      },
+      {
+        "nome": "Human Frontier Science Program (HFSP)",
+        "prioridade": "Média",
+        "url": "https://www.hfsp.org/",
+        "acesso": "carregou",
+        "observacao": "Grants e bolsas de ciências da vida (/funding dá 403 fora do navegador). Brasil não é membro; pesquisadores brasileiros só como parceiros.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 4
+      },
+      {
+        "nome": "Global Innovation Fund",
+        "prioridade": "Baixa",
+        "url": "https://www.globalinnovation.fund/apply-for-funding",
+        "acesso": "carregou",
+        "observacao": "Última janela fechou em 15/01/2025; sem nova chamada.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 5
+      },
+      {
+        "nome": "Campus France Brasil",
+        "prioridade": "Média",
+        "url": "https://www.bresil.campusfrance.org/",
+        "acesso": "carregou",
+        "observacao": "Mobilidade para a França: Bolsa Victor Hugo 2027-2028 (inscrições até 12/01/2027) é individual para estudantes; sem chamada institucional.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 6
+      },
+      {
+        "nome": "AUF — Agence universitaire de la Francophonie",
+        "prioridade": "Baixa",
+        "url": "https://www.auf.org/nouvelles/appels-a-candidatures/",
+        "acesso": "nao_carregou",
+        "observacao": "Página de chamadas devolve 403 fora do navegador. A UNEMAT não é membro da AUF.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "fr",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 1
+      },
+      {
+        "nome": "CYTED — convocatoria Redes Temáticas",
+        "prioridade": "Alta",
+        "url": "https://www.cyted.org/conteudo.php?idm=229",
+        "acesso": "carregou",
+        "observacao": "Programa ibero-americano (Brasil é membro). Linhas de 2027 aprovadas em out/2026 (agro de precisão, clima e saúde, biomassa, humedales, TIC); a convocatoria 2026 foi de 06/04 a 15/05. Esperar a abertura de 2027.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "es",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 2
+      },
+      {
+        "nome": "OEI Brasil",
+        "prioridade": "Média",
+        "url": "https://oei.int/oficinas/brasil/",
+        "acesso": "carregou",
+        "observacao": "Notícias e eventos da OEI no Brasil; editais costumam ser de consultoria ou cooperação com ministérios. Sem chamada aberta para IES.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "es",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 1
+      },
+      {
+        "nome": "JICA Brasil",
+        "prioridade": "Média",
+        "url": "https://www.jica.go.jp/english/overseas/brazil/",
+        "acesso": "carregou",
+        "observacao": "Cooperação técnica Japão–Brasil por acordos de governo (via ABC/MRE); treinamentos (KCCP) são por indicação.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 3
+      },
+      {
+        "nome": "NSF — funding",
+        "prioridade": "Baixa",
+        "url": "https://www.nsf.gov/funding/",
+        "acesso": "carregou",
+        "observacao": "Financiamento a instituições dos EUA; parceiro estrangeiro sem recurso direto. Busca de oportunidades em script (/funding/opportunities devolve 202 vazio).",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 4
+      },
+      {
+        "nome": "CISB — Centro de Pesquisa e Inovação Sueco-Brasileiro",
+        "prioridade": "Média",
+        "url": "https://cisb.org.br/",
+        "acesso": "carregou",
+        "observacao": "Arenas de inovação e programas de intercâmbio com a Suécia (ex.: CNPq/CISB/SAAB). A CNPq 37/2026 Brasil–Suécia já foi avaliada e descartada.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 5
+      },
+      {
+        "nome": "Global Affairs Canada — funding for international initiatives",
+        "prioridade": "Baixa",
+        "url": "https://www.international.gc.ca/world-monde/funding-financement/index.aspx?lang=eng",
+        "acesso": "carregou",
+        "observacao": "Financiamento a organizações canadenses e parceiros no exterior; sem chamada aberta para IES brasileira.",
+        "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 6
+      },
+      {
+        "nome": "AWS Cloud Credit for Research",
+        "prioridade": "Média",
+        "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
+        "acesso": "carregou",
+        "observacao": "Créditos AWS para docentes e estudantes de instituição de pesquisa credenciada, avaliados em fluxo contínuo. A UNEMAT é elegível (ver oportunidade).",
+        "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": true,
+        "lote": 2
+      },
+      {
+        "nome": "Google Cloud for Researchers",
+        "prioridade": "Média",
+        "url": "https://cloud.google.com/edu/researchers",
+        "acesso": "carregou",
+        "observacao": "Oferece créditos de pesquisa (“Apply for $5,000 in research credits”) e o programa GPAR. A elegibilidade por país não está na página.",
+        "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 3
+      },
+      {
+        "nome": "Microsoft Research — academic programs",
+        "prioridade": "Baixa",
+        "url": "https://www.microsoft.com/en-us/research/academic-programs/",
+        "acesso": "carregou",
+        "observacao": "Microsoft Research Fellowship e programas acadêmicos por convite ou ciclos; sem chamada aberta aderente.",
+        "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 4
+      },
+      {
+        "nome": "NVIDIA Academic Grant Program",
+        "prioridade": "Média",
+        "url": "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/",
+        "acesso": "carregou",
+        "observacao": "Horas de GPU H100 e equipamentos para docentes de instituição com doutorado, com submissão trimestral. A UNEMAT é elegível (ver oportunidade).",
+        "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": true,
+        "lote": 5
+      },
+      {
+        "nome": "CGI.br — editais",
+        "prioridade": "Média",
+        "url": "https://cgi.br/editais/",
+        "acesso": "carregou",
+        "observacao": "Histórico de chamadas do CGI.br (CPA em IA com FAPESP/MCTI e auxílios LACNIC). Sem chamada aberta; as novas saem em convênio com a FAPESP.",
+        "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": false,
+        "lote": 6
+      },
+      {
+        "nome": "NIC.br",
+        "prioridade": "Baixa",
+        "url": "https://nic.br/",
+        "acesso": "carregou",
+        "observacao": "Eventos e estudos (ex.: semana de infraestrutura de 7 a 11/12/2026). Sem edital de fomento.",
+        "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": null,
+        "lote": 1
+      },
+      {
+        "nome": "LNCC — SINAPAD/SDumont, chamada de propostas de uso",
+        "prioridade": "Alta",
+        "url": "https://sdumont.lncc.br/call.php?pg=call",
+        "acesso": "carregou",
+        "observacao": "Chamada de Propostas de Uso 2026 (SDumont, Lovelace e Lobo Carneiro) em fluxo contínuo, aberta a pesquisador de qualquer instituição brasileira (ver oportunidade).",
+        "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
+        "idioma": "pt",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": true,
+        "lote": 2
+      },
+      {
+        "nome": "CNPEM — chamadas de uso de infraestrutura (Sirius/LNLS e Banco de Moléculas)",
+        "prioridade": "Alta",
+        "url": "https://lnls.cnpem.br/call-for-proposals-for-commissioning-experiments/",
+        "acesso": "carregou",
+        "observacao": "Sirius com quatro linhas em comissionamento científico, propostas em fluxo contínuo pelo SAU Online; mais a Chamada Contínua CNPEM & Biominas (Banco de Moléculas). Ver oportunidades.",
+        "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
+        "idioma": "en",
+        "bloco": "t37u",
+        "chamada_aberta_aderente": true,
+        "lote": 3
       }
     ],
     "lacunas": [
@@ -1574,7 +2455,10 @@
       "Blocos setorial (t7u), agro (t9u), educação (t10u) e saúde (t11u) não renderam oportunidade nova aberta e aderente nesta data; os principais editais desses portais encerraram entre julho e novembro de 2026.",
       "ALMT/LOA 2027: o PLOA 1.144/2026 foi devolvido ao Executivo em 10/11/2026 (SECOM-MT) e o calendário do Ato 023/2026 foi revisto; não foi encontrado ato oficial com a nova janela de emendas (rodada das 18h de 04/12). A agenda da ALMT mostra audiência da CFAEO sobre a LOA em 10/12/2026.",
       "Rodada das 18h de 04/12: a listagem de editais da FAPEMAT (Liferay) não renderiza fora do navegador; a busca na web e as notícias da fundação não mostram edital novo aberto. SEMA-MT e www.saude.mt.gov.br seguiram sem resposta ao curl (certificado/TLS).",
-      "Rodada das 6h de 05/12: sem item novo. Transferegov (API) não tem programa disponibilizado em 04 e 05/12 (os de 03/12 são só para OSC). ALMT: busca de notícias no site oficial não renderiza fora do navegador; prazo de emendas da LOA 2027 segue a confirmar (calendário original até 07/12/2026). Energisa (403) e SEMA-MT (TLS) seguiram sem resposta ao curl; a Energisa CPP 001/2026 (09/12) fica mantida pela verificação de 04/12."
+      "Rodada das 6h de 05/12: sem item novo. Transferegov (API) não tem programa disponibilizado em 04 e 05/12 (os de 03/12 são só para OSC). ALMT: busca de notícias no site oficial não renderiza fora do navegador; prazo de emendas da LOA 2027 segue a confirmar (calendário original até 07/12/2026). Energisa (403) e SEMA-MT (TLS) seguiram sem resposta ao curl; a Energisa CPP 001/2026 (09/12) fica mantida pela verificação de 04/12.",
+      "Bloco t37u: FomentaBR (página única sem conteúdo fora do navegador) e AUF (403) não carregaram; Prosas, FUNIR, IPHAN, MIR, MPI, Ministério das Mulheres, MPT-MT, ICV, IOMAT, PNCP, SALIC, TRF1/SJMT e notícias do TJMT carregam em parte (listas por script).",
+      "TJMT Barra do Garças (Edital 01/2026-2028/GAB): o prazo de 23/12/2026 vem da contagem de 30 dias úteis feita pelo NICAP a partir da notícia oficial; o edital completo no DJE de 09/11/2026 não foi lido.",
+      "Várias páginas de editais de ministérios (Esporte, Turismo, MCom, MIDR, MDHC) mudaram de endereço e dão 404; foram usadas as páginas de ações e programas ou de chamamentos que respondem."
     ],
     "blocos_tematicos": [
       {
@@ -1600,6 +2484,10 @@
       {
         "bloco": "t12u",
         "nome": "Organismos internacionais e fundos estrangeiros"
+      },
+      {
+        "bloco": "t37u",
+        "nome": "Fontes complementares: agregadores, Judiciário e MP, cultura e esporte, governo e políticas públicas, internacionais e infraestrutura tecnológica"
       }
     ],
     "rodadas": [
@@ -1622,7 +2510,67 @@
       {
         "data": "2026-12-05",
         "descricao": "Rodada das 6h: merge da rodada das 18h de 04/12 (CAPES Edital 24/2026 PCI e ALMT); encerradas a CNPq 34/2026 (ARC) e a emenda de comissão do MinC no Transferegov (programa 56526), ambas em 04/12/2026; reverificados CNPq 31, Finep COOPERAMAIS, Amazônia+10 e CAPES 24 (prazos mantidos); varredura dos 44 portais de prioridade alta e da API do Transferegov sem oportunidade nova."
+      },
+      {
+        "data": "2026-12-07",
+        "descricao": "Bloco t37u: 62 fontes novas em 6 grupos temáticos (agregadores; Judiciário, MP e fundos especiais; cultura, esporte, turismo e patrimônio; governo e políticas públicas; internacionais complementares; tecnologia e infraestrutura), com URLs de editais validadas, 2 módulos novos da API do Transferegov, rodízio em 6 lotes diários (campo lote) e 6 oportunidades novas (TJMT Barra do Garças, SINAPAD/SDumont, Sirius, CNPEM & Biominas, AWS e NVIDIA). 5 descartadas."
       }
+    ],
+    "rodizio": {
+      "rodadas": [
+        "06:00",
+        "09:00",
+        "12:00",
+        "15:00",
+        "18:00",
+        "21:00"
+      ],
+      "fuso": "America/Cuiaba",
+      "lotes": {
+        "1": "06:00",
+        "2": "09:00",
+        "3": "12:00",
+        "4": "15:00",
+        "5": "18:00",
+        "6": "21:00"
+      },
+      "regra": "Cada portal tem um campo lote (1 a 6) e é varrido uma vez por dia na rodada do seu lote: lote 1 às 06:00, 2 às 09:00, 3 às 12:00, 4 às 15:00, 5 às 18:00 e 6 às 21:00 (horário de Cuiabá). Os lotes têm tamanho equilibrado e misturam grupos temáticos; os portais que não carregam fora do navegador ficam espalhados entre os lotes. Os portais de prioridade 'Muito alta' estão nos lotes 2, 3, 4 e 6 e também são varridos nas rodadas de 06:00 e 18:00, ou seja, três vezes por dia. Prazos que vencem em até 72 horas são reverificados em todas as rodadas, qualquer que seja o lote.",
+      "fontes_por_lote": {
+        "1": 30,
+        "2": 30,
+        "3": 30,
+        "4": 29,
+        "5": 29,
+        "6": 29
+      },
+      "muito_alta_tambem_em": [
+        "06:00",
+        "18:00"
+      ],
+      "fontes_muito_alta": 14,
+      "nao_carregou_por_lote": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 1,
+        "6": 1
+      },
+      "atualizado_em": "2026-12-07"
+    },
+    "grupos_tematicos": [
+      "Portais prioritários (fontes gerais)",
+      "Organismos internacionais e fundos estrangeiros",
+      "Setoriais (energia, inovação, indústria, redes)",
+      "Meio ambiente, biodiversidade e clima (eixo prioritário)",
+      "Agronegócio, agricultura familiar e desenvolvimento rural",
+      "Educação, inclusão social e desenvolvimento humano",
+      "Saúde, medicina e pesquisa aplicada ao SUS",
+      "Agregadores e observatórios de oportunidades",
+      "Poder Judiciário, Ministério Público e fundos especiais",
+      "Cultura, esporte, turismo e patrimônio",
+      "Governo, desenvolvimento regional e políticas públicas",
+      "Tecnologia, créditos computacionais e infraestrutura"
     ]
   },
   "oportunidades": [
@@ -3880,6 +4828,422 @@
       "verificado_em": "2026-12-05",
       "prorrogado": false,
       "prazo_original": null
+    },
+    {
+      "id": "tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026",
+      "titulo": "TJMT, Comarca de Barra do Garças: credenciamento de entidades para receber recursos de prestações pecuniárias (Edital 01/2026-2028/GAB)",
+      "orgao": "TJMT, Vara Especializada dos Juizados Especiais de Barra do Garças",
+      "grupo_fonte": "Poder Judiciário e Ministério Público",
+      "grupos_fonte": [
+        "Poder Judiciário e Ministério Público"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Tribunal de Justiça de Mato Grosso (Poder Judiciário)",
+          "grupo": "Poder Judiciário e Ministério Público"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        },
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        },
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [
+        "Nova Xavantina"
+      ],
+      "valor_texto": "Não publicado (depende dos valores de prestações pecuniárias disponíveis na comarca)",
+      "prazo": "2026-12-23",
+      "prazo_texto": "30 dias úteis contados do primeiro dia útil após a publicação no DJE de 09/11/2026 (segunda-feira). Pela contagem do NICAP (dias úteis desde 10/11, descontando 20/11 e 08/12), o prazo vai até 23/12/2026, mas precisa ser confirmado no edital do DJE: o recesso forense a partir de 20/12 pode mudar a contagem. Inscrição por e-mail: bga.veje@tjmt.jus.br.",
+      "elegibilidade": "Entidades privadas sem fins lucrativos com finalidade social (constituídas há mais de um ano), entidades públicas, inclusive órgãos e entidades da União e do Estado de Mato Grosso, e Conselhos da Comunidade. Áreas: saúde, educação, segurança pública, ressocialização, assistência às vítimas, prevenção da criminalidade, Justiça Restaurativa, pessoas vulneráveis e projetos socioambientais. O cadastro vale por dois anos.",
+      "prioridade": "Média",
+      "status_verificacao": "a_confirmar",
+      "link_oficial": "https://www.tjmt.jus.br/noticias/2026/11/comarca-barra-garcas-abre-selecao-projetos-sociais-para-receber-recursos-judiciais",
+      "resumo": "Credenciamento de entidades sociais e públicas para receber recursos de penas pecuniárias e acordos judiciais da comarca de Barra do Garças, com projetos em saúde, educação, prevenção e meio ambiente. A UNEMAT pode se credenciar como entidade pública estadual para projetos de extensão na região (Nova Xavantina fica perto). O edital completo, com anexos, está no DJE de 09/11/2026 e não foi lido nesta execução.",
+      "data_atualizacao": "2026-12-07",
+      "bloco": "t37u",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "UNEMAT como entidade pública estadual (Reitoria, com o câmpus ou núcleo que executará o projeto na região de Barra do Garças). O credenciamento é feito pelo formulário do Anexo I, com a documentação em PDF enviada para bga.veje@tjmt.jus.br.",
+      "link_edital_pdf": "https://www.tjmt.jus.br/noticias/2026/11/comarca-barra-garcas-abre-edital-para-credenciamento-entidades-sociais",
+      "etapas": [
+        {
+          "nome": "Publicação do Edital 01/2026-2028/GAB no DJE",
+          "data": "2026-11-09"
+        },
+        {
+          "nome": "Fim do prazo de credenciamento (30 dias úteis; contagem do NICAP, a confirmar no DJE)",
+          "data": "2026-12-23"
+        },
+        {
+          "nome": "Visitas técnicas às entidades credenciadas (após as inscrições)",
+          "data": null
+        }
+      ],
+      "verificado_em": "2026-12-07",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "lncc-sinapad-chamada-uso-2026",
+      "titulo": "LNCC/SINAPAD: Chamada de Propostas de Uso 2026 dos supercomputadores SDumont, Lovelace e Lobo Carneiro (fluxo contínuo)",
+      "orgao": "LNCC/MCTI (SINAPAD)",
+      "grupo_fonte": "Governo Federal",
+      "grupos_fonte": [
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via LNCC)",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Barra do Bugres",
+        "Sinop",
+        "Cáceres",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina"
+      ],
+      "valor_texto": "Sem recurso financeiro: cota de horas de supercomputador em Unidades de Alocação (1 UA = 1 núcleo de CPU por 1 hora). Programa Standard de 750.000 a 7.499.999 UAs; Premium a partir de 7.500.000 UAs (só para continuidade de projetos).",
+      "prazo": null,
+      "prazo_texto": "Fluxo contínuo, sem prazo limite. A avaliação leva de 2 a 3 meses e a implantação cerca de 15 dias após a aprovação.",
+      "elegibilidade": "Qualquer pesquisador vinculado a instituição brasileira, pública ou privada, com problema relevante que exija computação de larga escala. As propostas seguem o modelo do LNCC e são submetidas no sistema JEMS da SBC.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://sdumont.lncc.br/call.php?pg=call",
+      "resumo": "Acesso gratuito a supercomputação para projetos de pesquisa, desenvolvimento e ensino. Útil para modelagem climática e hidrológica, bioinformática, sensoriamento remoto e IA nos programas de pós-graduação da UNEMAT.",
+      "data_atualizacao": "2026-12-07",
+      "bloco": "t37u",
+      "fluxo_continuo": true,
+      "valor_por_proposta": {
+        "texto": "não informado no edital em reais (recurso não financeiro: cota de Unidades de Alocação)",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Pesquisador(a) da UNEMAT como coordenador(a) da proposta, submetida no JEMS (SBC) com o formulário do LNCC.",
+      "link_edital_pdf": "https://sdumont.lncc.br/formularios/SDumont_Formulario_de_Proposta.pdf",
+      "etapas": [],
+      "verificado_em": "2026-12-07",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "cnpem-lnls-sirius-comissionamento",
+      "titulo": "CNPEM/LNLS: propostas de experimentos no Sirius durante o comissionamento científico (fluxo contínuo)",
+      "orgao": "CNPEM / Laboratório Nacional de Luz Síncrotron (LNLS)",
+      "grupo_fonte": "Governo Federal",
+      "grupos_fonte": [
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPEM, organização social supervisionada)",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Barra do Bugres",
+        "Sinop",
+        "Cáceres",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina"
+      ],
+      "valor_texto": "Sem recurso financeiro: tempo de feixe nas linhas MOGNO (micro e nanotomografia), PAINEIRA (difração de pó), CEDRO (dicroísmo circular) e SABIÁ (raios X moles).",
+      "prazo": null,
+      "prazo_texto": "Fluxo contínuo: o modo de comissionamento científico e a modalidade Rapid Access recebem propostas sem interrupção pelo SAU Online.",
+      "elegibilidade": "Usuários com experiência: a modalidade Rapid Access exige experiência prévia com linha de luz síncrotron e com a técnica pedida. É preciso combinar antes as condições do experimento com os gestores da linha.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://lnls.cnpem.br/call-for-proposals-for-commissioning-experiments/",
+      "resumo": "Tempo de uso gratuito no Sirius, a maior infraestrutura científica do país, para grupos com experiência em síncrotron (materiais, solos, biologia estrutural, paleontologia).",
+      "data_atualizacao": "2026-12-07",
+      "bloco": "t37u",
+      "fluxo_continuo": true,
+      "valor_por_proposta": {
+        "texto": "não informado no edital (recurso não financeiro: tempo de feixe)",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Pesquisador(a) da UNEMAT com experiência em síncrotron, com proposta no SAU Online após contato com o gestor da linha.",
+      "link_edital_pdf": "https://lnls.cnpem.br/call-for-proposals-for-commissioning-experiments/",
+      "etapas": [],
+      "verificado_em": "2026-12-07",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "cnpem-biominas-banco-moleculas",
+      "titulo": "Chamada Contínua CNPEM & Biominas: Banco de Moléculas (amostras vegetais da biodiversidade brasileira)",
+      "orgao": "CNPEM e Biominas Brasil",
+      "grupo_fonte": "Governo Federal",
+      "grupos_fonte": [
+        "Governo Federal",
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPEM, organização social supervisionada)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "Biominas Brasil",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        },
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        },
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        }
+      ],
+      "campus": [
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Cáceres",
+        "Tangará da Serra",
+        "Sinop"
+      ],
+      "valor_texto": "Sem recurso financeiro: análises químicas e biológicas no CNPEM (metabolômica LC-MS/MS e ensaios de citotoxicidade), entrada no Banco de Moléculas e na Plataforma InovaFitoBr.",
+      "prazo": null,
+      "prazo_texto": "Fluxo contínuo: inscrições o ano todo, por tempo indeterminado, no SAU Online do CNPEM.",
+      "elegibilidade": "Pesquisadores acadêmicos de ICTs públicas ou privadas e startups de produtos naturais e bioativos, com cadastro ativo no SisGen, que arquem com o envio das amostras.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://pages.cnpem.br/edital-banco-moleculas/",
+      "resumo": "Triagem gratuita de extratos de plantas da Amazônia, do Cerrado e do Pantanal para saúde humana e animal, cosméticos e outros usos. Combina com os grupos de botânica, química de produtos naturais e biotecnologia da UNEMAT.",
+      "data_atualizacao": "2026-12-07",
+      "bloco": "t37u",
+      "fluxo_continuo": true,
+      "valor_por_proposta": {
+        "texto": "não informado no edital (recurso não financeiro: análises e integração ao Banco de Moléculas)",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "exige",
+        "detalhe": "O proponente arca com os custos logísticos de envio das amostras ao CNPEM e precisa de cadastro ativo no SisGen (edital, item 4)."
+      },
+      "proponente_unemat": "Pesquisador(a) da UNEMAT com acesso ao patrimônio genético cadastrado no SisGen, com inscrição pelo formulário do SAU Online.",
+      "link_edital_pdf": "https://pages.cnpem.br/edital-banco-moleculas/wp-content/uploads/sites/203/2025/09/Edital-Banco-de-Moleculas.pdf",
+      "etapas": [],
+      "verificado_em": "2026-12-07",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "aws-cloud-credit-research",
+      "titulo": "AWS Cloud Credit for Research: créditos de nuvem para projetos de pesquisa (fluxo contínuo)",
+      "orgao": "Amazon Web Services (AWS)",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Amazon Web Services",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Créditos promocionais AWS: sem teto para docentes e equipe de pesquisa; até US$ 5.000 para estudantes",
+      "prazo": null,
+      "prazo_texto": "Fluxo contínuo: propostas avaliadas ao longo do ano, em ciclos de 90 a 120 dias segundo a página do programa.",
+      "elegibilidade": "Docentes e pesquisadores em tempo integral e pós-graduandos de instituição de pesquisa credenciada, de qualquer país exceto a região da Grande China. Exige e-mail institucional e conta AWS. Só projetos finitos: prova de conceito ou benchmark, solução compartilhável ou workshop. Não cobre pesquisa em andamento nem custeio de laboratório.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
+      "resumo": "Créditos de nuvem para levar dados e ferramentas de pesquisa para a AWS ou dar cursos de computação em nuvem. Serve a projetos de dados abertos, sensoriamento remoto e IA.",
+      "data_atualizacao": "2026-12-07",
+      "bloco": "t37u",
+      "fluxo_continuo": true,
+      "valor_por_proposta": {
+        "texto": "Docentes e equipe: sem teto (valor varia conforme a proposta); estudantes: até US$ 5.000 em créditos",
+        "numero": null,
+        "moeda": "USD"
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Docente, pesquisador(a) ou pós-graduando(a) da UNEMAT, com e-mail institucional @unemat.br, em candidatura individual.",
+      "link_edital_pdf": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/",
+      "etapas": [],
+      "verificado_em": "2026-12-07",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "nvidia-academic-grant-program",
+      "titulo": "NVIDIA Academic Grant Program: horas de GPU e equipamentos para pesquisa (submissão trimestral)",
+      "orgao": "NVIDIA",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "NVIDIA Corporation",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Sem recurso financeiro: até 30.000 horas de GPU NVIDIA H100 80 GB ou até 8 GPUs RTX PRO 6000 (Simulação e Modelagem); até 30.000 horas H100 (Treinamento de IA); 2 DGX Spark e até 30.000 horas H100 (Inferência, Agentes e Software de Sistemas).",
+      "prazo": null,
+      "prazo_texto": "Submissão trimestral (uma proposta por pessoa a cada trimestre, no máximo quatro por ano). A página não publica data de encerramento.",
+      "elegibilidade": "Docente em tempo integral de instituição credenciada que outorga doutorado; submissões aceitas do mundo todo. A proposta deve seguir o modelo e a CFP da área. Ex-contemplados precisam informar resultados antes de pedir de novo.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/",
+      "resumo": "Acesso a GPUs de ponta para simulação científica, treinamento e inferência de IA. A UNEMAT é elegível porque tem programas de doutorado; bom para grupos de computação, modelagem ambiental e bioinformática.",
+      "data_atualizacao": "2026-12-07",
+      "bloco": "t37u",
+      "fluxo_continuo": true,
+      "valor_por_proposta": {
+        "texto": "não informado no edital em dinheiro (recurso não financeiro: horas de GPU e equipamentos)",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Docente em tempo integral da UNEMAT, de preferência ligado a programa de pós-graduação, com submissão pelo portal academicgrants.nvidia.com.",
+      "link_edital_pdf": "https://dam-cdn.nvd.orangelogic.com/AssetLink/t2pe2vy7b037u3771a88gr5msec1ch5x.pdf",
+      "etapas": [],
+      "verificado_em": "2026-12-07",
+      "prorrogado": false,
+      "prazo_original": null
     }
   ],
   "descartadas": [
@@ -5538,6 +6902,188 @@
       "data_atualizacao": "2026-12-05",
       "motivo_descarte": "prazo encerrado em 04/12/2026",
       "bloco": "radar_inicial"
+    },
+    {
+      "id": "secel-cinemotion-arranjos-regionais-2026",
+      "titulo": "SECEL-MT Editais 25, 26 e 27/2026 CINEMOTION (Arranjos Regionais FSA): curtas, laboratório de formação e mostras e festivais",
+      "orgao": "SECEL-MT / Fundo Setorial do Audiovisual",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT",
+          "grupo": "Governo Estadual"
+        },
+        {
+          "nome": "Fundo Setorial do Audiovisual (ANCINE/MinC)",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "R$ 500.000,00 (laboratório, 1 projeto); R$ 50.000,00 a R$ 150.000,00 (mostras e festivais, 13 projetos)",
+      "prazo": "2027-02-12",
+      "prazo_texto": "Inscrições de 16/11/2026 a 12/02/2027, 23h59, em fomentamt.secel.mt.gov.br",
+      "elegibilidade": "Agentes culturais pessoa jurídica com ou sem fins lucrativos, com sede em MT e finalidade cultural como atividade principal (itens 6 e 7.1, VIII).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/editais-de-cultura",
+      "resumo": "Editais de audiovisual de MT com R$ 18 milhões no plano de trabalho. A UNEMAT não pode ser proponente, mas pode apoiar produtoras e coletivos parceiros com espaço, formação e pesquisa.",
+      "data_atualizacao": "2026-12-07",
+      "motivo_descarte": "Proponente só pessoa jurídica de direito privado com finalidade cultural principal; a UNEMAT, autarquia estadual, não é elegível.",
+      "bloco": "t37u"
+    },
+    {
+      "id": "tjmt-vera-entidades-01-2026",
+      "titulo": "TJMT, Vara Única de Vera: Edital de Convocação de Entidades 01/2026 (prestações pecuniárias e ANPP)",
+      "orgao": "TJMT, Vara Única de Vera",
+      "grupo_fonte": "Poder Judiciário e Ministério Público",
+      "grupos_fonte": [
+        "Poder Judiciário e Ministério Público"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Tribunal de Justiça de Mato Grosso (Poder Judiciário)",
+          "grupo": "Poder Judiciário e Ministério Público"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não publicado",
+      "prazo": null,
+      "prazo_texto": "30 dias a partir de 10/11/2026 (notícia de 03/12/2026: prazo perto do fim)",
+      "elegibilidade": "Instituições sem fins lucrativos com pelo menos um ano de funcionamento em sede própria na comarca. Ficam impedidas instituições de ensino da rede pública ou privada de ensino superior, médio, fundamental e técnico.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.tjmt.jus.br/noticias/2026/12/prazo-para-cadastro-entidades-que-buscam-apoio-financeiro-em-vera-esta-perto-fim",
+      "resumo": "Edital de comarca para recursos de prestações pecuniárias que exclui expressamente instituições de ensino superior.",
+      "data_atualizacao": "2026-12-07",
+      "motivo_descarte": "O edital veda instituições de ensino superior públicas ou privadas.",
+      "bloco": "t37u"
+    },
+    {
+      "id": "fulbright-dai-2026",
+      "titulo": "Fulbright DAI (Distinguished Awards in Teaching): chamada institucional para Secretarias de Educação",
+      "orgao": "Comissão Fulbright Brasil / CONSED",
+      "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Comissão Fulbright (Departamento de Estado dos EUA)",
+          "grupo": "Organismos internacionais"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Curso de cinco meses nos EUA com todas as despesas pagas (ago a dez/2028)",
+      "prazo": "2026-12-17",
+      "prazo_texto": "Adesão das Secretarias até 17/12/2026",
+      "elegibilidade": "Só Secretarias Estaduais de Educação, via CONSED; cada uma indica até 2 professores de inglês do ensino médio público.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://fulbright.org.br/bolsas-para-brasileiros/chamada-institucional-fulbright-dai-2020/",
+      "resumo": "Programa para professores de inglês da rede estadual. A UNEMAT não adere; pode sugerir à SEDUC-MT, que ainda não aparece na lista de estados participantes.",
+      "data_atualizacao": "2026-12-07",
+      "motivo_descarte": "Adesão restrita a Secretarias Estaduais de Educação; a UNEMAT não é proponente.",
+      "bloco": "t37u"
+    },
+    {
+      "id": "esporte-paradesporto-brasil-em-rede",
+      "titulo": "Ministério do Esporte: Programa Paradesporto Brasil em Rede",
+      "orgao": "Ministério do Esporte (Secretaria Nacional de Paradesporto)",
+      "grupo_fonte": "Governo Federal",
+      "grupos_fonte": [
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério do Esporte",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        },
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Não publicado",
+      "prazo": null,
+      "prazo_texto": "Sem chamada aberta",
+      "elegibilidade": "Executado por instituições públicas federais de ensino superior (universidades e institutos federais), de preferência no Norte, Nordeste e Centro-Oeste (Portaria MESP 38/2024).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/esporte/pt-br/acoes-e-programas/paradesporto-brasil-em-rede",
+      "resumo": "Rede de núcleos de paradesporto em universidades federais. A página oficial não prevê universidade estadual e não há chamada aberta.",
+      "data_atualizacao": "2026-12-07",
+      "motivo_descarte": "Restrito a instituições públicas federais de ensino superior; sem chamada aberta.",
+      "bloco": "t37u"
+    },
+    {
+      "id": "icv-chamada-2026",
+      "titulo": "Chamada Instituto Cultural Vale 2026 (7ª edição, Lei Rouanet)",
+      "orgao": "Instituto Cultural Vale",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Vale (Instituto Cultural Vale)",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "R$ 30 milhões para 53 projetos",
+      "prazo": null,
+      "prazo_texto": "Inscrições de 16/04 a 15/05/2026 (encerradas)",
+      "elegibilidade": "Proponentes culturais com projeto aprovado ou a aprovar no Salic (Lei Rouanet).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://institutoculturalvale.org/editais/chamada-instituto-cultural-vale/",
+      "resumo": "Resultado publicado com 53 iniciativas para 2027. Acompanhar a 8ª edição, que deve abrir em abril de 2027.",
+      "data_atualizacao": "2026-12-07",
+      "motivo_descarte": "Inscrições encerradas em 15/05/2026; resultado já publicado.",
+      "bloco": "t37u"
     }
   ]
 }

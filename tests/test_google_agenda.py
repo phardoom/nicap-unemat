@@ -214,8 +214,24 @@ class TestRadarReal(unittest.TestCase):
 
     def test_fluxo_continuo_real_nao_gera_url(self):
         dados = json.loads((ROOT / "data" / "oportunidades.json").read_text(encoding="utf-8"))
-        op = next(o for o in dados["oportunidades"] if o.get("fluxo_continuo"))
-        self.assertIsNone(url_google_agenda_evento(op))
+        continuos = [o for o in dados["oportunidades"] if o.get("fluxo_continuo")]
+        self.assertGreaterEqual(len(continuos), 1)
+        for op in continuos:
+            self.assertIsNone(url_google_agenda_evento(op), op["id"])
+
+    def test_judiciario_com_prazo_gera_url(self):
+        dados = json.loads((ROOT / "data" / "oportunidades.json").read_text(encoding="utf-8"))
+        op = next(
+            o
+            for o in dados["oportunidades"]
+            if "Poder Judiciário e Ministério Público" in o.get("grupos_fonte", [])
+            and not o.get("fluxo_continuo")
+        )
+        url = url_google_agenda_evento(op)
+        self.assertIsNotNone(url)
+        q = _qs(url)
+        self.assertEqual(q["action"], "TEMPLATE")
+        self.assertIn(op["titulo"], q["text"])
 
 
 if __name__ == "__main__":
