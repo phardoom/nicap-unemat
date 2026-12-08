@@ -51,41 +51,6 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:finep-cooperamais-tecnologia-ict@nicap.unemat.br
-DTSTAMP:20261208T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Prazo: Finep COOPERAMAIS Tecnologia — ICT (agricultura familiar)
-DESCRIPTION:Órgão: Finep / FNDCT (CT-Agro)\nValor: R$ 3 milhões a R$ 15 
- milhões por proposta (até 36 meses)\nEdital: https://www.finep.gov.br/l/
- 1060260
-URL:https://www.finep.gov.br/l/1060260
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Finep COOPERAMAIS Tecnologia — ICT (agricult
- ura familiar)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:finep-cooperamais-tecnologia-ict-etapa-1@nicap.unemat.br
-DTSTAMP:20261208T120000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Prazo: Finep COOPERAMAIS Tecnologia — ICT (agricultura familiar) 
- — Envio da proposta
-DESCRIPTION:Órgão: Finep / FNDCT (CT-Agro)\nValor: R$ 3 milhões a R$ 15 
- milhões por proposta (até 36 meses)\nEdital: https://www.finep.gov.br/l/
- 1060260\nEtapa: Envio da proposta
-URL:https://www.finep.gov.br/l/1060260
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Finep COOPERAMAIS Tecnologia — ICT (agricult
- ura familiar) — Envio da proposta
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026@nicap.unemat.br
 DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261209

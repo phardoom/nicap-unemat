@@ -107,10 +107,16 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(pci["grupos_fonte"], ["Agências de fomento", "Governo Federal"])
         self.assertIn("pci", pci["link_edital_pdf"])
         self.assertNotIn("almt-emendas-ploa-2027", por_id)
+        self.assertNotIn("finep-cooperamais-tecnologia-ict", por_id)
+        self.assertNotIn("desafios-da-amazonia-propostas-finais", por_id)
         almt = next(o for o in self.dados["descartadas"] if o["id"] == "almt-emendas-ploa-2027")
         self.assertEqual(almt["status_verificacao"], "verificado")
         self.assertEqual(almt["prazo"], "2026-12-07")
         self.assertEqual(almt["motivo_descarte"], "prazo encerrado em 07/12/2026")
+        finep = next(o for o in self.dados["descartadas"] if o["id"] == "finep-cooperamais-tecnologia-ict")
+        self.assertEqual(finep["motivo_descarte"], "prazo encerrado em 08/12/2026")
+        amazonia = next(o for o in self.dados["descartadas"] if o["id"] == "desafios-da-amazonia-propostas-finais")
+        self.assertEqual(amazonia["motivo_descarte"], "prazo encerrado em 08/12/2026")
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:
