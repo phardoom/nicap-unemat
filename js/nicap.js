@@ -98,6 +98,40 @@
       (paths[nome] || "") + "</svg>";
   }
 
+  function rotuloTema(escuro) {
+    return escuro ? "Ativar tema claro" : "Ativar tema escuro";
+  }
+
+  function htmlIconeTema() {
+    return (
+      '<svg class="sun-and-moon" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24">' +
+        '<mask class="moon" id="mascara-lua-tema">' +
+          '<rect x="0" y="0" width="100%" height="100%" fill="white"></rect>' +
+          '<circle cx="24" cy="10" r="6" fill="black"></circle>' +
+        "</mask>" +
+        '<circle class="sun" cx="12" cy="12" r="6" mask="url(#mascara-lua-tema)" fill="currentColor"></circle>' +
+        '<g class="sun-beams" stroke="currentColor">' +
+          '<line x1="12" y1="1" x2="12" y2="3"></line>' +
+          '<line x1="12" y1="21" x2="12" y2="23"></line>' +
+          '<line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>' +
+          '<line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>' +
+          '<line x1="1" y1="12" x2="3" y2="12"></line>' +
+          '<line x1="21" y1="12" x2="23" y2="12"></line>' +
+          '<line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>' +
+          '<line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>' +
+        "</g>" +
+      "</svg>"
+    );
+  }
+
+  function sincronizarBotaoTema(btn, escuro) {
+    if (!btn) return;
+    var rotulo = rotuloTema(escuro);
+    btn.setAttribute("aria-pressed", escuro ? "true" : "false");
+    btn.setAttribute("aria-label", rotulo);
+    btn.setAttribute("title", rotulo);
+  }
+
   function htmlCalendario(relPath) {
     var rel = String(relPath || "calendarios/prazos.ics").replace(/^\/+/, "");
     var ics = SITE_URL + "/" + rel;
@@ -727,6 +761,7 @@
       })
       .join("");
     var temaEscuro = document.documentElement.getAttribute("data-tema") === "escuro";
+    var rotuloTemaBtn = rotuloTema(temaEscuro);
     var telegram = CONFIG.TELEGRAM_URL || "https://t.me/NicapUnemat_bot";
     return (
       '<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>' +
@@ -751,9 +786,9 @@
             '<button type="submit" aria-label="Buscar">' + svgIcone("search") + "</button>" +
           "</form>" +
           '<div class="header-actions">' +
-            '<button class="tema-toggle" type="button" aria-pressed="' + (temaEscuro ? "true" : "false") + '" aria-label="' +
-              (temaEscuro ? "Ativar tema claro" : "Ativar tema escuro") + '">' +
-              (temaEscuro ? "Tema claro" : "Tema escuro") +
+            '<button class="tema-toggle" id="alternar-tema" type="button" aria-live="polite" aria-pressed="' +
+              (temaEscuro ? "true" : "false") + '" aria-label="' + rotuloTemaBtn + '" title="' + rotuloTemaBtn + '">' +
+              htmlIconeTema() +
             "</button>" +
             '<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">Menu</button>' +
           "</div>" +
@@ -835,13 +870,7 @@
     if (persistir) {
       try { localStorage.setItem(TEMA_CHAVE, tema); } catch (e) { /* ignore */ }
     }
-    var btn = document.querySelector(".tema-toggle");
-    if (btn) {
-      var escuro = tema === "escuro";
-      btn.setAttribute("aria-pressed", escuro ? "true" : "false");
-      btn.setAttribute("aria-label", escuro ? "Ativar tema claro" : "Ativar tema escuro");
-      btn.textContent = escuro ? "Tema claro" : "Tema escuro";
-    }
+    sincronizarBotaoTema(document.querySelector(".tema-toggle"), tema === "escuro");
   }
 
   function ligarTema() {

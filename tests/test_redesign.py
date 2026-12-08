@@ -86,6 +86,24 @@ class TestPortalInstitucional(unittest.TestCase):
         self.assertIn("t.me/NicapUnemat_bot", nicap)
         self.assertNotIn('label: "Newsletter"', nicap)
 
+    def test_botao_tema_icone_sol_lua(self):
+        nicap = (ROOT / "js" / "nicap.js").read_text(encoding="utf-8")
+        css = (ROOT / "css" / "style.css").read_text(encoding="utf-8")
+        self.assertIn("sun-and-moon", nicap)
+        self.assertIn("mascara-lua-tema", nicap)
+        self.assertIn("htmlIconeTema", nicap)
+        self.assertIn("Ativar tema escuro", nicap)
+        self.assertIn("Ativar tema claro", nicap)
+        self.assertIn("aria-live", nicap)
+        self.assertNotIn('btn.textContent', nicap)
+        self.assertNotIn("Tema escuro", nicap)
+        self.assertNotIn("Tema claro", nicap)
+        self.assertIn(".sun-and-moon", css)
+        self.assertIn("prefers-reduced-motion", css)
+        self.assertIn("cubic-bezier", css)
+        self.assertIn("scale(1.75)", css)
+        self.assertIn("rotate(-25deg)", css)
+
 
 if __name__ == "__main__":
     unittest.main()
