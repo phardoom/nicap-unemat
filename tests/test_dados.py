@@ -27,8 +27,8 @@ class TestDadosRadar(unittest.TestCase):
         self.assertEqual(len(self.dados["metadados"]["segmentos"]), 16)
         self.assertEqual(len(self.dados["metadados"]["campus"]), 13)
         self.assertIn("Poder Judiciário e Ministério Público", nomes_fonte)
-        self.assertGreaterEqual(n_ops, 36)
-        self.assertGreaterEqual(n_desc, 46)
+        self.assertGreaterEqual(n_ops, 35)
+        self.assertGreaterEqual(n_desc, 49)
         self.assertGreaterEqual(n_portais, 177)
         a_confirmar = sum(
             1 for op in self.dados["oportunidades"] if op["status_verificacao"] == "a_confirmar"
@@ -51,10 +51,14 @@ class TestDadosRadar(unittest.TestCase):
         self.assertNotIn("transferegov-56526-minc-emenda-comissao", ids)
         self.assertNotIn("transferegov-56876", ids)
         self.assertNotIn("almt-emendas-ploa-2027", ids)
+        self.assertNotIn("finep-cooperamais-tecnologia-ict", ids)
+        self.assertNotIn("desafios-da-amazonia-propostas-finais", ids)
         descartadas = {op["id"] for op in self.dados["descartadas"]}
         self.assertIn("cnpq-34-2026-arc", descartadas)
         self.assertIn("transferegov-56526-minc-emenda-comissao", descartadas)
         self.assertIn("almt-emendas-ploa-2027", descartadas)
+        self.assertIn("finep-cooperamais-tecnologia-ict", descartadas)
+        self.assertIn("desafios-da-amazonia-propostas-finais", descartadas)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
