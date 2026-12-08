@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — Saúde
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:transferegov-56585-ms-telessaude@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Prazo: Emenda parlamentar — MS: Saúde digital\, telessaúde e in
@@ -26,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56585-ms-telessaude-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Prazo: Emenda parlamentar — MS: Saúde digital\, telessaúde e in
@@ -47,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56580-ms-pdi-saude-emenda@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
@@ -67,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56580-ms-pdi-saude-emenda-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260520
 SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
@@ -89,7 +89,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56580-ms-pdi-saude-emenda-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov

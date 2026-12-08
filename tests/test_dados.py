@@ -50,9 +50,11 @@ class TestDadosRadar(unittest.TestCase):
         self.assertNotIn("cnpq-34-2026-arc", ids)
         self.assertNotIn("transferegov-56526-minc-emenda-comissao", ids)
         self.assertNotIn("transferegov-56876", ids)
+        self.assertNotIn("almt-emendas-ploa-2027", ids)
         descartadas = {op["id"] for op in self.dados["descartadas"]}
         self.assertIn("cnpq-34-2026-arc", descartadas)
         self.assertIn("transferegov-56526-minc-emenda-comissao", descartadas)
+        self.assertIn("almt-emendas-ploa-2027", descartadas)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
