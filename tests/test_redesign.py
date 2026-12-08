@@ -86,6 +86,20 @@ class TestPortalInstitucional(unittest.TestCase):
         self.assertIn("t.me/NicapUnemat_bot", nicap)
         self.assertNotIn('label: "Newsletter"', nicap)
 
+    def test_filtros_nao_estouram_sidebar(self):
+        css = (ROOT / "css" / "style.css").read_text(encoding="utf-8")
+        self.assertIn("*,\n*::before,\n*::after { box-sizing: border-box; }", css)
+        self.assertIn(".filters input,\n.filters select", css)
+        bloco = css.split(".filters input,")[1].split(".resultado-meta")[0]
+        self.assertIn("box-sizing: border-box", bloco)
+        self.assertIn("width: 100%", bloco)
+        self.assertIn("max-width: 100%", bloco)
+        self.assertIn("min-width: 0", bloco)
+        self.assertIn("grid-template-columns: minmax(0, 16.5rem) minmax(0, 1fr)", css)
+        self.assertIn("@media (max-width: 1024px)", css)
+        self.assertNotIn("min-height: 22.5rem", css)
+        self.assertIn("flex-wrap: wrap", css)
+
     def test_botao_tema_icone_sol_lua(self):
         nicap = (ROOT / "js" / "nicap.js").read_text(encoding="utf-8")
         css = (ROOT / "css" / "style.css").read_text(encoding="utf-8")

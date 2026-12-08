@@ -422,9 +422,10 @@ main {
 .grid {
   display: grid;
   gap: 1rem;
+  align-items: stretch;
 }
-.grid-2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-.grid-3 { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
 
 .card {
   background: var(--branco);
@@ -438,21 +439,21 @@ main {
   line-height: 1.25;
   font-size: 1.12rem;
   letter-spacing: -0.015em;
-  text-wrap: balance;
 }
 .card-op {
   scroll-margin-top: 8rem;
   display: flex;
   flex-direction: column;
-  min-height: 22.5rem;
-  height: 100%;
+  min-height: 0;
+  height: auto;
+  overflow: visible;
 }
 .card-op h3 {
   display: -webkit-box;
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  min-height: 3.6em;
+  text-wrap: pretty;
 }
 .card-op.is-urgente { border-color: var(--vermelho); background: #fff8f8; }
 .card-op.is-encerrado { opacity: 0.88; }
@@ -515,9 +516,17 @@ main {
 .card-actions {
   display: flex;
   flex-wrap: wrap;
+  align-items: stretch;
   gap: 0.5rem;
-  margin: auto 0 0;
+  margin-top: auto;
   padding-top: 0.9rem;
+  width: 100%;
+  min-width: 0;
+}
+.card-actions > .btn,
+.card-actions > .acoes-agenda {
+  flex: 1 1 auto;
+  min-width: min(100%, 9.5rem);
 }
 
 .badge {
@@ -742,10 +751,14 @@ a.btn-tertiary:hover { background: var(--verde-claro); color: var(--verde-escuro
   display: inline-flex;
   align-items: stretch;
   position: relative;
+  min-width: 0;
+  max-width: 100%;
 }
 .acoes-agenda > .btn {
   border-top-right-radius: 0;
   border-bottom-right-radius: 0;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 .menu-agenda { position: relative; }
 .menu-agenda > summary {
@@ -801,26 +814,33 @@ a.btn-tertiary:hover { background: var(--verde-claro); color: var(--verde-escuro
 
 .radar-layout {
   display: grid;
-  grid-template-columns: minmax(220px, 16.5rem) 1fr;
+  grid-template-columns: minmax(0, 16.5rem) minmax(0, 1fr);
   gap: 1.25rem;
   align-items: start;
 }
+.radar-layout > * { min-width: 0; }
 .radar-filtros {
   position: sticky;
   top: calc(var(--header-h) + 0.6rem);
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
 }
 .filters {
   display: grid;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 0.7rem;
   background: var(--branco);
   border: 1px solid var(--linha);
   border-radius: var(--raio);
   padding: 1rem;
   margin-bottom: 0.7rem;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
 }
 .filters.filters-inline {
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
 }
 .filters label {
   display: flex;
@@ -829,11 +849,18 @@ a.btn-tertiary:hover { background: var(--verde-claro); color: var(--verde-escuro
   font-size: 0.85rem;
   font-weight: 700;
   color: var(--verde-escuro);
+  min-width: 0;
+  max-width: 100%;
 }
 .filters input,
 .filters select,
 .form input[type="email"],
 .form input[type="text"] {
+  box-sizing: border-box;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   font: inherit;
   min-height: var(--toque);
   padding: 0.45rem 0.55rem;
@@ -841,6 +868,10 @@ a.btn-tertiary:hover { background: var(--verde-claro); color: var(--verde-escuro
   border-radius: 6px;
   background: var(--branco);
   color: var(--tinta);
+}
+.filters input[type="search"] {
+  -webkit-appearance: none;
+  appearance: none;
 }
 .resultado-meta {
   margin: 0.2rem 0 1rem;
@@ -1092,11 +1123,14 @@ a.btn-tertiary:hover { background: var(--verde-claro); color: var(--verde-escuro
   border-color: #4a7a58;
 }
 
+@media (max-width: 1024px) {
+  .radar-layout { grid-template-columns: minmax(0, 1fr); }
+  .radar-filtros { position: static; overflow: visible; }
+}
+
 @media (max-width: 900px) {
   .indicadores { grid-template-columns: 1fr 1fr; }
   .indicadores li:nth-child(2) { border-right: 0; }
-  .radar-layout { grid-template-columns: 1fr; }
-  .radar-filtros { position: static; }
   .footer-colunas { grid-template-columns: 1fr; }
 }
 
@@ -1123,7 +1157,6 @@ a.btn-tertiary:hover { background: var(--verde-claro); color: var(--verde-escuro
   .indicadores { grid-template-columns: 1fr; }
   .indicadores li { border-right: 0; border-bottom: 1px solid rgba(255, 255, 255, 0.12); }
   .indicadores li:last-child { border-bottom: 0; }
-  .card-op { min-height: 0; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
