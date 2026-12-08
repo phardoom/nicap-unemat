@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — Agronegócio
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:transferegov-56088-mapa-agropecuario@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda de comissão — MAPA: Fomento ao setor agropecuário
@@ -26,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56088-mapa-agropecuario-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda de comissão — MAPA: Fomento ao setor agropecuário

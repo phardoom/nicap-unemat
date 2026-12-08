@@ -6,115 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:NICAP UNEMAT — câmpus Cáceres
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
-UID:almt-emendas-ploa-2027@nicap.unemat.br
-DTSTAMP:20261207T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
- )
-DESCRIPTION:Órgão: Assembleia Legislativa de MT\nValor: não informado no
-  edital\nEdital: https://mtagora.com.br/noticia/192392/almt-publica-calend
- ario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emenda
- s
-URL:https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramit
- acao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
- LOA 1.144/2026)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:almt-emendas-ploa-2027-etapa-1@nicap.unemat.br
-DTSTAMP:20261207T120000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
- ) — Prazo para emendas à PLOA 2027
-DESCRIPTION:Órgão: Assembleia Legislativa de MT\nValor: não informado no
-  edital\nEdital: https://mtagora.com.br/noticia/192392/almt-publica-calend
- ario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emenda
- s\nEtapa: Prazo para emendas à PLOA 2027
-URL:https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramit
- acao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
- LOA 1.144/2026) — Prazo para emendas à PLOA 2027
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:almt-emendas-ploa-2027-etapa-2@nicap.unemat.br
-DTSTAMP:20261207T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
- ) — Audiência pública da CFAEO sobre a LOA 2027 (agenda oficial da ALM
- T)
-DESCRIPTION:Órgão: Assembleia Legislativa de MT\nValor: não informado no
-  edital\nEdital: https://mtagora.com.br/noticia/192392/almt-publica-calend
- ario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emenda
- s\nEtapa: Audiência pública da CFAEO sobre a LOA 2027 (agenda oficial da
-  ALMT)
-URL:https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramit
- acao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
- LOA 1.144/2026) — Audiência pública da CFAEO sobre a LOA 2027 (agenda 
- oficial da ALMT)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:almt-emendas-ploa-2027-etapa-3@nicap.unemat.br
-DTSTAMP:20261207T120000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
- ) — Pareceres da CCJR e da CFAEO (calendário do DOE da ALMT de 04/12\, 
- segundo o JB News)
-DESCRIPTION:Órgão: Assembleia Legislativa de MT\nValor: não informado no
-  edital\nEdital: https://mtagora.com.br/noticia/192392/almt-publica-calend
- ario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emenda
- s\nEtapa: Pareceres da CCJR e da CFAEO (calendário do DOE da ALMT de 04/1
- 2\, segundo o JB News)
-URL:https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramit
- acao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
- LOA 1.144/2026) — Pareceres da CCJR e da CFAEO (calendário do DOE da AL
- MT de 04/12\, segundo o JB News)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:almt-emendas-ploa-2027-etapa-4@nicap.unemat.br
-DTSTAMP:20261207T120000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Prazo: Emendas da ALMT ao orçamento estadual 2027 (PLOA 1.144/2026
- ) — Segunda votação e redação final (calendário do DOE da ALMT de 0
- 4/12\, segundo o JB News)
-DESCRIPTION:Órgão: Assembleia Legislativa de MT\nValor: não informado no
-  edital\nEdital: https://mtagora.com.br/noticia/192392/almt-publica-calend
- ario-de-tramitacao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emenda
- s\nEtapa: Segunda votação e redação final (calendário do DOE da ALMT 
- de 04/12\, segundo o JB News)
-URL:https://mtagora.com.br/noticia/192392/almt-publica-calendario-de-tramit
- acao-da-loa-2027-com-audiencias-publicas-e-prazo-para-emendas
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emendas da ALMT ao orçamento estadual 2027 (P
- LOA 1.144/2026) — Segunda votação e redação final (calendário do DO
- E da ALMT de 04/12\, segundo o JB News)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao@nicap.unemat.br
 DTSTAMP:20261207T120000Z
 DTSTART;VALUE=DATE:20270115
@@ -161,16 +52,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
  (CPP 001/2026\, PEE/ANEEL)
-DESCRIPTION:Órgão: Energisa\nValor: não informado no edital\nEdital: htt
- ps://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-cha
- mada-publica-para-selecao-de-projetos-de
-URL:https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-ab
- re-chamada-publica-para-selecao-de-projetos-de
+DESCRIPTION:Órgão: Energisa\nValor: Tipologia Poder Público: de R$ 380.0
+ 00\,00 a R$ 1.974.849\,58 por projeto (Tabela 1 do edital)\; total da cham
+ ada R$ 12.645.472\,01\nEdital: https://www.energisa.com.br/sites/energisa/
+ files/media/documents/2026-10/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o
+ %201.0.pdf
+URL:https://www.energisa.com.br/sites/energisa/files/media/documents/2026-1
+ 0/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%201.0.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
@@ -180,16 +73,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
  (CPP 001/2026\, PEE/ANEEL) — Envio de projetos
-DESCRIPTION:Órgão: Energisa\nValor: não informado no edital\nEdital: htt
- ps://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-cha
- mada-publica-para-selecao-de-projetos-de\nEtapa: Envio de projetos
-URL:https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-ab
- re-chamada-publica-para-selecao-de-projetos-de
+DESCRIPTION:Órgão: Energisa\nValor: Tipologia Poder Público: de R$ 380.0
+ 00\,00 a R$ 1.974.849\,58 por projeto (Tabela 1 do edital)\; total da cham
+ ada R$ 12.645.472\,01\nEdital: https://www.energisa.com.br/sites/energisa/
+ files/media/documents/2026-10/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o
+ %201.0.pdf\nEtapa: Envio de projetos
+URL:https://www.energisa.com.br/sites/energisa/files/media/documents/2026-1
+ 0/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%201.0.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
@@ -199,17 +94,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026-etapa-2@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
  (CPP 001/2026\, PEE/ANEEL) — Resultado final dos selecionados
-DESCRIPTION:Órgão: Energisa\nValor: não informado no edital\nEdital: htt
- ps://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-cha
- mada-publica-para-selecao-de-projetos-de\nEtapa: Resultado final dos selec
- ionados
-URL:https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-ab
- re-chamada-publica-para-selecao-de-projetos-de
+DESCRIPTION:Órgão: Energisa\nValor: Tipologia Poder Público: de R$ 380.0
+ 00\,00 a R$ 1.974.849\,58 por projeto (Tabela 1 do edital)\; total da cham
+ ada R$ 12.645.472\,01\nEdital: https://www.energisa.com.br/sites/energisa/
+ files/media/documents/2026-10/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o
+ %201.0.pdf\nEtapa: Resultado final dos selecionados
+URL:https://www.energisa.com.br/sites/energisa/files/media/documents/2026-1
+ 0/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%201.0.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
@@ -220,7 +116,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-capes-30-2026-mai-dai@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Prazo: CNPq/CAPES Chamada 30/2026 — Mestrado e Doutorado Acadêmi
@@ -240,7 +136,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-capes-30-2026-mai-dai-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Prazo: CNPq/CAPES Chamada 30/2026 — Mestrado e Doutorado Acadêmi
@@ -320,7 +216,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
@@ -339,7 +235,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
@@ -360,7 +256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
@@ -380,7 +276,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-3@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
@@ -400,7 +296,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-4@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
@@ -421,7 +317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56585-ms-telessaude@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Prazo: Emenda parlamentar — MS: Saúde digital\, telessaúde e in
@@ -440,7 +336,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56585-ms-telessaude-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Prazo: Emenda parlamentar — MS: Saúde digital\, telessaúde e in
@@ -461,7 +357,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56580-ms-pdi-saude-emenda@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
@@ -481,7 +377,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56580-ms-pdi-saude-emenda-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260520
 SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
@@ -503,7 +399,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56580-ms-pdi-saude-emenda-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
@@ -525,7 +421,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-55942-mec-fnde-ies-nao-federais@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
@@ -544,7 +440,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-55942-mec-fnde-ies-nao-federais-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
@@ -566,7 +462,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-33-2026-bolsas-produtividade@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Prazo: CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ\, PQ S
@@ -586,7 +482,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-33-2026-bolsas-produtividade-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Prazo: CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ\, PQ S
@@ -1165,7 +1061,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-small-grants-call8@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
@@ -1183,7 +1079,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-small-grants-call8-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
@@ -1201,7 +1097,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-small-grants-call8-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
@@ -1219,7 +1115,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-small-grants-call8-etapa-3@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
