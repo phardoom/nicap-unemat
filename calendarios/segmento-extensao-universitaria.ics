@@ -212,18 +212,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
  des para receber recursos de prestações pecuniárias (Edital 01/2026-202
  8/GAB)
 DESCRIPTION:Órgão: TJMT\, Vara Especializada dos Juizados Especiais de Ba
- rra do Garças\nValor: não informado no edital\nEdital: https://www.tjmt.
- jus.br/noticias/2026/11/comarca-barra-garcas-abre-edital-para-credenciamen
- to-entidades-sociais
-URL:https://www.tjmt.jus.br/noticias/2026/11/comarca-barra-garcas-abre-edit
- al-para-credenciamento-entidades-sociais
+ rra do Garças\nValor: não informado no edital\nEdital: https://cms-midia
+ .tjmt.jus.br/dsaportaltjmt/biblioteca-midia/187a0000-0aa5-0a58-90ca-08df3f
+ 68f1e1/187a0000-0aa5-0a58-9267-08df3f68f1e1.pdf
+URL:https://cms-midia.tjmt.jus.br/dsaportaltjmt/biblioteca-midia/187a0000-0
+ aa5-0a58-90ca-08df3f68f1e1/187a0000-0aa5-0a58-9267-08df3f68f1e1.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Barra do Garças: credenciam
@@ -235,19 +235,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unema
  t.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
  des para receber recursos de prestações pecuniárias (Edital 01/2026-202
  8/GAB) — Publicação do Edital 01/2026-2028/GAB no DJE
 DESCRIPTION:Órgão: TJMT\, Vara Especializada dos Juizados Especiais de Ba
- rra do Garças\nValor: não informado no edital\nEdital: https://www.tjmt.
- jus.br/noticias/2026/11/comarca-barra-garcas-abre-edital-para-credenciamen
- to-entidades-sociais\nEtapa: Publicação do Edital 01/2026-2028/GAB no DJ
- E
-URL:https://www.tjmt.jus.br/noticias/2026/11/comarca-barra-garcas-abre-edit
- al-para-credenciamento-entidades-sociais
+ rra do Garças\nValor: não informado no edital\nEdital: https://cms-midia
+ .tjmt.jus.br/dsaportaltjmt/biblioteca-midia/187a0000-0aa5-0a58-90ca-08df3f
+ 68f1e1/187a0000-0aa5-0a58-9267-08df3f68f1e1.pdf\nEtapa: Publicação do Ed
+ ital 01/2026-2028/GAB no DJE
+URL:https://cms-midia.tjmt.jus.br/dsaportaltjmt/biblioteca-midia/187a0000-0
+ aa5-0a58-90ca-08df3f68f1e1/187a0000-0aa5-0a58-9267-08df3f68f1e1.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Barra do Garças: credenciam
@@ -259,7 +259,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unema
  t.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261208T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -267,12 +267,12 @@ SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
  8/GAB) — Fim do prazo de credenciamento (30 dias úteis\; contagem do NI
  CAP\, a confirmar no DJE)
 DESCRIPTION:Órgão: TJMT\, Vara Especializada dos Juizados Especiais de Ba
- rra do Garças\nValor: não informado no edital\nEdital: https://www.tjmt.
- jus.br/noticias/2026/11/comarca-barra-garcas-abre-edital-para-credenciamen
- to-entidades-sociais\nEtapa: Fim do prazo de credenciamento (30 dias útei
- s\; contagem do NICAP\, a confirmar no DJE)
-URL:https://www.tjmt.jus.br/noticias/2026/11/comarca-barra-garcas-abre-edit
- al-para-credenciamento-entidades-sociais
+ rra do Garças\nValor: não informado no edital\nEdital: https://cms-midia
+ .tjmt.jus.br/dsaportaltjmt/biblioteca-midia/187a0000-0aa5-0a58-90ca-08df3f
+ 68f1e1/187a0000-0aa5-0a58-9267-08df3f68f1e1.pdf\nEtapa: Fim do prazo de cr
+ edenciamento (30 dias úteis\; contagem do NICAP\, a confirmar no DJE)
+URL:https://cms-midia.tjmt.jus.br/dsaportaltjmt/biblioteca-midia/187a0000-0
+ aa5-0a58-90ca-08df3f68f1e1/187a0000-0aa5-0a58-9267-08df3f68f1e1.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Barra do Garças: credenciam
