@@ -2,13 +2,13 @@
   "metadados": {
     "titulo": "Radar de financiamento externo da UNEMAT",
     "orgao_proponente": "NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT",
-    "data_referencia": "2026-12-08",
+    "data_referencia": "2026-12-09",
     "fuso_usuario": "America/Cuiaba",
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
       "oportunidades": 36,
-      "descartadas": 51,
+      "descartadas": 62,
       "oportunidades_verificadas": 35,
       "oportunidades_a_confirmar": 1,
       "segmentos": 16,
@@ -30,8 +30,8 @@
         "varredura_2026-12-07_1200": 1
       },
       "portais_por_acesso": {
-        "parcial": 29,
-        "carregou": 142,
+        "parcial": 30,
+        "carregou": 141,
         "nao_carregou": 6
       },
       "portais_por_lote": {
@@ -316,7 +316,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.finep.gov.br/oportunidades",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (18h) a página /oportunidades respondeu HTTP 200 e foi renderizada no navegador headless (mostra \"495 Oportunidades disponíveis\", em sua maioria linhas de crédito/produtos). As notícias da Finep de 07 e 08/12 não anunciam chamada nova. A chamada COOPERAMAIS Tecnologia - ICT encerrou em 08/12/2026 (17h de Brasília pelo item 14.3 do edital) sem retificação na Lista de Documentos e foi movida para descartadas; seguem abertas PRONINC e Pesquisa Clínica SUS.",
+        "observacao": "Em 09/12 (06h) a página /oportunidades da Finep respondeu HTTP 200, mas a lista de chamadas é carregada por script e não veio no HTML. As notícias da Finep de 07 e 08/12 (desenvolvimento econômico sustentável, Unicamp/CNI, tecnologias quânticas) não anunciam chamada nova. Seguem abertas as chamadas já registradas (PRONINC 2026 e Pesquisa Clínica SUS).",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -328,7 +328,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.fapemat.mt.gov.br/pt/editais_1",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (18h) a categoria \"Abertos\" da FAPEMAT lista só os 3 editais já conhecidos e expirados (009/2022 Multiusuários, 012/2025 Centelha 3, 05/2026 PIETec). As notícias mais recentes (06 e 07/12) tratam de livro institucional e pesquisa no Pantanal. Nenhuma chamada nova aberta.",
+        "observacao": "Em 09/12 (06h) a categoria \"Abertos\" da FAPEMAT lista só os 3 editais já conhecidos e expirados (009/2022 Multiusuários, 012/2025 Centelha 3, 05/2026 PIETec). As notícias mais recentes (06 e 07/12) tratam de livro institucional e pesquisa no Pantanal. Nenhuma chamada nova aberta.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -340,7 +340,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/transferegov/pt-br",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (21h) a API pública de discricionárias foi reconferida id a id: os ids 57000 a 57005 não mudaram (57004 e 57005, de 07/12, são para OSC). De 57006 a 57025 não há registro. Na API de parcerias, total_items continua 201. Nenhum programa novo depois de 07/12 que aceite ente público estadual.",
+        "observacao": "Em 09/12 (06h) o portal gov.br/transferegov carregou como página institucional, sem lista de programas. A análise foi feita pela API pública (índices 3, 154 e 155): nenhum programa novo depois dos ids 57004 e 57005 (07/12/2026, ambos OSC).",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -352,7 +352,7 @@
         "prioridade": "Muito alta",
         "url": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?uf_programa=MT&natureza_juridica_programa=Administração Pública Estadual ou do Distrito Federal&sit_programa=DISPONIBILIZADO",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (18h) a API de discricionárias respondeu HTTP 200 (a 1ª tentativa, em paralelo com os demais portais, deu erro de conexão; nova tentativa OK). MT, 2026, DISPONIBILIZADO: 1.093 linhas e 574 programas únicos, os mesmos das 09h; maior id 57005. Nenhum programa disponibilizado depois de 07/12/2026; a consulta por ids 57006 a 57029 voltou vazia, e os ids 57002 e 57003 ('Transformação Digital no SUS', MS) seguem CADASTRADO. A API de gestão de parcerias tem 201 programas (como às 12h) e a de transferências especiais, 16. Nenhum programa novo aderente à UNEMAT.",
+        "observacao": "Em 09/12 (06h) a API de discricionárias respondeu HTTP 200 (a 1ª tentativa, em paralelo com os demais portais, deu erro de conexão; nova tentativa OK). MT, 2026, DISPONIBILIZADO: 1.093 linhas e 574 programas únicos, iguais às rodadas de 08/12; maior id 57005. Por data de disponibilização: 07/12/2026 traz os ids 57004 e 57005; 08/12 e 09/12, nenhum. A consulta por ids 57006 a 57059 voltou vazia, e os ids 57002 e 57003 ('Transformação Digital no SUS', MS) seguem CADASTRADO. A API de gestão de parcerias tem 201 programas e a de transferências especiais, 16, sem mudança. Nenhum programa novo aderente à UNEMAT.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -364,7 +364,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (18h) a página de editais e resultados tem os mesmos links da leitura das 12h. As chamadas abertas já estão no radar (APCN 20/2026, com duas alterações publicadas, Cátedra Jorge Amado 11/2026 e PCI 24/2026). Nenhuma chamada nova.",
+        "observacao": "Em 09/12 (06h) a página de editais e resultados da CAPES tem os mesmos links das leituras de 08/12. As chamadas abertas já estão no radar (APCN 20/2026, com alterações publicadas, Cátedra Jorge Amado 11/2026 e PCI 24/2026). Nenhuma chamada nova.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -376,7 +376,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (18h) a lista de chamadas abertas do CNPq tem os mesmos 11 itens já registrados (abertos ou descartados): 31/2026 (prorrogada para 15/01/2027), 37, 30, 23, 39, 38, 36, 34, 27, 32 e 33. Nenhuma chamada nova.",
+        "observacao": "Em 09/12 (06h) a lista de chamadas abertas do CNPq tem os mesmos 11 itens já registrados (abertos ou descartados): 31/2026 (prorrogada para 15/01/2027), 37, 30, 23, 39, 38, 36, 34, 27, 32 e 33. As retificações publicadas na lista são das chamadas 31/2026 e 36/2026; a 30/2026 (MAI/DAI, até 11/12/2026) segue sem retificação.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -400,7 +400,7 @@
         "prioridade": "Muito alta",
         "url": "https://sigfap.fapemat.mt.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (21h) o SIGFAP continua só com a tela de login. No site da FAPEMAT, a categoria \"Abertos\" traz as mesmas 3: Rerratificação 009/2022 (Laboratórios Multiusuários), Rerratificação Centelha 3 (012/2025) e Edital 05/2026 PIETec. Todas já estão nas descartadas (fapemat-pietec-centelha-laboratorios).",
+        "observacao": "Em 09/12 (06h) o SIGFAP continua só com a tela de login. No site da FAPEMAT, a categoria \"Abertos\" traz as mesmas 3: Rerratificação 009/2022 (Laboratórios Multiusuários), Rerratificação Centelha 3 (012/2025) e Edital 05/2026 PIETec. Todas já estão nas descartadas (fapemat-pietec-centelha-laboratorios).",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -412,7 +412,7 @@
         "prioridade": "Alta",
         "url": "https://www.secitec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (09h) a página de editais da SECITECI carregou e tem o mesmo texto do início da manhã (09:09), sem diferença de conteúdo. O Edital de Chamamento e Seleção nº 001/2026 'Startup Mato Grosso' (incubação) continua listado; já foi registrado como observação às 06h e não é repetido como novidade. O restante são seleções de alunos e professores. Nada novo aderente.",
+        "observacao": "Em 09/12 (06h) a página de editais da SECITECI lista o Edital de Chamamento e Seleção nº 001/2026 'Startup Mato Grosso' (incubação dos Programas Lab e Growth), com inscrições de 09/12/2026 a 12/01/2027. O edital foi relido: é voltado a startups de base tecnológica (PF ou PJ, item 7.2) e não gera expectativa de repasse financeiro (item 4.4); foi registrado nas descartadas. O restante são seleções de alunos e professores. Nada novo aderente.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -460,7 +460,7 @@
         "prioridade": "Alta",
         "url": "https://www.in.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (06h) https://www.in.gov.br/ redireciona para https://www.gov.br/imprensanacional/pt-br (institucional). A busca do DOU (pesquisa.in.gov.br) carregou, mas a consulta por termo devolveu 403, então não houve busca por \"edital/chamada\" no DOU.",
+        "observacao": "Em 09/12 (06h) https://www.in.gov.br/ redireciona para a página institucional da Imprensa Nacional (gov.br/imprensanacional). A busca do DOU e a leitura do jornal devolveram \"Nenhum serviço encontrado\", então não houve busca por \"edital/chamada\" no DOU.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -556,7 +556,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/aneel/pt-br/assuntos/programa-de-eficiencia-energetica/chamadas-publicas",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a página da ANEEL sobre chamadas públicas do PEE traz só o guia prático e links para dados abertos, sem chamada pública aberta listada. A CPP 001/2026 da Energisa MT já está registrada.",
+        "observacao": "Em 09/12 (06h) a página da ANEEL sobre chamadas públicas do PEE traz só o guia prático e links para dados abertos, sem chamada pública aberta listada. A CPP 001/2026 da Energisa MT já está registrada (encerra hoje, 09/12/2026, 17h de Brasília).",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -652,7 +652,7 @@
         "prioridade": "Baixa",
         "url": "https://desafios.enap.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (06h) desafios.enap.gov.br devolveu o portal institucional da Enap (concursos CPNU, editais de cursos). A lista da plataforma Desafios é dinâmica e não veio no HTML.",
+        "observacao": "Em 09/12 (06h) desafios.enap.gov.br devolveu o portal institucional da Enap. A lista da plataforma Desafios é dinâmica e não veio no HTML.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -700,7 +700,7 @@
         "prioridade": "Alta",
         "url": "https://fundacaogrupoboticario.org.br/",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (06h) a página inicial da Fundação Grupo Boticário carregou sem lista de editais ou chamadas de apoio no HTML.",
+        "observacao": "Em 09/12 (06h) a página inicial da Fundação Grupo Boticário carregou sem lista de editais ou chamadas de apoio no HTML.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -724,7 +724,7 @@
         "prioridade": "Alta",
         "url": "https://rem.sema.mt.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (12h) a 1ª tentativa no curl deu erro de conexão; a 2ª carregou (HTTP 200). A página /oportunidades/ é de vagas e fornecedores/consultorias (contratações via FAS). A notícia em destaque é a das 112 propostas inscritas nos editais AFPCT/TI 2026, já descartados. Nenhuma chamada nova.",
+        "observacao": "Em 09/12 (06h) o site do Programa REM MT carregou (HTTP 200). A página /oportunidades/ é de vagas e fornecedores/consultorias. A notícia em destaque continua sendo a das 112 propostas inscritas nos editais AFPCT/TI 2026, já descartados. Nenhuma chamada nova.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -736,7 +736,7 @@
         "prioridade": "Alta",
         "url": "https://www.sema.mt.gov.br/site/index.php/unidades-administrativas/aquisicoes-e-contratos/editais",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (06h) a página de editais de aquisições e contratos da SEMA carregou sem lista de editais de fomento no HTML.",
+        "observacao": "Em 09/12 (06h) a página de editais de aquisições e contratos da SEMA respondeu HTTP 200 na nova tentativa (a 1ª, em paralelo, deu erro de conexão), sem lista de editais de fomento no HTML.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -772,7 +772,7 @@
         "prioridade": "Alta",
         "url": "https://serrapilheira.org/todas-as-chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) o Serrapilheira lista a \"Chamada colaborativa – 2026\" e a \"Formação em Ecologia Quantitativa – 2027\", ambas já registradas. Nenhuma chamada nova.",
+        "observacao": "Em 09/12 (06h) o Serrapilheira lista a \"Chamada colaborativa – 2026\" e a \"Formação em Ecologia Quantitativa – 2027\", ambas já registradas. Nenhuma chamada nova.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -844,7 +844,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/ana/pt-br/assuntos/acontece-na-ana/chamada-publica-para-selecao-de-bolsas",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a página da ANA lista chamadas ANA/CNPq de seleção de bolsistas (individuais) e aponta chamadas encerradas. Nada aberto e aderente à UNEMAT como proponente.",
+        "observacao": "Em 09/12 (06h) a página da ANA lista chamadas ANA/CNPq de seleção de bolsistas (individuais) e aponta chamadas encerradas. Nada aberto e aderente à UNEMAT como proponente.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -880,7 +880,7 @@
         "prioridade": "Média",
         "url": "https://www.fundacaomt.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) o site da Fundação MT mostra eventos e conteúdo institucional, sem edital de fomento aberto.",
+        "observacao": "Em 09/12 (06h) o site da Fundação MT mostra eventos e conteúdo institucional, sem edital de fomento aberto.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -892,7 +892,7 @@
         "prioridade": "Média",
         "url": "https://www.embrapa.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a Embrapa carregou (em rodada anterior constava como não carregada). A página inicial traz notícias; a única menção a \"editais abertos\" é de licenciamento de produtores de sementes/mudas. Nenhuma chamada de financiamento.",
+        "observacao": "Em 09/12 (06h) a Embrapa carregou. A notícia mais recente é de 08/12/2026 (protocolo para produção on-farm de bioinsumos na bananicultura). Nenhuma chamada de financiamento.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -928,7 +928,7 @@
         "prioridade": "Média",
         "url": "https://aprosoja.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) o site da APROSOJA-MT carregou sem edital de fomento ou chamada de projetos.",
+        "observacao": "Em 09/12 (06h) o site da APROSOJA-MT carregou sem edital de fomento ou chamada de projetos.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -988,7 +988,7 @@
         "prioridade": "Média",
         "url": "https://www.sedec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (18h) a página de editais da SEDEC traz licitações (pregões eletrônicos) e o chamamento de artesanato 003/2026. Nenhuma chamada de fomento aberta para universidade.",
+        "observacao": "Em 09/12 (06h) a página de editais da SEDEC traz licitações (pregões eletrônicos) e o chamamento de artesanato 003/2026. Nenhuma chamada de fomento aberta para universidade.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1000,7 +1000,7 @@
         "prioridade": "Baixa",
         "url": "https://www.gov.br/conab/pt-br/acesso-a-informacao/licitacoes-e-contratos/editais-de-chamamento",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a CONAB mostra a seção de chamadas públicas de compras institucionais (aquisição de alimentos), sem chamada de fomento a projetos.",
+        "observacao": "Em 09/12 (06h) a CONAB mostra a seção de chamadas públicas de compras institucionais (aquisição de alimentos), sem chamada de fomento a projetos.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1048,7 +1048,7 @@
         "prioridade": "Alta",
         "url": "https://fbb.org.br/editais-de-projetos/editais-publicos/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a Fundação Banco do Brasil informa: \"Ainda não há editais públicos abertos.\" Os editais listados estão com inscrições encerradas ou concluídos.",
+        "observacao": "Em 09/12 (06h) a Fundação Banco do Brasil informa: \"Ainda não há editais públicos abertos.\" Os editais listados estão com inscrições encerradas ou concluídos.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1132,7 +1132,7 @@
         "prioridade": "Média",
         "url": "https://fundacaomariacecilia.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a Fundação Maria Cecilia Souto Vidigal mostra notícias (primeira infância nas eleições de 2026, exposição), sem edital de financiamento aberto.",
+        "observacao": "Em 09/12 (06h) a Fundação Maria Cecilia Souto Vidigal mostra notícias, sem edital de financiamento aberto.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1204,7 +1204,7 @@
         "prioridade": "Baixa",
         "url": "https://www.institutovotorantim.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) o site do Instituto Votorantim carregou sem edital de financiamento aberto.",
+        "observacao": "Em 09/12 (06h) o site do Instituto Votorantim carregou sem edital de financiamento aberto.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1252,7 +1252,7 @@
         "prioridade": "Alta",
         "url": "https://www3.seduc.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a página de editais da SEDUC traz chamamentos para OSC, eleição de conselhos e editais escolares. Nenhuma chamada de fomento para universidade.",
+        "observacao": "Em 09/12 (06h) a página de editais da SEDUC traz chamamentos para OSC, eleição de conselhos (CEAE-MT) e editais escolares. Nenhuma chamada de fomento para universidade.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1264,7 +1264,7 @@
         "prioridade": "Média",
         "url": "https://www.setasc.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a página de editais traz chamamentos da SETASC para OSC e eleições de conselhos (CEDCA). Não há fomento para universidade.",
+        "observacao": "Em 09/12 (06h) a página de editais da SETASC traz chamamentos para OSC (o mais recente, nº 06/2026, cadastramento de entidades para produtos alimentícios doados) e eleições de conselhos. Não há fomento para universidade.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1300,7 +1300,7 @@
         "prioridade": "Alta",
         "url": "https://saude.mt.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (21h) o portal mostra notícias e serviços, sem editais de pesquisa ou fomento.",
+        "observacao": "Em 09/12 (06h) o portal da SES mostra notícias e serviços, sem editais de pesquisa ou fomento. No IOMAT de 07/12, o \"Chamamento Público 001/2026\" da SES é contratação de serviços hospitalares, não fomento.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1312,7 +1312,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/saude/pt-br/composicao/sectics/ppsus",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a página do PPSUS descreve o programa e não traz chamada 2026 aberta.",
+        "observacao": "Em 09/12 (06h) a página do PPSUS descreve o programa e não traz chamada 2026 aberta.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1396,7 +1396,7 @@
         "prioridade": "Baixa",
         "url": "https://fic.nih.gov/Funding/NonNIH/Pages/default.aspx",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a página de oportunidades externas ao NIH do Fogarty diz: \"There are no funding opportunities matching the selected criteria.\"",
+        "observacao": "Em 09/12 (06h) a página de oportunidades externas ao NIH do Fogarty diz: \"There are no funding opportunities matching the selected criteria.\"",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
@@ -1480,7 +1480,7 @@
         "prioridade": "Média",
         "url": "https://www.daad-brasil.org/pt/bolsas/busca/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) o DAAD respondeu 403 com o agente de navegador comum e carregou na nova tentativa com outro agente. A busca mostra bolsas individuais; Study Visits para artistas/arquitetos (prazo 11.03.2027) já está registrado. Nenhuma chamada nova.",
+        "observacao": "Em 09/12 (06h) o DAAD respondeu 403 com o agente de navegador comum e carregou na nova tentativa com outro agente. A busca mostra bolsas individuais; Study Visits para artistas/arquitetos (prazo 11.03.2027) já está registrado. Nenhuma chamada nova.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "de/en/pt",
         "bloco": "t12u",
@@ -1552,7 +1552,7 @@
         "prioridade": "Baixa",
         "url": "https://www.fao.org/home/en/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a página da FAO traz notícias e apelos, sem chamada de financiamento aberta.",
+        "observacao": "Em 09/12 (06h) a página da FAO traz notícias, histórias e eventos (ex.: FAO at the 2026 UN Water Conference), sem chamada de financiamento aberta.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/es/fr",
         "bloco": "t12u",
@@ -1636,7 +1636,7 @@
         "prioridade": "Média",
         "url": "https://www.darwininitiative.org.uk/how-to-apply/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a página do Darwin Initiative diz: \"Round 32 is now closed.\" O Round 32 já está registrado.",
+        "observacao": "Em 09/12 (06h) a página do Darwin Initiative diz: \"Round 32 is now closed.\" O Round 32 já está registrado.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1695,8 +1695,8 @@
         "nome": "Prosas — Central de Editais",
         "prioridade": "Muito alta",
         "url": "https://produtos.prosas.com.br/editais",
-        "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a listagem, que fica em shadow DOM, foi lida via CDP: 26 páginas, 515 itens únicos. Entre os itens de MT: TRT-MT cadastro contínuo, CEDCA-MT 002/2026 FIA, Comarca de Campo Novo do Parecis (penas pecuniárias), SECEL-MT 18/2026, OSCIP Sinop e Porto Esperidião, e Barra do Garças (fim 2026-12-23). O agregador só serviu para descobrir.",
+        "acesso": "parcial",
+        "observacao": "Em 09/12 (06h) a Central de Editais do Prosas carregou só o texto institucional; a listagem de editais fica em conteúdo dinâmico e a API de listagem respondeu 403 (\"Forbidden\") ao curl. O blog está parado em 2022. A listagem não foi lida nesta rodada (na rodada das 21h de 08/12 foi lida via CDP). O agregador serve só para descobrir.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1708,7 +1708,7 @@
         "prioridade": "Muito alta",
         "url": "https://capta.org.br/fontes-de-financiamento/oportunidades/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (18h) o Capta está idêntico à leitura das 12h (o item mais recente é o Edital Impactarte, 30/07/2026, só para OSC); sem chamada nova aderente à UNEMAT.",
+        "observacao": "Em 09/12 (06h) o Capta está idêntico às leituras de 08/12 (o item mais recente é o Edital Impactarte, 30/07/2026, só para OSC); sem chamada nova aderente à UNEMAT.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1720,7 +1720,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.fomentabr.org/",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (18h) o HTML do FomentaBR é só a aplicação em JavaScript, mas a API https://www.fomentabr.org/api/calls respondeu HTTP 200 com 634 chamadas, as mesmas das 09h, sem ids novos. A descoberta mais recente é de 04/12/2026. Não há chamada nova.",
+        "observacao": "Em 09/12 (06h) o HTML do FomentaBR é só a aplicação em JavaScript, mas a API https://www.fomentabr.org/api/calls respondeu HTTP 200 com 634 chamadas, sem ids novos. A descoberta mais recente é de 04/12/2026. Não há chamada nova.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1732,7 +1732,7 @@
         "prioridade": "Muito alta",
         "url": "https://funir.mg.gov.br/servicos/radar-de-oportunidades",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (18h) o radar do FUNIR carregou a página 1, com os mesmos itens das 06h (Edital de chamamento nº 6 da ALMG, Energisa CPP 001/2026, FAPEMIG HUBMG GOV, MAPFRE, Salas Verdes, Funarte, Sanofi). São itens de MG, para OSC ou já no radar. Nada novo aderente.",
+        "observacao": "Em 09/12 (06h) o radar do FUNIR carregou a página 1, com itens já vistos (Energisa Minas Rio CPP 001/2026, FAPEMIG-SEDE 018/2026 HUBMG GOV, MAPFRE, Salas Verdes, Funarte, Sanofi, Prêmio Isabel Salgado). São itens de MG, para PF/PJ de direito privado ou OSC, ou já no radar. Nada novo aderente.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1744,7 +1744,7 @@
         "prioridade": "Muito alta",
         "url": "https://prp.unicamp.br/grant-office/oportunidades/chamadas-abertas/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (18h) o conteúdo da lista de chamadas abertas do Grant Office da Unicamp é igual ao das 06h. Lista Finep SUS, Serrapilheira, COOPERAMAIS, CNPq 38, FAPESP/CERN, CNPq/MIR 23, CNPq/ANR 32 e outras, já registradas ou restritas a SP. Nada novo aderente.",
+        "observacao": "Em 09/12 (06h) a lista de chamadas abertas do Grant Office da Unicamp é igual à de 08/12. Lista Finep SUS, Serrapilheira, CNPq 38, FAPESP/CERN, CNPq/MIR 23 e outras, já registradas ou restritas a SP. Nada novo aderente.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1756,7 +1756,7 @@
         "prioridade": "Muito alta",
         "url": "https://euraxess.ec.europa.eu/worldwide/lac",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) os itens são bolsas individuais: 8 Dec, pós-doutorado para pesquisadores baseados na Finlândia (prazo 31/01/2027, a confirmar); 4 Dec, DAAD PRIME (15/04/2027); 19 Nov, Brasil-Suécia CNPq/MCTI/CISB/SAAB (já descartada). Não há captação institucional.",
+        "observacao": "Em 09/12 (06h) os itens do EURAXESS LAC continuam sendo bolsas individuais: 8 Dec, pós-doutorado na Finlândia; 4 Dec, DAAD PRIME; 19 Nov, Brasil-Suécia CNPq/MCTI/CISB/SAAB (já descartada). Não há captação institucional.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "en",
         "bloco": "t37u",
@@ -1780,7 +1780,7 @@
         "prioridade": "Alta",
         "url": "https://www.firjan.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) o site da FIRJAN mostra conteúdo institucional e de competitividade, sem radar de editais de financiamento.",
+        "observacao": "Em 09/12 (06h) o site da FIRJAN mostra conteúdo institucional e de competitividade, sem radar de editais de financiamento.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1804,7 +1804,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.tjmt.jus.br/noticias",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (18h) o HTML de /noticias é uma aplicação em JavaScript, mas a listagem mensal pela API pública do CMS (hellsgate.tjmt.jus.br/portal-tjmt/noticia?url=noticias/2026/12) devolveu as mesmas 46 notícias de dezembro das 15h (arquivo idêntico), a última de 05/12 (manutenção dos sites de 5 a 8/12). Não há edital novo de comarca para prestações pecuniárias.",
+        "observacao": "Em 09/12 (06h) a listagem mensal de notícias do TJMT pela API pública do CMS (hellsgate.tjmt.jus.br/portal-tjmt/noticia?url=noticias/2026/12) devolveu as mesmas 46 notícias de dezembro da rodada das 21h de 08/12 (arquivo idêntico), e novembro tem as mesmas 191. A última edição do DJE-MT é a 12314, de 04/12/2026. Não há edital novo de comarca para prestações pecuniárias.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1816,7 +1816,7 @@
         "prioridade": "Alta",
         "url": "https://www.mpmt.mp.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) o site do MPMT mostra notícias (atualizado em 07/12/2026) e concurso de promotor, sem edital de destinação de recursos de TAC ou prestações pecuniárias.",
+        "observacao": "Em 09/12 (06h) o site do MPMT mostra notícias e contadores (atualizado em 08/12/2026), sem edital de destinação de recursos de TAC ou prestações pecuniárias.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1888,7 +1888,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/saju/editais-e-convenios",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a página de editais e convênios do MJSP (SAJU) carregou como índice, sem lista de chamamentos abertos.",
+        "observacao": "Em 09/12 (06h) a página de editais e convênios do MJSP (SAJU) carregou como índice, sem lista de chamamentos abertos.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1900,7 +1900,7 @@
         "prioridade": "Alta",
         "url": "https://www.secel.mt.gov.br/editais-de-cultura",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a página de editais de cultura da SECEL-MT lista 7 editais novos publicados em 07–08/12/2026 (31, 35, 17, 36, 41, 18 e 46/2026), com inscrições a partir de 18/12/2026. Os cinco primeiros são só para OSC; o 18/2026 é só para PJ de direito privado; o 46/2026 é para PF e PJ de direito privado. Todos são inelegíveis para a UNEMAT e foram registrados como candidatas a descartadas. Os CINEMOTION 25/26/27 já estão descartados.",
+        "observacao": "Em 09/12 (06h) a página de editais de cultura da SECEL-MT mostra 3 editais novos publicados em 08/12/2026 (33, 30 e 32/2026, programa MT Criativo e Escola Online de Economia Criativa), além dos 7 já vistos em 08/12 (31, 35, 17, 36, 41, 18 e 46/2026). Todos têm inscrições de 18/12/2026 a 18/01/2027 (18 e 46/2026 até 12/02/2027). Os chamamentos 33, 30, 32, 31, 35, 17, 36 e 41/2026 são só para OSC; o 18/2026 é só para PJ de direito privado; o 46/2026 é para PF e PJ de direito privado. Os 10 são inelegíveis para a UNEMAT e foram registrados nas descartadas.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1972,7 +1972,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/ancine/pt-br/fsa/chamadas-publicas-capa",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a página de chamadas públicas do FSA/ANCINE carregou como capa, sem lista de chamadas no HTML.",
+        "observacao": "Em 09/12 (06h) a página de chamadas públicas do FSA/ANCINE carregou como capa, sem lista de chamadas no HTML.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2008,7 +2008,7 @@
         "prioridade": "Alta",
         "url": "https://iomat.mt.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (06h) a página inicial do IOMAT carregou, mas a busca (/buscanova) é renderizada em JavaScript e os resultados não vieram, então não houve busca por editais no Diário Oficial de MT.",
+        "observacao": "Em 09/12 (06h) as edições do IOMAT foram lidas pelos PDFs da API de edições: nº 29.373 (09/12/2026) e nº 29.372 (07/12/2026, com suplementos). Há os editais SECEL 35, 36, 41 e 17/2026 e o Edital Complementar nº 03/2026 ao CINEMOTION 26/2026 (já descartado), além de termos de bolsa da FAPEMAT. Nenhum edital novo de fomento aberto a universidade estadual.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2080,7 +2080,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/igualdaderacial/pt-br/assuntos/editais",
         "acesso": "parcial",
-        "observacao": "Em 08/12 (06h) a página de editais do Ministério da Igualdade Racial carregou, mas a lista de editais vem por script e não apareceu no texto. A chamada CNPq/MIR 23/2026 já está registrada.",
+        "observacao": "Em 09/12 (06h) a página de editais do Ministério da Igualdade Racial carregou, mas a lista de editais vem por script e não apareceu no texto. A chamada CNPq/MIR 23/2026 já está registrada.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2152,7 +2152,7 @@
         "prioridade": "Média",
         "url": "https://www12.senado.leg.br/orcamento/sigabrasil",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) o Siga Brasil carregou como ferramenta de consulta orçamentária, sem editais ou chamadas.",
+        "observacao": "Em 09/12 (06h) o Siga Brasil carregou como ferramenta de consulta orçamentária, sem editais ou chamadas.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2164,7 +2164,7 @@
         "prioridade": "Média",
         "url": "https://api-publica.transferegov.gestao.gov.br/especiais/programas-especiais",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (09h) a API de transferências especiais devolveu 16 programas, com conteúdo idêntico ao do início da manhã (09:09). Não há programa novo.",
+        "observacao": "Em 09/12 (06h) a API de transferências especiais devolveu 16 programas, com conteúdo idêntico ao das rodadas de 08/12. Não há programa novo.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2176,7 +2176,7 @@
         "prioridade": "Alta",
         "url": "https://api-publica.transferegov.gestao.gov.br/parcerias/programa",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (12h) a API de gestão de parcerias devolveu 201 programas (06h: 195). Os 6 novos (ids 196 a 201) são do Estado de Roraima e de emenda parlamentar (emendas de 07/12 a 24/12/2026; o 201 está \"Em Elaboração\"). Nada para universidade estadual em MT.",
+        "observacao": "Em 09/12 (06h) a API de gestão de parcerias devolveu 201 programas, com os mesmos ids e registros da rodada das 21h de 08/12. Os ids 196 a 201 seguem sendo do Estado de Roraima, por emenda parlamentar. Nada para universidade estadual em MT.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2200,7 +2200,7 @@
         "prioridade": "Média",
         "url": "https://www.ukri.org/opportunity/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) o UKRI funding finder lista 130 oportunidades, em geral com liderança de organização de pesquisa do Reino Unido. Nenhuma chamada claramente aberta a instituição brasileira como proponente.",
+        "observacao": "Em 09/12 (06h) o UKRI funding finder lista 125 oportunidades (130 em 08/12 às 06h), em geral com liderança de organização de pesquisa do Reino Unido. Os itens da primeira página não mudaram. Nenhuma chamada claramente aberta a instituição brasileira como proponente.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
@@ -2260,7 +2260,7 @@
         "prioridade": "Baixa",
         "url": "https://www.auf.org/nouvelles/appels-a-candidatures/",
         "acesso": "nao_carregou",
-        "observacao": "Em 08/12 (06h) a página de appels à candidatures da AUF respondeu 403 (proteção anti-robô \"Just a moment...\"); pelo WebFetch veio 404. Não foi possível ler as chamadas da AUF.",
+        "observacao": "Em 09/12 (06h) a página de appels à candidatures da AUF respondeu 403 (proteção anti-robô \"Just a moment...\"), também na nova tentativa. Não foi possível ler as chamadas da AUF.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "fr",
         "bloco": "t37u",
@@ -2284,7 +2284,7 @@
         "prioridade": "Média",
         "url": "https://oei.int/oficinas/brasil/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) a OEI Brasil lista contratações de consultores e licitações (Ref. 153/2026, 151/2026, 13360/2026). Nenhuma chamada de financiamento.",
+        "observacao": "Em 09/12 (06h) a OEI Brasil lista contratações de consultores e licitações (Ref. 153/2026, 151/2026, Licitação 13360/2026). Nenhuma chamada de financiamento.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es",
         "bloco": "t37u",
@@ -2404,7 +2404,7 @@
         "prioridade": "Baixa",
         "url": "https://nic.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (06h) o NIC.br mostra eventos (semana de infraestrutura de 7 a 11/12/2026) e serviços, sem edital de financiamento ou créditos.",
+        "observacao": "Em 09/12 (06h) o NIC.br mostra eventos (16ª Semana de Infraestrutura) e serviços, sem edital de financiamento ou créditos.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2461,7 +2461,8 @@
       "TJMT Barra do Garças (Edital 01/2026-2028/GAB): o edital completo (PDF oficial no CMS do TJMT, disponibilizado no DJE-MT de 09/11/2026, Ed. 12296) foi lido em 08/12/2026 (rodada das 09h). O item 4.1 fixa 30 dias úteis contados do primeiro dia útil subsequente à publicação, sem data-calendário; a estimativa de 23/12/2026 do NICAP segue a confirmar (pode cair entre 21/12 e 24/12/2026). O item 2.1.1 limita órgãos e entidades do Poder Público a projetos específicos nas hipóteses autorizadas pela Resolução CNJ nº 558/2024 e pelo CNGC.",
       "Várias páginas de editais de ministérios (Esporte, Turismo, MCom, MIDR, MDHC) mudaram de endereço e dão 404; foram usadas as páginas de ações e programas ou de chamamentos que respondem.",
       "Rodada das 12h de 07/12 (lote 3): site da ALMT bloqueia acesso fora do navegador (verificação de acesso), e o calendário de emendas da LOA 2027 (fim em 07/12) foi confirmado só pela reportagem do JB News de 05/12; SENAI Plataforma de Inovação e SENAR-MT não carregaram; página da Energisa segue com 403 no curl (lida via fetch).",
-      "Rodada das 12h de 08/12 (lote 3): a URL monitorada do SENAR-MT (https://www.senarmt.org.br/) redireciona (301) para o site do projeto Fazenda Pantaneira Sustentável (https://fps.sistemafamato.org.br/); o portal passou a apontar para a página institucional https://sistemafamato.org.br/senarmt/. SENAI Plataforma de Inovação seguiu sem resposta (TLS/502)."
+      "Rodada das 12h de 08/12 (lote 3): a URL monitorada do SENAR-MT (https://www.senarmt.org.br/) redireciona (301) para o site do projeto Fazenda Pantaneira Sustentável (https://fps.sistemafamato.org.br/); o portal passou a apontar para a página institucional https://sistemafamato.org.br/senarmt/. SENAI Plataforma de Inovação seguiu sem resposta (TLS/502).",
+      "Rodada das 6h de 09/12/2026: a listagem da Central de Editais do Prosas não foi lida (conteúdo dinâmico; a API de listagem respondeu 403 ao curl). A AUF seguiu com 403 (proteção anti-robô). A busca do DOU devolveu \"Nenhum serviço encontrado\". Energisa (403 no curl) foi lida via fetch. TJMT Barra do Garças: a última edição do DJE-MT é a 12314, de 04/12/2026, sem retificação do Edital 01/2026-2028/GAB; o prazo segue a confirmar."
     ],
     "blocos_tematicos": [
       {
@@ -2545,6 +2546,10 @@
       {
         "data": "2026-12-08",
         "descricao": "Rodada das 21h (lote 6): Energisa MT CPP 001/2026 mantém 09/12/2026, 17h de Brasília, mas o edital Versão 2.0 (19/11/2026) elevou o total da chamada para R$ 16.254.981,60 e o teto da tipologia Poder Público para R$ 2.291.924,79 por projeto (valores e link do edital atualizados); CNPq/CAPES 30/2026 (11/12/2026) mantida, sem retificação; TJMT Barra do Garças segue a confirmar (estimativa 23/12/2026). Nova oportunidade: TRT-23 (Justiça do Trabalho de MT), Edital nº 001/2025 de Ações Afirmativas de Cidadania, cadastro contínuo aberto a órgãos públicos estaduais. Descartadas por inelegibilidade: Amabio 002/2026 (Banco da Amazônia/AFD) e CEDCA-MT/FIA-MT 002/2026. Varredura dos 29 portais do lote 6; a API de discricionárias do Transferegov não tem programa novo depois dos ids 57004 e 57005 (07/12/2026, ambos OSC)."
+      },
+      {
+        "data": "2026-12-09",
+        "descricao": "Rodada das 6h (lote 1 + portais de prioridade 'Muito alta' + núcleo do Governo de MT + API do Transferegov): Energisa MT CPP 001/2026 (09/12/2026, 17h de Brasília) e CNPq/CAPES 30/2026 (11/12/2026) mantidas, sem retificação ou prorrogação; TJMT Barra do Garças segue a confirmar (estimativa 23/12/2026; última edição do DJE-MT 12314, de 04/12/2026). Nenhuma oportunidade nova aberta e elegível. Descartadas por inelegibilidade: 10 editais da SECEL-MT (os 7 vistos em 08/12 como candidatas — 31, 35, 17, 36, 41, 18 e 46/2026 — e 3 novos de 08/12 — 33, 30 e 32/2026), só para OSC ou PJ de direito privado, e o SECITECI Edital 001/2026 'Startup Mato Grosso' (startups, sem repasse financeiro). Varredura dos 53 portais do escopo; a API de discricionárias do Transferegov não tem programa novo depois dos ids 57004 e 57005 (07/12/2026, ambos OSC), e as APIs de parcerias (201) e especiais (16) não mudaram. Listagem do Prosas não lida (API 403)."
       }
     ],
     "rodizio": {
@@ -2769,7 +2774,7 @@
           "data": "2027-03-15"
         }
       ],
-      "verificado_em": "2026-12-08",
+      "verificado_em": "2026-12-09",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -2836,7 +2841,7 @@
           "data": "2026-12-11"
         }
       ],
-      "verificado_em": "2026-12-08",
+      "verificado_em": "2026-12-09",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4697,7 +4702,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-08",
+      "verificado_em": "2026-12-09",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -7340,6 +7345,419 @@
       "data_atualizacao": "2026-12-08",
       "bloco": "t37u",
       "motivo_descarte": "Restrito a organizações da sociedade civil (art. 7º); a UNEMAT não é elegível como proponente."
+    },
+    {
+      "id": "secel-maratona-negocios-criativos-31-2026",
+      "titulo": "SECEL-MT Edital nº 31/2026 — Maratona de Negócios Criativos (games, audiovisual e empreendimentos criativos)",
+      "orgao": "SECEL-MT",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT (Secretaria de Estado de Cultura, Esporte e Lazer de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Valor de referência: R$ 800.000,00 (1 OSC selecionada)",
+      "prazo": "2027-01-18",
+      "prazo_texto": "Inscrições de 18/12/2026 às 08h00 a 18/01/2027 às 23h59, em fomentamt.secel.mt.gov.br",
+      "elegibilidade": "Exclusivamente Organizações da Sociedade Civil sem fins lucrativos, constituídas há pelo menos 2 (dois) anos na data de publicação do Edital e sediadas em Mato Grosso há pelo menos 3 (três) meses, com atuação comprovada nas áreas cultural, educacional, de economia criativa, formativa ou correlatas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-n-31-2026-secel-mt-maratona-de-negocios-criativos",
+      "resumo": "Chamamento para selecionar 1 OSC que celebre Termo de Colaboração e realize 3 edições da Maratona de Negócios Criativos, com palestras, oficinas e consultorias. Publicado no portal da SECEL em 08/12/2026.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_0600",
+      "motivo_descarte": "Chamamento público para Termo de Colaboração (Lei 13.019/2014) restrito a Organizações da Sociedade Civil sem fins lucrativos; a UNEMAT, autarquia estadual, não é elegível como proponente. Além disso, as inscrições só começam em 18/12/2026."
+    },
+    {
+      "id": "secel-gestao-politicas-fomento-formacao-pesquisa-35-2026",
+      "titulo": "SECEL-MT Edital nº 35/2026 — Gestão das Políticas de Fomento, Formação e Pesquisa",
+      "orgao": "SECEL-MT",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT (Secretaria de Estado de Cultura, Esporte e Lazer de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Valor de referência: R$ 3.000.000,00 (1 OSC selecionada)",
+      "prazo": "2027-01-18",
+      "prazo_texto": "Inscrições de 18/12/2026 às 08h00 a 18/01/2027 às 23h59, em fomentamt.secel.mt.gov.br",
+      "elegibilidade": "Exclusivamente Organizações da Sociedade Civil sem fins lucrativos, constituídas há pelo menos 2 (dois) anos na data de publicação do Edital e sediadas em Mato Grosso há pelo menos 3 (três) meses, com atuação comprovada nas áreas cultural, educacional, formativa ou correlatas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-n-35-2026-secel-gestao-das-politicas-de-fomento-formacao-e-pesquisa",
+      "resumo": "Chamamento para selecionar 1 OSC que operacionalize os editais culturais da Secretaria por Termo de Colaboração, incluindo a formação do banco de pareceristas. Publicado no portal da SECEL em 08/12/2026.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_0600",
+      "motivo_descarte": "Chamamento público para Termo de Colaboração (Lei 13.019/2014) restrito a Organizações da Sociedade Civil sem fins lucrativos; a UNEMAT, autarquia estadual, não é elegível como proponente. Além disso, as inscrições só começam em 18/12/2026."
+    },
+    {
+      "id": "secel-festival-siriri-cururu-17-2026",
+      "titulo": "SECEL-MT Edital nº 17/2026 — Festival de Siriri e Cururu 2027",
+      "orgao": "SECEL-MT",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT (Secretaria de Estado de Cultura, Esporte e Lazer de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Valor de referência: R$ 1.200.000,00 (1 OSC selecionada)",
+      "prazo": "2027-01-18",
+      "prazo_texto": "Inscrições de 18/12/2026 às 08h00 a 18/01/2027 às 23h59, em fomentamt.secel.mt.gov.br",
+      "elegibilidade": "Exclusivamente Organizações da Sociedade Civil sem fins lucrativos, com no mínimo 2 (dois) anos de existência e sediadas em Mato Grosso há pelo menos 3 (três) meses antes da publicação do Edital, com atuação comprovada nas áreas cultural, artística, de salvaguarda do patrimônio cultural imaterial, formativa ou correlatas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-n-17-2026-secel-festival-de-siriri-e-cururu",
+      "resumo": "Chamamento para selecionar 1 OSC que planeje, organize e realize o Festival de Siriri e Cururu 2027, em Cuiabá, com dois dias de programação. Publicado no portal da SECEL em 08/12/2026.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_0600",
+      "motivo_descarte": "Chamamento público para Termo de Colaboração (Lei 13.019/2014) restrito a Organizações da Sociedade Civil sem fins lucrativos; a UNEMAT, autarquia estadual, não é elegível como proponente. Além disso, as inscrições só começam em 18/12/2026."
+    },
+    {
+      "id": "secel-conecta-conselheiros-cultura-36-2026",
+      "titulo": "SECEL-MT Edital nº 36/2026 — Programa Estadual de Capacitação e Ação Social para Formação de Conselheiros de Cultura (ConECta)",
+      "orgao": "SECEL-MT",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT (Secretaria de Estado de Cultura, Esporte e Lazer de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Valor de referência: R$ 750.000,00 (1 OSC selecionada)",
+      "prazo": "2027-01-18",
+      "prazo_texto": "Inscrições de 18/12/2026 às 08h00 a 18/01/2027 às 23h59, em fomentamt.secel.mt.gov.br",
+      "elegibilidade": "Exclusivamente Organizações da Sociedade Civil sem fins lucrativos, com no mínimo 2 (dois) anos de existência e sediadas em Mato Grosso há pelo menos 3 (três) meses antes da publicação do Edital, com atuação comprovada nas áreas cultural, educacional, formativa, de participação social, de gestão de políticas públicas ou correlatas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-n-36-2026-secel-mt-programa-de-capacita%C3%A7%C3%A3o-de-conselheiros-de-cultura-conecta",
+      "resumo": "Chamamento para selecionar 1 OSC que execute o ConECta, voltado ao mapeamento e à formação de conselheiros dos conselhos municipais de cultura de MT. Publicado no portal da SECEL em 07/12/2026.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_0600",
+      "motivo_descarte": "Chamamento público para Termo de Colaboração (Lei 13.019/2014) restrito a Organizações da Sociedade Civil sem fins lucrativos; a UNEMAT, autarquia estadual, não é elegível como proponente. Além disso, as inscrições só começam em 18/12/2026."
+    },
+    {
+      "id": "secel-encontro-patrimonio-historico-41-2026",
+      "titulo": "SECEL-MT Edital nº 41/2026 — 1º Encontro Estadual de Patrimônio Histórico",
+      "orgao": "SECEL-MT",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT (Secretaria de Estado de Cultura, Esporte e Lazer de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Valor de referência: R$ 250.000,00 (1 OSC selecionada)",
+      "prazo": "2027-01-18",
+      "prazo_texto": "Inscrições de 18/12/2026 às 08h00 a 18/01/2027 às 23h59, em fomentamt.secel.mt.gov.br",
+      "elegibilidade": "Exclusivamente Organizações da Sociedade Civil sem fins lucrativos, com no mínimo 2 (dois) anos de existência e sediadas em Mato Grosso há pelo menos 3 (três) meses antes da publicação do Edital, com finalidade estatutária compatível com o objeto e experiência comprovada na organização e realização de encontros de nível estadual sobre preservação do patrimônio cultural, formação ou áreas correlatas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-n-41-2026-secel-1o-encontro-estadual-de-patrimonio-historico",
+      "resumo": "Chamamento para selecionar 1 OSC que organize e realize o 1º Encontro Estadual de Patrimônio Histórico, em agosto de 2027. A justificativa do edital fala em fortalecer a articulação entre instituições públicas, universidades, pesquisadores e comunidades, mas só OSC pode ser proponente. Publicado no portal da SECEL em 07/12/2026.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_0600",
+      "motivo_descarte": "Chamamento público para Termo de Colaboração (Lei 13.019/2014) restrito a Organizações da Sociedade Civil sem fins lucrativos; a UNEMAT, autarquia estadual, não é elegível como proponente. Além disso, as inscrições só começam em 18/12/2026."
+    },
+    {
+      "id": "secel-circuito-festivais-18-2026",
+      "titulo": "SECEL-MT Edital nº 18/2026 — Circuito de Festivais",
+      "orgao": "SECEL-MT",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT (Secretaria de Estado de Cultura, Esporte e Lazer de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Valor total do Edital: R$ 2.500.000,00",
+      "prazo": "2027-02-12",
+      "prazo_texto": "Inscrições de 18/12/2026 às 08h00 a 12/02/2027 às 23h59, em fomentamt.secel.mt.gov.br",
+      "elegibilidade": "Exclusivamente pessoas jurídicas de direito privado, com ou sem fins lucrativos, inclusive MEI, com finalidade cultural e sede em Mato Grosso há pelo menos 3 (três) meses (item 7.1 do edital). Exige comprovação de no mínimo 3 edições anteriores de festival cultural.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-n-18-2026-secel-mt-circuito-de-festivais",
+      "resumo": "Edital de fomento para a realização de festivais culturais de múltiplas linguagens artísticas em MT, em formato concentrado ou itinerante. Publicado no portal da SECEL em 07/12/2026.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_0600",
+      "motivo_descarte": "Proponente restrito a pessoa jurídica de direito privado (item 7.1: PJ de direito privado com e sem fins lucrativos, MEI equiparado); a UNEMAT, autarquia estadual, não é elegível. Além disso, as inscrições só começam em 18/12/2026."
+    },
+    {
+      "id": "secel-estevao-mendonca-literatura-46-2026",
+      "titulo": "SECEL-MT Edital nº 46/2026 — Estevão de Mendonça de Incentivo à Literatura Mato-grossense (publicação de obras literárias)",
+      "orgao": "SECEL-MT",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT (Secretaria de Estado de Cultura, Esporte e Lazer de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Valor total do Edital: R$ 1.400.000,00 (30 projetos)",
+      "prazo": "2027-02-12",
+      "prazo_texto": "Inscrições de 18/12/2026 às 08h00 a 12/02/2027 às 23h59, em fomentamt.secel.mt.gov.br",
+      "elegibilidade": "Pessoas físicas maiores de 18 anos e pessoas jurídicas de direito privado, com ou sem fins lucrativos, inclusive MEI, residentes ou sediadas em Mato Grosso há pelo menos 3 (três) meses (item 7.1 do edital).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-n-46-2026-secel-estevao-de-mendonca",
+      "resumo": "Edital de fomento para publicação de obras literárias inéditas de escritoras e escritores de MT (impressas, híbridas com e-book ou com audiobook). Publicado no portal da SECEL em 07/12/2026.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_0600",
+      "motivo_descarte": "Proponente restrito a pessoa física e pessoa jurídica de direito privado (item 7.1); a UNEMAT, autarquia estadual, não é elegível como proponente. Além disso, as inscrições só começam em 18/12/2026."
+    },
+    {
+      "id": "secel-empreendedorismo-criativo-negro-33-2026",
+      "titulo": "SECEL-MT Edital nº 33/2026 — 2ª Edição do Programa de Apoio ao Empreendedorismo Criativo Negro (MT Criativo)",
+      "orgao": "SECEL-MT",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT (Secretaria de Estado de Cultura, Esporte e Lazer de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Valor de referência: R$ 500.000,00 (1 OSC selecionada)",
+      "prazo": "2027-01-18",
+      "prazo_texto": "Inscrições de 18/12/2026 às 08h00 a 18/01/2027 às 23h59, em fomentamt.secel.mt.gov.br",
+      "elegibilidade": "Exclusivamente Organizações da Sociedade Civil sem fins lucrativos, constituídas há pelo menos 2 (dois) anos na data de publicação do Edital e sediadas em Mato Grosso há pelo menos 3 (três) meses, com finalidade estatutária compatível com o objeto e atuação comprovada nas áreas cultural, educacional, formativa ou correlatas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-n-33-2026-secel-2a-edicao-do-programa-de-apoio-ao-empreendedorismo-criativo-negro-mt-criativo",
+      "resumo": "Chamamento para selecionar 1 OSC que celebre Termo de Colaboração e execute a 2ª edição do Programa de Apoio ao Empreendedorismo Criativo Negro em MT, com formação, consultorias especializadas e a Feira do Afroempreendedorismo. Publicado no portal da SECEL em 08/12/2026.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_0600",
+      "motivo_descarte": "Chamamento público para Termo de Colaboração (Lei 13.019/2014) restrito a Organizações da Sociedade Civil sem fins lucrativos (item 1.6 do edital); a UNEMAT, autarquia estadual, não é elegível como proponente. Além disso, as inscrições só começam em 18/12/2026."
+    },
+    {
+      "id": "secel-aceleracao-negocios-criativos-30-2026",
+      "titulo": "SECEL-MT Edital nº 30/2026 — Programa Estadual de Aceleração de Negócios Criativos (MT Criativo)",
+      "orgao": "SECEL-MT",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT (Secretaria de Estado de Cultura, Esporte e Lazer de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Valor de referência: R$ 2.900.000,00 (1 OSC selecionada)",
+      "prazo": "2027-01-18",
+      "prazo_texto": "Inscrições de 18/12/2026 às 08h00 a 18/01/2027 às 23h59, em fomentamt.secel.mt.gov.br",
+      "elegibilidade": "Exclusivamente Organizações da Sociedade Civil sem fins lucrativos, constituídas há pelo menos 2 (dois) anos na data de publicação do Edital e sediadas em Mato Grosso há pelo menos 3 (três) meses, com finalidade estatutária compatível com o objeto e atuação comprovada nas áreas cultural, educacional, formativa ou correlatas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-n-30-2026-secel-programa-estadual-de-aceleracao-de-negocios-criativos-mt-criativo",
+      "resumo": "Chamamento para selecionar 1 OSC que celebre Termo de Colaboração e implemente o MT Criativo, com formação de empreendedores, produtores e agentes culturais, aceleração de negócios criativos e intercâmbio cultural e de negócios. Publicado no portal da SECEL em 08/12/2026.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_0600",
+      "motivo_descarte": "Chamamento público para Termo de Colaboração (Lei 13.019/2014) restrito a Organizações da Sociedade Civil sem fins lucrativos (item 1.6 do edital); a UNEMAT, autarquia estadual, não é elegível como proponente. Além disso, as inscrições só começam em 18/12/2026."
+    },
+    {
+      "id": "secel-escola-online-economia-criativa-32-2026",
+      "titulo": "SECEL-MT Edital nº 32/2026 — Escola Online de Cursos Autoformativos de Economia Criativa",
+      "orgao": "SECEL-MT",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT (Secretaria de Estado de Cultura, Esporte e Lazer de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Valor de referência: R$ 275.000,00 (1 OSC selecionada)",
+      "prazo": "2027-01-18",
+      "prazo_texto": "Inscrições de 18/12/2026 às 08h00 a 18/01/2027 às 23h59, em fomentamt.secel.mt.gov.br",
+      "elegibilidade": "Exclusivamente Organizações da Sociedade Civil sem fins lucrativos, constituídas há pelo menos 2 (dois) anos na data de publicação do Edital e sediadas em Mato Grosso há pelo menos 3 (três) meses, com finalidade estatutária compatível com o objeto e atuação comprovada nas áreas cultural, educacional, formativa ou correlatas.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-n-32-2026-secel-mt-escola-online-de-cursos-autoformativos-de-economia-criativa",
+      "resumo": "Chamamento para selecionar 1 OSC que celebre Termo de Colaboração e implante a Escola Online de Cursos Autoformativos de Economia Criativa, com 5 cursos livres, gratuitos e autoinstrucionais em ambiente virtual de aprendizagem. Publicado no portal da SECEL em 08/12/2026.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_0600",
+      "motivo_descarte": "Chamamento público para Termo de Colaboração (Lei 13.019/2014) restrito a Organizações da Sociedade Civil sem fins lucrativos (item 1.6 do edital); a UNEMAT, autarquia estadual, não é elegível como proponente. Além disso, as inscrições só começam em 18/12/2026."
+    },
+    {
+      "id": "seciteci-startup-mato-grosso-incubacao-001-2026",
+      "titulo": "SECITECI-MT Edital de Chamamento e Seleção nº 001/2026 — Startup Mato Grosso: incubação de startups do Parque Tecnológico MT (Programas Lab e Growth)",
+      "orgao": "SECITECI-MT",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECITECI-MT (Secretaria de Estado de Ciência, Tecnologia e Inovação de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "não informado no edital (o item 4.4 diz que os benefícios posteriores à seleção não geram expectativa de repasse financeiro)",
+      "prazo": "2027-01-12",
+      "prazo_texto": "Inscrições de 09/12/2026 a 12/01/2027 (Anexo I, cronograma; horário de Mato Grosso, UTC−4, item 9.2). Resultado final previsto para 19/04/2027.",
+      "elegibilidade": "Startups de base tecnológica no perfil de entrada do Lab ou do Growth (item 7.1). \"A proposta poderá ser apresentada por pessoa física ou jurídica, individualmente ou em grupo\" (item 7.2).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secitec.mt.gov.br/documents/d/secitec/edital-de-chamamento-e-selecao-n-001-2026",
+      "resumo": "Primeiro processo seletivo de incubação de startups de base tecnológica do Parque Tecnológico de Mato Grosso, para os Programas Lab (estágio inicial) e Growth. Não se confunde com a Chamada Pública FAPEMAT nº 04/2026 (subvenção econômica), conforme o item 2.2.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_0600",
+      "motivo_descarte": "Processo seletivo de incubação voltado a startups de base tecnológica (PF ou PJ, item 7.2), sem repasse financeiro (item 4.4); não é financiamento para a UNEMAT como proponente."
     }
   ]
 }
