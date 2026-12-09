@@ -13,12 +13,13 @@ DTEND;VALUE=DATE:20261210
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
  (CPP 001/2026\, PEE/ANEEL)
 DESCRIPTION:Órgão: Energisa\nValor: Tipologia Poder Público: de R$ 380.0
- 00\,00 a R$ 1.974.849\,58 por projeto (Tabela 1 do edital)\; total da cham
- ada R$ 12.645.472\,01\nEdital: https://www.energisa.com.br/sites/energisa/
- files/media/documents/2026-10/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o
- %201.0.pdf
+ 00\,00 a R$ 2.291.924\,79 por projeto (Tabela 1 do edital Versão 2.0\, de
+  19/11/2026)\; recurso alocado à tipologia Poder Público: R$ 4.583.849\,
+ 58 (Tabela 2)\; total da chamada R$ 16.254.981\,60\nEdital: https://www.en
+ ergisa.com.br/sites/energisa/files/media/documents/2026-11/Edital%20da%20C
+ PP%20001-2026_EMT_Vers%C3%A3o%202.0.pdf
 URL:https://www.energisa.com.br/sites/energisa/files/media/documents/2026-1
- 0/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%201.0.pdf
+ 1/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%202.0.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
@@ -34,12 +35,13 @@ DTEND;VALUE=DATE:20261210
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
  (CPP 001/2026\, PEE/ANEEL) — Envio de projetos
 DESCRIPTION:Órgão: Energisa\nValor: Tipologia Poder Público: de R$ 380.0
- 00\,00 a R$ 1.974.849\,58 por projeto (Tabela 1 do edital)\; total da cham
- ada R$ 12.645.472\,01\nEdital: https://www.energisa.com.br/sites/energisa/
- files/media/documents/2026-10/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o
- %201.0.pdf\nEtapa: Envio de projetos
+ 00\,00 a R$ 2.291.924\,79 por projeto (Tabela 1 do edital Versão 2.0\, de
+  19/11/2026)\; recurso alocado à tipologia Poder Público: R$ 4.583.849\,
+ 58 (Tabela 2)\; total da chamada R$ 16.254.981\,60\nEdital: https://www.en
+ ergisa.com.br/sites/energisa/files/media/documents/2026-11/Edital%20da%20C
+ PP%20001-2026_EMT_Vers%C3%A3o%202.0.pdf\nEtapa: Envio de projetos
 URL:https://www.energisa.com.br/sites/energisa/files/media/documents/2026-1
- 0/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%201.0.pdf
+ 1/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%202.0.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
@@ -55,12 +57,14 @@ DTEND;VALUE=DATE:20270316
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
  (CPP 001/2026\, PEE/ANEEL) — Resultado final dos selecionados
 DESCRIPTION:Órgão: Energisa\nValor: Tipologia Poder Público: de R$ 380.0
- 00\,00 a R$ 1.974.849\,58 por projeto (Tabela 1 do edital)\; total da cham
- ada R$ 12.645.472\,01\nEdital: https://www.energisa.com.br/sites/energisa/
- files/media/documents/2026-10/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o
- %201.0.pdf\nEtapa: Resultado final dos selecionados
+ 00\,00 a R$ 2.291.924\,79 por projeto (Tabela 1 do edital Versão 2.0\, de
+  19/11/2026)\; recurso alocado à tipologia Poder Público: R$ 4.583.849\,
+ 58 (Tabela 2)\; total da chamada R$ 16.254.981\,60\nEdital: https://www.en
+ ergisa.com.br/sites/energisa/files/media/documents/2026-11/Edital%20da%20C
+ PP%20001-2026_EMT_Vers%C3%A3o%202.0.pdf\nEtapa: Resultado final dos seleci
+ onados
 URL:https://www.energisa.com.br/sites/energisa/files/media/documents/2026-1
- 0/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%201.0.pdf
+ 1/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%202.0.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
