@@ -8,7 +8,7 @@
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
       "oportunidades": 36,
-      "descartadas": 62,
+      "descartadas": 63,
       "oportunidades_verificadas": 35,
       "oportunidades_a_confirmar": 1,
       "segmentos": 16,
@@ -30,9 +30,9 @@
         "varredura_2026-12-07_1200": 1
       },
       "portais_por_acesso": {
-        "parcial": 30,
-        "carregou": 141,
-        "nao_carregou": 6
+        "parcial": 29,
+        "carregou": 144,
+        "nao_carregou": 4
       },
       "portais_por_lote": {
         "1": 30,
@@ -328,7 +328,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.fapemat.mt.gov.br/pt/editais_1",
         "acesso": "carregou",
-        "observacao": "Em 09/12 (06h) a categoria \"Abertos\" da FAPEMAT lista só os 3 editais já conhecidos e expirados (009/2022 Multiusuários, 012/2025 Centelha 3, 05/2026 PIETec). As notícias mais recentes (06 e 07/12) tratam de livro institucional e pesquisa no Pantanal. Nenhuma chamada nova aberta.",
+        "observacao": "Em 09/12 (15h) a categoria \"Abertos\" da FAPEMAT (https://www.fapemat.mt.gov.br/edital?categoryId=73983336), lida com navegador headless, lista só os 3 editais já conhecidos e expirados (009/2022 Multiusuários, 012/2025 Centelha 3, 05/2026 PIETec). As notícias são as mesmas vistas às 06h (livro dos 32 anos, pesquisa no Pantanal, parceria com o CNPq, resultados da 04/2026 Startup MT e do PROFIX 003/2026). Nenhuma chamada nova aberta.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -376,7 +376,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
         "acesso": "carregou",
-        "observacao": "Em 09/12 (06h) a lista de chamadas abertas do CNPq tem os mesmos 11 itens já registrados (abertos ou descartados): 31/2026 (prorrogada para 15/01/2027), 37, 30, 23, 39, 38, 36, 34, 27, 32 e 33. As retificações publicadas na lista são das chamadas 31/2026 e 36/2026; a 30/2026 (MAI/DAI, até 11/12/2026) segue sem retificação.",
+        "observacao": "Em 09/12 (15h) a lista de chamadas abertas do CNPq tem o mesmo MD5 da captura das 12h e os mesmos 11 itens já registrados (abertos ou descartados): 31/2026 (prorrogada para 15/01/2027), 37, 30, 23, 39, 38, 36, 34, 27, 32 e 33. As retificações publicadas são das chamadas 31/2026 e 36/2026; a 30/2026 (MAI/DAI, até 11/12/2026) segue sem retificação.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -436,7 +436,7 @@
         "prioridade": "Alta",
         "url": "https://www.fundoamazonia.gov.br/pt/como-apresentar-projetos/chamadas-publicas/",
         "acesso": "carregou",
-        "observacao": "4 chamadas de 2026 lidas: só o Desafios da Amazônia tem prazo futuro; Prospera Amazônia, Amazônia Viva e Sanear Indígena já encerraram e miram organizações da sociedade civil.",
+        "observacao": "Em 09/12 (15h) a página de chamadas públicas do Fundo Amazônia lista as mesmas 4 chamadas de 2026: Desafios da Amazônia (encerrada em 08/12/2026, já nas descartadas), Prospera Amazônia, Sanear Indígena e Amazônia Viva (encerradas, voltadas a OSC). Nenhuma chamada nova.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -544,7 +544,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/aneel/pt-br/assuntos/programa-de-pesquisa-desenvolvimento-e-inovacao/chamadas-de-projetos-de-pdi-estrategicos",
         "acesso": "carregou",
-        "observacao": "Última chamada estratégica é a 023/2024 (hidrogênio). Nenhuma nova aberta.",
+        "observacao": "Em 09/12 (15h) a página de chamadas estratégicas de PDI da ANEEL (HTTP 200) segue com a Chamada 023/2024 (hidrogênio) como a mais recente. Nenhuma chamada nova aberta.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -627,8 +627,8 @@
         "nome": "SEBRAE",
         "prioridade": "Média",
         "url": "https://sebrae.com.br/",
-        "acesso": "nao_carregou",
-        "observacao": "Página entrega só a casca em JavaScript (266 caracteres).",
+        "acesso": "carregou",
+        "observacao": "Em 09/12 (15h) o curl recebeu HTTP 200, mas o HTML traz só a casca; com navegador headless a home do Sebrae carregou completa (serviços ao MEI, Sebrae Startups, Sebraetec). É conteúdo para empreendedores e pequenos negócios, sem edital de fomento para universidade.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -640,7 +640,7 @@
         "prioridade": "Baixa",
         "url": "https://softex.br/",
         "acesso": "carregou",
-        "observacao": "Sem chamada de fomento aberta na página inicial.",
+        "observacao": "Em 09/12 (15h) a página inicial da Softex (HTTP 200) traz notícias de 07 e 08/12/2026 (Selo ODS Educação 2026, Estudo TICs 2026, Softex Experience 2026). Sem chamada de fomento aberta.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -664,7 +664,7 @@
         "prioridade": "Alta",
         "url": "https://chamadas.funbio.org.br/",
         "acesso": "carregou",
-        "observacao": "Única aberta é a 11/2026 (litoral do Paraná), que encerra hoje.",
+        "observacao": "Em 09/12 (15h) o portal de chamadas do FUNBIO (curl e navegador headless) mostra as abas 'Abertas' e 'Próximas' com 'Teremos novas seleções abertas em breve'. A chamada 11/2026 (litoral do Paraná), que encerrava em 08/12, não aparece mais. Nenhuma chamada aberta.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -736,7 +736,7 @@
         "prioridade": "Alta",
         "url": "https://www.sema.mt.gov.br/site/index.php/unidades-administrativas/aquisicoes-e-contratos/editais",
         "acesso": "parcial",
-        "observacao": "Em 09/12 (06h) a página de editais de aquisições e contratos da SEMA respondeu HTTP 200 na nova tentativa (a 1ª, em paralelo, deu erro de conexão), sem lista de editais de fomento no HTML.",
+        "observacao": "Em 09/12 (15h) a página de editais de aquisições e contratos da SEMA respondeu HTTP 200 (curl e navegador headless), mas o conteúdo é só o menu do portal, sem lista de editais de fomento. A página de notícias da SEMA não respondeu ao curl nesta rodada.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -808,7 +808,7 @@
         "prioridade": "Média",
         "url": "https://brasil.conservation.org/",
         "acesso": "carregou",
-        "observacao": "Página institucional, sem chamadas.",
+        "observacao": "Em 09/12 (15h) a home da Conservação Internacional Brasil é institucional. A página 'Oportunidades' (https://brasil.conservation.org/oportunidades) traz só contratações de serviços (ex.: auditoria das demonstrações contábeis, 08 a 23/12/2026). Sem chamada de fomento.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -952,7 +952,7 @@
         "prioridade": "Média",
         "url": "https://imamt.org.br/",
         "acesso": "carregou",
-        "observacao": "Sem chamada aberta.",
+        "observacao": "Em 09/12 (15h) a home do IMAmt (HTTP 200) traz publicações técnicas, cultivares e notícias. Sem chamada aberta.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1024,7 +1024,7 @@
         "prioridade": "Média",
         "url": "https://iica.int/es",
         "acesso": "parcial",
-        "observacao": "Curl bloqueado (403); via fetch carregou a home em espanhol: só notícias, bolsas e licitações, sem chamada aberta.",
+        "observacao": "Em 09/12 (15h) o curl recebeu 403 ('Just a moment', Cloudflare); com navegador headless a home carregou em espanhol e em português. Há links de bolsas, licitações e oportunidades para consultores; as notícias de 03 e 04/12/2026 (projeto PIVOT, Conselho Agropecuário Centro-Americano) não anunciam chamada. Sem chamada aberta.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "es",
         "bloco": "t9u",
@@ -1083,8 +1083,8 @@
         "nome": "Instituto Unibanco",
         "prioridade": "Média",
         "url": "https://www.institutounibanco.org.br/",
-        "acesso": "nao_carregou",
-        "observacao": "Página entrega só a casca em JavaScript.",
+        "acesso": "carregou",
+        "observacao": "Em 09/12 (15h) o curl recebeu HTTP 200, mas o HTML traz só a casca; com navegador headless a home e a página de editais (https://www.institutounibanco.org.br/editais-iu) carregaram. Os editais listados estão encerrados ou são antigos: Práticas Gestoras (publicado em 29/07/2026, para diretores de escola; inscrições de 01 a 20/10/2024), Fortalecimento Institucional (finalizado em 11/12/2020) e Equidade Étnico-racial ('Inscrições encerradas', para OSC). Nenhum aberto.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1107,8 +1107,8 @@
         "nome": "Fundação Telefônica Vivo",
         "prioridade": "Média",
         "url": "https://www.fundacaotelefonicavivo.org.br/",
-        "acesso": "parcial",
-        "observacao": "Curl bloqueado (403); via fetch carregou só a home institucional, sem edital.",
+        "acesso": "carregou",
+        "observacao": "Em 09/12 (15h) a home da Fundação Telefônica Vivo carregou no curl (HTTP 200), com notícias de 08/12/2026. A página 'Recursos Incentivados' (403 no curl, lida com navegador headless) é voltada a Conselhos de Direitos da Criança e do Adolescente e do Idoso, com execução por OSC, e diz 'Mais informações quando as inscrições forem abertas'. Sem edital aberto para universidade.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1180,7 +1180,7 @@
         "prioridade": "Baixa",
         "url": "https://www.sicredi.com.br/",
         "acesso": "carregou",
-        "observacao": "Site do banco; sem edital da fundação visível.",
+        "observacao": "Em 09/12 (15h) o site do Sicredi (HTTP 200) e o site da Fundação Sicredi (https://fundacaosicredi.org.br/, HTTP 200) mostram programas próprios (A União Faz a Vida, Cooperativas Escolares, Finanças na Mochila). Sem edital de fomento.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1252,7 +1252,7 @@
         "prioridade": "Alta",
         "url": "https://www3.seduc.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 09/12 (06h) a página de editais da SEDUC traz chamamentos para OSC, eleição de conselhos (CEAE-MT) e editais escolares. Nenhuma chamada de fomento para universidade.",
+        "observacao": "Em 09/12 (15h) a página de editais da SEDUC (HTTP 200) traz o chamamento público para OSC de MT, o Edital 021/2026 (eleição do CEAE-MT) e sua retificação, o processo seletivo Arena da Educação e editais de matrícula de escolas agrícolas. Nenhuma chamada de fomento para universidade.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1288,7 +1288,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026",
         "acesso": "carregou",
-        "observacao": "A página do Decit carrega, mas não lista chamadas. A lista de chamamentos do ano é a página de Participação Social.",
+        "observacao": "Em 09/12 (15h) a lista de chamamentos públicos de 2026 do Ministério da Saúde traz dois itens novos em relação ao radar: o Chamamento 32/2026 SGTES (Banco de Ofertas Formativas para Cooperação Internacional em Saúde; publicado em 08/12/2026; 1ª chamada até 17/12/2026; sem repasse financeiro, proposto para descartadas) e o Chamamento 05/2026 SGTES/PPGMDS (processo seletivo para 30 vagas de Mestrado Interinstitucional da UFPB, para profissionais do Ministério da Saúde atuantes na Amazônia Legal; seleção individual, não é captação institucional). Os demais itens (82/2026, PRONON, PRONAS/PCD, locações de imóveis da SESAI) já eram conhecidos.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1360,7 +1360,7 @@
         "prioridade": "Média",
         "url": "https://wellcome.org/research-funding/schemes",
         "acesso": "carregou",
-        "observacao": "Esquemas de fluxo contínuo, mas a instituição sede tem de estar no Reino Unido ou em país de baixa/média renda da África e da Ásia. Brasil não é elegível.",
+        "observacao": "Em 09/12 (15h) a página de esquemas da Wellcome (HTTP 200) lista Early-Career, Career Development e Discovery Awards, entre outros, já avaliados como não elegíveis (instituição sede no Reino Unido ou em país de baixa/média renda da África e da Ásia). Nada novo.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
@@ -1432,7 +1432,7 @@
         "prioridade": "Média",
         "url": "https://idrc-crdi.ca/en/funding",
         "acesso": "carregou",
-        "observacao": "Página diz 'no open calls at the moment'.",
+        "observacao": "Em 09/12 (15h) a página de financiamento do IDRC (HTTP 200) diz 'It looks like we have no open calls at the moment'. As chamadas fechadas têm prazos de fevereiro a novembro de 2026.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/fr",
         "bloco": "t12u",
@@ -1504,7 +1504,7 @@
         "prioridade": "Baixa",
         "url": "https://twas.org/opportunities/deadlines",
         "acesso": "carregou",
-        "observacao": "Prazos futuros (28/02 e 01/04/2027) são bolsas individuais não aderentes.",
+        "observacao": "Em 09/12 (15h) a página de prazos da TWAS (HTTP 200) lista só a ANSO-CAS-TWAS PhD (28/02/2027) e a TWAS-FAPESP Postdoctoral (01/04/2027), bolsas individuais já nas descartadas.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1588,7 +1588,7 @@
         "prioridade": "Média",
         "url": "https://sgp.undp.org/",
         "acesso": "carregou",
-        "observacao": "Brasil participa do SGP, operado no país pelo Fundo Ecos/ISPN (ver Fundo Ecos).",
+        "observacao": "Em 09/12 (15h) a home do GEF SGP (HTTP 200) traz notícias e relatórios (newsletter COMDEKS de dezembro de 2026). A página do Brasil não mostra chamada aberta. No país o programa é operado pelo Fundo Ecos/ISPN (ver Fundo Ecos).",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1660,7 +1660,7 @@
         "prioridade": "Baixa",
         "url": "https://www.ungm.org/public/Notice",
         "acesso": "parcial",
-        "observacao": "Página de avisos carregou, mas a lista é filtrada por script; não foi possível filtrar chamadas de parceria para o Brasil.",
+        "observacao": "Em 09/12 (15h) a página de avisos do UNGM carregou (curl e navegador headless), mas a lista de avisos é montada por script e não veio no HTML. Os filtros têm 'Grant support-call for proposal' e 'Brazil', mas não foi possível filtrar.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1732,7 +1732,7 @@
         "prioridade": "Muito alta",
         "url": "https://funir.mg.gov.br/servicos/radar-de-oportunidades",
         "acesso": "parcial",
-        "observacao": "Em 09/12 (06h) o radar do FUNIR carregou a página 1, com itens já vistos (Energisa Minas Rio CPP 001/2026, FAPEMIG-SEDE 018/2026 HUBMG GOV, MAPFRE, Salas Verdes, Funarte, Sanofi, Prêmio Isabel Salgado). São itens de MG, para PF/PJ de direito privado ou OSC, ou já no radar. Nada novo aderente.",
+        "observacao": "Em 09/12 (15h) o radar do FUNIR carregou (HTTP 200); foram lidas as páginas 1 a 3 (46 oportunidades no total). Os itens são os já vistos (Energisa Minas Rio CPP 001/2026, ainda com 09/12/2026 no agregador; FAPEMIG-SEDE 018/2026; MAPFRE PRONAS/PRONON; Salas Verdes; Funarte; Sanofi; Prêmio Isabel Salgado; PRONINC, já no radar; CNPq 23/2026, já no radar; Finep COOPERAMAIS Empresas) ou voltados a OSC, PF ou MG (Fundo Brasil Labora, Catalisar, Impactarte, ALMG, FETEC, Transpetro). Nada novo aderente.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1840,7 +1840,7 @@
         "prioridade": "Média",
         "url": "https://www.trf1.jus.br/sjmt/home/",
         "acesso": "parcial",
-        "observacao": "Home da SJMT carrega; não há página fixa de seleção de projetos para penas pecuniárias. Monitorar notícias da SJMT e das subseções (Cáceres, Sinop, Rondonópolis, Barra do Garças, Juína e Diamantino).",
+        "observacao": "Em 09/12 (15h) a home da SJMT carregou (HTTP 200). As notícias da SJMT vão até 25/11/2026; os avisos são editais de inspeção e de desfazimento de bens. Não há página fixa de seleção de projetos para penas pecuniárias, e nada novo foi encontrado.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1960,7 +1960,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026",
         "acesso": "carregou",
-        "observacao": "Funarte Aberta (ocupação de espaços), Ibercena, Ibermúsicas, Memória das Artes, Marc Ferrez e Laç(z)os CPLP: voltados a artistas e coletivos, pessoas físicas. Nenhuma para universidade.",
+        "observacao": "Em 09/12 (15h) a página de chamadas 2026 da Funarte (HTTP 200) lista como abertas a Funarte Aberta, a IV Bolsa Solange Zúñiga e a XVIII Seleção Marc Ferrez; em andamento, Ibercena, Ibermúsicas, Laç(z)os CPLP, o Edital Cultura Viva Pontões (2ª edição) e a Mostra de Estudantes da Quadrienal de Praga. A página do Mapa da Cultura do Edital Pontões (SCDC/MinC 11/2026) diz 'As inscrições estão encerradas' (prorrogadas até 03/11/2026) e já tem resultado final. As demais são para artistas e pessoas físicas. Nenhuma para universidade.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2044,7 +2044,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mdr/pt-br/acesso-a-informacao/licitacoes-e-contratos/chamamentos-publicos",
         "acesso": "carregou",
-        "observacao": "Chamamentos e sessões públicas (ex.: credenciamento de instituições financeiras para o PNMPO). Sem chamada aberta para universidade; programas regionais (Rotas, Sudeco) também chegam pelo Transferegov.",
+        "observacao": "Em 09/12 (15h) a página de chamamentos públicos do MIDR (HTTP 200) traz o Edital 08/2026 (credenciamento de instituições financeiras para os fundos constitucionais) e chamamentos antigos (FDIRS 2022). Sem chamada aberta para universidade.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2116,7 +2116,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/mulheres/pt-br/acesso-a-informacao/editais",
         "acesso": "parcial",
-        "observacao": "A lista de editais carrega por script; atualizada em 12/06/2026.",
+        "observacao": "Em 09/12 (15h) a página de editais do Ministério das Mulheres carrega a lista por script; com navegador headless, a página 'Editais 2026' (modificada em 07/12/2026) mostra como aberto só o Edital nº 13/2026 CEAD-UFRRJ (seleção individual para a 1ª turma da Especialização em Políticas Públicas e Enfrentamento à Violência de Gênero; inscrições de 07 a 28/12/2026 para trabalhadoras do Ligue 180, pontos focais e movimentos sociais). Os fechados incluem o Edital 4/2026 (Cuidotecas em universidades estaduais). Nenhum financiamento aberto para a UNEMAT.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2224,7 +2224,7 @@
         "prioridade": "Média",
         "url": "https://www.hfsp.org/",
         "acesso": "carregou",
-        "observacao": "Grants e bolsas de ciências da vida (/funding dá 403 fora do navegador). Brasil não é membro; pesquisadores brasileiros só como parceiros.",
+        "observacao": "Em 09/12 (15h) a home do HFSP (HTTP 200) e a página de Research Grants (HTTP 200) dizem que a próxima chamada, para prêmios decididos em março de 2028, será publicada em dezembro de 2026, com abertura do sistema em meados de janeiro de 2027 e prazos de carta de intenção em 16 e 24/03/2027. Ainda não aberta; o Brasil não é membro e pesquisadores brasileiros participam só como parceiros.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
@@ -2308,7 +2308,7 @@
         "prioridade": "Baixa",
         "url": "https://www.nsf.gov/funding/",
         "acesso": "carregou",
-        "observacao": "Financiamento a instituições dos EUA; parceiro estrangeiro sem recurso direto. Busca de oportunidades em script (/funding/opportunities devolve 202 vazio).",
+        "observacao": "Em 09/12 (15h) a página de financiamento da NSF (HTTP 200) lista como mais recentes DMREF (01/02/2027), AccelPhD (03/03/2027), Physics Frontiers Centers e Foundational Research in Robotics. Financiamento a instituições dos EUA; parceiro estrangeiro sem recurso direto.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
@@ -2368,7 +2368,7 @@
         "prioridade": "Baixa",
         "url": "https://www.microsoft.com/en-us/research/academic-programs/",
         "acesso": "carregou",
-        "observacao": "Microsoft Research Fellowship e programas acadêmicos por convite ou ciclos; sem chamada aberta aderente.",
+        "observacao": "Em 09/12 (15h) a página de programas acadêmicos da Microsoft Research (HTTP 200) apresenta o Microsoft Research Fellowship e o AI & Society Fellows; a página do AI & Society Fellows mostra o ciclo 2023–2024. Sem chamada aberta aderente.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "en",
         "bloco": "t37u",
@@ -2462,7 +2462,8 @@
       "Várias páginas de editais de ministérios (Esporte, Turismo, MCom, MIDR, MDHC) mudaram de endereço e dão 404; foram usadas as páginas de ações e programas ou de chamamentos que respondem.",
       "Rodada das 12h de 07/12 (lote 3): site da ALMT bloqueia acesso fora do navegador (verificação de acesso), e o calendário de emendas da LOA 2027 (fim em 07/12) foi confirmado só pela reportagem do JB News de 05/12; SENAI Plataforma de Inovação e SENAR-MT não carregaram; página da Energisa segue com 403 no curl (lida via fetch).",
       "Rodada das 12h de 08/12 (lote 3): a URL monitorada do SENAR-MT (https://www.senarmt.org.br/) redireciona (301) para o site do projeto Fazenda Pantaneira Sustentável (https://fps.sistemafamato.org.br/); o portal passou a apontar para a página institucional https://sistemafamato.org.br/senarmt/. SENAI Plataforma de Inovação seguiu sem resposta (TLS/502).",
-      "Rodada das 6h de 09/12/2026: a listagem da Central de Editais do Prosas não foi lida (conteúdo dinâmico; a API de listagem respondeu 403 ao curl). A AUF seguiu com 403 (proteção anti-robô). A busca do DOU devolveu \"Nenhum serviço encontrado\". Energisa (403 no curl) foi lida via fetch. TJMT Barra do Garças: a última edição do DJE-MT é a 12314, de 04/12/2026, sem retificação do Edital 01/2026-2028/GAB; o prazo segue a confirmar."
+      "Rodada das 6h de 09/12/2026: a listagem da Central de Editais do Prosas não foi lida (conteúdo dinâmico; a API de listagem respondeu 403 ao curl). A AUF seguiu com 403 (proteção anti-robô). A busca do DOU devolveu \"Nenhum serviço encontrado\". Energisa (403 no curl) foi lida via fetch. TJMT Barra do Garças: a última edição do DJE-MT é a 12314, de 04/12/2026, sem retificação do Edital 01/2026-2028/GAB; o prazo segue a confirmar.",
+      "Rodada das 15h de 09/12/2026 (lote 4): a prorrogação da Energisa MT CPP 001/2026 (de 09/12 para 14/12/2026, 17h de Brasília) só aparece no edital Versão 3.0 (08.12.2026), linkado na aba 2026 da página do PEE, lida com navegador headless (o curl recebe 403); o endereço antigo da Versão 2.0 (pasta 2026-11) continua servindo a Versão 2.0, e a notícia oficial de 13/10 ainda diz 09/12. TJMT Barra do Garças: a última edição do DJE-MT segue a 12314, de 04/12/2026, e o prazo segue a confirmar. UNGM e SEMA-MT: listas montadas por script ou sem lista no HTML. IICA: 403 no curl (Cloudflare), lido com navegador headless."
     ],
     "blocos_tematicos": [
       {
@@ -2550,6 +2551,10 @@
       {
         "data": "2026-12-09",
         "descricao": "Rodada das 6h (lote 1 + portais de prioridade 'Muito alta' + núcleo do Governo de MT + API do Transferegov): Energisa MT CPP 001/2026 (09/12/2026, 17h de Brasília) e CNPq/CAPES 30/2026 (11/12/2026) mantidas, sem retificação ou prorrogação; TJMT Barra do Garças segue a confirmar (estimativa 23/12/2026; última edição do DJE-MT 12314, de 04/12/2026). Nenhuma oportunidade nova aberta e elegível. Descartadas por inelegibilidade: 10 editais da SECEL-MT (os 7 vistos em 08/12 como candidatas — 31, 35, 17, 36, 41, 18 e 46/2026 — e 3 novos de 08/12 — 33, 30 e 32/2026), só para OSC ou PJ de direito privado, e o SECITECI Edital 001/2026 'Startup Mato Grosso' (startups, sem repasse financeiro). Varredura dos 53 portais do escopo; a API de discricionárias do Transferegov não tem programa novo depois dos ids 57004 e 57005 (07/12/2026, ambos OSC), e as APIs de parcerias (201) e especiais (16) não mudaram. Listagem do Prosas não lida (API 403)."
+      },
+      {
+        "data": "2026-12-09",
+        "descricao": "Rodada das 15h (lote 4): a Energisa MT CPP 001/2026 foi prorrogada de 09/12/2026 para 14/12/2026, 17h de Brasília (16h em Cuiabá), pelo edital Versão 3.0 (08.12.2026), publicado na página do Programa de Eficiência Energética da Energisa; valores inalterados. CNPq/CAPES 30/2026 (11/12/2026) mantida, sem retificação; TJMT Barra do Garças segue a confirmar (estimativa 23/12/2026; última edição do DJE-MT 12314, de 04/12/2026). Nenhuma oportunidade nova aberta e elegível nos 29 portais do lote 4. Descartada por ausência de repasse financeiro: MS, Chamamento Público SGTES/MS nº 32/2026 (Banco de Ofertas Formativas para Cooperação Internacional em Saúde)."
       }
     ],
     "rodizio": {
@@ -2743,14 +2748,14 @@
         "Nova Mutum"
       ],
       "valor_texto": "R$ 16.254.981,60 disponibilizados na CPP 001/2026 da Energisa MT (edital Versão 2.0, de 19/11/2026; a Versão 1.0 trazia R$ 12.645.472,01); tipologia Poder Público: R$ 380 mil a R$ 2.291.924,79 por projeto (R$ 4.583.849,58 alocados à tipologia)",
-      "prazo": "2026-12-09T17:00:00-03:00",
-      "prazo_texto": "09/12/2026, 17h (horário de Brasília, equivalente a 16h em Mato Grosso). O edital CPP 001/2026 da Energisa Mato Grosso (cronograma, observação b) fixa: \"O horário final de recebimentos das Propostas de Projeto será às 17h, horário de Brasília/DF.\" O edital Versão 2.0 (19/11/2026), publicado na página do Programa de Eficiência Energética da Energisa, mantém o mesmo cronograma e o mesmo horário; a revisão alterou valores (item 3.2), tipologias (item 3.3) e requisitos de custos, sem prorrogação.",
+      "prazo": "2026-12-14T17:00:00-03:00",
+      "prazo_texto": "14/12/2026, 17h (horário de Brasília, equivalente a 16h em Mato Grosso), conforme o edital CPP 001/2026 da Energisa Mato Grosso, Versão 3.0 (08.12.2026), publicado na aba 2026 da página do Programa de Eficiência Energética da Energisa. A tabela de revisões da Versão 3.0 registra: \"Revisão da Figura 1 – Cronograma da CPP 001/2026 – Projeto Integral, especificamente quanto à data de encerramento do período de recebimento das propostas, constante do ‘Item 4 – CRONOGRAMA’\". O cronograma, observação b, fixa: \"O horário final de recebimentos das Propostas de Projeto será às 17h, horário de Brasília/DF.\" Prazo original: 09/12/2026, 17h de Brasília (Versões 1.0 e 2.0).",
       "elegibilidade": "Aberta a clientes das áreas de concessão (a edição anterior atendeu escolas, hospitais e órgãos públicos). Regras para a UNEMAT como unidade consumidora: a confirmar no edital.",
       "prioridade": "Alta",
       "status_verificacao": "verificado",
       "link_oficial": "https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-chamada-publica-para-selecao-de-projetos-de",
-      "resumo": "Chamada de eficiência energética (climatização, iluminação e solar) para clientes da concessão, aberta até 09/12/2026, 17h de Brasília (16h em MT), com resultado final em 15/03/2027. O edital da Energisa MT (Versão 2.0, de 19/11/2026) disponibiliza R$ 16.254.981,60; a tipologia Poder Público vai de R$ 380 mil a R$ 2.291.924,79 por projeto, com R$ 4.583.849,58 alocados à tipologia. Inscrição na plataforma energisa.gestaocpp.com.br.",
-      "data_atualizacao": "2026-12-08",
+      "resumo": "Chamada de eficiência energética (climatização, iluminação e solar) para clientes da concessão, com prazo prorrogado para 14/12/2026, 17h de Brasília (16h em MT), pelo edital Versão 3.0 (08.12.2026); prazo original 09/12/2026. Resultado final em 15/03/2027. O edital da Energisa MT disponibiliza R$ 16.254.981,60; a tipologia Poder Público vai de R$ 380 mil a R$ 2.291.924,79 por projeto, com R$ 4.583.849,58 alocados à tipologia. Inscrição na plataforma energisa.gestaocpp.com.br.",
+      "data_atualizacao": "2026-12-09",
       "bloco": "radar_inicial",
       "fluxo_continuo": false,
       "valor_por_proposta": {
@@ -2763,11 +2768,11 @@
         "detalhe": "não informado no edital"
       },
       "proponente_unemat": "Propostas apresentadas por empresas \"Proponentes\" que representam o consumidor beneficiado (Termo de Compromisso, Anexo B); o consumidor pode apresentar proposta sem parceria com empresa, sendo tratado com as mesmas responsabilidades de uma empresa especializada. A UNEMAT entra como consumidora na tipologia Poder Público.",
-      "link_edital_pdf": "https://www.energisa.com.br/sites/energisa/files/media/documents/2026-11/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%202.0.pdf",
+      "link_edital_pdf": "https://www.energisa.com.br/sites/energisa/files/media/documents/2026-12/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%203.0.pdf",
       "etapas": [
         {
-          "nome": "Envio de projetos",
-          "data": "2026-12-09"
+          "nome": "Envio de projetos (prorrogado pela Versão 3.0; prazo original 09/12/2026)",
+          "data": "2026-12-14"
         },
         {
           "nome": "Resultado final dos selecionados",
@@ -2775,8 +2780,8 @@
         }
       ],
       "verificado_em": "2026-12-09",
-      "prorrogado": false,
-      "prazo_original": null
+      "prorrogado": true,
+      "prazo_original": "2026-12-09T17:00:00-03:00"
     },
     {
       "id": "cnpq-capes-30-2026-mai-dai",
@@ -7758,6 +7763,43 @@
       "data_atualizacao": "2026-12-09",
       "bloco": "varredura_2026-12-09_0600",
       "motivo_descarte": "Processo seletivo de incubação voltado a startups de base tecnológica (PF ou PJ, item 7.2), sem repasse financeiro (item 4.4); não é financiamento para a UNEMAT como proponente."
+    },
+    {
+      "id": "ms-sgtes-32-2026-banco-ofertas-formativas-cooperacao-internacional",
+      "titulo": "Ministério da Saúde — Edital de Chamamento Público SGTES/MS nº 32/2026: adesão de instituições formadoras ao Banco de Ofertas Formativas para Cooperação Internacional em Saúde",
+      "orgao": "Ministério da Saúde / SGTES",
+      "grupo_fonte": "Governo Federal",
+      "grupos_fonte": [
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério da Saúde / SGTES",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "Sem repasse financeiro: o item 11.1 do edital diz que ele \"não prevê transferência ou repasse de recursos financeiros pelo Ministério da Saúde do Brasil aos órgãos e às instituições participantes ou aos profissionais beneficiários\".",
+      "prazo": "2026-12-17",
+      "prazo_texto": "1ª chamada: inscrição e adesão das instituições formadoras de 07/12/2026 a 17/12/2026 (23h59, horário de Brasília), pela Plataforma SGPFS; adesão em fluxo contínuo durante a vigência do edital (item 1.1.3). Resultado definitivo da 1ª chamada em 08/01/2027.",
+      "elegibilidade": "Órgãos e instituições formadoras brasileiras, entre eles instituições públicas de ensino superior (item 2.1.1, a), escolas de saúde, hospitais de ensino e secretarias de saúde.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-no-32-2026-sgtes",
+      "resumo": "Adesão de instituições formadoras brasileiras para ofertar vagas de formação e qualificação a profissionais de saúde de países estrangeiros parceiros e formar o Banco de Ofertas Formativas para Cooperação Internacional em Saúde. Página publicada em 08/12/2026.",
+      "data_atualizacao": "2026-12-09",
+      "bloco": "varredura_2026-12-09_1500",
+      "motivo_descarte": "Adesão para ofertar vagas formativas gratuitas a profissionais de países parceiros, sem transferência ou repasse de recursos financeiros pelo Ministério da Saúde (itens 11.1 e 11.2 do edital); não é financiamento para a UNEMAT."
     }
   ]
 }
