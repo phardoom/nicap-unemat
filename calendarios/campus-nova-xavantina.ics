@@ -1040,4 +1040,166 @@ DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Barra do Garças: credenciam
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:mma-salas-verdes-chamada-01-2026@nicap.unemat.br
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
+  Salas Verdes (espaços de educação ambiental)
+DESCRIPTION:Órgão: Ministério do Meio Ambiente e Mudança do Clima (MMA)
+  / Departamento de Educação Ambiental e Cidadania\nValor: não informado
+  no edital (sem repasse financeiro do MMA)\nEdital: https://www.gov.br/mma
+ /pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/ch
+ amada-das-salas-verdes-12026.pdf
+URL:https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/
+ -salas-verdes/chamadas/chamada-das-salas-verdes-12026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
+ : criação de Salas Verdes (espaços de educação ambiental)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mma-salas-verdes-chamada-01-2026-etapa-1@nicap.unemat.br
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
+  Salas Verdes (espaços de educação ambiental) — Solicitação de aces
+ so ao Sistema Salas Verdes (SCA/MMA)
+DESCRIPTION:Órgão: Ministério do Meio Ambiente e Mudança do Clima (MMA)
+  / Departamento de Educação Ambiental e Cidadania\nValor: não informado
+  no edital (sem repasse financeiro do MMA)\nEdital: https://www.gov.br/mma
+ /pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/ch
+ amada-das-salas-verdes-12026.pdf\nEtapa: Solicitação de acesso ao Sistem
+ a Salas Verdes (SCA/MMA)
+URL:https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/
+ -salas-verdes/chamadas/chamada-das-salas-verdes-12026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
+ : criação de Salas Verdes (espaços de educação ambiental) — Solicit
+ ação de acesso ao Sistema Salas Verdes (SCA/MMA)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mma-salas-verdes-chamada-01-2026-etapa-2@nicap.unemat.br
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
+  Salas Verdes (espaços de educação ambiental) — Preenchimento dos dad
+ os da instituição\, da Sala Verde e do Projeto Político-Pedagógico
+DESCRIPTION:Órgão: Ministério do Meio Ambiente e Mudança do Clima (MMA)
+  / Departamento de Educação Ambiental e Cidadania\nValor: não informado
+  no edital (sem repasse financeiro do MMA)\nEdital: https://www.gov.br/mma
+ /pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/ch
+ amada-das-salas-verdes-12026.pdf\nEtapa: Preenchimento dos dados da instit
+ uição\, da Sala Verde e do Projeto Político-Pedagógico
+URL:https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/
+ -salas-verdes/chamadas/chamada-das-salas-verdes-12026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
+ : criação de Salas Verdes (espaços de educação ambiental) — Preench
+ imento dos dados da instituição\, da Sala Verde e do Projeto Político-P
+ edagógico
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mma-salas-verdes-chamada-01-2026-etapa-3@nicap.unemat.br
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
+  Salas Verdes (espaços de educação ambiental) — Envio da documentaç
+ ão (início)
+DESCRIPTION:Órgão: Ministério do Meio Ambiente e Mudança do Clima (MMA)
+  / Departamento de Educação Ambiental e Cidadania\nValor: não informado
+  no edital (sem repasse financeiro do MMA)\nEdital: https://www.gov.br/mma
+ /pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/ch
+ amada-das-salas-verdes-12026.pdf\nEtapa: Envio da documentação (início)
+URL:https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/
+ -salas-verdes/chamadas/chamada-das-salas-verdes-12026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
+ : criação de Salas Verdes (espaços de educação ambiental) — Envio d
+ a documentação (início)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mma-salas-verdes-chamada-01-2026-etapa-4@nicap.unemat.br
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
+  Salas Verdes (espaços de educação ambiental) — Envio da documentaç
+ ão (fim)
+DESCRIPTION:Órgão: Ministério do Meio Ambiente e Mudança do Clima (MMA)
+  / Departamento de Educação Ambiental e Cidadania\nValor: não informado
+  no edital (sem repasse financeiro do MMA)\nEdital: https://www.gov.br/mma
+ /pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/ch
+ amada-das-salas-verdes-12026.pdf\nEtapa: Envio da documentação (fim)
+URL:https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/
+ -salas-verdes/chamadas/chamada-das-salas-verdes-12026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
+ : criação de Salas Verdes (espaços de educação ambiental) — Envio d
+ a documentação (fim)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mma-salas-verdes-chamada-01-2026-etapa-5@nicap.unemat.br
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
+  Salas Verdes (espaços de educação ambiental) — Resultado final
+DESCRIPTION:Órgão: Ministério do Meio Ambiente e Mudança do Clima (MMA)
+  / Departamento de Educação Ambiental e Cidadania\nValor: não informado
+  no edital (sem repasse financeiro do MMA)\nEdital: https://www.gov.br/mma
+ /pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/ch
+ amada-das-salas-verdes-12026.pdf\nEtapa: Resultado final
+URL:https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/
+ -salas-verdes/chamadas/chamada-das-salas-verdes-12026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
+ : criação de Salas Verdes (espaços de educação ambiental) — Resulta
+ do final
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mma-salas-verdes-chamada-01-2026-etapa-6@nicap.unemat.br
+DTSTAMP:20261211T120000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
+  Salas Verdes (espaços de educação ambiental) — Divulgação da lista
+  final de Salas Verdes
+DESCRIPTION:Órgão: Ministério do Meio Ambiente e Mudança do Clima (MMA)
+  / Departamento de Educação Ambiental e Cidadania\nValor: não informado
+  no edital (sem repasse financeiro do MMA)\nEdital: https://www.gov.br/mma
+ /pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/ch
+ amada-das-salas-verdes-12026.pdf\nEtapa: Divulgação da lista final de Sa
+ las Verdes
+URL:https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/
+ -salas-verdes/chamadas/chamada-das-salas-verdes-12026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
+ : criação de Salas Verdes (espaços de educação ambiental) — Divulga
+ ção da lista final de Salas Verdes
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
