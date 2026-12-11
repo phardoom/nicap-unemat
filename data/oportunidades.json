@@ -7,9 +7,9 @@
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 39,
-      "descartadas": 63,
-      "oportunidades_verificadas": 38,
+      "oportunidades": 38,
+      "descartadas": 64,
+      "oportunidades_verificadas": 37,
       "oportunidades_a_confirmar": 1,
       "segmentos": 16,
       "campus": 13,
@@ -389,8 +389,8 @@
         "nome": "MCTI",
         "prioridade": "Alta",
         "url": "https://www.gov.br/mcti/pt-br/centrais-de-conteudo/comunicados-mcti",
-        "acesso": "carregou",
-        "observacao": "Em 08/12 (18h) a página de comunicados do MCTI não traz chamada própria nova (itens antigos, como Formict e o Chamamento Pesquisa Oceânica); as chamadas saem por CNPq e Finep, já monitorados.",
+        "acesso": "parcial",
+        "observacao": "Em 11/12 (18h): página exige captcha; não lida.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -678,7 +678,7 @@
         "prioridade": "Alta",
         "url": "https://casa.org.br/chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (18h) todas as chamadas listadas estão marcadas como encerradas; foco em organizações comunitárias.",
+        "observacao": "Em 11/12 (18h): lista lida; chamadas voltadas a organizações comunitárias, sem aderência a universidade.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -870,7 +870,7 @@
         "prioridade": "Alta",
         "url": "https://agrisus.org.br/edital/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (18h) a página segue com o 2º edital de 2026, encerrado em 09/07/2026; sem edital novo.",
+        "observacao": "Em 11/12 (18h): 2º edital de 2026 já encerrado (09/06 a 09/07); sem edital aberto.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -990,7 +990,7 @@
         "prioridade": "Média",
         "url": "https://www.sedec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 09/12 (06h) a página de editais da SEDEC traz licitações (pregões eletrônicos) e o chamamento de artesanato 003/2026. Nenhuma chamada de fomento aberta para universidade.",
+        "observacao": "Em 11/12 (18h): página lida; sem chamada nova aderente.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -2567,6 +2567,10 @@
       {
         "data": "2026-12-11",
         "descricao": "Rodada das 15h de 11/12/2026 (lote 4): CNPq/CAPES 30/2026 mantida até 11/12/2026 (página do CNPq sem retificação) e Finep COOPERAMAIS ICT mantida até 11/12/2026, 17h de Brasília (página da Finep com inscrição aberta), ainda abertas às 15h; Energisa MT CPP 001/2026 não foi relida (403 nesta rodada; a notícia oficial lida ainda cita 09/12 e a Versão 3.0 do edital, lida às 6h, fixa 14/12/2026). Nova oportunidade: MMA Projeto Salas Verdes, Chamada 01/2026 (acesso ao sistema até 16/12/2026; sem repasse). Descartada como inelegível: Funarte XVIII Seleção Marc Ferrez de Fotografia (só pessoas físicas e jurídicas privadas). Ministério da Saúde: PRONON 06/2026 e PRONAS/PCD 07/2026 (só entidades privadas sem fins lucrativos, propostas encerradas em 26/10/2026) e SABIA-SUS 05/2026 (mestrado para profissionais do MS) sem aderência. Portais com acesso parcial ou falha: SEBRAE e Instituto Unibanco (só a casca do HTML), IICA e Fundação Telefônica Vivo (403), SEMA (sem lista), UNGM, TRF1 e Ministério das Mulheres (sem lista no HTML)."
+      },
+      {
+        "data": "2026-12-11",
+        "descricao": "Rodada das 18h de 11/12/2026 (lote 5 + portais Muito alta): Finep COOPERAMAIS ICT encerrada em 11/12/2026, 17h de Brasília (página da Finep sem nova prorrogação), movida para descartadas; CNPq/CAPES 30/2026 (encerra 11/12/2026, 23h59) e Energisa MT CPP 001/2026 (14/12/2026, 17h de Brasília) mantidas; CNPq: chamadas 34, 36, 37 e 39/2026 já tratadas. Leitura de FAPESP, Fundo Casa, Agrisus, SEDEC e CNPq sem oportunidade nova aberta e elegível; página do MCTI exige captcha; MinC e MMA sem lista legível no HTML."
       }
     ],
     "rodizio": {
@@ -5271,93 +5275,6 @@
       "prazo_original": null
     },
     {
-      "id": "finep-cooperamais-tecnologia-ict",
-      "titulo": "Finep COOPERAMAIS Tecnologia — ICT (agricultura familiar)",
-      "orgao": "Finep / FNDCT (CT-Agro)",
-      "grupo_fonte": "Agências de fomento",
-      "grupos_fonte": [
-        "Agências de fomento",
-        "Governo Federal",
-        "Fundos de financiamento"
-      ],
-      "orgao_vinculado": [
-        {
-          "nome": "MCTI (via Finep)",
-          "grupo": "Governo Federal"
-        },
-        {
-          "nome": "FNDCT / CT-Agro",
-          "grupo": "Fundos de financiamento"
-        }
-      ],
-      "segmentos": [
-        {
-          "numero": 8,
-          "nome": "Agricultura familiar"
-        },
-        {
-          "numero": 6,
-          "nome": "Tecnologia e inovação"
-        },
-        {
-          "numero": 2,
-          "nome": "Pesquisa científica"
-        }
-      ],
-      "campus": [
-        "Juara",
-        "Tangará da Serra",
-        "Alta Floresta"
-      ],
-      "valor_texto": "R$ 100 mi global; R$ 3 a 15 mi por proposta (até 36 meses)",
-      "prazo": "2026-12-11T17:00:00-03:00",
-      "prazo_texto": "11/12/2026, até 17h (horário de Brasília; 16h em Mato Grosso). Prorrogado: o Aviso de prorrogação de prazo da Finep (09/12/2026) e a 3ª Rerratificação do edital (09/12/2026) reabrem excepcionalmente o sistema, após o erro operacional do site (divulgava 18h; o edital previa 17h), com envio de propostas até as 17h do dia 11/12/2026. Prazo anterior: 08/12/2026. Reconferido em 11/12/2026 (15h, horário de Cuiabá): a página da Finep mostra \"Prazo para envio de propostas até: 2026-12-11T17:00\" e inscrição \"Aberta\"; sem nova prorrogação.",
-      "elegibilidade": "ICT pública elegível. Exige parceria formal prévia (mínimo 1 ano) com cooperativa da agricultura familiar com CAF ativo (70% dos associados) e TRL inicial 3 ou superior. Sem a parceria, não há como submeter.",
-      "prioridade": "Alta",
-      "status_verificacao": "verificado",
-      "link_oficial": "https://www.finep.gov.br/l/1060260",
-      "resumo": "P,D&I para a agricultura familiar, com R$ 3 a 15 milhões por proposta (R$ 100 milhões no total, FNDCT/CT-Agro). Exige parceria formal prévia de pelo menos um ano com cooperativa da agricultura familiar com CAF ativo. Reaberta pela Finep: propostas até 11/12/2026, 17h de Brasília (prazo anterior 08/12/2026); resultado preliminar da habilitação em 22/01/2027.",
-      "data_atualizacao": "2026-12-11",
-      "bloco": "radar_inicial",
-      "fluxo_continuo": false,
-      "valor_por_proposta": {
-        "texto": "R$ 3.000.000,00 a R$ 15.000.000,00 por proposta (orçamento total de R$ 100 milhões do FNDCT/CT-Agro)",
-        "numero": null,
-        "moeda": "BRL"
-      },
-      "contrapartida": {
-        "status": "exigida",
-        "detalhe": "Convenente estadual deve prever contrapartida financeira de 0,1% a 10% nas áreas SUDECO/PNDR (Mato Grosso) ou 2% a 20% nas demais (item 8.3 do edital, 3ª Rerratificação); pessoal e encargos dos pesquisadores da proposta contam como contrapartida."
-      },
-      "proponente_unemat": "ICT pública (UNEMAT) como Executora Principal; só uma proposta por ICT Executora Principal, que pode ser coexecutora de outras. Exige parceria formal prévia de 1 ano com cooperativa da agricultura familiar com CAF ativo.",
-      "link_edital_pdf": "https://www.finep.gov.br/documents/20120/758476/Edital+da+CHAMADA+P%C3%9ABLICA+COOPERAMAIS_ICT+%283a.+Rerratifica%C3%A7%C3%A3o%29.pdf/6e8932f4-1dd1-c8ac-923b-acf4a8bd8030?version=1.0&t=1796848115879&download=true&objectDefinitionExternalReferenceCode=5c06f88d-cc8a-003f-94e4-d9ed8cb642f3&objectEntryExternalReferenceCode=210abaf6-4a7f-ff17-465b-95f6d4fd2f3e",
-      "etapas": [
-        {
-          "nome": "Envio da proposta na plataforma da Finep (prorrogado; prazo anterior 08/12/2026)",
-          "data": "2026-12-11"
-        },
-        {
-          "nome": "Resultado preliminar da habilitação",
-          "data": "2027-01-22"
-        },
-        {
-          "nome": "Resultado final da habilitação (a partir de)",
-          "data": "2027-03-03"
-        },
-        {
-          "nome": "Resultado preliminar da avaliação de mérito",
-          "data": "2027-05-12"
-        },
-        {
-          "nome": "Resultado final da avaliação de mérito",
-          "data": "2027-06-23"
-        }
-      ],
-      "verificado_em": "2026-12-11",
-      "prorrogado": true,
-      "prazo_original": "2026-12-08T18:00:00-03:00"
-    },
-    {
       "id": "serrapilheira-chamada-10-2026-ciencia",
       "titulo": "Serrapilheira — 10ª Chamada Pública de apoio à ciência (Chamada nº 10/2026): jovens cientistas",
       "orgao": "Instituto Serrapilheira",
@@ -8045,6 +7962,94 @@
       "data_atualizacao": "2026-12-11",
       "bloco": "varredura_2026-12-11_1500",
       "motivo_descarte": "Inelegível: os proponentes são pessoas físicas ou pessoas jurídicas de direito privado de natureza cultural, EI ou MEI; a UNEMAT, fundação pública, não se enquadra."
+    },
+    {
+      "id": "finep-cooperamais-tecnologia-ict",
+      "titulo": "Finep COOPERAMAIS Tecnologia — ICT (agricultura familiar)",
+      "orgao": "Finep / FNDCT (CT-Agro)",
+      "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via Finep)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "FNDCT / CT-Agro",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 8,
+          "nome": "Agricultura familiar"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        },
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        }
+      ],
+      "campus": [
+        "Juara",
+        "Tangará da Serra",
+        "Alta Floresta"
+      ],
+      "valor_texto": "R$ 100 mi global; R$ 3 a 15 mi por proposta (até 36 meses)",
+      "prazo": "2026-12-11T17:00:00-03:00",
+      "prazo_texto": "Encerrado em 11/12/2026, 17h de Brasília. 11/12/2026, até 17h (horário de Brasília; 16h em Mato Grosso). Prorrogado: o Aviso de prorrogação de prazo da Finep (09/12/2026) e a 3ª Rerratificação do edital (09/12/2026) reabrem excepcionalmente o sistema, após o erro operacional do site (divulgava 18h; o edital previa 17h), com envio de propostas até as 17h do dia 11/12/2026. Prazo anterior: 08/12/2026. Reconferido em 11/12/2026 (15h, horário de Cuiabá): a página da Finep mostra \"Prazo para envio de propostas até: 2026-12-11T17:00\" e inscrição \"Aberta\"; sem nova prorrogação.",
+      "elegibilidade": "ICT pública elegível. Exige parceria formal prévia (mínimo 1 ano) com cooperativa da agricultura familiar com CAF ativo (70% dos associados) e TRL inicial 3 ou superior. Sem a parceria, não há como submeter.",
+      "prioridade": "Alta",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.finep.gov.br/l/1060260",
+      "resumo": "P,D&I para a agricultura familiar, com R$ 3 a 15 milhões por proposta (R$ 100 milhões no total, FNDCT/CT-Agro). Exige parceria formal prévia de pelo menos um ano com cooperativa da agricultura familiar com CAF ativo. Reaberta pela Finep: propostas até 11/12/2026, 17h de Brasília (prazo anterior 08/12/2026); resultado preliminar da habilitação em 22/01/2027.",
+      "data_atualizacao": "2026-12-11",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "R$ 3.000.000,00 a R$ 15.000.000,00 por proposta (orçamento total de R$ 100 milhões do FNDCT/CT-Agro)",
+        "numero": null,
+        "moeda": "BRL"
+      },
+      "contrapartida": {
+        "status": "exigida",
+        "detalhe": "Convenente estadual deve prever contrapartida financeira de 0,1% a 10% nas áreas SUDECO/PNDR (Mato Grosso) ou 2% a 20% nas demais (item 8.3 do edital, 3ª Rerratificação); pessoal e encargos dos pesquisadores da proposta contam como contrapartida."
+      },
+      "proponente_unemat": "ICT pública (UNEMAT) como Executora Principal; só uma proposta por ICT Executora Principal, que pode ser coexecutora de outras. Exige parceria formal prévia de 1 ano com cooperativa da agricultura familiar com CAF ativo.",
+      "link_edital_pdf": "https://www.finep.gov.br/documents/20120/758476/Edital+da+CHAMADA+P%C3%9ABLICA+COOPERAMAIS_ICT+%283a.+Rerratifica%C3%A7%C3%A3o%29.pdf/6e8932f4-1dd1-c8ac-923b-acf4a8bd8030?version=1.0&t=1796848115879&download=true&objectDefinitionExternalReferenceCode=5c06f88d-cc8a-003f-94e4-d9ed8cb642f3&objectEntryExternalReferenceCode=210abaf6-4a7f-ff17-465b-95f6d4fd2f3e",
+      "etapas": [
+        {
+          "nome": "Envio da proposta na plataforma da Finep (prorrogado; prazo anterior 08/12/2026)",
+          "data": "2026-12-11"
+        },
+        {
+          "nome": "Resultado preliminar da habilitação",
+          "data": "2027-01-22"
+        },
+        {
+          "nome": "Resultado final da habilitação (a partir de)",
+          "data": "2027-03-03"
+        },
+        {
+          "nome": "Resultado preliminar da avaliação de mérito",
+          "data": "2027-05-12"
+        },
+        {
+          "nome": "Resultado final da avaliação de mérito",
+          "data": "2027-06-23"
+        }
+      ],
+      "verificado_em": "2026-12-11",
+      "prorrogado": true,
+      "prazo_original": "2026-12-08T18:00:00-03:00",
+      "motivo_descarte": "prazo encerrado em 11/12/2026 (17h de Brasília, 16h em Cuiabá); página da Finep, lida às 18h de Cuiabá, ainda exibe o prazo 11/12/2026 17h, sem nova prorrogação"
     }
   ]
 }
