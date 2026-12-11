@@ -53,13 +53,16 @@ class TestDadosRadar(unittest.TestCase):
         self.assertNotIn("almt-emendas-ploa-2027", ids)
         self.assertIn("finep-cooperamais-tecnologia-ict", ids)
         self.assertIn("serrapilheira-chamada-10-2026-ciencia", ids)
+        self.assertIn("mma-salas-verdes-chamada-01-2026", ids)
         self.assertNotIn("desafios-da-amazonia-propostas-finais", ids)
+        self.assertNotIn("funarte-marc-ferrez-fotografia-xviii-2026", ids)
         descartadas = {op["id"] for op in self.dados["descartadas"]}
         self.assertIn("cnpq-34-2026-arc", descartadas)
         self.assertIn("transferegov-56526-minc-emenda-comissao", descartadas)
         self.assertIn("almt-emendas-ploa-2027", descartadas)
         self.assertNotIn("finep-cooperamais-tecnologia-ict", descartadas)
         self.assertIn("desafios-da-amazonia-propostas-finais", descartadas)
+        self.assertIn("funarte-marc-ferrez-fotografia-xviii-2026", descartadas)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}

@@ -120,12 +120,21 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(serra["prazo"], "2027-02-15T15:00:00-03:00")
         self.assertEqual(serra["status_verificacao"], "verificado")
         self.assertFalse(serra["prorrogado"])
+        mma = por_id["mma-salas-verdes-chamada-01-2026"]
+        self.assertEqual(mma["prazo"], "2026-12-16")
+        self.assertEqual(mma["status_verificacao"], "verificado")
+        self.assertFalse(mma["prorrogado"])
+        self.assertEqual(mma["grupos_fonte"], ["Governo Federal"])
         almt = next(o for o in self.dados["descartadas"] if o["id"] == "almt-emendas-ploa-2027")
         self.assertEqual(almt["status_verificacao"], "verificado")
         self.assertEqual(almt["prazo"], "2026-12-07")
         self.assertEqual(almt["motivo_descarte"], "prazo encerrado em 07/12/2026")
         amazonia = next(o for o in self.dados["descartadas"] if o["id"] == "desafios-da-amazonia-propostas-finais")
         self.assertEqual(amazonia["motivo_descarte"], "prazo encerrado em 08/12/2026")
+        funarte = next(
+            o for o in self.dados["descartadas"] if o["id"] == "funarte-marc-ferrez-fotografia-xviii-2026"
+        )
+        self.assertIn("Inelegível", funarte["motivo_descarte"])
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:

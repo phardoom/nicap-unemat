@@ -422,6 +422,28 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prazo_original": None,
         "prazo": "2027-02-15T15:00:00-03:00",
     },
+    "mma-salas-verdes-chamada-01-2026": {
+        "valor_por_proposta": vp(
+            "não informado no edital (sem repasse financeiro do MMA)",
+        ),
+        "contrapartida": ct(
+            "não informado",
+            "não informado no edital; a instituição deve dispor de espaço físico, infraestrutura mínima e equipe responsável pelas atividades",
+        ),
+        "proponente_unemat": "A UNEMAT (ou um campus/unidade) pode ser a instituição titular da Sala Verde: designa Coordenador(a) de Instituição Titular (e suplente) no SCA/MMA, apresenta o Projeto Político-Pedagógico e a Declaração de Compromisso assinada pelo representante legal.",
+        "link_edital_pdf": "https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/chamada-das-salas-verdes-12026.pdf",
+        "etapas": et(
+            ("Solicitação de acesso ao Sistema Salas Verdes (SCA/MMA)", "2026-12-16"),
+            ("Preenchimento dos dados da instituição, da Sala Verde e do Projeto Político-Pedagógico", "2027-01-15"),
+            ("Envio da documentação (início)", "2027-03-02"),
+            ("Envio da documentação (fim)", "2027-03-09"),
+            ("Resultado final", "2027-04-01"),
+            ("Divulgação da lista final de Salas Verdes", "2027-04-02"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2026-12-16",
+    },
     "rufford-small-grants-continuo": {
         "valor_por_proposta": vp(
             "1º RSG £ 7.000; 2º RSG £ 8.000; Booster £ 12.000; Completion £ 18.000",
