@@ -17,7 +17,7 @@ def vp(texto: str, numero: float | int | None = None, moeda: str | None = None) 
 
 
 def ct(status: str, detalhe: str = NI) -> dict[str, str]:
-    if status not in ("exige", "não exige", "não informado"):
+    if status not in ("exige", "exigida", "não exige", "não exigida", "não informado"):
         raise ValueError(status)
     return {"status": status, "detalhe": detalhe}
 
@@ -56,13 +56,27 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prazo_original": None,
     },
     "finep-cooperamais-tecnologia-ict": {
-        "valor_por_proposta": vp("R$ 3 milhões a R$ 15 milhões por proposta (até 36 meses)", 3000000, "BRL"),
-        "contrapartida": ct("não informado"),
-        "proponente_unemat": "ICT pública (UNEMAT) com parceria formal prévia de no mínimo 1 ano com cooperativa da agricultura familiar com CAF ativo.",
-        "link_edital_pdf": "https://www.finep.gov.br/l/1060260",
-        "etapas": et(("Envio da proposta", "2026-12-08")),
-        "prorrogado": False,
-        "prazo_original": None,
+        "valor_por_proposta": vp(
+            "R$ 3.000.000,00 a R$ 15.000.000,00 por proposta (orçamento total de R$ 100 milhões do FNDCT/CT-Agro)",
+            None,
+            "BRL",
+        ),
+        "contrapartida": ct(
+            "exigida",
+            "Convenente estadual deve prever contrapartida financeira de 0,1% a 10% nas áreas SUDECO/PNDR (Mato Grosso) ou 2% a 20% nas demais (item 8.3 do edital, 3ª Rerratificação); pessoal e encargos dos pesquisadores da proposta contam como contrapartida.",
+        ),
+        "proponente_unemat": "ICT pública (UNEMAT) como Executora Principal; só uma proposta por ICT Executora Principal, que pode ser coexecutora de outras. Exige parceria formal prévia de 1 ano com cooperativa da agricultura familiar com CAF ativo.",
+        "link_edital_pdf": "https://www.finep.gov.br/documents/20120/758476/Edital+da+CHAMADA+P%C3%9ABLICA+COOPERAMAIS_ICT+%283a.+Rerratifica%C3%A7%C3%A3o%29.pdf/6e8932f4-1dd1-c8ac-923b-acf4a8bd8030?version=1.0&t=1796848115879&download=true&objectDefinitionExternalReferenceCode=5c06f88d-cc8a-003f-94e4-d9ed8cb642f3&objectEntryExternalReferenceCode=210abaf6-4a7f-ff17-465b-95f6d4fd2f3e",
+        "etapas": et(
+            ("Envio da proposta na plataforma da Finep (prorrogado; prazo anterior 08/12/2026)", "2026-12-11"),
+            ("Resultado preliminar da habilitação", "2027-01-22"),
+            ("Resultado final da habilitação (a partir de)", "2027-03-03"),
+            ("Resultado preliminar da avaliação de mérito", "2027-05-12"),
+            ("Resultado final da avaliação de mérito", "2027-06-23"),
+        ),
+        "prorrogado": True,
+        "prazo_original": "2026-12-08T18:00:00-03:00",
+        "prazo": "2026-12-11T17:00:00-03:00",
     },
     "desafios-da-amazonia-propostas-finais": {
         "valor_por_proposta": vp(
@@ -386,6 +400,27 @@ FICHAS: dict[str, dict[str, Any]] = {
         ),
         "prorrogado": False,
         "prazo_original": None,
+    },
+    "serrapilheira-chamada-10-2026-ciencia": {
+        "valor_por_proposta": vp(
+            "Até R$ 500.000,00 por cientista em cinco anos, mais acesso a bônus de diversidade de até 30% do orçamento aprovado (fora da proposta)",
+            500000,
+            "BRL",
+        ),
+        "contrapartida": ct("não exigida", "não informado no edital"),
+        "proponente_unemat": "Pesquisador efetivo da UNEMAT candidata-se individualmente; o contrato é firmado entre a fundação gestora indicada pelo Serrapilheira, o cientista, a instituição-sede (UNEMAT) e o Serrapilheira. Uma proposta por candidato por chamada e no máximo duas durante a elegibilidade.",
+        "link_edital_pdf": "https://serrapilheira.org/ano/chamada-publica-no-10-2026-ciencia/",
+        "etapas": et(
+            ("Lançamento e início das pré-propostas (fase 1)", "2026-12-10"),
+            ("Prazo final das pré-propostas (fase 1)", "2027-02-15"),
+            ("Divulgação dos selecionados para a fase 2", "2027-03-26"),
+            ("Prazo final das propostas completas (fase 2)", "2027-04-16"),
+            ("Divulgação dos selecionados", "2027-06-25"),
+            ("Início do apoio", "2027-07-30"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-02-15T15:00:00-03:00",
     },
     "rufford-small-grants-continuo": {
         "valor_por_proposta": vp(
