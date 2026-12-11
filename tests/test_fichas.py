@@ -43,7 +43,10 @@ class TestFichasAbertas(unittest.TestCase):
                     self.assertTrue(vp)
                 ct = op["contrapartida"]
                 self.assertIsInstance(ct, dict)
-                self.assertIn(ct["status"], ("exige", "não exige", "não informado"))
+                self.assertIn(
+                    ct["status"],
+                    ("exige", "exigida", "não exige", "não exigida", "não informado"),
+                )
                 self.assertTrue(ct.get("detalhe"))
                 self.assertTrue(op["proponente_unemat"])
                 self.assertTrue(op["link_edital_pdf"].startswith("http"))
@@ -107,14 +110,20 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(pci["grupos_fonte"], ["Agências de fomento", "Governo Federal"])
         self.assertIn("pci", pci["link_edital_pdf"])
         self.assertNotIn("almt-emendas-ploa-2027", por_id)
-        self.assertNotIn("finep-cooperamais-tecnologia-ict", por_id)
         self.assertNotIn("desafios-da-amazonia-propostas-finais", por_id)
+        finep = por_id["finep-cooperamais-tecnologia-ict"]
+        self.assertTrue(finep["prorrogado"])
+        self.assertEqual(finep["prazo"], "2026-12-11T17:00:00-03:00")
+        self.assertEqual(finep["prazo_original"], "2026-12-08T18:00:00-03:00")
+        self.assertEqual(finep["status_verificacao"], "verificado")
+        serra = por_id["serrapilheira-chamada-10-2026-ciencia"]
+        self.assertEqual(serra["prazo"], "2027-02-15T15:00:00-03:00")
+        self.assertEqual(serra["status_verificacao"], "verificado")
+        self.assertFalse(serra["prorrogado"])
         almt = next(o for o in self.dados["descartadas"] if o["id"] == "almt-emendas-ploa-2027")
         self.assertEqual(almt["status_verificacao"], "verificado")
         self.assertEqual(almt["prazo"], "2026-12-07")
         self.assertEqual(almt["motivo_descarte"], "prazo encerrado em 07/12/2026")
-        finep = next(o for o in self.dados["descartadas"] if o["id"] == "finep-cooperamais-tecnologia-ict")
-        self.assertEqual(finep["motivo_descarte"], "prazo encerrado em 08/12/2026")
         amazonia = next(o for o in self.dados["descartadas"] if o["id"] == "desafios-da-amazonia-propostas-finais")
         self.assertEqual(amazonia["motivo_descarte"], "prazo encerrado em 08/12/2026")
 
