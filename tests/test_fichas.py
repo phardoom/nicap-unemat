@@ -111,11 +111,7 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertIn("pci", pci["link_edital_pdf"])
         self.assertNotIn("almt-emendas-ploa-2027", por_id)
         self.assertNotIn("desafios-da-amazonia-propostas-finais", por_id)
-        finep = por_id["finep-cooperamais-tecnologia-ict"]
-        self.assertTrue(finep["prorrogado"])
-        self.assertEqual(finep["prazo"], "2026-12-11T17:00:00-03:00")
-        self.assertEqual(finep["prazo_original"], "2026-12-08T18:00:00-03:00")
-        self.assertEqual(finep["status_verificacao"], "verificado")
+        self.assertNotIn("finep-cooperamais-tecnologia-ict", por_id)
         serra = por_id["serrapilheira-chamada-10-2026-ciencia"]
         self.assertEqual(serra["prazo"], "2027-02-15T15:00:00-03:00")
         self.assertEqual(serra["status_verificacao"], "verificado")
@@ -131,6 +127,12 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(almt["motivo_descarte"], "prazo encerrado em 07/12/2026")
         amazonia = next(o for o in self.dados["descartadas"] if o["id"] == "desafios-da-amazonia-propostas-finais")
         self.assertEqual(amazonia["motivo_descarte"], "prazo encerrado em 08/12/2026")
+        finep = next(o for o in self.dados["descartadas"] if o["id"] == "finep-cooperamais-tecnologia-ict")
+        self.assertTrue(finep["prorrogado"])
+        self.assertEqual(finep["prazo"], "2026-12-11T17:00:00-03:00")
+        self.assertEqual(finep["prazo_original"], "2026-12-08T18:00:00-03:00")
+        self.assertEqual(finep["status_verificacao"], "verificado")
+        self.assertIn("prazo encerrado em 11/12/2026", finep["motivo_descarte"])
         funarte = next(
             o for o in self.dados["descartadas"] if o["id"] == "funarte-marc-ferrez-fotografia-xviii-2026"
         )
