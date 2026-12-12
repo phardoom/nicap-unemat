@@ -2,14 +2,14 @@
   "metadados": {
     "titulo": "Radar de financiamento externo da UNEMAT",
     "orgao_proponente": "NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT",
-    "data_referencia": "2026-12-11",
+    "data_referencia": "2026-12-12",
     "fuso_usuario": "America/Cuiaba",
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 38,
-      "descartadas": 64,
-      "oportunidades_verificadas": 37,
+      "oportunidades": 37,
+      "descartadas": 65,
+      "oportunidades_verificadas": 36,
       "oportunidades_a_confirmar": 1,
       "segmentos": 16,
       "campus": 13,
@@ -2613,7 +2613,7 @@
         "5": 1,
         "6": 0
       },
-      "atualizado_em": "2026-12-11"
+      "atualizado_em": "2026-12-12"
     },
     "grupos_tematicos": [
       "Portais prioritários (fontes gerais)",
@@ -2798,73 +2798,6 @@
       "verificado_em": "2026-12-11",
       "prorrogado": true,
       "prazo_original": "2026-12-09T17:00:00-03:00"
-    },
-    {
-      "id": "cnpq-capes-30-2026-mai-dai",
-      "titulo": "CNPq/CAPES Chamada 30/2026 — Mestrado e Doutorado Acadêmico para Inovação (MAI/DAI)",
-      "orgao": "CNPq / CAPES",
-      "grupo_fonte": "Agências de fomento",
-      "grupos_fonte": [
-        "Agências de fomento",
-        "Governo Federal"
-      ],
-      "orgao_vinculado": [
-        {
-          "nome": "MCTI (via CNPq)",
-          "grupo": "Governo Federal"
-        },
-        {
-          "nome": "MEC (via CAPES)",
-          "grupo": "Governo Federal"
-        }
-      ],
-      "segmentos": [
-        {
-          "numero": 3,
-          "nome": "Pós-graduação"
-        },
-        {
-          "numero": 6,
-          "nome": "Tecnologia e inovação"
-        }
-      ],
-      "campus": [
-        "Sinop",
-        "Barra do Bugres",
-        "Tangará da Serra",
-        "Cáceres"
-      ],
-      "valor_texto": "R$ 62,44 mi global",
-      "prazo": "2026-12-11",
-      "prazo_texto": "11/12/2026 (hoje; a página do CNPq mostra \"Inscrições: 19/08/2026 a 11/12/2026\", sem retificação nem prorrogação em 11/12/2026, 06h; encerra após 11/12/2026 23:59). Reconferido em 11/12/2026 (15h, horário de Cuiabá): a página do CNPq segue com \"Inscrições: 19/08/2026 a 11/12/2026\", sem retificação nem prorrogação",
-      "elegibilidade": "A ICT submete por um Representante Institucional (pode ser o pró-reitor de pesquisa ou pós). A Linha 1 exige histórico consolidado de parcerias com empresas ou governo.",
-      "prioridade": "Média",
-      "status_verificacao": "verificado",
-      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
-      "resumo": "Bolsas de mestrado e doutorado em pesquisa com empresas, com R$ 62,44 milhões no total. Quem submete é o Representante Institucional da ICT, até 11/12/2026.",
-      "data_atualizacao": "2026-12-11",
-      "bloco": "radar_inicial",
-      "fluxo_continuo": false,
-      "valor_por_proposta": {
-        "texto": "não informado no edital (orçamento global R$ 62,44 milhões)",
-        "numero": null,
-        "moeda": null
-      },
-      "contrapartida": {
-        "status": "não informado",
-        "detalhe": "não informado no edital"
-      },
-      "proponente_unemat": "A ICT (UNEMAT) submete por Representante Institucional (pró-reitor de pesquisa ou pós-graduação). Linha 1 exige histórico de parcerias com empresas ou governo.",
-      "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
-      "etapas": [
-        {
-          "nome": "Submissão da proposta",
-          "data": "2026-12-11"
-        }
-      ],
-      "verificado_em": "2026-12-11",
-      "prorrogado": false,
-      "prazo_original": null
     },
     {
       "id": "capes-20-2026-apcn",
@@ -8050,6 +7983,74 @@
       "prorrogado": true,
       "prazo_original": "2026-12-08T18:00:00-03:00",
       "motivo_descarte": "prazo encerrado em 11/12/2026 (17h de Brasília, 16h em Cuiabá); página da Finep, lida às 18h de Cuiabá, ainda exibe o prazo 11/12/2026 17h, sem nova prorrogação"
+    },
+    {
+      "id": "cnpq-capes-30-2026-mai-dai",
+      "titulo": "CNPq/CAPES Chamada 30/2026 — Mestrado e Doutorado Acadêmico para Inovação (MAI/DAI)",
+      "orgao": "CNPq / CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPq)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "MEC (via CAPES)",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Sinop",
+        "Barra do Bugres",
+        "Tangará da Serra",
+        "Cáceres"
+      ],
+      "valor_texto": "R$ 62,44 mi global",
+      "prazo": "2026-12-11",
+      "prazo_texto": "Prazo encerrado em 11/12/2026 (sem prorrogação localizada na página oficial em 12/12/2026)",
+      "elegibilidade": "A ICT submete por um Representante Institucional (pode ser o pró-reitor de pesquisa ou pós). A Linha 1 exige histórico consolidado de parcerias com empresas ou governo.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+      "resumo": "Bolsas de mestrado e doutorado em pesquisa com empresas, com R$ 62,44 milhões no total. Quem submete é o Representante Institucional da ICT, até 11/12/2026.",
+      "data_atualizacao": "2026-12-12",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital (orçamento global R$ 62,44 milhões)",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "A ICT (UNEMAT) submete por Representante Institucional (pró-reitor de pesquisa ou pós-graduação). Linha 1 exige histórico de parcerias com empresas ou governo.",
+      "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-30-2026/chamada-publica-cnpq-N-30-2026",
+      "etapas": [
+        {
+          "nome": "Submissão da proposta",
+          "data": "2026-12-11"
+        }
+      ],
+      "verificado_em": "2026-12-12",
+      "prorrogado": false,
+      "prazo_original": null,
+      "motivo_descarte": "prazo encerrado em 11/12/2026"
     }
   ]
 }
