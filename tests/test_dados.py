@@ -52,6 +52,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertNotIn("transferegov-56876", ids)
         self.assertNotIn("almt-emendas-ploa-2027", ids)
         self.assertNotIn("finep-cooperamais-tecnologia-ict", ids)
+        self.assertNotIn("cnpq-capes-30-2026-mai-dai", ids)
         self.assertIn("serrapilheira-chamada-10-2026-ciencia", ids)
         self.assertIn("mma-salas-verdes-chamada-01-2026", ids)
         self.assertNotIn("desafios-da-amazonia-propostas-finais", ids)
@@ -61,6 +62,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("transferegov-56526-minc-emenda-comissao", descartadas)
         self.assertIn("almt-emendas-ploa-2027", descartadas)
         self.assertIn("finep-cooperamais-tecnologia-ict", descartadas)
+        self.assertIn("cnpq-capes-30-2026-mai-dai", descartadas)
         self.assertIn("desafios-da-amazonia-propostas-finais", descartadas)
         self.assertIn("funarte-marc-ferrez-fotografia-xviii-2026", descartadas)
 

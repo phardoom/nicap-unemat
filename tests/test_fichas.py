@@ -112,6 +112,7 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertNotIn("almt-emendas-ploa-2027", por_id)
         self.assertNotIn("desafios-da-amazonia-propostas-finais", por_id)
         self.assertNotIn("finep-cooperamais-tecnologia-ict", por_id)
+        self.assertNotIn("cnpq-capes-30-2026-mai-dai", por_id)
         serra = por_id["serrapilheira-chamada-10-2026-ciencia"]
         self.assertEqual(serra["prazo"], "2027-02-15T15:00:00-03:00")
         self.assertEqual(serra["status_verificacao"], "verificado")
@@ -133,6 +134,11 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(finep["prazo_original"], "2026-12-08T18:00:00-03:00")
         self.assertEqual(finep["status_verificacao"], "verificado")
         self.assertIn("prazo encerrado em 11/12/2026", finep["motivo_descarte"])
+        mai = next(o for o in self.dados["descartadas"] if o["id"] == "cnpq-capes-30-2026-mai-dai")
+        self.assertEqual(mai["prazo"], "2026-12-11")
+        self.assertEqual(mai["status_verificacao"], "verificado")
+        self.assertEqual(mai["verificado_em"], "2026-12-12")
+        self.assertEqual(mai["motivo_descarte"], "prazo encerrado em 11/12/2026")
         funarte = next(
             o for o in self.dados["descartadas"] if o["id"] == "funarte-marc-ferrez-fotografia-xviii-2026"
         )
