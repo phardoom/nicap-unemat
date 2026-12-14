@@ -523,7 +523,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-plus-2027-jean-monnet-ensino-superior@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Prazo: Erasmus+ 2027 — Jean Monnet\, ações de ensino e pesquisa
@@ -545,7 +545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-plus-2027-jean-monnet-ensino-superior-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:Prazo: Erasmus+ 2027 — Jean Monnet\, ações de ensino e pesquisa
@@ -879,7 +879,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-large-grants-2026@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Prazo: IKI Large Grants 2026 — concurso de ideias (prioridades te
@@ -899,7 +899,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-large-grants-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Prazo: IKI Large Grants 2026 — concurso de ideias (prioridades te
@@ -992,7 +992,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-plus-2027-ka171@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Prazo: Erasmus+ 2027 — Mobilidade internacional de estudantes e s
@@ -1010,7 +1010,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-plus-2027-ka171-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Prazo: Erasmus+ 2027 — Mobilidade internacional de estudantes e s
@@ -1543,6 +1543,45 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
  ultura 2026 (contrato de repasse a entes públicos estaduais) — Fim da j
  anela de proponente específico
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leakey-foundation-research-grants-2027-spring@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Prazo: The Leakey Foundation — Research Grants (ciclo de primaver
+ a 2027): pesquisa sobre origens humanas e primatas
+DESCRIPTION:Órgão: The Leakey Foundation (EUA)\nValor: até US$ 20.000 (d
+ outorandos) e até US$ 30.000 (pesquisadores com doutorado)\nEdital: https
+ ://leakeyfoundation.org/grants/research-grants/
+URL:https://leakeyfoundation.org/grants/research-grants/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: The Leakey Foundation — Research Grants (cic
+ lo de primavera 2027): pesquisa sobre origens humanas e primatas
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:leakey-foundation-research-grants-2027-spring-etapa-1@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Prazo: The Leakey Foundation — Research Grants (ciclo de primaver
+ a 2027): pesquisa sobre origens humanas e primatas — Submissão (ciclo d
+ e primavera)
+DESCRIPTION:Órgão: The Leakey Foundation (EUA)\nValor: até US$ 20.000 (d
+ outorandos) e até US$ 30.000 (pesquisadores com doutorado)\nEdital: https
+ ://leakeyfoundation.org/grants/research-grants/\nEtapa: Submissão (ciclo 
+ de primavera)
+URL:https://leakeyfoundation.org/grants/research-grants/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: The Leakey Foundation — Research Grants (cic
+ lo de primavera 2027): pesquisa sobre origens humanas e primatas — Submi
+ ssão (ciclo de primavera)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

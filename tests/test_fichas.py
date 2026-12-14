@@ -145,6 +145,16 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(minc["prazo"], "2026-12-31")
         self.assertEqual(minc["status_verificacao"], "a_confirmar")
         self.assertFalse(minc["prorrogado"])
+        leakey = por_id["leakey-foundation-research-grants-2027-spring"]
+        self.assertEqual(leakey["prazo"], "2027-01-10")
+        self.assertEqual(leakey["status_verificacao"], "verificado")
+        self.assertEqual(leakey["prioridade"], "Baixa")
+        self.assertFalse(leakey["prorrogado"])
+        self.assertEqual(leakey["grupos_fonte"], ["Organismos internacionais"])
+        bndes = next(
+            o for o in self.dados["descartadas"] if o["id"] == "bndes-senai-novos-rumos-na-responsa-2026"
+        )
+        self.assertIn("São Paulo", bndes["motivo_descarte"])
         almt = next(o for o in self.dados["descartadas"] if o["id"] == "almt-emendas-ploa-2027")
         self.assertEqual(almt["status_verificacao"], "verificado")
         self.assertEqual(almt["prazo"], "2026-12-07")

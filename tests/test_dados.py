@@ -58,6 +58,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("mma-salas-verdes-chamada-01-2026", ids)
         self.assertIn("capes-augm-edital-17-2026-chamada-02", ids)
         self.assertIn("transferegov-56925-minc-territorios-cultura-2026", ids)
+        self.assertIn("leakey-foundation-research-grants-2027-spring", ids)
         self.assertNotIn("desafios-da-amazonia-propostas-finais", ids)
         self.assertNotIn("funarte-marc-ferrez-fotografia-xviii-2026", ids)
         self.assertNotIn("secel-gestao-compartilhada-osc-08-19-21-47-2026", ids)
@@ -72,6 +73,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("secel-gestao-compartilhada-osc-08-19-21-47-2026", descartadas)
         self.assertIn("secel-pulsar-cultura-circula-mt-09-15-16-2026", descartadas)
         self.assertIn("capes-programas-internacionais-e-pais-encerrados-2026-12-14", descartadas)
+        self.assertIn("bndes-senai-novos-rumos-na-responsa-2026", descartadas)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
