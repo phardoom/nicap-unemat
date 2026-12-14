@@ -523,6 +523,25 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prazo_original": None,
         "prazo": "2027-01-10",
     },
+    "eurohpc-eulac4uc-2027-casos-de-uso-conjuntos": {
+        "valor_por_proposta": vp("até € 50.000 por projeto", 50000, "EUR"),
+        "contrapartida": ct(
+            "não informado",
+            "não informado no edital (o edital cobre 100% dos custos diretos elegíveis de pessoal, sem custos indiretos)",
+        ),
+        "proponente_unemat": "A UNEMAT, como instituição de ensino superior brasileira, pode submeter sozinha ou em consórcio, conforme as regras de cada tema; cada entidade selecionada assina seu próprio acordo de subvenção.",
+        "link_edital_pdf": "https://www.eurohpc-ju.europa.eu/document/download/151f300e-c5f5-47e5-8644-4201071bc0e9_en?filename=EUROHPC-EULAC4UC-2027.pdf",
+        "etapas": et(
+            ("Abertura da chamada", "2026-11-23"),
+            ("Submissão (17h, horário de Bruxelas)", "2027-01-25"),
+            ("Avaliação", "2027-02"),
+            ("Divulgação dos resultados", "2027-03"),
+            ("Assinatura dos acordos de subvenção", "2027-04"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-01-25T17:00:00+01:00",
+    },
     "rufford-small-grants-continuo": {
         "valor_por_proposta": vp(
             "1º RSG £ 7.000; 2º RSG £ 8.000; Booster £ 12.000; Completion £ 18.000",

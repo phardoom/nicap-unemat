@@ -51,77 +51,6 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:energisa-mt-cpp-001-2026@nicap.unemat.br
-DTSTAMP:20261214T120000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
- (CPP 001/2026\, PEE/ANEEL)
-DESCRIPTION:Órgão: Energisa\nValor: Tipologia Poder Público: de R$ 380.0
- 00\,00 a R$ 2.291.924\,79 por projeto (Tabela 1 do edital Versão 2.0\, de
-  19/11/2026)\; recurso alocado à tipologia Poder Público: R$ 4.583.849\,
- 58 (Tabela 2)\; total da chamada R$ 16.254.981\,60\nEdital: https://www.en
- ergisa.com.br/sites/energisa/files/media/documents/2026-12/Edital%20da%20C
- PP%20001-2026_EMT_Vers%C3%A3o%203.0.pdf
-URL:https://www.energisa.com.br/sites/energisa/files/media/documents/2026-1
- 2/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%203.0.pdf
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
- a energética (CPP 001/2026\, PEE/ANEEL)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:energisa-mt-cpp-001-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261214T120000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
- (CPP 001/2026\, PEE/ANEEL) — Envio de projetos (prorrogado pela Versão 
- 3.0\; prazo original 09/12/2026)
-DESCRIPTION:Órgão: Energisa\nValor: Tipologia Poder Público: de R$ 380.0
- 00\,00 a R$ 2.291.924\,79 por projeto (Tabela 1 do edital Versão 2.0\, de
-  19/11/2026)\; recurso alocado à tipologia Poder Público: R$ 4.583.849\,
- 58 (Tabela 2)\; total da chamada R$ 16.254.981\,60\nEdital: https://www.en
- ergisa.com.br/sites/energisa/files/media/documents/2026-12/Edital%20da%20C
- PP%20001-2026_EMT_Vers%C3%A3o%203.0.pdf\nEtapa: Envio de projetos (prorrog
- ado pela Versão 3.0\; prazo original 09/12/2026)
-URL:https://www.energisa.com.br/sites/energisa/files/media/documents/2026-1
- 2/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%203.0.pdf
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
- a energética (CPP 001/2026\, PEE/ANEEL) — Envio de projetos (prorrogado
-  pela Versão 3.0\; prazo original 09/12/2026)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:energisa-mt-cpp-001-2026-etapa-2@nicap.unemat.br
-DTSTAMP:20261214T120000Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270316
-SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
- (CPP 001/2026\, PEE/ANEEL) — Resultado final dos selecionados
-DESCRIPTION:Órgão: Energisa\nValor: Tipologia Poder Público: de R$ 380.0
- 00\,00 a R$ 2.291.924\,79 por projeto (Tabela 1 do edital Versão 2.0\, de
-  19/11/2026)\; recurso alocado à tipologia Poder Público: R$ 4.583.849\,
- 58 (Tabela 2)\; total da chamada R$ 16.254.981\,60\nEdital: https://www.en
- ergisa.com.br/sites/energisa/files/media/documents/2026-12/Edital%20da%20C
- PP%20001-2026_EMT_Vers%C3%A3o%203.0.pdf\nEtapa: Resultado final dos seleci
- onados
-URL:https://www.energisa.com.br/sites/energisa/files/media/documents/2026-1
- 2/Edital%20da%20CPP%20001-2026_EMT_Vers%C3%A3o%203.0.pdf
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Energisa MT — Chamada pública de eficiênci
- a energética (CPP 001/2026\, PEE/ANEEL) — Resultado final dos seleciona
- dos
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:capes-20-2026-apcn@nicap.unemat.br
 DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270217
@@ -1654,6 +1583,73 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: The Leakey Foundation — Research Grants (cic
  lo de primavera 2027): pesquisa sobre origens humanas e primatas — Submi
  ssão (ciclo de primavera)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eurohpc-eulac4uc-2027-casos-de-uso-conjuntos@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Prazo: EuroHPC JU — EU-LAC Supercomputing Network for AI: chamada
+  EUROHPC-EULAC4UC-2027 para pesquisadores da América Latina e Caribe (cas
+ os de uso conjuntos em HPC/IA)
+DESCRIPTION:Órgão: EuroHPC Joint Undertaking (União Europeia)\nValor: at
+ é € 50.000 por projeto\nEdital: https://www.eurohpc-ju.europa.eu/docume
+ nt/download/151f300e-c5f5-47e5-8644-4201071bc0e9_en?filename=EUROHPC-EULAC
+ 4UC-2027.pdf
+URL:https://www.eurohpc-ju.europa.eu/document/download/151f300e-c5f5-47e5-8
+ 644-4201071bc0e9_en?filename=EUROHPC-EULAC4UC-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: EuroHPC JU — EU-LAC Supercomputing Network f
+ or AI: chamada EUROHPC-EULAC4UC-2027 para pesquisadores da América Latina
+  e Caribe (casos de uso conjuntos em HPC/IA)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eurohpc-eulac4uc-2027-casos-de-uso-conjuntos-etapa-1@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Prazo: EuroHPC JU — EU-LAC Supercomputing Network for AI: chamada
+  EUROHPC-EULAC4UC-2027 para pesquisadores da América Latina e Caribe (cas
+ os de uso conjuntos em HPC/IA) — Abertura da chamada
+DESCRIPTION:Órgão: EuroHPC Joint Undertaking (União Europeia)\nValor: at
+ é € 50.000 por projeto\nEdital: https://www.eurohpc-ju.europa.eu/docume
+ nt/download/151f300e-c5f5-47e5-8644-4201071bc0e9_en?filename=EUROHPC-EULAC
+ 4UC-2027.pdf\nEtapa: Abertura da chamada
+URL:https://www.eurohpc-ju.europa.eu/document/download/151f300e-c5f5-47e5-8
+ 644-4201071bc0e9_en?filename=EUROHPC-EULAC4UC-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: EuroHPC JU — EU-LAC Supercomputing Network f
+ or AI: chamada EUROHPC-EULAC4UC-2027 para pesquisadores da América Latina
+  e Caribe (casos de uso conjuntos em HPC/IA) — Abertura da chamada
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:eurohpc-eulac4uc-2027-casos-de-uso-conjuntos-etapa-2@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Prazo: EuroHPC JU — EU-LAC Supercomputing Network for AI: chamada
+  EUROHPC-EULAC4UC-2027 para pesquisadores da América Latina e Caribe (cas
+ os de uso conjuntos em HPC/IA) — Submissão (17h\, horário de Bruxelas)
+DESCRIPTION:Órgão: EuroHPC Joint Undertaking (União Europeia)\nValor: at
+ é € 50.000 por projeto\nEdital: https://www.eurohpc-ju.europa.eu/docume
+ nt/download/151f300e-c5f5-47e5-8644-4201071bc0e9_en?filename=EUROHPC-EULAC
+ 4UC-2027.pdf\nEtapa: Submissão (17h\, horário de Bruxelas)
+URL:https://www.eurohpc-ju.europa.eu/document/download/151f300e-c5f5-47e5-8
+ 644-4201071bc0e9_en?filename=EUROHPC-EULAC4UC-2027.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: EuroHPC JU — EU-LAC Supercomputing Network f
+ or AI: chamada EUROHPC-EULAC4UC-2027 para pesquisadores da América Latina
+  e Caribe (casos de uso conjuntos em HPC/IA) — Submissão (17h\, horári
+ o de Bruxelas)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

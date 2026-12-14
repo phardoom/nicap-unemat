@@ -54,7 +54,7 @@ class TestFichasAbertas(unittest.TestCase):
                 for etapa in op["etapas"]:
                     self.assertTrue(etapa.get("nome"))
                     if etapa.get("data"):
-                        self.assertRegex(str(etapa["data"]), r"^\d{4}-\d{2}-\d{2}")
+                        self.assertRegex(str(etapa["data"]), r"^\d{4}-\d{2}(-\d{2})?")
                 self.assertRegex(op["verificado_em"], r"^\d{4}-\d{2}-\d{2}$")
                 self.assertIsInstance(op["prorrogado"], bool)
                 if op["prorrogado"]:
@@ -151,6 +151,12 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(leakey["prioridade"], "Baixa")
         self.assertFalse(leakey["prorrogado"])
         self.assertEqual(leakey["grupos_fonte"], ["Organismos internacionais"])
+        eurohpc = por_id["eurohpc-eulac4uc-2027-casos-de-uso-conjuntos"]
+        self.assertEqual(eurohpc["prazo"], "2027-01-25T17:00:00+01:00")
+        self.assertEqual(eurohpc["status_verificacao"], "verificado")
+        self.assertFalse(eurohpc["prorrogado"])
+        self.assertEqual(eurohpc["grupos_fonte"], ["Organismos internacionais"])
+        self.assertNotIn("energisa-mt-cpp-001-2026", por_id)
         bndes = next(
             o for o in self.dados["descartadas"] if o["id"] == "bndes-senai-novos-rumos-na-responsa-2026"
         )
@@ -184,6 +190,11 @@ class TestFichasAbertas(unittest.TestCase):
             o for o in self.dados["descartadas"] if o["id"] == "secel-pulsar-cultura-circula-mt-09-15-16-2026"
         )
         self.assertIn("Inelegível", secel_pulsar["motivo_descarte"])
+        energisa = next(o for o in self.dados["descartadas"] if o["id"] == "energisa-mt-cpp-001-2026")
+        self.assertTrue(energisa["prorrogado"])
+        self.assertEqual(energisa["prazo"], "2026-12-14T17:00:00-03:00")
+        self.assertEqual(energisa["prazo_original"], "2026-12-09T17:00:00-03:00")
+        self.assertEqual(energisa["motivo_descarte"], "prazo encerrado em 14/12/2026")
         capes_enc = next(
             o
             for o in self.dados["descartadas"]
