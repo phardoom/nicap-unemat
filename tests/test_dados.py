@@ -40,6 +40,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertEqual(c["oportunidades_verificadas"] + c["oportunidades_a_confirmar"], n_ops)
         ids = {op["id"] for op in self.dados["oportunidades"]}
         self.assertIn("cnpq-27-2026-ct-hidro-vulnerabilidades", ids)
+        self.assertIn("cnpq-22-2026-sinapir", ids)
         self.assertIn("erasmus-plus-2027-jean-monnet-ensino-superior", ids)
         self.assertIn("capes-24-2026-pci-minter-dinter", ids)
         self.assertIn("transferegov-56580-ms-pdi-saude-emenda", ids)

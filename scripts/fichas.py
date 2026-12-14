@@ -250,6 +250,31 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prorrogado": False,
         "prazo_original": None,
     },
+    "cnpq-22-2026-sinapir": {
+        "valor_por_proposta": vp(
+            "Até R$ 100.000,00 por projeto (R$ 80 mil em bolsas e R$ 20 mil em custeio); na Linha 9 (Observatório de Políticas Públicas para a Promoção da Igualdade Racial), até R$ 125.000,00 (R$ 105 mil em bolsas e R$ 20 mil em custeio) — itens 4.4 e 4.4.1 da Chamada",
+            100000,
+            "BRL",
+        ),
+        "contrapartida": ct(
+            "não exige",
+            "Não exige contrapartida financeira. Despesas de rotina (luz, água, telefone) e obras civis (salvo adaptações a equipamentos) são contrapartida obrigatória da instituição de execução (itens 5.4.b e 5.4.e).",
+        ),
+        "proponente_unemat": "Docente/pesquisador(a) da UNEMAT, pessoa física, com no mínimo mestrado, Lattes atualizado e vínculo formal com a UNEMAT, como coordenador; a UNEMAT entra como instituição de execução (ICT cadastrada no Diretório de Instituições do CNPq). Uma proposta por proponente, em qualquer das 9 linhas. Submissão na Plataforma Integrada Carlos Chagas.",
+        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf",
+        "etapas": et(
+            ("Lançamento da Chamada (DOU e página do CNPq)", "2026-12-14"),
+            ("Prazo para impugnação da Chamada", "2026-12-28"),
+            ("Data-limite para submissão das propostas (23h59 de Brasília)", "2027-02-15"),
+            ("Período de julgamento", "2027-02-22/2027-02-26"),
+            ("Resultado preliminar (DOU e página do CNPq)", "2027-03-05"),
+            ("Prazo final para recurso administrativo", "2027-03-15"),
+            ("Decisão final (DOU e página do CNPq)", "2027-03-22"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-02-15T23:59:00-03:00",
+    },
     "cnpq-23-2026-lelia-gonzalez": {
         "valor_por_proposta": vp(NI),
         "contrapartida": ct("não informado"),
