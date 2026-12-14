@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — Extensão universitária
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao-etapa-1@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO — 
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-proninc-2026@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Prazo: Finep PRONINC/2026 — Incubadoras tecnológicas de cooperat
@@ -69,7 +69,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-proninc-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Prazo: Finep PRONINC/2026 — Incubadoras tecnológicas de cooperat
@@ -86,7 +86,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-proninc-2026-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Prazo: Finep PRONINC/2026 — Incubadoras tecnológicas de cooperat
@@ -212,7 +212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026@nicap.unemat.br
-DTSTAMP:20261209T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -235,7 +235,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unema
  t.br
-DTSTAMP:20261209T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -259,7 +259,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unema
  t.br
-DTSTAMP:20261209T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -284,7 +284,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -305,7 +305,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -329,7 +329,31 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-2@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
+  Salas Verdes (espaços de educação ambiental) — Autorização do aces
+ so pelo MMA (até)
+DESCRIPTION:Órgão: Ministério do Meio Ambiente e Mudança do Clima (MMA)
+  / Departamento de Educação Ambiental e Cidadania\nValor: não informado
+  no edital (sem repasse financeiro do MMA)\nEdital: https://www.gov.br/mma
+ /pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/ch
+ amada-das-salas-verdes-12026.pdf\nEtapa: Autorização do acesso pelo MMA 
+ (até)
+URL:https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/
+ -salas-verdes/chamadas/chamada-das-salas-verdes-12026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
+ : criação de Salas Verdes (espaços de educação ambiental) — Autoriz
+ ação do acesso pelo MMA (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mma-salas-verdes-chamada-01-2026-etapa-3@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -353,8 +377,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-3@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-4@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -376,8 +400,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-4@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-5@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -399,8 +423,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-5@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-6@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -421,8 +445,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-6@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-7@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -441,6 +465,71 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
  : criação de Salas Verdes (espaços de educação ambiental) — Divulga
  ção da lista final de Salas Verdes
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56925-minc-territorios-cultura-2026@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
+ ontrato de repasse a entes públicos estaduais)
+DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
+ nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
+ /discricionarias/todos-programas?id_programa=56925
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56925
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
+ ultura 2026 (contrato de repasse a entes públicos estaduais)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56925-minc-territorios-cultura-2026-etapa-1@nicap.unemat.b
+ r
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
+ ontrato de repasse a entes públicos estaduais) — Início da janela de p
+ roponente específico
+DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
+ nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
+ /discricionarias/todos-programas?id_programa=56925\nEtapa: Início da jane
+ la de proponente específico
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56925
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
+ ultura 2026 (contrato de repasse a entes públicos estaduais) — Início 
+ da janela de proponente específico
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56925-minc-territorios-cultura-2026-etapa-2@nicap.unemat.b
+ r
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
+ ontrato de repasse a entes públicos estaduais) — Fim da janela de propo
+ nente específico
+DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
+ nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
+ /discricionarias/todos-programas?id_programa=56925\nEtapa: Fim da janela d
+ e proponente específico
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56925
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
+ ultura 2026 (contrato de repasse a entes públicos estaduais) — Fim da j
+ anela de proponente específico
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

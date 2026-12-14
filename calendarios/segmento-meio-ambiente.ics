@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — Meio ambiente
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
@@ -29,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
@@ -54,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026-etapa-2@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
@@ -78,7 +78,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -98,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -121,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -144,7 +144,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-3@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -167,7 +167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-5@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -190,7 +190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-6@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -213,7 +213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-7@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -236,7 +236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-medium-grants-2026@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
@@ -256,7 +256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-medium-grants-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
@@ -428,7 +428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026@nicap.unemat.br
-DTSTAMP:20261209T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -451,7 +451,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unema
  t.br
-DTSTAMP:20261209T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -475,7 +475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unema
  t.br
-DTSTAMP:20261209T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -500,7 +500,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -521,7 +521,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -545,7 +545,31 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-2@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
+  Salas Verdes (espaços de educação ambiental) — Autorização do aces
+ so pelo MMA (até)
+DESCRIPTION:Órgão: Ministério do Meio Ambiente e Mudança do Clima (MMA)
+  / Departamento de Educação Ambiental e Cidadania\nValor: não informado
+  no edital (sem repasse financeiro do MMA)\nEdital: https://www.gov.br/mma
+ /pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/ch
+ amada-das-salas-verdes-12026.pdf\nEtapa: Autorização do acesso pelo MMA 
+ (até)
+URL:https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/
+ -salas-verdes/chamadas/chamada-das-salas-verdes-12026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
+ : criação de Salas Verdes (espaços de educação ambiental) — Autoriz
+ ação do acesso pelo MMA (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mma-salas-verdes-chamada-01-2026-etapa-3@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -569,8 +593,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-3@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-4@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -592,8 +616,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-4@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-5@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -615,8 +639,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-5@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-6@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -637,8 +661,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-6@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-7@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de

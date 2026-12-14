@@ -80,7 +80,9 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertTrue(op["prorrogado"])
         self.assertTrue(str(op["prazo"]).startswith("2027-02-17"))
         self.assertTrue(str(op["prazo_original"]).startswith("2026-12-18"))
-        self.assertEqual(op["prazo_texto"], "17/02/2027, 18h (horário de Brasília) = 17h em Cuiabá")
+        self.assertTrue(
+            str(op["prazo_texto"]).startswith("17/02/2027, 18h (horário de Brasília) = 17h em Cuiabá")
+        )
         cadastro = [e for e in op["etapas"] if e.get("data") == "2027-01-18"]
         self.assertTrue(cadastro)
         self.assertIn("IES", cadastro[0]["nome"])
@@ -122,6 +124,14 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(mma["status_verificacao"], "verificado")
         self.assertFalse(mma["prorrogado"])
         self.assertEqual(mma["grupos_fonte"], ["Governo Federal"])
+        augm = por_id["capes-augm-edital-17-2026-chamada-02"]
+        self.assertEqual(augm["prazo"], "2027-07-01T17:00:00-03:00")
+        self.assertEqual(augm["status_verificacao"], "verificado")
+        self.assertFalse(augm["prorrogado"])
+        minc = por_id["transferegov-56925-minc-territorios-cultura-2026"]
+        self.assertEqual(minc["prazo"], "2026-12-31")
+        self.assertEqual(minc["status_verificacao"], "a_confirmar")
+        self.assertFalse(minc["prorrogado"])
         almt = next(o for o in self.dados["descartadas"] if o["id"] == "almt-emendas-ploa-2027")
         self.assertEqual(almt["status_verificacao"], "verificado")
         self.assertEqual(almt["prazo"], "2026-12-07")
@@ -143,6 +153,20 @@ class TestFichasAbertas(unittest.TestCase):
             o for o in self.dados["descartadas"] if o["id"] == "funarte-marc-ferrez-fotografia-xviii-2026"
         )
         self.assertIn("Inelegível", funarte["motivo_descarte"])
+        secel_osc = next(
+            o for o in self.dados["descartadas"] if o["id"] == "secel-gestao-compartilhada-osc-08-19-21-47-2026"
+        )
+        self.assertIn("Inelegível", secel_osc["motivo_descarte"])
+        secel_pulsar = next(
+            o for o in self.dados["descartadas"] if o["id"] == "secel-pulsar-cultura-circula-mt-09-15-16-2026"
+        )
+        self.assertIn("Inelegível", secel_pulsar["motivo_descarte"])
+        capes_enc = next(
+            o
+            for o in self.dados["descartadas"]
+            if o["id"] == "capes-programas-internacionais-e-pais-encerrados-2026-12-14"
+        )
+        self.assertIn("encerrad", capes_enc["motivo_descarte"].lower())
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:

@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — Cultura e patrimônio
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:daad-study-visits-artistas-arquitetos-2027@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Prazo: DAAD — Study Visits for Academics: Artists and Architects 
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:daad-study-visits-artistas-arquitetos-2027-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Prazo: DAAD — Study Visits for Academics: Artists and Architects 
@@ -47,6 +47,71 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: DAAD — Study Visits for Academics: Artists a
  nd Architects (estadias na Alemanha a partir de set/2027) — Candidatura 
  (estadias a partir de setembro de 2027)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56925-minc-territorios-cultura-2026@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
+ ontrato de repasse a entes públicos estaduais)
+DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
+ nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
+ /discricionarias/todos-programas?id_programa=56925
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56925
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
+ ultura 2026 (contrato de repasse a entes públicos estaduais)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56925-minc-territorios-cultura-2026-etapa-1@nicap.unemat.b
+ r
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
+ ontrato de repasse a entes públicos estaduais) — Início da janela de p
+ roponente específico
+DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
+ nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
+ /discricionarias/todos-programas?id_programa=56925\nEtapa: Início da jane
+ la de proponente específico
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56925
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
+ ultura 2026 (contrato de repasse a entes públicos estaduais) — Início 
+ da janela de proponente específico
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56925-minc-territorios-cultura-2026-etapa-2@nicap.unemat.b
+ r
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
+ ontrato de repasse a entes públicos estaduais) — Fim da janela de propo
+ nente específico
+DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
+ nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
+ /discricionarias/todos-programas?id_programa=56925\nEtapa: Fim da janela d
+ e proponente específico
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56925
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
+ ultura 2026 (contrato de repasse a entes públicos estaduais) — Fim da j
+ anela de proponente específico
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

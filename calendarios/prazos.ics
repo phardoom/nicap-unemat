@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — prazos
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao-etapa-1@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO — 
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
@@ -74,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
@@ -99,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:energisa-mt-cpp-001-2026-etapa-2@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Prazo: Energisa MT — Chamada pública de eficiência energética 
@@ -123,7 +123,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-20-2026-apcn@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
@@ -143,7 +143,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-20-2026-apcn-etapa-1@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
@@ -163,7 +163,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-20-2026-apcn-etapa-2@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
@@ -469,7 +469,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-33-2026-bolsas-produtividade@nicap.unemat.br
-DTSTAMP:20261208T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Prazo: CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ\, PQ S
@@ -489,7 +489,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-33-2026-bolsas-produtividade-etapa-1@nicap.unemat.br
-DTSTAMP:20261208T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Prazo: CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ\, PQ S
@@ -509,7 +509,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-proninc-2026@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Prazo: Finep PRONINC/2026 — Incubadoras tecnológicas de cooperat
@@ -526,7 +526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-proninc-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Prazo: Finep PRONINC/2026 — Incubadoras tecnológicas de cooperat
@@ -543,7 +543,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-proninc-2026-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Prazo: Finep PRONINC/2026 — Incubadoras tecnológicas de cooperat
@@ -560,7 +560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -580,7 +580,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -603,7 +603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -626,7 +626,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-3@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -649,7 +649,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-5@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -672,7 +672,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-6@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -695,7 +695,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-7@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -765,7 +765,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-plus-2027-cbhe@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Prazo: Erasmus+ 2027 — Capacity Building in Higher Education (CBH
@@ -782,7 +782,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-plus-2027-cbhe-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Prazo: Erasmus+ 2027 — Capacity Building in Higher Education (CBH
@@ -800,7 +800,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-23-2026-lelia-gonzalez@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desiguald
@@ -819,7 +819,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-23-2026-lelia-gonzalez-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desiguald
@@ -839,7 +839,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-38-2026-feminicidio@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminic
@@ -858,7 +858,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-38-2026-feminicidio-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminic
@@ -877,7 +877,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-pesquisa-clinica-sus@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
@@ -896,7 +896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-pesquisa-clinica-sus-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
@@ -918,7 +918,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-pesquisa-clinica-sus-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
@@ -937,7 +937,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-anr-32-2026-brasil-franca@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
@@ -957,7 +957,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-anr-32-2026-brasil-franca-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
@@ -977,7 +977,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:msca-staff-exchanges-2027@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe)
@@ -995,7 +995,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:msca-staff-exchanges-2027-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) — Abertura da c
@@ -1015,7 +1015,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:msca-staff-exchanges-2027-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) — Prazo de subm
@@ -1036,7 +1036,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-medium-grants-2026@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
@@ -1056,7 +1056,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-medium-grants-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
@@ -1267,7 +1267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:daad-study-visits-artistas-arquitetos-2027@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Prazo: DAAD — Study Visits for Academics: Artists and Architects 
@@ -1288,7 +1288,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:daad-study-visits-artistas-arquitetos-2027-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
 SUMMARY:Prazo: DAAD — Study Visits for Academics: Artists and Architects 
@@ -1312,7 +1312,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1332,7 +1332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-1@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1355,7 +1355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-2@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1378,7 +1378,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-3@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1401,7 +1401,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-4@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1424,7 +1424,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026@nicap.unemat.br
-DTSTAMP:20261209T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -1447,7 +1447,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unema
  t.br
-DTSTAMP:20261209T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -1471,7 +1471,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unema
  t.br
-DTSTAMP:20261209T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -1496,7 +1496,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -1515,7 +1515,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-1@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -1537,7 +1537,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-2@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -1559,7 +1559,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-3@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -1581,7 +1581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-4@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -1603,7 +1603,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-5@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -1625,7 +1625,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-6@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -1645,7 +1645,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1666,7 +1666,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1690,7 +1690,31 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-2@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
+  Salas Verdes (espaços de educação ambiental) — Autorização do aces
+ so pelo MMA (até)
+DESCRIPTION:Órgão: Ministério do Meio Ambiente e Mudança do Clima (MMA)
+  / Departamento de Educação Ambiental e Cidadania\nValor: não informado
+  no edital (sem repasse financeiro do MMA)\nEdital: https://www.gov.br/mma
+ /pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/ch
+ amada-das-salas-verdes-12026.pdf\nEtapa: Autorização do acesso pelo MMA 
+ (até)
+URL:https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/
+ -salas-verdes/chamadas/chamada-das-salas-verdes-12026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
+ : criação de Salas Verdes (espaços de educação ambiental) — Autoriz
+ ação do acesso pelo MMA (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mma-salas-verdes-chamada-01-2026-etapa-3@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1714,8 +1738,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-3@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-4@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1737,8 +1761,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-4@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-5@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1760,8 +1784,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-5@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-6@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1782,8 +1806,8 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:mma-salas-verdes-chamada-01-2026-etapa-6@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+UID:mma-salas-verdes-chamada-01-2026-etapa-7@nicap.unemat.br
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1802,6 +1826,225 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026
  : criação de Salas Verdes (espaços de educação ambiental) — Divulga
  ção da lista final de Salas Verdes
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-1@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Abertura das inscrições da Chamada 02 (2027/2028)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Abertura das inscrições da Chamada 02 (
+ 2027/2028)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Abertura das inscrições da Chamada 02 (2027/2028)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-2@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Cadastro de instituição brasileira ou estrangeira (até)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Cadastro de instituição brasileira ou e
+ strangeira (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Cadastro de instituição brasileira ou estrangeira (at
+ é)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-3@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Dúvidas sobre o edital (até)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Dúvidas sobre o edital (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Dúvidas sobre o edital (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-4@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Fim das inscrições (17h de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Fim das inscrições (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Fim das inscrições (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-5@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Análise das propostas e divulgação do resultado (até)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Análise das propostas e divulgação do 
+ resultado (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Análise das propostas e divulgação do resultado (at
+ é)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56925-minc-territorios-cultura-2026@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
+ ontrato de repasse a entes públicos estaduais)
+DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
+ nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
+ /discricionarias/todos-programas?id_programa=56925
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56925
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
+ ultura 2026 (contrato de repasse a entes públicos estaduais)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56925-minc-territorios-cultura-2026-etapa-1@nicap.unemat.b
+ r
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
+ ontrato de repasse a entes públicos estaduais) — Início da janela de p
+ roponente específico
+DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
+ nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
+ /discricionarias/todos-programas?id_programa=56925\nEtapa: Início da jane
+ la de proponente específico
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56925
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
+ ultura 2026 (contrato de repasse a entes públicos estaduais) — Início 
+ da janela de proponente específico
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-56925-minc-territorios-cultura-2026-etapa-2@nicap.unemat.b
+ r
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
+ ontrato de repasse a entes públicos estaduais) — Fim da janela de propo
+ nente específico
+DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
+ nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
+ /discricionarias/todos-programas?id_programa=56925\nEtapa: Fim da janela d
+ e proponente específico
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=56925
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
+ ultura 2026 (contrato de repasse a entes públicos estaduais) — Fim da j
+ anela de proponente específico
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
