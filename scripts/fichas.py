@@ -503,6 +503,26 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prazo_original": None,
         "prazo": "2026-12-31",
     },
+    "leakey-foundation-research-grants-2027-spring": {
+        "valor_por_proposta": vp(
+            "até US$ 20.000 (doutorandos) e até US$ 30.000 (pesquisadores com doutorado)",
+            30000,
+            "USD",
+        ),
+        "contrapartida": ct(
+            "não informado",
+            "não informado no edital. A fundação não permite que a instituição desconte custos indiretos ou administrativos.",
+        ),
+        "proponente_unemat": "Candidatura individual do(a) pesquisador(a) com doutorado ou do(a) doutorando(a) avançado(a), afiliado(a) à UNEMAT (não é proposta institucional).",
+        "link_edital_pdf": "https://leakeyfoundation.org/grants/research-grants/",
+        "etapas": et(
+            ("Submissão (ciclo de primavera)", "2027-01-10"),
+            ("Resultado (meados de maio de 2027)", None),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-01-10",
+    },
     "rufford-small-grants-continuo": {
         "valor_por_proposta": vp(
             "1º RSG £ 7.000; 2º RSG £ 8.000; Booster £ 12.000; Completion £ 18.000",
