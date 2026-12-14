@@ -644,6 +644,179 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:cnpq-22-2026-sinapir@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
+ alecimento do Sinapir
+DESCRIPTION:Órgão: CNPq / Ministério da Igualdade Racial\nValor: Até R$
+  100.000\,00 por projeto (R$ 80 mil em bolsas e R$ 20 mil em custeio)\; na
+  Linha 9 (Observatório de Políticas Públicas para a Promoção da Igual
+ dade Racial)\, até R$ 125.000\,00 (R$ 105 mil em bolsas e R$ 20 mil em cu
+ steio) — itens 4.4 e 4.4.1 da Chamada\nEdital: https://www.gov.br/cnpq/p
+ t-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_2
+ 2_2026_e_Anexo_com_Linhas_Tematicas.pdf
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnol
+ ogia para Fortalecimento do Sinapir
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-22-2026-sinapir-etapa-1@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
+ alecimento do Sinapir — Lançamento da Chamada (DOU e página do CNPq)
+DESCRIPTION:Órgão: CNPq / Ministério da Igualdade Racial\nValor: Até R$
+  100.000\,00 por projeto (R$ 80 mil em bolsas e R$ 20 mil em custeio)\; na
+  Linha 9 (Observatório de Políticas Públicas para a Promoção da Igual
+ dade Racial)\, até R$ 125.000\,00 (R$ 105 mil em bolsas e R$ 20 mil em cu
+ steio) — itens 4.4 e 4.4.1 da Chamada\nEdital: https://www.gov.br/cnpq/p
+ t-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_2
+ 2_2026_e_Anexo_com_Linhas_Tematicas.pdf\nEtapa: Lançamento da Chamada (DO
+ U e página do CNPq)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnol
+ ogia para Fortalecimento do Sinapir — Lançamento da Chamada (DOU e pág
+ ina do CNPq)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-22-2026-sinapir-etapa-2@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
+ alecimento do Sinapir — Prazo para impugnação da Chamada
+DESCRIPTION:Órgão: CNPq / Ministério da Igualdade Racial\nValor: Até R$
+  100.000\,00 por projeto (R$ 80 mil em bolsas e R$ 20 mil em custeio)\; na
+  Linha 9 (Observatório de Políticas Públicas para a Promoção da Igual
+ dade Racial)\, até R$ 125.000\,00 (R$ 105 mil em bolsas e R$ 20 mil em cu
+ steio) — itens 4.4 e 4.4.1 da Chamada\nEdital: https://www.gov.br/cnpq/p
+ t-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_2
+ 2_2026_e_Anexo_com_Linhas_Tematicas.pdf\nEtapa: Prazo para impugnação da
+  Chamada
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnol
+ ogia para Fortalecimento do Sinapir — Prazo para impugnação da Chamada
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-22-2026-sinapir-etapa-3@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
+ alecimento do Sinapir — Data-limite para submissão das propostas (23h59
+  de Brasília)
+DESCRIPTION:Órgão: CNPq / Ministério da Igualdade Racial\nValor: Até R$
+  100.000\,00 por projeto (R$ 80 mil em bolsas e R$ 20 mil em custeio)\; na
+  Linha 9 (Observatório de Políticas Públicas para a Promoção da Igual
+ dade Racial)\, até R$ 125.000\,00 (R$ 105 mil em bolsas e R$ 20 mil em cu
+ steio) — itens 4.4 e 4.4.1 da Chamada\nEdital: https://www.gov.br/cnpq/p
+ t-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_2
+ 2_2026_e_Anexo_com_Linhas_Tematicas.pdf\nEtapa: Data-limite para submissã
+ o das propostas (23h59 de Brasília)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnol
+ ogia para Fortalecimento do Sinapir — Data-limite para submissão das pr
+ opostas (23h59 de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-22-2026-sinapir-etapa-5@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
+ alecimento do Sinapir — Resultado preliminar (DOU e página do CNPq)
+DESCRIPTION:Órgão: CNPq / Ministério da Igualdade Racial\nValor: Até R$
+  100.000\,00 por projeto (R$ 80 mil em bolsas e R$ 20 mil em custeio)\; na
+  Linha 9 (Observatório de Políticas Públicas para a Promoção da Igual
+ dade Racial)\, até R$ 125.000\,00 (R$ 105 mil em bolsas e R$ 20 mil em cu
+ steio) — itens 4.4 e 4.4.1 da Chamada\nEdital: https://www.gov.br/cnpq/p
+ t-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_2
+ 2_2026_e_Anexo_com_Linhas_Tematicas.pdf\nEtapa: Resultado preliminar (DOU 
+ e página do CNPq)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnol
+ ogia para Fortalecimento do Sinapir — Resultado preliminar (DOU e págin
+ a do CNPq)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-22-2026-sinapir-etapa-6@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
+ alecimento do Sinapir — Prazo final para recurso administrativo
+DESCRIPTION:Órgão: CNPq / Ministério da Igualdade Racial\nValor: Até R$
+  100.000\,00 por projeto (R$ 80 mil em bolsas e R$ 20 mil em custeio)\; na
+  Linha 9 (Observatório de Políticas Públicas para a Promoção da Igual
+ dade Racial)\, até R$ 125.000\,00 (R$ 105 mil em bolsas e R$ 20 mil em cu
+ steio) — itens 4.4 e 4.4.1 da Chamada\nEdital: https://www.gov.br/cnpq/p
+ t-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_2
+ 2_2026_e_Anexo_com_Linhas_Tematicas.pdf\nEtapa: Prazo final para recurso a
+ dministrativo
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnol
+ ogia para Fortalecimento do Sinapir — Prazo final para recurso administr
+ ativo
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-22-2026-sinapir-etapa-7@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
+ alecimento do Sinapir — Decisão final (DOU e página do CNPq)
+DESCRIPTION:Órgão: CNPq / Ministério da Igualdade Racial\nValor: Até R$
+  100.000\,00 por projeto (R$ 80 mil em bolsas e R$ 20 mil em custeio)\; na
+  Linha 9 (Observatório de Políticas Públicas para a Promoção da Igual
+ dade Racial)\, até R$ 125.000\,00 (R$ 105 mil em bolsas e R$ 20 mil em cu
+ steio) — itens 4.4 e 4.4.1 da Chamada\nEdital: https://www.gov.br/cnpq/p
+ t-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_2
+ 2_2026_e_Anexo_com_Linhas_Tematicas.pdf\nEtapa: Decisão final (DOU e pág
+ ina do CNPq)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnol
+ ogia para Fortalecimento do Sinapir — Decisão final (DOU e página do C
+ NPq)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:cnpq-38-2026-feminicidio@nicap.unemat.br
 DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270302

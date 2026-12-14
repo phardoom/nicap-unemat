@@ -7,9 +7,9 @@
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 39,
+      "oportunidades": 40,
       "descartadas": 68,
-      "oportunidades_verificadas": 37,
+      "oportunidades_verificadas": 38,
       "oportunidades_a_confirmar": 2,
       "segmentos": 16,
       "campus": 13,
@@ -30,7 +30,8 @@
         "varredura_2026-12-07_1200": 1,
         "varredura_2026-12-11_0600": 1,
         "varredura_2026-12-11_1500": 1,
-        "varredura_2026-12-14_0600": 2
+        "varredura_2026-12-14_0600": 2,
+        "inclusao_cnpq-22-2026": 1
       },
       "portais_por_acesso": {
         "parcial": 36,
@@ -379,13 +380,13 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
         "acesso": "carregou",
-        "observacao": "Em 14/12 (06h): carregou; lista de chamadas abertas inalterada (31, 37, 30, 23, 39, 38, 36, 34, 27, 32 e 33/2026), todas já tratadas; CNPq 31 mostra inscrições até 15/01/2027, conforme a Retificação 01. Sem chamada nova.",
+        "observacao": "Em 14/12 (inclusão pontual): a lista de chamadas abertas passou a incluir a CNPq/MIR nº 22/2026 (Ciência e Tecnologia para Fortalecimento do Sinapir), publicada hoje 14/12/2026 09h27, inscrições 14/12/2026 a 15/02/2027; edital lido e item adicionado ao radar. Demais chamadas já tratadas (31, 37, 23, 39, 38, 36, 34, 27, 32 e 33/2026).",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": true,
         "lote": 4,
-        "verificado_em": "2026-12-13"
+        "verificado_em": "2026-12-14"
       },
       {
         "nome": "MCTI",
@@ -2613,6 +2614,10 @@
       {
         "data": "2026-12-14",
         "descricao": "Rodada das 6h de 14/12/2026 (lote 1 + Muito alta + núcleo MT/Transferegov): prazos reconferidos nas páginas oficiais, sem prorrogação nova em Energisa MT CPP 001/2026 (mantida; vence hoje, 14/12, 17h de Brasília = 16h em Cuiabá, versão 3.0 ainda vigente), MMA Salas Verdes (16/12; acesso autorizado até 18/12), CAPES 24/2026 PCI (17/12), CAPES 20/2026 APCN (17/02/2027), Finep PRONINC (14/01/2027), MSCA Staff Exchanges (abre 15/12; 13/04/2027), DAAD (11/03/2027), IKI Medium (12/01/2027) e Erasmus+ CBHE (09/02/2027 confirmado no Programme Guide); TJMT Barra do Garças segue a confirmar (nenhuma data final oficial; agregadores divergem). Duas oportunidades novas: CAPES/AUGM Edital 17/2026, chamada 02 (01/02 a 01/07/2027) e Transferegov 56925 (MinC, Territórios da Cultura 2026, até 31/12/2026, proponente específico, a confirmar). Três descartes novos: SECEL-MT editais 08, 19, 21 e 47 (somente OSC), SECEL-MT editais 09, 15 e 16 (pessoas físicas e agentes culturais) e programas CAPES com inscrição encerrada. Lidos 52 portais (lote 1, Muito alta e núcleo MT); FAPEMAT sem edital aberto, SIGFAPEMAT só login, SEMA e AUF não carregaram, Transferegov especiais e FomentaBR/Prosas sem lista legível."
+      },
+      {
+        "data": "2026-12-14",
+        "descricao": "Inclusão pontual da Chamada CNPq/MIR nº 22/2026 (Ciência e Tecnologia para Fortalecimento do Sinapir), publicada em 14/12/2026 09h27 na página de chamadas abertas do CNPq. Edital lido (Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf): valor global R$ 1.000.000,00 (item 4.1, orçamento do MIR; a notícia de lançamento cita o mesmo R$ 1 milhão), teto de R$ 100 mil por projeto e R$ 125 mil na Linha 9 (itens 4.4 e 4.4.1), submissão até 15/02/2027, 23h59 de Brasília (22h59 em Cuiabá; item 6.2). Proponente pessoa física com no mínimo mestrado e vínculo formal com ICT. Não altera o rodízio dos lotes."
       }
     ],
     "rodizio": {
@@ -3686,6 +3691,114 @@
         {
           "nome": "Submissão (17h, horário de Bruxelas)",
           "data": "2027-02-09"
+        }
+      ],
+      "verificado_em": "2026-12-14",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "cnpq-22-2026-sinapir",
+      "titulo": "CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fortalecimento do Sinapir",
+      "orgao": "CNPq / Ministério da Igualdade Racial",
+      "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MCTI (via CNPq)",
+          "grupo": "Governo Federal"
+        },
+        {
+          "nome": "Ministério da Igualdade Racial",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        },
+        {
+          "numero": 15,
+          "nome": "Gestão pública"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "R$ 1 mi global (orçamento do MIR); até R$ 100 mil por projeto (Linha 9: até R$ 125 mil)",
+      "prazo": "2027-02-15T23:59:00-03:00",
+      "prazo_texto": "15/02/2027, 23h59 (horário de Brasília) = 22h59 em Cuiabá. Inscrições de 14/12/2026 a 15/02/2027.",
+      "elegibilidade": "Proponente pessoa física: Lattes atualizado, título mínimo de mestre, coordenador do projeto e vínculo formal (empregatício, funcional ou documento de concordância) com a instituição de execução. Instituição: cadastrada no Diretório de Instituições do CNPq, como ICT, empresa pública ou OSC sem fins lucrativos. Uma proposta por proponente. Equipes com 2+ pessoas: pelo menos 50% autodeclarados negros; com 3+: também pelo menos 30% do sexo feminino.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/chamada-publica-cnpq-N-22-2026",
+      "resumo": "Apoio a estudos e pesquisas para fortalecer o Sistema Nacional de Promoção da Igualdade Racial (Sinapir), em 9 linhas temáticas (órgãos gestores, programas do MIR e setoriais, financiamento, adesão federativa, consórcios, Planapir/ADPF 973 e observatório). Global de R$ 1 milhão confirmado no item 4.1 do edital; teto de R$ 100 mil por projeto (R$ 125 mil na Linha 9). Docente da UNEMAT com mestrado ou doutorado pode coordenar, com a UNEMAT como ICT de execução. Submissão na Plataforma Carlos Chagas até 15/02/2027, 23h59 de Brasília.",
+      "data_atualizacao": "2026-12-14",
+      "bloco": "inclusao_cnpq-22-2026",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "Até R$ 100.000,00 por projeto (R$ 80 mil em bolsas e R$ 20 mil em custeio); na Linha 9 (Observatório de Políticas Públicas para a Promoção da Igualdade Racial), até R$ 125.000,00 (R$ 105 mil em bolsas e R$ 20 mil em custeio) — itens 4.4 e 4.4.1 da Chamada",
+        "numero": 100000,
+        "moeda": "BRL"
+      },
+      "contrapartida": {
+        "status": "não exige",
+        "detalhe": "Não exige contrapartida financeira. Despesas de rotina (luz, água, telefone) e obras civis (salvo adaptações a equipamentos) são contrapartida obrigatória da instituição de execução (itens 5.4.b e 5.4.e)."
+      },
+      "proponente_unemat": "Docente/pesquisador(a) da UNEMAT, pessoa física, com no mínimo mestrado, Lattes atualizado e vínculo formal com a UNEMAT, como coordenador; a UNEMAT entra como instituição de execução (ICT cadastrada no Diretório de Instituições do CNPq). Uma proposta por proponente, em qualquer das 9 linhas. Submissão na Plataforma Integrada Carlos Chagas.",
+      "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-22-2026/Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf",
+      "etapas": [
+        {
+          "nome": "Lançamento da Chamada (DOU e página do CNPq)",
+          "data": "2026-12-14"
+        },
+        {
+          "nome": "Prazo para impugnação da Chamada",
+          "data": "2026-12-28"
+        },
+        {
+          "nome": "Data-limite para submissão das propostas (23h59 de Brasília)",
+          "data": "2027-02-15"
+        },
+        {
+          "nome": "Período de julgamento",
+          "data": "2027-02-22/2027-02-26"
+        },
+        {
+          "nome": "Resultado preliminar (DOU e página do CNPq)",
+          "data": "2027-03-05"
+        },
+        {
+          "nome": "Prazo final para recurso administrativo",
+          "data": "2027-03-15"
+        },
+        {
+          "nome": "Decisão final (DOU e página do CNPq)",
+          "data": "2027-03-22"
         }
       ],
       "verificado_em": "2026-12-14",

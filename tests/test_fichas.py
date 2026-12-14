@@ -92,6 +92,19 @@ class TestFichasAbertas(unittest.TestCase):
         hidro = por_id["cnpq-27-2026-ct-hidro-vulnerabilidades"]
         self.assertEqual(hidro["prazo"], "2027-02-01T18:30:00-03:00")
         self.assertEqual(hidro["status_verificacao"], "verificado")
+        sinapir = por_id["cnpq-22-2026-sinapir"]
+        self.assertEqual(sinapir["prazo"], "2027-02-15T23:59:00-03:00")
+        self.assertEqual(sinapir["status_verificacao"], "verificado")
+        self.assertFalse(sinapir["prorrogado"])
+        self.assertEqual(sinapir["valor_por_proposta"]["numero"], 100000)
+        self.assertIn("R$ 1 mi", sinapir["valor_texto"])
+        self.assertIn("R$ 1 milhão", sinapir["resumo"])
+        self.assertTrue(sinapir["link_oficial"].endswith("chamada-publica-cnpq-N-22-2026"))
+        self.assertTrue(sinapir["link_edital_pdf"].endswith("Chamada_22_2026_e_Anexo_com_Linhas_Tematicas.pdf"))
+        self.assertEqual(sinapir["orgao"], "CNPq / Ministério da Igualdade Racial")
+        self.assertIn("23h59", sinapir["prazo_texto"])
+        self.assertIn("22h59", sinapir["prazo_texto"])
+        self.assertIn("mestre", sinapir["elegibilidade"].lower())
         self.assertTrue(hidro["link_edital_pdf"].endswith("Chamada_27_2026___Vulnerabilidades.pdf"))
         jm = por_id["erasmus-plus-2027-jean-monnet-ensino-superior"]
         self.assertEqual(jm["prazo"], "2027-02-03T17:00:00+01:00")
