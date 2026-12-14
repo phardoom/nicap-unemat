@@ -71,7 +71,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-33-2026-bolsas-produtividade@nicap.unemat.br
-DTSTAMP:20261208T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Prazo: CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ\, PQ S
@@ -91,7 +91,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-33-2026-bolsas-produtividade-etapa-1@nicap.unemat.br
-DTSTAMP:20261208T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Prazo: CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ\, PQ S
@@ -111,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -131,7 +131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -154,7 +154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -177,7 +177,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-3@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -200,7 +200,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-5@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -223,7 +223,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-6@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -246,7 +246,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-7@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -316,7 +316,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-23-2026-lelia-gonzalez@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desiguald
@@ -335,7 +335,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-23-2026-lelia-gonzalez-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desiguald
@@ -355,7 +355,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-38-2026-feminicidio@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminic
@@ -374,7 +374,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-38-2026-feminicidio-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminic
@@ -393,7 +393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-pesquisa-clinica-sus@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
@@ -412,7 +412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-pesquisa-clinica-sus-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
@@ -434,7 +434,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-pesquisa-clinica-sus-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
@@ -453,7 +453,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-anr-32-2026-brasil-franca@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
@@ -473,7 +473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-anr-32-2026-brasil-franca-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
@@ -493,7 +493,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:msca-staff-exchanges-2027@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe)
@@ -511,7 +511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:msca-staff-exchanges-2027-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) — Abertura da c
@@ -531,7 +531,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:msca-staff-exchanges-2027-etapa-2@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) — Prazo de subm
@@ -552,7 +552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-medium-grants-2026@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
@@ -572,7 +572,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-medium-grants-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261204T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Prazo: IKI Medium Grants 2026 — ação climática local e ecossis
@@ -594,7 +594,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -613,7 +613,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-1@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -635,7 +635,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-2@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -657,7 +657,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-3@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -679,7 +679,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-4@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -701,7 +701,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-5@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -723,7 +723,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:serrapilheira-chamada-10-2026-ciencia-etapa-6@nicap.unemat.br
-DTSTAMP:20261211T120000Z
+DTSTAMP:20261213T120000Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
 SUMMARY:Prazo: Serrapilheira — 10ª Chamada Pública de apoio à ciência
@@ -738,6 +738,160 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Serrapilheira — 10ª Chamada Pública de apo
  io à ciência (Chamada nº 10/2026): jovens cientistas — Início do apo
  io
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-1@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Abertura das inscrições da Chamada 02 (2027/2028)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Abertura das inscrições da Chamada 02 (
+ 2027/2028)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Abertura das inscrições da Chamada 02 (2027/2028)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-2@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Cadastro de instituição brasileira ou estrangeira (até)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Cadastro de instituição brasileira ou e
+ strangeira (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Cadastro de instituição brasileira ou estrangeira (at
+ é)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-3@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Dúvidas sobre o edital (até)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Dúvidas sobre o edital (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Dúvidas sobre o edital (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-4@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Fim das inscrições (17h de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Fim das inscrições (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Fim das inscrições (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-5@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Análise das propostas e divulgação do resultado (até)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Análise das propostas e divulgação do 
+ resultado (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Análise das propostas e divulgação do resultado (at
+ é)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

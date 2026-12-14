@@ -444,6 +444,40 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prazo_original": None,
         "prazo": "2026-12-16",
     },
+    "capes-augm-edital-17-2026-chamada-02": {
+        "valor_por_proposta": vp(
+            "Até R$ 1.400.785,32 por projeto, ao longo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000,00 por ano de manutenção, até R$ 50.000,00 por ano para missões de trabalho e até R$ 290.196,33 por ano para bolsas, somados os 15 projetos da chamada em R$ 21.011.779,80",
+            1400785.32,
+            "BRL",
+        ),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "A UNEMAT submete por meio de um coordenador brasileiro docente permanente de programa de pós-graduação com nota CAPES igual ou superior a 4 (para ser instituição principal, exige doutorado com nota igual ou superior a 4); sem esse requisito, pode entrar como instituição associada. Inscrição em inscricao.capes.gov.br.",
+        "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file",
+        "etapas": et(
+            ("Abertura das inscrições da Chamada 02 (2027/2028)", "2027-02-01"),
+            ("Cadastro de instituição brasileira ou estrangeira (até)", "2027-06-22"),
+            ("Dúvidas sobre o edital (até)", "2027-06-25"),
+            ("Fim das inscrições (17h de Brasília)", "2027-07-01"),
+            ("Análise das propostas e divulgação do resultado (até)", "2027-12-31"),
+            ("Início das atividades dos projetos (a partir de janeiro de 2028)", None),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-07-01T17:00:00-03:00",
+    },
+    "transferegov-56925-minc-territorios-cultura-2026": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "Exige indicação do MinC como proponente específico; a UNEMAT, como ente público estadual, só participa se indicada. Aderência da UNEMAT: não informado no edital / baixa, a confirmar.",
+        "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56925",
+        "etapas": et(
+            ("Início da janela de proponente específico", "2026-11-27"),
+            ("Fim da janela de proponente específico", "2026-12-31"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2026-12-31",
+    },
     "rufford-small-grants-continuo": {
         "valor_por_proposta": vp(
             "1º RSG £ 7.000; 2º RSG £ 8.000; Booster £ 12.000; Completion £ 18.000",

@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — Pós-graduação
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:capes-20-2026-apcn@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
@@ -27,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-20-2026-apcn-etapa-1@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
@@ -47,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-20-2026-apcn-etapa-2@nicap.unemat.br
-DTSTAMP:20261207T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
@@ -207,7 +207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -227,7 +227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-1@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -250,7 +250,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-2@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -273,7 +273,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-3@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -296,7 +296,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-4@nicap.unemat.br
-DTSTAMP:20261205T120000Z
+DTSTAMP:20261214T120000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -314,6 +314,160 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CAPES Edital 24/2026 — Projetos de Cooperaç
  ão entre Instituições (PCI): turmas de Minter e Dinter — Divulgação
   dos resultados (a partir de)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-1@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Abertura das inscrições da Chamada 02 (2027/2028)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Abertura das inscrições da Chamada 02 (
+ 2027/2028)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Abertura das inscrições da Chamada 02 (2027/2028)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-2@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Cadastro de instituição brasileira ou estrangeira (até)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Cadastro de instituição brasileira ou e
+ strangeira (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Cadastro de instituição brasileira ou estrangeira (at
+ é)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-3@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Dúvidas sobre o edital (até)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Dúvidas sobre o edital (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Dúvidas sobre o edital (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-4@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Fim das inscrições (17h de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Fim das inscrições (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Fim das inscrições (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-augm-edital-17-2026-chamada-02-etapa-5@nicap.unemat.br
+DTSTAMP:20261214T120000Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:Prazo: CAPES/AUGM — Edital 17/2026\, Chamada pública 02 (2027/20
+ 28): projetos conjuntos de pesquisa com universidades do Grupo Montevidéu
+  — Análise das propostas e divulgação do resultado (até)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 1.400.785\,32 por projeto\, ao l
+ ongo de 4 anos (item 5.2 do Edital 17/2026): até R$ 10.000\,00 por ano de
+  manutenção\, até R$ 50.000\,00 por ano para missões de trabalho e at
+ é R$ 290.196\,33 por ano para bolsas\, somados os 15 projetos da chamada 
+ em R$ 21.011.779\,80\nEdital: https://www.gov.br/capes/pt-br/centrais-de-c
+ onteudo/editais/copy_of_13052026_Edital_2819298_SEI_2819065_Edital_17_2026
+ .pdf/@@display-file/file\nEtapa: Análise das propostas e divulgação do 
+ resultado (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/copy_of_130
+ 52026_Edital_2819298_SEI_2819065_Edital_17_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
+ ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
+ po Montevidéu — Análise das propostas e divulgação do resultado (at
+ é)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
