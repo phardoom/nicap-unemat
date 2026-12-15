@@ -60,6 +60,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("transferegov-56925-minc-territorios-cultura-2026", ids)
         self.assertIn("leakey-foundation-research-grants-2027-spring", ids)
         self.assertIn("eurohpc-eulac4uc-2027-casos-de-uso-conjuntos", ids)
+        self.assertIn("cnpq-35-2026-desinformacao-digital", ids)
         self.assertNotIn("energisa-mt-cpp-001-2026", ids)
         self.assertNotIn("desafios-da-amazonia-propostas-finais", ids)
         self.assertNotIn("funarte-marc-ferrez-fotografia-xviii-2026", ids)

@@ -523,6 +523,32 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prazo_original": None,
         "prazo": "2027-01-10",
     },
+    "cnpq-35-2026-desinformacao-digital": {
+        "valor_por_proposta": vp(
+            "R$ 285.000,00 por projeto em rede (R$ 171 mil em bolsas CNPq e restante em custeio e capital), 24 meses",
+            285000,
+            "BRL",
+        ),
+        "contrapartida": ct(
+            "não exigida",
+            "Obras civis e itens listados como contrapartida obrigatória da instituição de execução não são financiados; não há contrapartida financeira informada no edital.",
+        ),
+        "proponente_unemat": "Docente doutor(a) da UNEMAT, com vínculo formal e Lattes atualizado, como coordenador(a) da rede (UNEMAT como ICT Principal, por ter PPG stricto sensu) ou como pesquisador(a) de ICT Associada, com submissão no sistema do CNPq.",
+        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-35-2026/Chamada_35_2026.pdf",
+        "etapas": et(
+            ("Lançamento da Chamada", "2026-12-15"),
+            ("Prazo para impugnação", "2026-12-28"),
+            ("Submissão das propostas (até 23h59)", "2027-03-31"),
+            ("Verificação de elegibilidade", "2027-04-01 a 2027-04-23"),
+            ("Julgamento", "2027-04-26 a 2027-05-14"),
+            ("Resultado preliminar", "2027-05-31"),
+            ("Recurso administrativo (prazo final)", "2027-06-10"),
+            ("Decisão final no DOU", "2027-07-15"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-03-31T23:59:00-03:00",
+    },
     "eurohpc-eulac4uc-2027-casos-de-uso-conjuntos": {
         "valor_por_proposta": vp("até € 50.000 por projeto", 50000, "EUR"),
         "contrapartida": ct(

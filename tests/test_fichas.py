@@ -156,6 +156,13 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(eurohpc["status_verificacao"], "verificado")
         self.assertFalse(eurohpc["prorrogado"])
         self.assertEqual(eurohpc["grupos_fonte"], ["Organismos internacionais"])
+        cnpq35 = por_id["cnpq-35-2026-desinformacao-digital"]
+        self.assertEqual(cnpq35["prazo"], "2027-03-31T23:59:00-03:00")
+        self.assertEqual(cnpq35["status_verificacao"], "verificado")
+        self.assertEqual(cnpq35["prioridade"], "Média")
+        self.assertFalse(cnpq35["prorrogado"])
+        self.assertEqual(cnpq35["valor_por_proposta"]["numero"], 285000)
+        self.assertTrue(cnpq35["link_edital_pdf"].endswith("Chamada_35_2026.pdf"))
         self.assertNotIn("energisa-mt-cpp-001-2026", por_id)
         bndes = next(
             o for o in self.dados["descartadas"] if o["id"] == "bndes-senai-novos-rumos-na-responsa-2026"

@@ -1414,7 +1414,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1434,7 +1434,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-1@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1457,7 +1457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-2@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1480,7 +1480,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-3@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1503,7 +1503,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-4@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1747,7 +1747,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1768,7 +1768,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1792,7 +1792,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-2@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1816,7 +1816,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-3@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1841,7 +1841,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-4@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1864,7 +1864,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-5@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1887,7 +1887,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-6@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1909,7 +1909,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-7@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -2253,6 +2253,161 @@ DESCRIPTION:Lembrete: Prazo: EuroHPC JU — EU-LAC Supercomputing Network f
  or AI: chamada EUROHPC-EULAC4UC-2027 para pesquisadores da América Latina
   e Caribe (casos de uso conjuntos em HPC/IA) — Submissão (17h\, horári
  o de Bruxelas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-35-2026-desinformacao-digital@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
+ ão e responsabilização social de plataformas e mercado publicitário
+DESCRIPTION:Órgão: CNPq\nValor: R$ 285.000\,00 por projeto em rede (R$ 17
+ 1 mil em bolsas CNPq e restante em custeio e capital)\, 24 meses\nEdital: 
+ https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/cha
+ mada-no-35-2026/Chamada_35_2026.pdf
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-35-2026/Chamada_35_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 35/2026 — Desinformação digit
+ al\, regulação e responsabilização social de plataformas e mercado pub
+ licitário
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-35-2026-desinformacao-digital-etapa-1@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
+ ão e responsabilização social de plataformas e mercado publicitário 
+ — Lançamento da Chamada
+DESCRIPTION:Órgão: CNPq\nValor: R$ 285.000\,00 por projeto em rede (R$ 17
+ 1 mil em bolsas CNPq e restante em custeio e capital)\, 24 meses\nEdital: 
+ https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/cha
+ mada-no-35-2026/Chamada_35_2026.pdf\nEtapa: Lançamento da Chamada
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-35-2026/Chamada_35_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 35/2026 — Desinformação digit
+ al\, regulação e responsabilização social de plataformas e mercado pub
+ licitário — Lançamento da Chamada
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-35-2026-desinformacao-digital-etapa-2@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
+ ão e responsabilização social de plataformas e mercado publicitário 
+ — Prazo para impugnação
+DESCRIPTION:Órgão: CNPq\nValor: R$ 285.000\,00 por projeto em rede (R$ 17
+ 1 mil em bolsas CNPq e restante em custeio e capital)\, 24 meses\nEdital: 
+ https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/cha
+ mada-no-35-2026/Chamada_35_2026.pdf\nEtapa: Prazo para impugnação
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-35-2026/Chamada_35_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 35/2026 — Desinformação digit
+ al\, regulação e responsabilização social de plataformas e mercado pub
+ licitário — Prazo para impugnação
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-35-2026-desinformacao-digital-etapa-3@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
+ ão e responsabilização social de plataformas e mercado publicitário 
+ — Submissão das propostas (até 23h59)
+DESCRIPTION:Órgão: CNPq\nValor: R$ 285.000\,00 por projeto em rede (R$ 17
+ 1 mil em bolsas CNPq e restante em custeio e capital)\, 24 meses\nEdital: 
+ https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/cha
+ mada-no-35-2026/Chamada_35_2026.pdf\nEtapa: Submissão das propostas (até
+  23h59)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-35-2026/Chamada_35_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 35/2026 — Desinformação digit
+ al\, regulação e responsabilização social de plataformas e mercado pub
+ licitário — Submissão das propostas (até 23h59)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-35-2026-desinformacao-digital-etapa-6@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
+ ão e responsabilização social de plataformas e mercado publicitário 
+ — Resultado preliminar
+DESCRIPTION:Órgão: CNPq\nValor: R$ 285.000\,00 por projeto em rede (R$ 17
+ 1 mil em bolsas CNPq e restante em custeio e capital)\, 24 meses\nEdital: 
+ https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/cha
+ mada-no-35-2026/Chamada_35_2026.pdf\nEtapa: Resultado preliminar
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-35-2026/Chamada_35_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 35/2026 — Desinformação digit
+ al\, regulação e responsabilização social de plataformas e mercado pub
+ licitário — Resultado preliminar
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-35-2026-desinformacao-digital-etapa-7@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
+ ão e responsabilização social de plataformas e mercado publicitário 
+ — Recurso administrativo (prazo final)
+DESCRIPTION:Órgão: CNPq\nValor: R$ 285.000\,00 por projeto em rede (R$ 17
+ 1 mil em bolsas CNPq e restante em custeio e capital)\, 24 meses\nEdital: 
+ https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/cha
+ mada-no-35-2026/Chamada_35_2026.pdf\nEtapa: Recurso administrativo (prazo 
+ final)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-35-2026/Chamada_35_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 35/2026 — Desinformação digit
+ al\, regulação e responsabilização social de plataformas e mercado pub
+ licitário — Recurso administrativo (prazo final)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-35-2026-desinformacao-digital-etapa-8@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
+ ão e responsabilização social de plataformas e mercado publicitário 
+ — Decisão final no DOU
+DESCRIPTION:Órgão: CNPq\nValor: R$ 285.000\,00 por projeto em rede (R$ 17
+ 1 mil em bolsas CNPq e restante em custeio e capital)\, 24 meses\nEdital: 
+ https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/cha
+ mada-no-35-2026/Chamada_35_2026.pdf\nEtapa: Decisão final no DOU
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-35-2026/Chamada_35_2026.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq Chamada 35/2026 — Desinformação digit
+ al\, regulação e responsabilização social de plataformas e mercado pub
+ licitário — Decisão final no DOU
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
