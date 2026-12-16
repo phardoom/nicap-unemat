@@ -247,6 +247,18 @@ class TestFichasAbertas(unittest.TestCase):
             if o["id"] == "capes-programas-internacionais-e-pais-encerrados-2026-12-14"
         )
         self.assertIn("encerrad", capes_enc["motivo_descarte"].lower())
+        fundo_geral = next(
+            o for o in self.dados["descartadas"] if o["id"] == "fundo-brasil-geral-2027-bases-democracia"
+        )
+        self.assertIn("Inelegível", fundo_geral["motivo_descarte"])
+        self.assertIn("universidades", fundo_geral["motivo_descarte"])
+        self.assertNotIn("fundo-brasil-geral-2027-bases-democracia", por_id)
+        fundo_terr = next(
+            o for o in self.dados["descartadas"] if o["id"] == "fundo-brasil-territorios-de-direitos-2027"
+        )
+        self.assertIn("Inelegível", fundo_terr["motivo_descarte"])
+        self.assertIn("governamentais", fundo_terr["motivo_descarte"])
+        self.assertNotIn("fundo-brasil-territorios-de-direitos-2027", por_id)
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:
