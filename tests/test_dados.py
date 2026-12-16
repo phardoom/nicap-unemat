@@ -82,6 +82,9 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("bndes-senai-novos-rumos-na-responsa-2026", descartadas)
         self.assertIn("energisa-mt-cpp-001-2026", descartadas)
         self.assertIn("fundo-ecos-56-2026-tremembe-ce", descartadas)
+        self.assertIn("secel-acao-hip-hop-37-2026", descartadas)
+        self.assertIn("secel-forum-bibliotecas-publicas-45-2026", descartadas)
+        self.assertIn("secel-bolsa-cultural-mt-criativo-intercambio-05-2026", descartadas)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
