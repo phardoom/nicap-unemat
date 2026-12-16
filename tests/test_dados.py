@@ -67,6 +67,8 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("embrapii-cc-02-2026-ia-produtividade-industrial", ids)
         self.assertIn("embrapii-cc-01-2026-minerais-criticos", ids)
         self.assertIn("fundacao-sicredi-projetos-incentivados-2026-pronon-pronas", ids)
+        self.assertIn("tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026", ids)
+        self.assertIn("iwt-challenge-fund-evidence-round-12", ids)
         self.assertNotIn("energisa-mt-cpp-001-2026", ids)
         self.assertNotIn("desafios-da-amazonia-propostas-finais", ids)
         self.assertNotIn("funarte-marc-ferrez-fotografia-xviii-2026", ids)

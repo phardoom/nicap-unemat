@@ -760,7 +760,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:msca-staff-exchanges-2027@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe)
@@ -778,7 +778,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:msca-staff-exchanges-2027-etapa-1@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) — Abertura da c
@@ -798,7 +798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:msca-staff-exchanges-2027-etapa-2@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 SUMMARY:Prazo: MSCA Staff Exchanges 2027 (Horizon Europe) — Prazo de subm
@@ -2185,6 +2185,80 @@ DESCRIPTION:Lembrete: Prazo: Fundação Sicredi — Edital de Seleção de
  Projetos Incentivados 2026: reabertura para projetos PRONON e PRONAS/PCD 
  — Fim das inscrições para PRONON e PRONAS/PCD (ano inferido: 2026\; ho
  rário não informado)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
+ s e seleção de projetos para recursos de prestações pecuniárias (Edit
+ al 08/2026-DF)
+DESCRIPTION:Órgão: TJMT\, Diretoria do Foro da Comarca de Rosário Oeste\
+ nValor: não informado no edital\nEdital: https://hellsgate.tjmt.jus.br/dj
+ e/diarioOficial/documento/12317-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDIC
+ IARIO.pdf
+URL:https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12317-2026_CA
+ DERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Rosário Oeste: credenciamen
+ to de entidades e seleção de projetos para recursos de prestações pecu
+ niárias (Edital 08/2026-DF)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-1@nicap.unemat.
+ br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
+ s e seleção de projetos para recursos de prestações pecuniárias (Edit
+ al 08/2026-DF) — Disponibilização do Edital 08/2026-DF no DJE-MT (Ed. 
+ 12317)
+DESCRIPTION:Órgão: TJMT\, Diretoria do Foro da Comarca de Rosário Oeste\
+ nValor: não informado no edital\nEdital: https://hellsgate.tjmt.jus.br/dj
+ e/diarioOficial/documento/12317-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDIC
+ IARIO.pdf\nEtapa: Disponibilização do Edital 08/2026-DF no DJE-MT (Ed. 1
+ 2317)
+URL:https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12317-2026_CA
+ DERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Rosário Oeste: credenciamen
+ to de entidades e seleção de projetos para recursos de prestações pecu
+ niárias (Edital 08/2026-DF) — Disponibilização do Edital 08/2026-DF n
+ o DJE-MT (Ed. 12317)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-2@nicap.unemat.
+ br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
+ s e seleção de projetos para recursos de prestações pecuniárias (Edit
+ al 08/2026-DF) — Fim do prazo de cadastro das entidades (30 dias úteis\
+ ; estimativa do NICAP\, a confirmar)
+DESCRIPTION:Órgão: TJMT\, Diretoria do Foro da Comarca de Rosário Oeste\
+ nValor: não informado no edital\nEdital: https://hellsgate.tjmt.jus.br/dj
+ e/diarioOficial/documento/12317-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDIC
+ IARIO.pdf\nEtapa: Fim do prazo de cadastro das entidades (30 dias úteis\;
+  estimativa do NICAP\, a confirmar)
+URL:https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12317-2026_CA
+ DERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Rosário Oeste: credenciamen
+ to de entidades e seleção de projetos para recursos de prestações pecu
+ niárias (Edital 08/2026-DF) — Fim do prazo de cadastro das entidades (3
+ 0 dias úteis\; estimativa do NICAP\, a confirmar)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

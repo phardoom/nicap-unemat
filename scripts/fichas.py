@@ -329,7 +329,7 @@ FICHAS: dict[str, dict[str, Any]] = {
         ),
         "contrapartida": ct(
             "não informado",
-            "não informado no edital. No ciclo 2026 organizações brasileiras dependiam de cofinanciamento das FAPs via CONFAP. Regra de 2027 e posição da FAPEMAT: não informado no edital.",
+            "não informado no edital. No ciclo 2026 organizações brasileiras dependiam de cofinanciamento das FAPs via CONFAP. Em 2027, a chamada do CONFAP de 15/12/2026 lista 11 FAPs participantes, sem a FAPEMAT (outras FAPs podem aderir depois).",
         ),
         "proponente_unemat": "A UNEMAT entra como organização parceira de um consórcio europeu; quem submete é o coordenador no portal Funding & Tenders.",
         "link_edital_pdf": "https://rea.ec.europa.eu/funding-and-grants/horizon-europe-marie-sklodowska-curie-actions/msca-staff-exchanges_en",
@@ -694,6 +694,43 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prorrogado": True,
         "prazo_original": "2026-09-30",
         "prazo": "2026-12-22",
+    },
+    "tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "UNEMAT como entidade pública estadual (Reitoria, com o câmpus ou núcleo que executará o projeto com impacto na região de Rosário Oeste). Requerimento de cadastro pelo formulário do Anexo I, em PDF, para roe.diretoria@tjmt.jus.br.",
+        "link_edital_pdf": "https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12317-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf",
+        "etapas": et(
+            ("Disponibilização do Edital 08/2026-DF no DJE-MT (Ed. 12317)", "2026-12-11"),
+            ("Fim do prazo de cadastro das entidades (30 dias úteis; estimativa do NICAP, a confirmar)", "2027-01-27"),
+            ("Visita às entidades (até 60 dias úteis após o fim das inscrições)", None),
+            ("Apresentação dos projetos pelas entidades cadastradas (até 10 dias úteis após a publicação da relação de cadastros)", None),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-01-27",
+    },
+    "iwt-challenge-fund-evidence-round-12": {
+        "valor_por_proposta": vp(
+            "£ 20.000 a £ 150.000 por projeto (até 2 anos)",
+            150000,
+            "GBP",
+        ),
+        "contrapartida": ct(
+            "exige",
+            "O guia diz que os projetos devem buscar contrapartida (matched funding) de fontes públicas e/ou privadas, além de contribuições em espécie quantificadas, na medida do possível; não fixa percentual.",
+        ),
+        "proponente_unemat": "UNEMAT como organização líder, se aceita como universidade (a confirmar), ou como parceira de uma organização líder local, por exemplo uma OSC ou fundação de apoio. A candidatura é submetida pela organização líder no portal Flexi-Grant.",
+        "link_edital_pdf": "https://iwt.challengefund.org.uk/media/hrenz1dk/r12-iwt-guidance-final-sept26-1.pdf",
+        "etapas": et(
+            ("Abertura das candidaturas (Round 12)", "2026-09-30"),
+            ("Prazo de candidatura (23h59 GMT)", "2027-02-15"),
+            ("Resultado (a partir do fim de junho de 2027)", None),
+            ("Início dos projetos (a partir de)", "2027-09-01"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-02-15T23:59:00+00:00",
     },
     "rufford-small-grants-continuo": {
         "valor_por_proposta": vp(
