@@ -176,6 +176,19 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(memp["prazo"], "2026-12-31")
         self.assertEqual(memp["status_verificacao"], "a_confirmar")
         self.assertFalse(memp["prorrogado"])
+        self.assertIn("CADASTRADO", memp["prazo_texto"])
+        ia = por_id["embrapii-cc-02-2026-ia-produtividade-industrial"]
+        self.assertEqual(ia["prazo"], "2027-02-19T23:59:00-03:00")
+        self.assertEqual(ia["status_verificacao"], "verificado")
+        self.assertFalse(ia["prorrogado"])
+        self.assertEqual(ia["valor_por_proposta"]["numero"], 60000000.0)
+        self.assertEqual(ia["prioridade"], "Baixa")
+        minerais = por_id["embrapii-cc-01-2026-minerais-criticos"]
+        self.assertEqual(minerais["prazo"], "2027-03-05T23:59:00-03:00")
+        self.assertEqual(minerais["status_verificacao"], "verificado")
+        self.assertFalse(minerais["prorrogado"])
+        self.assertEqual(minerais["valor_por_proposta"]["numero"], 60000000.0)
+        self.assertEqual(minerais["prioridade"], "Baixa")
         self.assertNotIn("energisa-mt-cpp-001-2026", por_id)
         self.assertNotIn("fundo-ecos-56-2026-tremembe-ce", por_id)
         bndes = next(

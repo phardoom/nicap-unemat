@@ -629,6 +629,58 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prazo_original": None,
         "prazo": "2026-12-31",
     },
+    "embrapii-cc-02-2026-ia-produtividade-industrial": {
+        "valor_por_proposta": vp(
+            "Até R$ 60.000.000,00 no período do credenciamento; até R$ 20.000.000,00 no primeiro ano",
+            60000000.0,
+            "BRL",
+        ),
+        "contrapartida": ct(
+            "exige",
+            "A Associação Tecnológica exige contribuições financeiras dos membros do setor privado de no mínimo 10% do valor aportado pela Embrapii/MCTI (seção 3). Aportes de outros parceiros como contrapartida econômica não têm percentual mínimo, mas são critério de avaliação.",
+        ),
+        "proponente_unemat": "Grupo de pesquisa da UNEMAT (ICT pública estadual), com anuência do representante legal da universidade; precisa comprovar os requisitos de histórico com a indústria, infraestrutura concentrada e cartas de empresas e ICTs parceiras.",
+        "link_edital_pdf": "https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf",
+        "etapas": et(
+            ("Abertura do processo de seleção", "2026-12-11"),
+            ("Palestra de apresentação da chamada e esclarecimento de dúvidas", "2027-01-12"),
+            ("Submissão da documentação da Etapa 1 (23h59 de Brasília)", "2027-02-19"),
+            ("Resultado do enquadramento na Etapa 1", "2027-03-19"),
+            ("Interposição de recursos da Etapa 1", "2027-03-30"),
+            ("Submissão da proposta de credenciamento (Etapa 2)", "2027-05-14"),
+            ("Resultado preliminar do credenciamento", "2027-08-06"),
+            ("Resultado final do credenciamento", "2027-08-27"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-02-19T23:59:00-03:00",
+    },
+    "embrapii-cc-01-2026-minerais-criticos": {
+        "valor_por_proposta": vp(
+            "Até R$ 60.000.000,00 no período do credenciamento; até R$ 20.000.000,00 no primeiro ano",
+            60000000.0,
+            "BRL",
+        ),
+        "contrapartida": ct(
+            "exige",
+            "A Associação Tecnológica exige contribuições financeiras dos membros do setor privado de no mínimo 10% do valor aportado pela Embrapii/MCTI (seção 3). Aportes de outros parceiros como contrapartida econômica não têm percentual mínimo, mas são critério de avaliação.",
+        ),
+        "proponente_unemat": "Grupo de pesquisa da UNEMAT (ICT pública estadual), com anuência do representante legal da universidade; precisa comprovar os requisitos de histórico com a indústria, infraestrutura concentrada e cartas de empresas e ICTs parceiras.",
+        "link_edital_pdf": "https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf",
+        "etapas": et(
+            ("Abertura do processo de seleção", "2026-12-11"),
+            ("Palestra de apresentação da chamada e esclarecimento de dúvidas", "2027-01-14"),
+            ("Submissão da documentação da Etapa 1 (23h59 de Brasília)", "2027-03-05"),
+            ("Resultado do enquadramento na Etapa 1", "2027-04-09"),
+            ("Interposição de recursos da Etapa 1", "2027-04-16"),
+            ("Submissão da proposta de credenciamento (Etapa 2)", "2027-05-26"),
+            ("Resultado preliminar do credenciamento", "2027-09-02"),
+            ("Resultado final do processo de credenciamento", "2027-09-30"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-03-05T23:59:00-03:00",
+    },
     "rufford-small-grants-continuo": {
         "valor_por_proposta": vp(
             "1º RSG £ 7.000; 2º RSG £ 8.000; Booster £ 12.000; Completion £ 18.000",
