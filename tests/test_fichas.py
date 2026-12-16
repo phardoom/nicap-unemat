@@ -133,9 +133,10 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(serra["status_verificacao"], "verificado")
         self.assertFalse(serra["prorrogado"])
         mma = por_id["mma-salas-verdes-chamada-01-2026"]
-        self.assertEqual(mma["prazo"], "2026-12-16")
+        self.assertEqual(mma["prazo"], "2026-12-23")
+        self.assertEqual(mma["prazo_original"], "2026-12-16")
         self.assertEqual(mma["status_verificacao"], "verificado")
-        self.assertFalse(mma["prorrogado"])
+        self.assertTrue(mma["prorrogado"])
         self.assertEqual(mma["grupos_fonte"], ["Governo Federal"])
         augm = por_id["capes-augm-edital-17-2026-chamada-02"]
         self.assertEqual(augm["prazo"], "2027-07-01T17:00:00-03:00")
@@ -163,11 +164,28 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertFalse(cnpq35["prorrogado"])
         self.assertEqual(cnpq35["valor_por_proposta"]["numero"], 285000)
         self.assertTrue(cnpq35["link_edital_pdf"].endswith("Chamada_35_2026.pdf"))
+        brasillinois = por_id["capes-28-2026-brasillinois"]
+        self.assertEqual(brasillinois["prazo"], "2027-03-31T17:00:00-03:00")
+        self.assertEqual(brasillinois["status_verificacao"], "verificado")
+        self.assertFalse(brasillinois["prorrogado"])
+        chico = por_id["capes-29-2026-catedra-chico-mendes"]
+        self.assertEqual(chico["prazo"], "2027-02-24T17:00:00-03:00")
+        self.assertEqual(chico["status_verificacao"], "verificado")
+        self.assertFalse(chico["prorrogado"])
+        memp = por_id["transferegov-57014-memp-infraestrutura-empreendedorismo"]
+        self.assertEqual(memp["prazo"], "2026-12-31")
+        self.assertEqual(memp["status_verificacao"], "a_confirmar")
+        self.assertFalse(memp["prorrogado"])
         self.assertNotIn("energisa-mt-cpp-001-2026", por_id)
+        self.assertNotIn("fundo-ecos-56-2026-tremembe-ce", por_id)
         bndes = next(
             o for o in self.dados["descartadas"] if o["id"] == "bndes-senai-novos-rumos-na-responsa-2026"
         )
         self.assertIn("São Paulo", bndes["motivo_descarte"])
+        ecos = next(
+            o for o in self.dados["descartadas"] if o["id"] == "fundo-ecos-56-2026-tremembe-ce"
+        )
+        self.assertIn("Tremembé", ecos["motivo_descarte"])
         almt = next(o for o in self.dados["descartadas"] if o["id"] == "almt-emendas-ploa-2027")
         self.assertEqual(almt["status_verificacao"], "verificado")
         self.assertEqual(almt["prazo"], "2026-12-07")

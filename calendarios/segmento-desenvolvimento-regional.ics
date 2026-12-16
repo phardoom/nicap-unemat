@@ -577,7 +577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -600,7 +600,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unema
  t.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -624,7 +624,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unema
  t.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -644,6 +644,78 @@ DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Barra do Garças: credenciam
  ento de entidades para receber recursos de prestações pecuniárias (Edit
  al 01/2026-2028/GAB) — Fim do prazo de credenciamento (30 dias úteis\; 
  contagem do NICAP\, a confirmar no DJE)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-57014-memp-infraestrutura-empreendedorismo@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
+ aestrutura pública para feiras\, capacitação\, inovação e empreendedo
+ rismo
+DESCRIPTION:Órgão: Ministério do Empreendedorismo\, da Microempresa e da
+  Empresa de Pequeno Porte via Transferegov\nValor: não informado no edita
+ l\nEdital: https://api-publica.transferegov.gestao.gov.br/discricionarias/
+ todos-programas?id_programa=57014
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=57014
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 57014 — Ministério do Empreend
+ edorismo: infraestrutura pública para feiras\, capacitação\, inovação
+  e empreendedorismo
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-1@nicap.u
+ nemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
+ aestrutura pública para feiras\, capacitação\, inovação e empreendedo
+ rismo — Início do recebimento de propostas
+DESCRIPTION:Órgão: Ministério do Empreendedorismo\, da Microempresa e da
+  Empresa de Pequeno Porte via Transferegov\nValor: não informado no edita
+ l\nEdital: https://api-publica.transferegov.gestao.gov.br/discricionarias/
+ todos-programas?id_programa=57014\nEtapa: Início do recebimento de propos
+ tas
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=57014
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 57014 — Ministério do Empreend
+ edorismo: infraestrutura pública para feiras\, capacitação\, inovação
+  e empreendedorismo — Início do recebimento de propostas
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-2@nicap.u
+ nemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
+ aestrutura pública para feiras\, capacitação\, inovação e empreendedo
+ rismo — Fim do recebimento de propostas (voluntárias\, emenda e propone
+ nte específico)
+DESCRIPTION:Órgão: Ministério do Empreendedorismo\, da Microempresa e da
+  Empresa de Pequeno Porte via Transferegov\nValor: não informado no edita
+ l\nEdital: https://api-publica.transferegov.gestao.gov.br/discricionarias/
+ todos-programas?id_programa=57014\nEtapa: Fim do recebimento de propostas 
+ (voluntárias\, emenda e proponente específico)
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=57014
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 57014 — Ministério do Empreend
+ edorismo: infraestrutura pública para feiras\, capacitação\, inovação
+  e empreendedorismo — Fim do recebimento de propostas (voluntárias\, em
+ enda e proponente específico)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
