@@ -146,6 +146,8 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(minc["prazo"], "2026-12-31")
         self.assertEqual(minc["status_verificacao"], "a_confirmar")
         self.assertFalse(minc["prorrogado"])
+        self.assertIn("Administração Pública Municipal", minc["elegibilidade"])
+        self.assertIn("baixa", minc["resumo"].lower())
         leakey = por_id["leakey-foundation-research-grants-2027-spring"]
         self.assertEqual(leakey["prazo"], "2027-01-10")
         self.assertEqual(leakey["status_verificacao"], "verificado")
@@ -189,6 +191,12 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertFalse(minerais["prorrogado"])
         self.assertEqual(minerais["valor_por_proposta"]["numero"], 60000000.0)
         self.assertEqual(minerais["prioridade"], "Baixa")
+        sicredi = por_id["fundacao-sicredi-projetos-incentivados-2026-pronon-pronas"]
+        self.assertEqual(sicredi["prazo"], "2026-12-22")
+        self.assertEqual(sicredi["status_verificacao"], "a_confirmar")
+        self.assertTrue(sicredi["prorrogado"])
+        self.assertEqual(sicredi["prazo_original"], "2026-09-30")
+        self.assertEqual(sicredi["prioridade"], "Baixa")
         self.assertNotIn("energisa-mt-cpp-001-2026", por_id)
         self.assertNotIn("fundo-ecos-56-2026-tremembe-ce", por_id)
         bndes = next(

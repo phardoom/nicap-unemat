@@ -681,6 +681,20 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prazo_original": None,
         "prazo": "2027-03-05T23:59:00-03:00",
     },
+    "fundacao-sicredi-projetos-incentivados-2026-pronon-pronas": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "UNEMAT como proponente de projeto PRONON ou PRONAS/PCD aprovado, se houver; a elegibilidade de instituição pública não é tratada expressamente no edital.",
+        "link_edital_pdf": "https://fundacaosicredi.org.br/media/fundacao/filer_public/2026/07/31/edital_de_selecao_de_projetos_incentivados_-_2026.pdf",
+        "etapas": et(
+            ("Recebimento das propostas (cronograma original, até)", "2026-09-30"),
+            ("Comunicado de retificação e prorrogação (PRONON e PRONAS/PCD)", "2026-12-09"),
+            ("Fim das inscrições para PRONON e PRONAS/PCD (ano inferido: 2026; horário não informado)", "2026-12-22"),
+        ),
+        "prorrogado": True,
+        "prazo_original": "2026-09-30",
+        "prazo": "2026-12-22",
+    },
     "rufford-small-grants-continuo": {
         "valor_por_proposta": vp(
             "1º RSG £ 7.000; 2º RSG £ 8.000; Booster £ 12.000; Completion £ 18.000",

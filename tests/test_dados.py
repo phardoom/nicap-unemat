@@ -66,6 +66,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("transferegov-57014-memp-infraestrutura-empreendedorismo", ids)
         self.assertIn("embrapii-cc-02-2026-ia-produtividade-industrial", ids)
         self.assertIn("embrapii-cc-01-2026-minerais-criticos", ids)
+        self.assertIn("fundacao-sicredi-projetos-incentivados-2026-pronon-pronas", ids)
         self.assertNotIn("energisa-mt-cpp-001-2026", ids)
         self.assertNotIn("desafios-da-amazonia-propostas-finais", ids)
         self.assertNotIn("funarte-marc-ferrez-fotografia-xviii-2026", ids)
@@ -228,6 +229,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("SEDUC", por_nome)
         self.assertIn("SEDEC", por_nome)
         self.assertIn("SETASC", por_nome)
+        self.assertIn("editais/2026", por_nome["Ministério das Mulheres — editais"]["url"])
 
     def test_credito_rodape_e_brasao(self):
         credito = "Desenvolvido por Me. Raphael Monteiro Pires - Agente Universitário"
