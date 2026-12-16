@@ -7,10 +7,10 @@
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 42,
-      "descartadas": 70,
-      "oportunidades_verificadas": 40,
-      "oportunidades_a_confirmar": 2,
+      "oportunidades": 45,
+      "descartadas": 71,
+      "oportunidades_verificadas": 42,
+      "oportunidades_a_confirmar": 3,
       "segmentos": 16,
       "campus": 13,
       "grupos_fonte": 8,
@@ -34,11 +34,12 @@
         "inclusao_cnpq-22-2026": 1,
         "varredura_2026-12-14_1500": 1,
         "varredura_2026-12-14_1800": 1,
-        "varredura_2026-12-15_1500": 1
+        "varredura_2026-12-15_1500": 1,
+        "varredura_2026-12-15_2100": 3
       },
       "portais_por_acesso": {
-        "parcial": 36,
-        "carregou": 134,
+        "parcial": 37,
+        "carregou": 133,
         "nao_carregou": 7
       },
       "portais_por_lote": {
@@ -347,11 +348,11 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/transferegov/pt-br",
         "acesso": "parcial",
-        "observacao": "Em 14/12 (18h): leitura da página inicial sem chamada nova, aberta e elegível identificada. Em 14/12 (06h): a home carrega parcialmente; sem lista de programas. A leitura dos programas foi feita pela API pública.",
+        "observacao": "Em 15/12 (21h): a home carregou, mas não lista programas; a consulta foi feita pela API pública (dados de 15/12/2026 11h23). Novo programa 57014, proposto.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": true,
         "lote": 6
       },
       {
@@ -409,7 +410,7 @@
         "prioridade": "Muito alta",
         "url": "https://sigfap.fapemat.mt.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 14/12 (18h): leitura da página inicial sem chamada nova, aberta e elegível identificada. Em 14/12 (06h): o https carrega só a tela de login; chamadas internas não foram consultadas.",
+        "observacao": "Em 15/12 (21h): o SIGFAPEMAT mostra só a tela de login. A página pública de editais da FAPEMAT lista como abertos a rerratificação do Edital 009/2022, a rerratificação do cronograma do Edital 012/2025 Centelha 3 e o Edital 05/2026 PIETec, todos já em descartadas.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -458,7 +459,7 @@
         "prioridade": "Alta",
         "url": "https://www.bndes.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a home destaca o Edital Fundo do Idoso (encerrado em 25/09/2026) e a Chamada Rio Doce Participativo. O link da home leva a uma página genérica de transparência. O conteúdo está em https://www.bndes.gov.br/wps/portal/site/home/transparencia/fundos-governamentais/fundo-rio-doce (redirecionamento de /riodoceparticipativo): prazo \"prorrogado para 29.01.2027 (até às 16h59, horário de Brasília)\", mas restrito a entidades \"localizada[s] em Minas Gerais e Espírito Santo\". Fora da área da UNEMAT.",
+        "observacao": "Em 15/12 (21h): a home destaca a Chamada Rio Doce Participativo, com prazo prorrogado para 29/01/2027, restrita a MG/ES e já conhecida. Nada novo para a UNEMAT.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -532,7 +533,7 @@
         "prioridade": "Alta",
         "url": "https://petrobras.com.br/sustentabilidade/selecoes-publicas",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a página informa \"Dezembro/2026 — Não temos seleções em aberto\".",
+        "observacao": "Em 15/12 (21h): a página diz \"Dezembro/2026 — Não temos seleções em aberto\".",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -605,7 +606,7 @@
         "prioridade": "Média",
         "url": "https://rnp.br/chamadas/chamadas-publicas/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) \"EDITAIS ABERTOS\" lista a Chamada LibrasNET (data limite 29/11/2026) e a Seleção de Bolsistas PCI/CNPq (individual). LibrasNET já está nas descartadas.",
+        "observacao": "Em 15/12 (21h): \"EDITAIS ABERTOS\" lista LibrasNET (já descartada) e a Seleção de Bolsistas PCI/CNPq, encerrada em 26/10/2026 (sugerida para descarte).",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -703,7 +704,7 @@
         "prioridade": "Alta",
         "url": "https://fundoecos.org.br/editais/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) há 3 editais abertos, todos para Terras Indígenas: 53º e 55º (Xerente/Funil, TO) e 54º (Urubu Branco, MT; até 29/01/2027 18:00). O 54º já está no radar.",
+        "observacao": "Em 15/12 (21h): abertos o 53º (TO, até 29/01/2027 18:00), o 54º (Urubu Branco, MT, até 29/01/2027 18:00, já no radar) e o novo 56º (TI Tremembé, CE, até 16/12/2026 18:00), inelegível.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -776,7 +777,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mma/pt-br/composicao/secex/dfre/fundo-nacional-do-meio-ambiente/editais-e-termos-de-referencia-1",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) o destaque é a retificação e a prorrogação do Edital 01/2026 ArborizaCidades, dirigido a municípios. Não há chamada nova para a UNEMAT.",
+        "observacao": "Em 15/12 (21h): ArborizaCidades 1/2026, para municípios, com resultado definitivo em 16/10/2026. Nenhuma chamada nova para a UNEMAT.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -849,7 +850,7 @@
         "prioridade": "Alta",
         "url": "https://climaesociedade.org/editais/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a aba Abertos diz: \"No momento, não temos nenhum edital com inscrições abertas.\"",
+        "observacao": "Em 15/12 (21h): \"No momento, não temos nenhum edital com inscrições abertas.\"",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -983,7 +984,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/participacao-social/editais",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) os editais de seleção de 2026 são de credenciamento de laboratórios (SDA) e a prospecção de métodos alternativos ao uso de animais. Não há chamada de fomento para a UNEMAT.",
+        "observacao": "Em 15/12 (21h): os editais de seleção de 2026 são de credenciamento de laboratórios (SDA/MAPA), não de fomento.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1056,7 +1057,7 @@
         "prioridade": "Alta",
         "url": "https://www.itausocial.org.br/editais/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) os editais aparecem como finalizados, e o FIA 2026 segue com inscrições suspensas.",
+        "observacao": "Em 15/12 (21h): Educação e Trabalho 2026 com resultado; FIA 2026 suspenso/finalizado; Educação Integral com inscrições encerradas em 17/05/2026.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1141,7 +1142,7 @@
         "prioridade": "Baixa",
         "url": "https://www.institutoclaro.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) não há edital aberto.",
+        "observacao": "Em 15/12 (21h): só notícias, sem chamada aberta.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1214,7 +1215,7 @@
         "prioridade": "Baixa",
         "url": "https://institutocea.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) não há edital aberto aderente (o prêmio de moda teve inscrição até 18/10).",
+        "observacao": "Em 15/12 (21h): curso e prêmio com inscrição até 18/10; nenhuma chamada aberta aderente.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1288,7 +1289,7 @@
         "prioridade": "Média",
         "url": "https://www.setasc.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 14/12 (06h): carregou; Edital 06/2026 (cadastro de entidades sociais para doação de alimentos com isenção de ICMS), Edital 004/2026 (ILPIs) e editais de conselhos; todos para OSC ou cadastro, não aderentes.",
+        "observacao": "Em 15/12 (21h): chamamentos para entidades/OSC, cadastros e eleições de conselhos; nenhuma chamada de fomento elegível para a UNEMAT.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1324,7 +1325,7 @@
         "prioridade": "Alta",
         "url": "https://saude.mt.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 14/12 (06h): carregou; apenas notícias da SES (Samu etc.); sem chamada de pesquisa ou parceria. Sem chamada nova.",
+        "observacao": "Em 15/12 (21h): a home traz só notícias, sem lista de editais.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1397,7 +1398,7 @@
         "prioridade": "Baixa",
         "url": "https://gcgh.grandchallenges.org/grant-opportunities",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a página diz: \"There are no open Grant Opportunities at this time.\"",
+        "observacao": "Em 15/12 (21h): \"There are no open Grant Opportunities at this time.\"",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
@@ -1483,7 +1484,7 @@
         "prioridade": "Alta",
         "url": "https://www.international-climate-initiative.com/en/find-funding",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) seguem abertas as chamadas Small (08.01.2027), Medium (12.01.2027) e Large (09.02.2027), todas no radar.",
+        "observacao": "Em 15/12 (21h): seguem abertas Large (09/02/2027), Medium (12/01/2027) e Small (08/01/2027), todas já no radar.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/de",
         "bloco": "t12u",
@@ -1556,7 +1557,7 @@
         "prioridade": "Baixa",
         "url": "https://www.iadb.org/en",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a página Calls for Proposals (https://www.iadb.org/en/how-we-can-work-together/calls-proposals) diz: \"There are no open calls for proposals at this time.\" As listadas estão como \"Closed Calls\".",
+        "observacao": "Em 15/12 (21h): a página de calls diz \"There are no open calls for proposals at this time.\"",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es/en",
         "bloco": "t12u",
@@ -1603,8 +1604,8 @@
         "nome": "PNUD Brasil",
         "prioridade": "Média",
         "url": "https://www.undp.org/pt/brazil",
-        "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) o curl recebe 403, mas o Chrome headless renderizou a página. A seção \"Oportunidades\" é de vagas de trabalho e consultoria, não de fomento.",
+        "acesso": "parcial",
+        "observacao": "Em 15/12 (21h): o curl recebeu 403 duas vezes; a home foi lida pelo WebFetch e traz só notícias, sem chamada aberta. A página de aquisições deu 404.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "pt/en",
         "bloco": "t12u",
@@ -1641,7 +1642,7 @@
         "prioridade": "Média",
         "url": "https://apply.ruffordsmallgrants.org/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a página diz: \"There are no deadlines - applications can be submitted at any time of year.\" Fluxo contínuo, já no radar.",
+        "observacao": "Em 15/12 (21h): sem prazos, fluxo contínuo, já no radar.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1714,7 +1715,7 @@
         "prioridade": "Média",
         "url": "https://www.nationalgeographic.org/explore/grants-investments",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a página renderizada diz: \"We don’t currently have any open opportunities.\" O programa usa RFPs com prazo.",
+        "observacao": "Em 15/12 (21h): \"We don’t currently have any open opportunities.\"",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1726,11 +1727,11 @@
         "prioridade": "Muito alta",
         "url": "https://produtos.prosas.com.br/editais",
         "acesso": "parcial",
-        "observacao": "Em 14/12 (18h): leitura da página inicial sem chamada nova, aberta e elegível identificada. Em 14/12 (06h): só a página de apoio carrega (sem lista de editais fora do navegador).",
+        "observacao": "Em 15/12 (21h): a página carrega, mas o feed fica em \"Carregando feed...\" mesmo renderizado no Chrome; a lista de editais não pôde ser lida.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": null,
         "lote": 6
       },
       {
@@ -1788,7 +1789,7 @@
         "prioridade": "Muito alta",
         "url": "https://euraxess.ec.europa.eu/worldwide/lac",
         "acesso": "carregou",
-        "observacao": "Em 14/12 (18h): carregou; descoberta da chamada EuroHPC EULAC4UC-2027 confirmada na fonte oficial do EuroHPC e adicionada ao radar. Em 14/12 (06h): carregou; IraSME (PMEs, prazo 31/03/2027) e DAAD PRIME (pós-docs individuais, 15/04/2027) não aderentes à UNEMAT como instituição. Sem chamada nova.",
+        "observacao": "Em 15/12 (21h): notícia de 15/12/2026 sobre MSCA Staff Exchanges 2027 (prazo 13/04/2027, já no radar) e IraSME (empresas, até 31/03/2027).",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "en",
         "bloco": "t37u",
@@ -1900,7 +1901,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/direitos-difusos/selecao-em-andamento",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a página de seleções em andamento diz \"Não há\".",
+        "observacao": "Em 15/12 (21h): a página diz \"Não há\" (atualizada em 08/07/2026).",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1973,7 +1974,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/editais-e-selecoes",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a lista renderizada de \"Abertos\" traz o Edital de Chamamento Público nº 02/2026 \"Adote um projeto\", modificado em 07/12/2026. O edital diz, no item 4.1: \"As parcerias do presente Chamamento Público serão celebradas sem repasse de recursos\". O regime é de fluxo contínuo (item 6.1). Os demais itens são concursos, prêmios e chamamentos regionais (MA, RR, DF).",
+        "observacao": "Em 15/12 (21h): o HTML estático mostra \"Carregando\"; a lista renderizada de abertos traz Adote um projeto 02/2026, documentário do Iphan Maranhão, Feirinha Roraima e RFI inovação. Nenhuma chamada de fomento nova e elegível para a UNEMAT.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2107,11 +2108,11 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/mcom/pt-br",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a home é institucional, com notícias e programas de conectividade, sem chamamentos.",
+        "observacao": "Em 15/12 (21h): a home traz só notícias, sem chamamento.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
+        "chamada_aberta_aderente": false,
         "lote": 6
       },
       {
@@ -2180,11 +2181,11 @@
         "prioridade": "Média",
         "url": "https://portaldatransparencia.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) é fonte de inteligência (transferências, convênios, emendas), sem chamadas.",
+        "observacao": "Em 15/12 (21h): portal de consulta, sem chamadas.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
+        "chamada_aberta_aderente": false,
         "lote": 6
       },
       {
@@ -2289,7 +2290,7 @@
         "prioridade": "Média",
         "url": "https://www.bresil.campusfrance.org/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a Bolsa Victor Hugo 2027-2028 está com inscrições abertas até 12/01/2027. É bolsa individual para estudantes, sem chamada institucional.",
+        "observacao": "Em 15/12 (21h): a Bolsa Victor Hugo 2027-2028 recebe candidaturas das universidades parceiras até 31/01/2027; é bolsa individual, não institucional. O artigo de mobilidade doutoral Amazônia é da edição de 2025.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2374,7 +2375,7 @@
         "prioridade": "Baixa",
         "url": "https://www.international.gc.ca/world-monde/funding-financement/index.aspx?lang=eng",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a página apresenta as modalidades de financiamento canadense para parceiros canadenses e internacionais, sem chamada aberta para IES brasileira.",
+        "observacao": "Em 15/12 (21h): propostas não solicitadas em fluxo contínuo para setor não governamental ou privado, e financiamento inovador contínuo; nenhuma chamada para universidade pública brasileira.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
@@ -2435,7 +2436,7 @@
         "prioridade": "Média",
         "url": "https://cgi.br/editais/",
         "acesso": "carregou",
-        "observacao": "Em 08/12 (21h) a página só lista chamadas históricas (2014–2019), sem chamada aberta.",
+        "observacao": "Em 15/12 (21h): só listagens antigas (2019), sem chamada aberta.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2630,6 +2631,10 @@
       {
         "data": "2026-12-14",
         "descricao": "Rodada das 18h (lote 5): Energisa MT CPP 001/2026 encerrada (14/12/2026, 17h de Brasília) e movida para descartadas; CAPES 24/2026 e MMA Salas Verdes reconferidos sem prorrogação; reverificados LNCC/SINAPAD, CNPEM Banco de Moléculas, AWS e NVIDIA (LNLS devolve 403); varredura dos portais do lote 5 e dos de prioridade Muito alta; nova oportunidade: EuroHPC EULAC4UC-2027."
+      },
+      {
+        "data": "2026-12-15",
+        "descricao": "Rodada das 21h de 15/12/2026 (lote 6): a notícia do MMA de 15/12/2026 prorrogou a solicitação de acesso das Salas Verdes (Chamada 1/2026) de 16/12 para 23/12/2026; CAPES 24/2026 PCI mantém 17/12/2026, 18h de Brasília. Reverificados LNLS/Sírius, Google Cloud credits, Cátedra Jorge Amado (prazo mantido; valores do edital incluídos), TJMT Barra do Garças e Transferegov 56925 (ambos seguem a confirmar). Varredura dos 29 portais do lote 6 e das páginas de chamadas do CNPq e da CAPES. Três oportunidades novas: CAPES Brasillinois Edital 28/2026 (31/03/2027), CAPES Cátedra Chico Mendes Edital 29/2026, Chamada 01 (24/02/2027) e Transferegov 57014 (Ministério do Empreendedorismo, infraestrutura pública para empreendedorismo, até 31/12/2026, a confirmar). Descarte notável: Fundo Ecos 56º (restrito a coletivos indígenas do CE)."
       }
     ],
     "rodizio": {
@@ -2675,9 +2680,9 @@
       "atualizado_em": "2026-12-15",
       "ultima_rodada": {
         "data": "2026-12-15",
-        "hora": "15:00",
-        "lote": 4,
-        "novas": 1
+        "hora": "21:00",
+        "lote": 6,
+        "novas": 3
       }
     },
     "grupos_tematicos": [
@@ -2909,9 +2914,9 @@
         "Diamantino",
         "Nova Mutum"
       ],
-      "valor_texto": "Bolsa individual (valores não lidos)",
+      "valor_texto": "Até R$ 959.131,11 no total (item 5.1 do Edital 11/2026). Cátedra: mensalidade US$ 5.000; pós-doutorado: US$ 2.100; doutorado-sanduíche: US$ 1.300 (mais seguro-saúde, instalação, deslocamento e adicional localidade); professor visitante no Brasil: R$ 14.000/mês; evento após o retorno: até R$ 30.000.",
       "prazo": "2026-12-30T17:00:00-03:00",
-      "prazo_texto": "30/12/2026, 17h (horário de Brasília)",
+      "prazo_texto": "30/12/2026, 17h (horário de Brasília) Reconferido em 15/12/2026 (21h, horário de Cuiabá): inscrição mantida até 30/12/2026, 17h de Brasília (notícia da CAPES de 14/12/2026). Atenção: o prazo de cadastro da instituição diverge entre a página (28/12/2026) e o PDF do edital (21/12/2026); por prudência, considerar 21/12/2026.",
       "elegibilidade": "Bolsas de cátedra, pós-doutorado, doutorado-sanduíche e professor visitante; o pesquisador se inscreve e a instituição precisa estar cadastrada na CAPES.",
       "prioridade": "Baixa",
       "status_verificacao": "verificado",
@@ -2921,7 +2926,7 @@
       "bloco": "radar_inicial",
       "fluxo_continuo": false,
       "valor_por_proposta": {
-        "texto": "não informado no edital",
+        "texto": "Bolsa individual: cátedra US$ 5.000/mês, com possibilidade de indicar pós-doutorando (US$ 2.100/mês) e doutorando-sanduíche (US$ 1.300/mês); total do edital até R$ 959.131,11 (itens 5.1 e 6.1)",
         "numero": null,
         "moeda": null
       },
@@ -2953,7 +2958,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-08",
+      "verificado_em": "2026-12-15",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4629,7 +4634,7 @@
       ],
       "valor_texto": "Sem recurso direto (autoriza turmas temporárias de mestrado e doutorado; a aprovação não implica apoio orçamentário)",
       "prazo": "2026-12-17T18:00:00-03:00",
-      "prazo_texto": "17/12/2026, 18h (horário de Brasília) = 17h em Cuiabá. Cadastro de instituição nova na Plataforma Sucupira até 10/12/2026, 18h (Brasília). Reconferido em 14/12/2026: o Anexo I (cronograma) do Edital 24/2026 e a página do PCI na CAPES mantêm a submissão até 17/12/2026, 18h de Brasília; sem retificação nem prorrogação localizada. Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial relida (CAPES modificada em 14/12/2026 13h05, apenas com o resultado do Edital 14/2025; MMA sem alteração desde 30/11/2026); sem retificação nem prorrogação. Reconferido em 14/12/2026 (18h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. Reconferido em 15/12/2026 (15h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação.",
+      "prazo_texto": "17/12/2026, 18h (horário de Brasília) = 17h em Cuiabá. Cadastro de instituição nova na Plataforma Sucupira até 10/12/2026, 18h (Brasília). Reconferido em 14/12/2026: o Anexo I (cronograma) do Edital 24/2026 e a página do PCI na CAPES mantêm a submissão até 17/12/2026, 18h de Brasília; sem retificação nem prorrogação localizada. Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial relida (CAPES modificada em 14/12/2026 13h05, apenas com o resultado do Edital 14/2025; MMA sem alteração desde 30/11/2026); sem retificação nem prorrogação. Reconferido em 14/12/2026 (18h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. Reconferido em 15/12/2026 (15h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. Reconferido em 15/12/2026 (21h, horário de Cuiabá): página do PCI e Anexo I do cronograma relidos; sem retificação nem prorrogação.",
       "elegibilidade": "Promotora: IES com PPG stricto sensu reconhecido, já avaliado, com nota mínima 4 (Minter) ou 5 (Dinter). Receptora: instituição pública ou privada, nacional ou estrangeira, em região afastada de centros consolidados de ensino e pesquisa. Submissão exclusiva pela promotora na Plataforma Sucupira; turmas gratuitas quando houver instituição pública.",
       "prioridade": "Média",
       "status_verificacao": "verificado",
@@ -4720,7 +4725,7 @@
       ],
       "valor_texto": "Não publicado (depende dos valores de prestações pecuniárias disponíveis na comarca)",
       "prazo": "2026-12-23",
-      "prazo_texto": "30 dias úteis contados do primeiro dia útil subsequente à publicação do edital (item 4.1 do Edital nº 01/2026-2028/GAB, lido em 08/12/2026 no PDF oficial: “As inscrições permanecerão abertas pelo prazo de 30 (trinta) dias úteis, contados do primeiro dia útil subsequente à publicação deste Edital”). O edital não traz data-calendário final, e o rodapé do DJE registra a disponibilização em 09/11/2026 (segunda-feira), não a data de publicação. Pela contagem do NICAP (dias úteis desde 10/11, descontando 20/11 e 08/12), o prazo vai até 23/12/2026; conforme o início da contagem e os feriados considerados, o 30º dia útil pode cair entre 21/12 e 24/12/2026, e o recesso forense a partir de 20/12 pode mudar a contagem. Por isso o prazo segue a confirmar; por prudência, tratar 21/12/2026 como limite ou confirmar com a Vara. Inscrição por e-mail: bga.veje@tjmt.jus.br. Reconferido em 14/12/2026: a página oficial do TJMT (notícia de 26/11/2026) não traz data-calendário final e a conferência do rodapé do DJE não foi refeita; a data final oficial NÃO foi encontrada. Agregadores privados calculam datas diferentes (um mostra 22/12/2026; outro 27/01/2027, considerando suspensão de prazos e início em 11/11/2026), sem fonte oficial. Mantido a confirmar: usar 21/12/2026 como limite prudente ou confirmar com a Vara (bga.veje@tjmt.jus.br).",
+      "prazo_texto": "30 dias úteis contados do primeiro dia útil subsequente à publicação do edital (item 4.1 do Edital nº 01/2026-2028/GAB, lido em 08/12/2026 no PDF oficial: “As inscrições permanecerão abertas pelo prazo de 30 (trinta) dias úteis, contados do primeiro dia útil subsequente à publicação deste Edital”). O edital não traz data-calendário final, e o rodapé do DJE registra a disponibilização em 09/11/2026 (segunda-feira), não a data de publicação. Pela contagem do NICAP (dias úteis desde 10/11, descontando 20/11 e 08/12), o prazo vai até 23/12/2026; conforme o início da contagem e os feriados considerados, o 30º dia útil pode cair entre 21/12 e 24/12/2026, e o recesso forense a partir de 20/12 pode mudar a contagem. Por isso o prazo segue a confirmar; por prudência, tratar 21/12/2026 como limite ou confirmar com a Vara. Inscrição por e-mail: bga.veje@tjmt.jus.br. Reconferido em 14/12/2026: a página oficial do TJMT (notícia de 26/11/2026) não traz data-calendário final e a conferência do rodapé do DJE não foi refeita; a data final oficial NÃO foi encontrada. Agregadores privados calculam datas diferentes (um mostra 22/12/2026; outro 27/01/2027, considerando suspensão de prazos e início em 11/11/2026), sem fonte oficial. Mantido a confirmar: usar 21/12/2026 como limite prudente ou confirmar com a Vara (bga.veje@tjmt.jus.br). Reconferido em 15/12/2026 (21h, horário de Cuiabá): notícias do TJMT de novembro e dezembro e o PDF do edital relidos; nenhuma data final oficial, retificação ou prorrogação publicada. Segue a confirmar.",
       "elegibilidade": "Entidades privadas sem fins lucrativos com finalidade social (constituídas há mais de um ano), entidades públicas, inclusive órgãos e entidades da União e do Estado de Mato Grosso, e Conselhos da Comunidade. Áreas: saúde, educação, segurança pública, ressocialização, assistência às vítimas, prevenção da criminalidade, Justiça Restaurativa, pessoas vulneráveis e projetos socioambientais. O cadastro vale por dois anos.",
       "prioridade": "Média",
       "status_verificacao": "a_confirmar",
@@ -4754,7 +4759,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-15",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4859,7 +4864,7 @@
       ],
       "valor_texto": "Sem recurso financeiro: tempo de feixe nas linhas MOGNO (micro e nanotomografia), PAINEIRA (difração de pó), CEDRO (dicroísmo circular) e SABIÁ (raios X moles).",
       "prazo": null,
-      "prazo_texto": "Fluxo contínuo: o modo de comissionamento científico e a modalidade Rapid Access recebem propostas sem interrupção pelo SAU Online. Reverificação de 14/12/2026 (18h) não concluída: a página oficial devolve 403 (Cloudflare) ao curl; mantido como estava em 07/12/2026.",
+      "prazo_texto": "Fluxo contínuo: o modo de comissionamento científico e a modalidade Rapid Access recebem propostas sem interrupção pelo SAU Online. Reverificação de 14/12/2026 (18h) não concluída: a página oficial devolve 403 (Cloudflare) ao curl; mantido como estava em 07/12/2026. Reconferido em 15/12/2026 (21h, horário de Cuiabá): a página oficial abriu e mantém o fluxo contínuo; sem mudança.",
       "elegibilidade": "Usuários com experiência: a modalidade Rapid Access exige experiência prévia com linha de luz síncrotron e com a técnica pedida. É preciso combinar antes as condições do experimento com os gestores da linha.",
       "prioridade": "Baixa",
       "status_verificacao": "verificado",
@@ -4880,7 +4885,7 @@
       "proponente_unemat": "Pesquisador(a) da UNEMAT com experiência em síncrotron, com proposta no SAU Online após contato com o gestor da linha.",
       "link_edital_pdf": "https://lnls.cnpem.br/call-for-proposals-for-commissioning-experiments/",
       "etapas": [],
-      "verificado_em": "2026-12-07",
+      "verificado_em": "2026-12-15",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5140,7 +5145,7 @@
       ],
       "valor_texto": "Até US$ 5.000 em créditos para docentes e pós-doutorandos (uma vez); até US$ 1.000 por ano para doutorandos",
       "prazo": null,
-      "prazo_texto": "Fluxo contínuo: inscrições aceitas a qualquer tempo (\"ongoing basis\"); decisão em geral em 6 a 8 semanas.",
+      "prazo_texto": "Fluxo contínuo: inscrições aceitas a qualquer tempo (\"ongoing basis\"); decisão em geral em 6 a 8 semanas. Reconferido em 15/12/2026 (21h, horário de Cuiabá): páginas oficiais relidas; candidaturas em fluxo contínuo, sem mudança.",
       "elegibilidade": "Docente, doutorando(a) ou pós-doutorando(a) de instituição acadêmica credenciada ou instituição de pesquisa sem fins lucrativos de país da lista (o Brasil está incluído). Mestrandos não são elegíveis. Exige proposta de pesquisa, estimativa de custos na calculadora de preços e conta de faturamento do Google Cloud criada antes da inscrição. Um proponente por proposta.",
       "prioridade": "Baixa",
       "status_verificacao": "verificado",
@@ -5161,7 +5166,7 @@
       "proponente_unemat": "Docente, pós-doutorando(a) ou doutorando(a) da UNEMAT, em candidatura individual pelo formulário do programa, com conta de faturamento Google Cloud própria do projeto.",
       "link_edital_pdf": "https://support.google.com/google-cloud-higher-ed/answer/10724468?hl=en",
       "etapas": [],
-      "verificado_em": "2026-12-07",
+      "verificado_em": "2026-12-15",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5418,14 +5423,14 @@
         "Nova Mutum"
       ],
       "valor_texto": "Sem repasse financeiro: a adesão é voluntária e o MMA não repassa recursos às Salas Verdes (Art. 5º da Portaria GM/MMA nº 524/2023, reproduzido na chamada); a instituição recebe certificado de participação do MMA.",
-      "prazo": "2026-12-16",
-      "prazo_texto": "16/12/2026: último dia para solicitar acesso ao Sistema Salas Verdes pelo Sistema de Controle de Acesso do MMA (SCA/MMA), etapa obrigatória; horário não informado no edital. Em seguida: preenchimento dos dados da instituição, da Sala Verde e do Projeto Político-Pedagógico até 15/01/2027; envio da documentação de 02 a 09/03/2027; resultado final em 01/04/2027 e divulgação da lista em 02/04/2027. A notícia do MMA de 10/12/2026 reafirma 16/12/2026. Reconferido em 14/12/2026: a página da chamada (atualizada em 30/11/2026) e o PDF da Chamada 1/2026 confirmam a solicitação de acesso no SCA/MMA de 16/11 a 16/12/2026, com autorização do acesso pelo MMA até 18/12/2026; sem prorrogação ou retificação localizada. Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial relida (CAPES modificada em 14/12/2026 13h05, apenas com o resultado do Edital 14/2025; MMA sem alteração desde 30/11/2026); sem retificação nem prorrogação. Reconferido em 14/12/2026 (18h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. Reconferido em 15/12/2026 (15h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação.",
+      "prazo": "2026-12-23",
+      "prazo_texto": "16/12/2026: último dia para solicitar acesso ao Sistema Salas Verdes pelo Sistema de Controle de Acesso do MMA (SCA/MMA), etapa obrigatória; horário não informado no edital. Em seguida: preenchimento dos dados da instituição, da Sala Verde e do Projeto Político-Pedagógico até 15/01/2027; envio da documentação de 02 a 09/03/2027; resultado final em 01/04/2027 e divulgação da lista em 02/04/2027. A notícia do MMA de 10/12/2026 reafirma 16/12/2026. Reconferido em 14/12/2026: a página da chamada (atualizada em 30/11/2026) e o PDF da Chamada 1/2026 confirmam a solicitação de acesso no SCA/MMA de 16/11 a 16/12/2026, com autorização do acesso pelo MMA até 18/12/2026; sem prorrogação ou retificação localizada. Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial relida (CAPES modificada em 14/12/2026 13h05, apenas com o resultado do Edital 14/2025; MMA sem alteração desde 30/11/2026); sem retificação nem prorrogação. Reconferido em 14/12/2026 (18h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. Reconferido em 15/12/2026 (15h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. PRORROGADO: a notícia oficial do MMA de 15/12/2026 (17h02 de Brasília = 16h02 em Cuiabá), \"Prorrogadas inscrições para primeira etapa da seleção de novas Salas Verdes até 23 de dezembro\", estende a solicitação de acesso ao sistema até 23/12/2026 (prazo original 16/12/2026); as demais etapas seguem iguais. A página da chamada e o PDF ainda mostram 16/12/2026. Fonte: https://www.gov.br/mma/pt-br/noticias/prorrogadas-inscricoes-para-primeira-etapa-da-selecao-de-novas-salas-verdes-ate-23-de-dezembro",
       "elegibilidade": "Podem se vincular a uma Sala Verde instituições públicas (administração direta e indireta), instituições de pesquisa, escolas e universidades, entre outras (item 5 da chamada). Exige CNPJ, Projeto Político-Pedagógico, infraestrutura mínima (espaço físico) e equipe responsável.",
       "prioridade": "Baixa",
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/mma/pt-br/composicao/secex/dea/programas-e-projetos/-salas-verdes/chamadas/chamada-2026-1",
       "resumo": "Chamada pública do MMA para criar Salas Verdes, espaços de educação e cidadania ambiental não formal ligados a universidades, escolas e outras instituições. Não há repasse de recursos; o ganho é o selo e o certificado do MMA, além de articulação de parcerias. Para participar, a UNEMAT precisa pedir acesso ao sistema até 16/12/2026 e depois enviar o Projeto Político-Pedagógico até 15/01/2027.",
-      "data_atualizacao": "2026-12-14",
+      "data_atualizacao": "2026-12-15",
       "bloco": "varredura_2026-12-11_1500",
       "fluxo_continuo": false,
       "valor_por_proposta": {
@@ -5442,7 +5447,7 @@
       "etapas": [
         {
           "nome": "Solicitação de acesso ao Sistema Salas Verdes (SCA/MMA)",
-          "data": "2026-12-16"
+          "data": "2026-12-23"
         },
         {
           "nome": "Autorização do acesso pelo MMA (até)",
@@ -5470,8 +5475,8 @@
         }
       ],
       "verificado_em": "2026-12-15",
-      "prorrogado": false,
-      "prazo_original": null
+      "prorrogado": true,
+      "prazo_original": "2026-12-16"
     },
     {
       "id": "capes-augm-edital-17-2026-chamada-02",
@@ -5607,7 +5612,7 @@
       ],
       "valor_texto": "Não publicado no programa",
       "prazo": "2026-12-31",
-      "prazo_texto": "31/12/2026 (fim da janela de proponente específico/beneficiário especial no Transferegov; início em 27/11/2026). Horário não informado no programa.",
+      "prazo_texto": "31/12/2026 (fim da janela de proponente específico/beneficiário especial no Transferegov; início em 27/11/2026). Horário não informado no programa. Reconferido em 15/12/2026 (21h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; sem mudança.",
       "elegibilidade": "Natureza jurídica Administração Pública Estadual ou do Distrito Federal, UF MT. Modalidade contrato de repasse; os projetos são executados unicamente por entes públicos (Portaria Conjunta MGI/MF/CGU nº 28/2024). A qualificação é 'Proposta de Proponente Específico do Concedente': só entra o ente indicado pelo MinC. A UNEMAT não consta como indicada: a confirmar com o MinC.",
       "prioridade": "Baixa",
       "status_verificacao": "a_confirmar",
@@ -5637,7 +5642,7 @@
           "data": "2026-12-31"
         }
       ],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-15",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5887,6 +5892,282 @@
         {
           "nome": "Decisão final no DOU",
           "data": "2027-07-15"
+        }
+      ],
+      "verificado_em": "2026-12-15",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "capes-28-2026-brasillinois",
+      "titulo": "CAPES — Programa de Mobilidade Brasillinois (Sistema Universitário de Illinois), Edital 28/2026",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MEC (via CAPES)",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Até R$ 5.823.734,40 no total, para até 50 bolsas de doutorado-sanduíche de 6 a 10 meses (item 5.1). Por bolsista: mensalidade US$ 1.300, seguro-saúde US$ 90 e adicional localidade US$ 400 (mensais); auxílio instalação US$ 1.300 e auxílio deslocamento US$ 1.260 (parcela única).",
+      "prazo": "2027-03-31T17:00:00-03:00",
+      "prazo_texto": "31/03/2027, 17h (horário de Brasília) = 16h em Cuiabá. Cadastro de instituição até 24/03/2027; dúvidas até 29/03/2027 (item 4 do Edital 28/2026).",
+      "elegibilidade": "Bolsa individual de doutorado-sanduíche. O candidato deve estar matriculado em doutorado de PPG de IES brasileira reconhecido pela CAPES, ter sido aprovado na qualificação ou ter cursado pelo menos o primeiro ano, e apresentar carta de aceite provisória de uma das universidades do Sistema Universitário de Illinois (UIUC, UIC ou UIS). Todas as áreas do conhecimento. A instituição de vínculo precisa estar cadastrada no Sistema de Inscrições da CAPES.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/estados-unidos/programa-de-mobilidade-brasillinois",
+      "resumo": "Até 50 bolsas de doutorado-sanduíche de 6 a 10 meses nas universidades do Sistema Universitário de Illinois (EUA), em todas as áreas. Edital publicado em 15/12/2026, assinado em 14/12/2026. Inscrições até 31/03/2027, 17h de Brasília. Candidatura individual de doutorandos; a UNEMAT precisa estar cadastrada na CAPES.",
+      "data_atualizacao": "2026-12-15",
+      "bloco": "varredura_2026-12-15_2100",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "Bolsa individual de doutorado-sanduíche: mensalidade US$ 1.300, seguro-saúde US$ 90/mês, adicional localidade US$ 400/mês, auxílio instalação US$ 1.300 e auxílio deslocamento US$ 1.260 (item 6.1)",
+        "numero": null,
+        "moeda": "USD"
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Candidatura individual do(a) doutorando(a) da UNEMAT, com carta do orientador brasileiro e anuência do PPG; a UNEMAT precisa estar cadastrada no Sistema de Inscrições da CAPES (até 24/03/2027, se ainda não estiver).",
+      "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file/file",
+      "etapas": [
+        {
+          "nome": "Cadastro de instituição no Sistema de Inscrições da CAPES (até)",
+          "data": "2027-03-24"
+        },
+        {
+          "nome": "Dúvidas sobre o edital (até)",
+          "data": "2027-03-29"
+        },
+        {
+          "nome": "Inscrição das propostas (17h de Brasília)",
+          "data": "2027-03-31"
+        },
+        {
+          "nome": "Análise das propostas (até outubro de 2027)",
+          "data": null
+        },
+        {
+          "nome": "Resultado preliminar (até)",
+          "data": "2027-10-30"
+        },
+        {
+          "nome": "Resultado final (até)",
+          "data": "2027-11-30"
+        },
+        {
+          "nome": "Início das atividades nos EUA (a partir de março de 2028)",
+          "data": null
+        }
+      ],
+      "verificado_em": "2026-12-15",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "capes-29-2026-catedra-chico-mendes",
+      "titulo": "CAPES — Programa Cátedra Chico Mendes (Universidade de Birmingham), Edital 29/2026, Chamada 01",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "MEC (via CAPES)",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "R$ 701.776,98 estimados por chamada; R$ 2.105.330,93 no total das três chamadas (item 5.1). Bolsas em libras, de 6 a 12 meses. Cátedra: mensalidade £ 3.500, seguro-saúde £ 90/mês, adicional localidade £ 400/mês, instalação £ 3.500, deslocamento £ 850. Pós-doutorado: mensalidade £ 1.700. Doutorado-sanduíche: mensalidade £ 1.300.",
+      "prazo": "2027-02-24T17:00:00-03:00",
+      "prazo_texto": "Chamada 01: 24/02/2027, 17h (horário de Brasília) = 16h em Cuiabá; cadastro de instituição até 17/02/2027; dúvidas até 22/02/2027. Chamada 02: inscrições até 23/02/2028, 17h de Brasília. Chamada 03: inscrições até 21/02/2029, 17h de Brasília. As três chamadas são da área Ciências Ambientais, Mudanças Climáticas, Ecossistemas, Sustentabilidade, Sociedades e Meio Ambiente.",
+      "elegibilidade": "Bolsa individual de cátedra. O candidato deve ser docente e orientador em programa de pós-graduação reconhecido pela CAPES, nas áreas do edital, ter doutorado obtido há pelo menos 15 anos e ao menos 15 anos de experiência profissional, residir no Brasil e não ter recebido bolsa de cátedra de agência pública federal nos últimos 24 meses. O catedrático aprovado indica depois 1 pós-doutorando e 1 doutorando-sanduíche.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/reino-unido/programa-capes-catedra-chico-mendes-universidade-de-birmingham",
+      "resumo": "Uma bolsa de cátedra por chamada, em três chamadas anuais, na Universidade de Birmingham (Reino Unido), na área ambiental. O catedrático pode indicar 1 pós-doutorando e 1 doutorando-sanduíche. Edital publicado em 15/12/2026 (página modificada às 10h17 de Brasília), assinado em 14/12/2026. A Chamada 01 vai até 24/02/2027, 17h de Brasília. Candidatura individual de docentes de pós-graduação.",
+      "data_atualizacao": "2026-12-15",
+      "bloco": "varredura_2026-12-15_2100",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "R$ 701.776,98 estimados por chamada, cobrindo a cátedra e os bolsistas indicados (item 5.1)",
+        "numero": 701776.98,
+        "moeda": "BRL"
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "A Universidade de Birmingham concede estrutura de trabalho e isenção total de taxas acadêmicas e administrativas aos bolsistas brasileiros (item 6.3). Contrapartida da instituição brasileira: não informado no edital."
+      },
+      "proponente_unemat": "Candidatura individual de docente e orientador de PPG da UNEMAT reconhecido pela CAPES, na área ambiental; a UNEMAT precisa estar cadastrada no Sistema de Inscrições da CAPES (até 17/02/2027 na Chamada 01, se ainda não estiver).",
+      "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_2945324_edital_29_2026.pdf/@@display-file/file",
+      "etapas": [
+        {
+          "nome": "Chamada 01: cadastro de instituição (até)",
+          "data": "2027-02-17"
+        },
+        {
+          "nome": "Chamada 01: dúvidas (até)",
+          "data": "2027-02-22"
+        },
+        {
+          "nome": "Chamada 01: inscrição das propostas (17h de Brasília)",
+          "data": "2027-02-24"
+        },
+        {
+          "nome": "Chamada 01: divulgação do resultado (até)",
+          "data": "2027-05-31"
+        },
+        {
+          "nome": "Chamada 01: início das atividades (setembro a novembro de 2027)",
+          "data": null
+        },
+        {
+          "nome": "Chamada 02: inscrição das propostas (17h de Brasília)",
+          "data": "2028-02-23"
+        },
+        {
+          "nome": "Chamada 03: inscrição das propostas (17h de Brasília)",
+          "data": "2029-02-21"
+        }
+      ],
+      "verificado_em": "2026-12-15",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "transferegov-57014-memp-infraestrutura-empreendedorismo",
+      "titulo": "Transferegov 57014 — Ministério do Empreendedorismo: infraestrutura pública para feiras, capacitação, inovação e empreendedorismo",
+      "orgao": "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte via Transferegov",
+      "grupo_fonte": "Governo Federal",
+      "grupos_fonte": [
+        "Governo Federal",
+        "Recursos parlamentares"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 5,
+          "nome": "Infraestrutura"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2026-12-31",
+      "prazo_texto": "31/12/2026: fim do recebimento de propostas voluntárias, de emenda parlamentar e de proponente específico (janela aberta em 14/12/2026), conforme a API pública do Transferegov.",
+      "elegibilidade": "Programa disponibilizado em 14/12/2026, modalidade contrato de repasse, sem chamamento. Em MT, a natureza jurídica aceita é 'Administração Pública Estadual ou do Distrito Federal', que é a natureza cadastrada da Fundação Universidade do Estado de Mato Grosso no Transferegov. Aceita proposta voluntária, de emenda parlamentar e de proponente específico. O objeto é infraestrutura pública para feiras e exposições, rodadas de negócios, comercialização, capacitações, mostras de artesanato, economia criativa e inovação, e ações de apoio ao empreendedorismo. A aderência de um projeto da UNEMAT depende de o espaço proposto ter esse uso predominante: a confirmar.",
+      "prioridade": "Média",
+      "status_verificacao": "a_confirmar",
+      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=57014",
+      "resumo": "Programa do Ministério do Empreendedorismo para implantar, ampliar, reformar ou modernizar infraestruturas públicas usadas em feiras, capacitações, economia criativa, inovação e empreendedorismo. Aceita proposta voluntária de administração pública estadual em MT até 31/12/2026. Ainda não está no radar.",
+      "data_atualizacao": "2026-12-15",
+      "bloco": "varredura_2026-12-15_2100",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "A UNEMAT, como administração pública estadual, pode cadastrar proposta voluntária ou por emenda parlamentar, se o objeto se enquadrar no uso previsto para a infraestrutura.",
+      "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=57014",
+      "etapas": [
+        {
+          "nome": "Início do recebimento de propostas",
+          "data": "2026-12-14"
+        },
+        {
+          "nome": "Fim do recebimento de propostas (voluntárias, emenda e proponente específico)",
+          "data": "2026-12-31"
         }
       ],
       "verificado_em": "2026-12-15",
@@ -8897,6 +9178,60 @@
       "prorrogado": true,
       "prazo_original": "2026-12-09T17:00:00-03:00",
       "motivo_descarte": "prazo encerrado em 14/12/2026"
+    },
+    {
+      "id": "fundo-ecos-56-2026-tremembe-ce",
+      "titulo": "Fundo Ecos Edital 56º (10º/2026) — microprojetos da Terra Indígena Tremembé da Barra do Mundaú (CE)",
+      "orgao": "Fundo Ecos — ISPN",
+      "grupo_fonte": "Fundos de financiamento",
+      "grupos_fonte": [
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Fundo Ecos — ISPN",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 9,
+          "nome": "Meio ambiente"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "não informado no edital",
+      "prazo": "2026-12-16",
+      "prazo_texto": "até 16/12/2026 18:00",
+      "elegibilidade": "Restrito a coletivos indígenas da Terra Indígena Tremembé da Barra do Mundaú (CE).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://fundoecos.org.br/editais/",
+      "resumo": "Chamada de microprojetos restrita a coletivos indígenas de terra indígena no Ceará, aberta até 16/12/2026 18:00.",
+      "data_atualizacao": "2026-12-15",
+      "bloco": "t8u",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Não se aplica: chamada restrita a coletivos indígenas da TI Tremembé da Barra do Mundaú (CE).",
+      "link_edital_pdf": "https://fundoecos.org.br/editais/",
+      "etapas": [
+        {
+          "nome": "Fim das inscrições (18:00)",
+          "data": "2026-12-16"
+        }
+      ],
+      "verificado_em": "2026-12-15",
+      "prorrogado": false,
+      "prazo_original": null,
+      "motivo_descarte": "Restrito a coletivos indígenas da Terra Indígena Tremembé da Barra do Mundaú (CE); a UNEMAT não é elegível."
     }
   ]
 }

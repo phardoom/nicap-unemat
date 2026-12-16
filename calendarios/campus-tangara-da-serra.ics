@@ -112,14 +112,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado@nicap.unemat.br
-DTSTAMP:20261208T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
  026
-DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
- //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
- 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
+DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual: cátedra US$ 5.000/mê
+ s\, com possibilidade de indicar pós-doutorando (US$ 2.100/mês) e doutor
+ ando-sanduíche (US$ 1.300/mês)\; total do edital até R$ 959.131\,11 (it
+ ens 5.1 e 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteud
+ o/editais/23042026_Edital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display
+ -file/file
 URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
  ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
 BEGIN:VALARM
@@ -131,15 +134,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-1@nicap.unemat.br
-DTSTAMP:20261208T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
  026 — Cadastro de instituição no Sistema de Inscrições da CAPES
-DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
- //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
- 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Cadastro de
-  instituição no Sistema de Inscrições da CAPES
+DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual: cátedra US$ 5.000/mê
+ s\, com possibilidade de indicar pós-doutorando (US$ 2.100/mês) e doutor
+ ando-sanduíche (US$ 1.300/mês)\; total do edital até R$ 959.131\,11 (it
+ ens 5.1 e 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteud
+ o/editais/23042026_Edital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display
+ -file/file\nEtapa: Cadastro de instituição no Sistema de Inscrições da
+  CAPES
 URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
  ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
 BEGIN:VALARM
@@ -152,15 +158,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-2@nicap.unemat.br
-DTSTAMP:20261208T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
  026 — Dúvidas e questionamentos
-DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
- //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
- 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Dúvidas e 
- questionamentos
+DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual: cátedra US$ 5.000/mê
+ s\, com possibilidade de indicar pós-doutorando (US$ 2.100/mês) e doutor
+ ando-sanduíche (US$ 1.300/mês)\; total do edital até R$ 959.131\,11 (it
+ ens 5.1 e 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteud
+ o/editais/23042026_Edital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display
+ -file/file\nEtapa: Dúvidas e questionamentos
 URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
  ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
 BEGIN:VALARM
@@ -172,15 +180,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-3@nicap.unemat.br
-DTSTAMP:20261208T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
  026 — Inscrição das propostas
-DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
- //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
- 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Inscrição
-  das propostas
+DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual: cátedra US$ 5.000/mê
+ s\, com possibilidade de indicar pós-doutorando (US$ 2.100/mês) e doutor
+ ando-sanduíche (US$ 1.300/mês)\; total do edital até R$ 959.131\,11 (it
+ ens 5.1 e 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteud
+ o/editais/23042026_Edital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display
+ -file/file\nEtapa: Inscrição das propostas
 URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
  ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
 BEGIN:VALARM
@@ -192,15 +202,18 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-4@nicap.unemat.br
-DTSTAMP:20261208T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
  026 — Divulgação do resultado final (até 30 de junho de 2027)
-DESCRIPTION:Órgão: CAPES\nValor: não informado no edital\nEdital: https:
- //www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Edital_2806
- 958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file\nEtapa: Divulgaçã
- o do resultado final (até 30 de junho de 2027)
+DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual: cátedra US$ 5.000/mê
+ s\, com possibilidade de indicar pós-doutorando (US$ 2.100/mês) e doutor
+ ando-sanduíche (US$ 1.300/mês)\; total do edital até R$ 959.131\,11 (it
+ ens 5.1 e 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteud
+ o/editais/23042026_Edital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display
+ -file/file\nEtapa: Divulgação do resultado final (até 30 de junho de 20
+ 27)
 URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
  ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
 BEGIN:VALARM
@@ -1164,8 +1177,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026@nicap.unemat.br
 DTSTAMP:20261215T120000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
   Salas Verdes (espaços de educação ambiental)
 DESCRIPTION:Órgão: Ministério do Meio Ambiente e Mudança do Clima (MMA)
@@ -1185,8 +1198,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-1@nicap.unemat.br
 DTSTAMP:20261215T120000Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
   Salas Verdes (espaços de educação ambiental) — Solicitação de aces
  so ao Sistema Salas Verdes (SCA/MMA)
@@ -1503,7 +1516,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1523,7 +1536,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-1@nicap.unemat.b
  r
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1546,7 +1559,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-2@nicap.unemat.b
  r
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1785,6 +1798,375 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CNPq Chamada 35/2026 — Desinformação digit
  al\, regulação e responsabilização social de plataformas e mercado pub
  licitário — Decisão final no DOU
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-28-2026-brasillinois@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Prazo: CAPES — Programa de Mobilidade Brasillinois (Sistema Unive
+ rsitário de Illinois)\, Edital 28/2026
+DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual de doutorado-sanduíche
+ : mensalidade US$ 1.300\, seguro-saúde US$ 90/mês\, adicional localidade
+  US$ 400/mês\, auxílio instalação US$ 1.300 e auxílio deslocamento US
+ $ 1.260 (item 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-con
+ teudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file
+ /file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 965_sei_2943660_edital_28_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa de Mobilidade Brasillinois 
+ (Sistema Universitário de Illinois)\, Edital 28/2026
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-28-2026-brasillinois-etapa-1@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Prazo: CAPES — Programa de Mobilidade Brasillinois (Sistema Unive
+ rsitário de Illinois)\, Edital 28/2026 — Cadastro de instituição no S
+ istema de Inscrições da CAPES (até)
+DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual de doutorado-sanduíche
+ : mensalidade US$ 1.300\, seguro-saúde US$ 90/mês\, adicional localidade
+  US$ 400/mês\, auxílio instalação US$ 1.300 e auxílio deslocamento US
+ $ 1.260 (item 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-con
+ teudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file
+ /file\nEtapa: Cadastro de instituição no Sistema de Inscrições da CAPE
+ S (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 965_sei_2943660_edital_28_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa de Mobilidade Brasillinois 
+ (Sistema Universitário de Illinois)\, Edital 28/2026 — Cadastro de inst
+ ituição no Sistema de Inscrições da CAPES (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-28-2026-brasillinois-etapa-2@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Prazo: CAPES — Programa de Mobilidade Brasillinois (Sistema Unive
+ rsitário de Illinois)\, Edital 28/2026 — Dúvidas sobre o edital (até)
+DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual de doutorado-sanduíche
+ : mensalidade US$ 1.300\, seguro-saúde US$ 90/mês\, adicional localidade
+  US$ 400/mês\, auxílio instalação US$ 1.300 e auxílio deslocamento US
+ $ 1.260 (item 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-con
+ teudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file
+ /file\nEtapa: Dúvidas sobre o edital (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 965_sei_2943660_edital_28_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa de Mobilidade Brasillinois 
+ (Sistema Universitário de Illinois)\, Edital 28/2026 — Dúvidas sobre o
+  edital (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-28-2026-brasillinois-etapa-3@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Prazo: CAPES — Programa de Mobilidade Brasillinois (Sistema Unive
+ rsitário de Illinois)\, Edital 28/2026 — Inscrição das propostas (17h
+  de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual de doutorado-sanduíche
+ : mensalidade US$ 1.300\, seguro-saúde US$ 90/mês\, adicional localidade
+  US$ 400/mês\, auxílio instalação US$ 1.300 e auxílio deslocamento US
+ $ 1.260 (item 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-con
+ teudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file
+ /file\nEtapa: Inscrição das propostas (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 965_sei_2943660_edital_28_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa de Mobilidade Brasillinois 
+ (Sistema Universitário de Illinois)\, Edital 28/2026 — Inscrição das 
+ propostas (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-28-2026-brasillinois-etapa-5@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Prazo: CAPES — Programa de Mobilidade Brasillinois (Sistema Unive
+ rsitário de Illinois)\, Edital 28/2026 — Resultado preliminar (até)
+DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual de doutorado-sanduíche
+ : mensalidade US$ 1.300\, seguro-saúde US$ 90/mês\, adicional localidade
+  US$ 400/mês\, auxílio instalação US$ 1.300 e auxílio deslocamento US
+ $ 1.260 (item 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-con
+ teudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file
+ /file\nEtapa: Resultado preliminar (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 965_sei_2943660_edital_28_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa de Mobilidade Brasillinois 
+ (Sistema Universitário de Illinois)\, Edital 28/2026 — Resultado prelim
+ inar (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-28-2026-brasillinois-etapa-6@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Prazo: CAPES — Programa de Mobilidade Brasillinois (Sistema Unive
+ rsitário de Illinois)\, Edital 28/2026 — Resultado final (até)
+DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual de doutorado-sanduíche
+ : mensalidade US$ 1.300\, seguro-saúde US$ 90/mês\, adicional localidade
+  US$ 400/mês\, auxílio instalação US$ 1.300 e auxílio deslocamento US
+ $ 1.260 (item 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-con
+ teudo/editais/edital_2945965_sei_2943660_edital_28_2026.pdf/@@display-file
+ /file\nEtapa: Resultado final (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 965_sei_2943660_edital_28_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa de Mobilidade Brasillinois 
+ (Sistema Universitário de Illinois)\, Edital 28/2026 — Resultado final 
+ (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-29-2026-catedra-chico-mendes@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
+ rmingham)\, Edital 29/2026\, Chamada 01
+DESCRIPTION:Órgão: CAPES\nValor: R$ 701.776\,98 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_29453
+ 24_edital_29_2026.pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 980_sei_2945324_edital_29_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Chico Mendes (Univ
+ ersidade de Birmingham)\, Edital 29/2026\, Chamada 01
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-29-2026-catedra-chico-mendes-etapa-1@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
+ rmingham)\, Edital 29/2026\, Chamada 01 — Chamada 01: cadastro de instit
+ uição (até)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 701.776\,98 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_29453
+ 24_edital_29_2026.pdf/@@display-file/file\nEtapa: Chamada 01: cadastro de 
+ instituição (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 980_sei_2945324_edital_29_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Chico Mendes (Univ
+ ersidade de Birmingham)\, Edital 29/2026\, Chamada 01 — Chamada 01: cada
+ stro de instituição (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-29-2026-catedra-chico-mendes-etapa-2@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
+ rmingham)\, Edital 29/2026\, Chamada 01 — Chamada 01: dúvidas (até)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 701.776\,98 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_29453
+ 24_edital_29_2026.pdf/@@display-file/file\nEtapa: Chamada 01: dúvidas (at
+ é)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 980_sei_2945324_edital_29_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Chico Mendes (Univ
+ ersidade de Birmingham)\, Edital 29/2026\, Chamada 01 — Chamada 01: dúv
+ idas (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-29-2026-catedra-chico-mendes-etapa-3@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
+ rmingham)\, Edital 29/2026\, Chamada 01 — Chamada 01: inscrição das pr
+ opostas (17h de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 701.776\,98 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_29453
+ 24_edital_29_2026.pdf/@@display-file/file\nEtapa: Chamada 01: inscrição 
+ das propostas (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 980_sei_2945324_edital_29_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Chico Mendes (Univ
+ ersidade de Birmingham)\, Edital 29/2026\, Chamada 01 — Chamada 01: insc
+ rição das propostas (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-29-2026-catedra-chico-mendes-etapa-4@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
+ rmingham)\, Edital 29/2026\, Chamada 01 — Chamada 01: divulgação do re
+ sultado (até)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 701.776\,98 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_29453
+ 24_edital_29_2026.pdf/@@display-file/file\nEtapa: Chamada 01: divulgação
+  do resultado (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 980_sei_2945324_edital_29_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Chico Mendes (Univ
+ ersidade de Birmingham)\, Edital 29/2026\, Chamada 01 — Chamada 01: divu
+ lgação do resultado (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-29-2026-catedra-chico-mendes-etapa-6@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
+ rmingham)\, Edital 29/2026\, Chamada 01 — Chamada 02: inscrição das pr
+ opostas (17h de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 701.776\,98 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_29453
+ 24_edital_29_2026.pdf/@@display-file/file\nEtapa: Chamada 02: inscrição 
+ das propostas (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 980_sei_2945324_edital_29_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Chico Mendes (Univ
+ ersidade de Birmingham)\, Edital 29/2026\, Chamada 01 — Chamada 02: insc
+ rição das propostas (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-29-2026-catedra-chico-mendes-etapa-7@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20290221
+DTEND;VALUE=DATE:20290222
+SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
+ rmingham)\, Edital 29/2026\, Chamada 01 — Chamada 03: inscrição das pr
+ opostas (17h de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 701.776\,98 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945980_sei_29453
+ 24_edital_29_2026.pdf/@@display-file/file\nEtapa: Chamada 03: inscrição 
+ das propostas (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2945
+ 980_sei_2945324_edital_29_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Chico Mendes (Univ
+ ersidade de Birmingham)\, Edital 29/2026\, Chamada 01 — Chamada 03: insc
+ rição das propostas (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-57014-memp-infraestrutura-empreendedorismo@nicap.unemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
+ aestrutura pública para feiras\, capacitação\, inovação e empreendedo
+ rismo
+DESCRIPTION:Órgão: Ministério do Empreendedorismo\, da Microempresa e da
+  Empresa de Pequeno Porte via Transferegov\nValor: não informado no edita
+ l\nEdital: https://api-publica.transferegov.gestao.gov.br/discricionarias/
+ todos-programas?id_programa=57014
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=57014
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 57014 — Ministério do Empreend
+ edorismo: infraestrutura pública para feiras\, capacitação\, inovação
+  e empreendedorismo
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-1@nicap.u
+ nemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
+ aestrutura pública para feiras\, capacitação\, inovação e empreendedo
+ rismo — Início do recebimento de propostas
+DESCRIPTION:Órgão: Ministério do Empreendedorismo\, da Microempresa e da
+  Empresa de Pequeno Porte via Transferegov\nValor: não informado no edita
+ l\nEdital: https://api-publica.transferegov.gestao.gov.br/discricionarias/
+ todos-programas?id_programa=57014\nEtapa: Início do recebimento de propos
+ tas
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=57014
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 57014 — Ministério do Empreend
+ edorismo: infraestrutura pública para feiras\, capacitação\, inovação
+  e empreendedorismo — Início do recebimento de propostas
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-2@nicap.u
+ nemat.br
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
+ aestrutura pública para feiras\, capacitação\, inovação e empreendedo
+ rismo — Fim do recebimento de propostas (voluntárias\, emenda e propone
+ nte específico)
+DESCRIPTION:Órgão: Ministério do Empreendedorismo\, da Microempresa e da
+  Empresa de Pequeno Porte via Transferegov\nValor: não informado no edita
+ l\nEdital: https://api-publica.transferegov.gestao.gov.br/discricionarias/
+ todos-programas?id_programa=57014\nEtapa: Fim do recebimento de propostas 
+ (voluntárias\, emenda e proponente específico)
+URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
+ ogramas?id_programa=57014
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Transferegov 57014 — Ministério do Empreend
+ edorismo: infraestrutura pública para feiras\, capacitação\, inovação
+  e empreendedorismo — Fim do recebimento de propostas (voluntárias\, em
+ enda e proponente específico)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
