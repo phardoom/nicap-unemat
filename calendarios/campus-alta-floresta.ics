@@ -1425,7 +1425,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026@nicap.unemat.br
-DTSTAMP:20261215T120000Z
+DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1445,7 +1445,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-1@nicap.unemat.b
  r
-DTSTAMP:20261215T120000Z
+DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1468,7 +1468,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-2@nicap.unemat.b
  r
-DTSTAMP:20261215T120000Z
+DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1893,7 +1893,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo@nicap.unemat.br
-DTSTAMP:20261215T120000Z
+DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
@@ -1916,7 +1916,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-1@nicap.u
  nemat.br
-DTSTAMP:20261215T120000Z
+DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
@@ -1940,7 +1940,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-2@nicap.u
  nemat.br
-DTSTAMP:20261215T120000Z
+DTSTAMP:20261216T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
@@ -1960,6 +1960,422 @@ DESCRIPTION:Lembrete: Prazo: Transferegov 57014 — Ministério do Empreend
  edorismo: infraestrutura pública para feiras\, capacitação\, inovação
   e empreendedorismo — Fim do recebimento de propostas (voluntárias\, em
  enda e proponente específico)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-02-2026-ia-produtividade-industrial@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 02/2026: Inteligência Artificial para Produtividade Industrial
+DESCRIPTION:Órgão: Embrapii / MCTI (SETAD)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-art
+ ificial-v.0.pdf
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-c
+ hamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 02/2026: Inteligência Artificial para Produtividade Indus
+ trial
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-1@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 02/2026: Inteligência Artificial para Produtividade Industrial — Abe
+ rtura do processo de seleção
+DESCRIPTION:Órgão: Embrapii / MCTI (SETAD)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-art
+ ificial-v.0.pdf\nEtapa: Abertura do processo de seleção
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-c
+ hamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 02/2026: Inteligência Artificial para Produtividade Indus
+ trial — Abertura do processo de seleção
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-2@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 02/2026: Inteligência Artificial para Produtividade Industrial — Pal
+ estra de apresentação da chamada e esclarecimento de dúvidas
+DESCRIPTION:Órgão: Embrapii / MCTI (SETAD)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-art
+ ificial-v.0.pdf\nEtapa: Palestra de apresentação da chamada e esclarecim
+ ento de dúvidas
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-c
+ hamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 02/2026: Inteligência Artificial para Produtividade Indus
+ trial — Palestra de apresentação da chamada e esclarecimento de dúvid
+ as
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-3@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 02/2026: Inteligência Artificial para Produtividade Industrial — Sub
+ missão da documentação da Etapa 1 (23h59 de Brasília)
+DESCRIPTION:Órgão: Embrapii / MCTI (SETAD)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-art
+ ificial-v.0.pdf\nEtapa: Submissão da documentação da Etapa 1 (23h59 de 
+ Brasília)
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-c
+ hamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 02/2026: Inteligência Artificial para Produtividade Indus
+ trial — Submissão da documentação da Etapa 1 (23h59 de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-4@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 02/2026: Inteligência Artificial para Produtividade Industrial — Res
+ ultado do enquadramento na Etapa 1
+DESCRIPTION:Órgão: Embrapii / MCTI (SETAD)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-art
+ ificial-v.0.pdf\nEtapa: Resultado do enquadramento na Etapa 1
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-c
+ hamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 02/2026: Inteligência Artificial para Produtividade Indus
+ trial — Resultado do enquadramento na Etapa 1
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-5@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 02/2026: Inteligência Artificial para Produtividade Industrial — Int
+ erposição de recursos da Etapa 1
+DESCRIPTION:Órgão: Embrapii / MCTI (SETAD)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-art
+ ificial-v.0.pdf\nEtapa: Interposição de recursos da Etapa 1
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-c
+ hamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 02/2026: Inteligência Artificial para Produtividade Indus
+ trial — Interposição de recursos da Etapa 1
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-6@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 02/2026: Inteligência Artificial para Produtividade Industrial — Sub
+ missão da proposta de credenciamento (Etapa 2)
+DESCRIPTION:Órgão: Embrapii / MCTI (SETAD)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-art
+ ificial-v.0.pdf\nEtapa: Submissão da proposta de credenciamento (Etapa 2)
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-c
+ hamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 02/2026: Inteligência Artificial para Produtividade Indus
+ trial — Submissão da proposta de credenciamento (Etapa 2)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-7@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 02/2026: Inteligência Artificial para Produtividade Industrial — Res
+ ultado preliminar do credenciamento
+DESCRIPTION:Órgão: Embrapii / MCTI (SETAD)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-art
+ ificial-v.0.pdf\nEtapa: Resultado preliminar do credenciamento
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-c
+ hamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 02/2026: Inteligência Artificial para Produtividade Indus
+ trial — Resultado preliminar do credenciamento
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-8@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 02/2026: Inteligência Artificial para Produtividade Industrial — Res
+ ultado final do credenciamento
+DESCRIPTION:Órgão: Embrapii / MCTI (SETAD)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/88aee682-chamada-centro-competencia-02_2026-inteligencia-art
+ ificial-v.0.pdf\nEtapa: Resultado final do credenciamento
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/88aee682-c
+ hamada-centro-competencia-02_2026-inteligencia-artificial-v.0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 02/2026: Inteligência Artificial para Produtividade Indus
+ trial — Resultado final do credenciamento
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-01-2026-minerais-criticos@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 01/2026: Minerais Críticos para Transição Energética
+DESCRIPTION:Órgão: Embrapii / MCTI (SETEC)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-critico
+ s-rev0.pdf
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-c
+ hamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 01/2026: Minerais Críticos para Transição Energética
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-01-2026-minerais-criticos-etapa-1@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 01/2026: Minerais Críticos para Transição Energética — Abertura d
+ o processo de seleção
+DESCRIPTION:Órgão: Embrapii / MCTI (SETEC)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-critico
+ s-rev0.pdf\nEtapa: Abertura do processo de seleção
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-c
+ hamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 01/2026: Minerais Críticos para Transição Energética 
+ — Abertura do processo de seleção
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-01-2026-minerais-criticos-etapa-2@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 01/2026: Minerais Críticos para Transição Energética — Palestra d
+ e apresentação da chamada e esclarecimento de dúvidas
+DESCRIPTION:Órgão: Embrapii / MCTI (SETEC)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-critico
+ s-rev0.pdf\nEtapa: Palestra de apresentação da chamada e esclarecimento 
+ de dúvidas
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-c
+ hamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 01/2026: Minerais Críticos para Transição Energética 
+ — Palestra de apresentação da chamada e esclarecimento de dúvidas
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-01-2026-minerais-criticos-etapa-3@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 01/2026: Minerais Críticos para Transição Energética — Submissão
+  da documentação da Etapa 1 (23h59 de Brasília)
+DESCRIPTION:Órgão: Embrapii / MCTI (SETEC)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-critico
+ s-rev0.pdf\nEtapa: Submissão da documentação da Etapa 1 (23h59 de Bras
+ ília)
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-c
+ hamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 01/2026: Minerais Críticos para Transição Energética 
+ — Submissão da documentação da Etapa 1 (23h59 de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-01-2026-minerais-criticos-etapa-4@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 01/2026: Minerais Críticos para Transição Energética — Resultado 
+ do enquadramento na Etapa 1
+DESCRIPTION:Órgão: Embrapii / MCTI (SETEC)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-critico
+ s-rev0.pdf\nEtapa: Resultado do enquadramento na Etapa 1
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-c
+ hamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 01/2026: Minerais Críticos para Transição Energética 
+ — Resultado do enquadramento na Etapa 1
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-01-2026-minerais-criticos-etapa-5@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 01/2026: Minerais Críticos para Transição Energética — Interposi
+ ção de recursos da Etapa 1
+DESCRIPTION:Órgão: Embrapii / MCTI (SETEC)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-critico
+ s-rev0.pdf\nEtapa: Interposição de recursos da Etapa 1
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-c
+ hamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 01/2026: Minerais Críticos para Transição Energética 
+ — Interposição de recursos da Etapa 1
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-01-2026-minerais-criticos-etapa-6@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 01/2026: Minerais Críticos para Transição Energética — Submissão
+  da proposta de credenciamento (Etapa 2)
+DESCRIPTION:Órgão: Embrapii / MCTI (SETEC)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-critico
+ s-rev0.pdf\nEtapa: Submissão da proposta de credenciamento (Etapa 2)
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-c
+ hamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 01/2026: Minerais Críticos para Transição Energética 
+ — Submissão da proposta de credenciamento (Etapa 2)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-01-2026-minerais-criticos-etapa-7@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 01/2026: Minerais Críticos para Transição Energética — Resultado 
+ preliminar do credenciamento
+DESCRIPTION:Órgão: Embrapii / MCTI (SETEC)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-critico
+ s-rev0.pdf\nEtapa: Resultado preliminar do credenciamento
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-c
+ hamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 01/2026: Minerais Críticos para Transição Energética 
+ — Resultado preliminar do credenciamento
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:embrapii-cc-01-2026-minerais-criticos-etapa-8@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
+ º 01/2026: Minerais Críticos para Transição Energética — Resultado 
+ final do processo de credenciamento
+DESCRIPTION:Órgão: Embrapii / MCTI (SETEC)\, recursos do FNDCT\nValor: At
+ é R$ 60.000.000\,00 no período do credenciamento\; até R$ 20.000.000\,0
+ 0 no primeiro ano\nEdital: https://storage.googleapis.com/uploads-site-emb
+ rapii/2026/12/67ade353-chamada-centro-competencia-01_2026-minerais-critico
+ s-rev0.pdf\nEtapa: Resultado final do processo de credenciamento
+URL:https://storage.googleapis.com/uploads-site-embrapii/2026/12/67ade353-c
+ hamada-centro-competencia-01_2026-minerais-criticos-rev0.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
+ ompetência nº 01/2026: Minerais Críticos para Transição Energética 
+ — Resultado final do processo de credenciamento
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

@@ -64,6 +64,8 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("capes-28-2026-brasillinois", ids)
         self.assertIn("capes-29-2026-catedra-chico-mendes", ids)
         self.assertIn("transferegov-57014-memp-infraestrutura-empreendedorismo", ids)
+        self.assertIn("embrapii-cc-02-2026-ia-produtividade-industrial", ids)
+        self.assertIn("embrapii-cc-01-2026-minerais-criticos", ids)
         self.assertNotIn("energisa-mt-cpp-001-2026", ids)
         self.assertNotIn("desafios-da-amazonia-propostas-finais", ids)
         self.assertNotIn("funarte-marc-ferrez-fotografia-xviii-2026", ids)
