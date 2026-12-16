@@ -186,6 +186,14 @@ class TestFichasAbertas(unittest.TestCase):
             o for o in self.dados["descartadas"] if o["id"] == "fundo-ecos-56-2026-tremembe-ce"
         )
         self.assertIn("Tremembé", ecos["motivo_descarte"])
+        for secel_id in (
+            "secel-acao-hip-hop-37-2026",
+            "secel-forum-bibliotecas-publicas-45-2026",
+            "secel-bolsa-cultural-mt-criativo-intercambio-05-2026",
+        ):
+            secel = next(o for o in self.dados["descartadas"] if o["id"] == secel_id)
+            self.assertIn("Inelegível", secel["motivo_descarte"])
+            self.assertNotIn(secel_id, por_id)
         almt = next(o for o in self.dados["descartadas"] if o["id"] == "almt-emendas-ploa-2027")
         self.assertEqual(almt["status_verificacao"], "verificado")
         self.assertEqual(almt["prazo"], "2026-12-07")
