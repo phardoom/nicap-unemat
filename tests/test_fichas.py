@@ -197,6 +197,19 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertTrue(sicredi["prorrogado"])
         self.assertEqual(sicredi["prazo_original"], "2026-09-30")
         self.assertEqual(sicredi["prioridade"], "Baixa")
+        msca = por_id["msca-staff-exchanges-2027"]
+        self.assertEqual(msca["prazo"], "2027-04-13")
+        self.assertEqual(msca["status_verificacao"], "verificado")
+        self.assertIn("FAPEMAT não está", msca["elegibilidade"])
+        rosario = por_id["tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026"]
+        self.assertEqual(rosario["prazo"], "2027-01-27")
+        self.assertEqual(rosario["status_verificacao"], "a_confirmar")
+        self.assertFalse(rosario["prorrogado"])
+        iwt = por_id["iwt-challenge-fund-evidence-round-12"]
+        self.assertEqual(iwt["prazo"], "2027-02-15T23:59:00+00:00")
+        self.assertEqual(iwt["status_verificacao"], "a_confirmar")
+        self.assertFalse(iwt["prorrogado"])
+        self.assertEqual(iwt["valor_por_proposta"]["numero"], 150000)
         self.assertNotIn("energisa-mt-cpp-001-2026", por_id)
         self.assertNotIn("fundo-ecos-56-2026-tremembe-ce", por_id)
         bndes = next(

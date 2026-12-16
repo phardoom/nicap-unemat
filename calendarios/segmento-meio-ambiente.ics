@@ -809,4 +809,168 @@ DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Chico Mendes (Univ
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
+ s e seleção de projetos para recursos de prestações pecuniárias (Edit
+ al 08/2026-DF)
+DESCRIPTION:Órgão: TJMT\, Diretoria do Foro da Comarca de Rosário Oeste\
+ nValor: não informado no edital\nEdital: https://hellsgate.tjmt.jus.br/dj
+ e/diarioOficial/documento/12317-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDIC
+ IARIO.pdf
+URL:https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12317-2026_CA
+ DERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Rosário Oeste: credenciamen
+ to de entidades e seleção de projetos para recursos de prestações pecu
+ niárias (Edital 08/2026-DF)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-1@nicap.unemat.
+ br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
+ s e seleção de projetos para recursos de prestações pecuniárias (Edit
+ al 08/2026-DF) — Disponibilização do Edital 08/2026-DF no DJE-MT (Ed. 
+ 12317)
+DESCRIPTION:Órgão: TJMT\, Diretoria do Foro da Comarca de Rosário Oeste\
+ nValor: não informado no edital\nEdital: https://hellsgate.tjmt.jus.br/dj
+ e/diarioOficial/documento/12317-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDIC
+ IARIO.pdf\nEtapa: Disponibilização do Edital 08/2026-DF no DJE-MT (Ed. 1
+ 2317)
+URL:https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12317-2026_CA
+ DERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Rosário Oeste: credenciamen
+ to de entidades e seleção de projetos para recursos de prestações pecu
+ niárias (Edital 08/2026-DF) — Disponibilização do Edital 08/2026-DF n
+ o DJE-MT (Ed. 12317)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-2@nicap.unemat.
+ br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
+ s e seleção de projetos para recursos de prestações pecuniárias (Edit
+ al 08/2026-DF) — Fim do prazo de cadastro das entidades (30 dias úteis\
+ ; estimativa do NICAP\, a confirmar)
+DESCRIPTION:Órgão: TJMT\, Diretoria do Foro da Comarca de Rosário Oeste\
+ nValor: não informado no edital\nEdital: https://hellsgate.tjmt.jus.br/dj
+ e/diarioOficial/documento/12317-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDIC
+ IARIO.pdf\nEtapa: Fim do prazo de cadastro das entidades (30 dias úteis\;
+  estimativa do NICAP\, a confirmar)
+URL:https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12317-2026_CA
+ DERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, Comarca de Rosário Oeste: credenciamen
+ to de entidades e seleção de projetos para recursos de prestações pecu
+ niárias (Edital 08/2026-DF) — Fim do prazo de cadastro das entidades (3
+ 0 dias úteis\; estimativa do NICAP\, a confirmar)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iwt-challenge-fund-evidence-round-12@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
+ 2 (Defra\, Reino Unido): geração de evidências sobre crimes ambientais
+DESCRIPTION:Órgão: Defra — Department for Environment\, Food & Rural Af
+ fairs (Reino Unido)\, administrado pela NIRAS\nValor: £ 20.000 a £ 150.0
+ 00 por projeto (até 2 anos)\nEdital: https://iwt.challengefund.org.uk/med
+ ia/hrenz1dk/r12-iwt-guidance-final-sept26-1.pdf
+URL:https://iwt.challengefund.org.uk/media/hrenz1dk/r12-iwt-guidance-final-
+ sept26-1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Illegal Wildlife Trade Challenge Fund — Evid
+ ence\, Round 12 (Defra\, Reino Unido): geração de evidências sobre crim
+ es ambientais
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iwt-challenge-fund-evidence-round-12-etapa-1@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
+ 2 (Defra\, Reino Unido): geração de evidências sobre crimes ambientais 
+ — Abertura das candidaturas (Round 12)
+DESCRIPTION:Órgão: Defra — Department for Environment\, Food & Rural Af
+ fairs (Reino Unido)\, administrado pela NIRAS\nValor: £ 20.000 a £ 150.0
+ 00 por projeto (até 2 anos)\nEdital: https://iwt.challengefund.org.uk/med
+ ia/hrenz1dk/r12-iwt-guidance-final-sept26-1.pdf\nEtapa: Abertura das candi
+ daturas (Round 12)
+URL:https://iwt.challengefund.org.uk/media/hrenz1dk/r12-iwt-guidance-final-
+ sept26-1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Illegal Wildlife Trade Challenge Fund — Evid
+ ence\, Round 12 (Defra\, Reino Unido): geração de evidências sobre crim
+ es ambientais — Abertura das candidaturas (Round 12)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iwt-challenge-fund-evidence-round-12-etapa-2@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
+ 2 (Defra\, Reino Unido): geração de evidências sobre crimes ambientais 
+ — Prazo de candidatura (23h59 GMT)
+DESCRIPTION:Órgão: Defra — Department for Environment\, Food & Rural Af
+ fairs (Reino Unido)\, administrado pela NIRAS\nValor: £ 20.000 a £ 150.0
+ 00 por projeto (até 2 anos)\nEdital: https://iwt.challengefund.org.uk/med
+ ia/hrenz1dk/r12-iwt-guidance-final-sept26-1.pdf\nEtapa: Prazo de candidatu
+ ra (23h59 GMT)
+URL:https://iwt.challengefund.org.uk/media/hrenz1dk/r12-iwt-guidance-final-
+ sept26-1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Illegal Wildlife Trade Challenge Fund — Evid
+ ence\, Round 12 (Defra\, Reino Unido): geração de evidências sobre crim
+ es ambientais — Prazo de candidatura (23h59 GMT)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iwt-challenge-fund-evidence-round-12-etapa-4@nicap.unemat.br
+DTSTAMP:20261216T120000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
+ 2 (Defra\, Reino Unido): geração de evidências sobre crimes ambientais 
+ — Início dos projetos (a partir de)
+DESCRIPTION:Órgão: Defra — Department for Environment\, Food & Rural Af
+ fairs (Reino Unido)\, administrado pela NIRAS\nValor: £ 20.000 a £ 150.0
+ 00 por projeto (até 2 anos)\nEdital: https://iwt.challengefund.org.uk/med
+ ia/hrenz1dk/r12-iwt-guidance-final-sept26-1.pdf\nEtapa: Início dos projet
+ os (a partir de)
+URL:https://iwt.challengefund.org.uk/media/hrenz1dk/r12-iwt-guidance-final-
+ sept26-1.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Illegal Wildlife Trade Challenge Fund — Evid
+ ence\, Round 12 (Defra\, Reino Unido): geração de evidências sobre crim
+ es ambientais — Início dos projetos (a partir de)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
