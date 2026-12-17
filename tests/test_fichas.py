@@ -286,6 +286,12 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertIn("INATIVO", memp["motivo_descarte"])
         self.assertIn("PE", memp["motivo_descarte"])
         self.assertNotIn("transferegov-57014-memp-infraestrutura-empreendedorismo", por_id)
+        cern = next(
+            o for o in self.dados["descartadas"] if o["id"] == "capes-30-2026-professores-cern"
+        )
+        self.assertIn("Inelegível", cern["motivo_descarte"])
+        self.assertIn("individual", cern["motivo_descarte"].lower())
+        self.assertNotIn("capes-30-2026-professores-cern", por_id)
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:

@@ -93,6 +93,8 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("fundo-brasil-geral-2027-bases-democracia", descartadas)
         self.assertIn("fundo-brasil-territorios-de-direitos-2027", descartadas)
         self.assertIn("transferegov-57014-memp-infraestrutura-empreendedorismo", descartadas)
+        self.assertIn("capes-30-2026-professores-cern", descartadas)
+        self.assertNotIn("capes-30-2026-professores-cern", ids)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
