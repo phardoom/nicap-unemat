@@ -176,11 +176,7 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(chico["prazo"], "2027-02-24T17:00:00-03:00")
         self.assertEqual(chico["status_verificacao"], "verificado")
         self.assertFalse(chico["prorrogado"])
-        memp = por_id["transferegov-57014-memp-infraestrutura-empreendedorismo"]
-        self.assertEqual(memp["prazo"], "2026-12-31")
-        self.assertEqual(memp["status_verificacao"], "a_confirmar")
-        self.assertFalse(memp["prorrogado"])
-        self.assertIn("CADASTRADO", memp["prazo_texto"])
+        self.assertNotIn("transferegov-57014-memp-infraestrutura-empreendedorismo", por_id)
         ia = por_id["embrapii-cc-02-2026-ia-produtividade-industrial"]
         self.assertEqual(ia["prazo"], "2027-02-19T23:59:00-03:00")
         self.assertEqual(ia["status_verificacao"], "verificado")
@@ -282,6 +278,14 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertIn("Inelegível", fundo_terr["motivo_descarte"])
         self.assertIn("governamentais", fundo_terr["motivo_descarte"])
         self.assertNotIn("fundo-brasil-territorios-de-direitos-2027", por_id)
+        memp = next(
+            o
+            for o in self.dados["descartadas"]
+            if o["id"] == "transferegov-57014-memp-infraestrutura-empreendedorismo"
+        )
+        self.assertIn("INATIVO", memp["motivo_descarte"])
+        self.assertIn("PE", memp["motivo_descarte"])
+        self.assertNotIn("transferegov-57014-memp-infraestrutura-empreendedorismo", por_id)
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:
