@@ -41,7 +41,8 @@
         "varredura_2026-12-16_1200": 0,
         "varredura_2026-12-16_1500": 1,
         "varredura_2026-12-16_1800": 2,
-        "varredura_2026-12-17_0600": 0
+        "varredura_2026-12-17_0600": 0,
+        "varredura_2026-12-17_0900": 0
       },
       "portais_por_acesso": {
         "carregou": 139,
@@ -366,7 +367,7 @@
         "prioridade": "Muito alta",
         "url": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?uf_programa=MT&sit_programa=DISPONIBILIZADO",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (18h): a API carregou. Lidos os programas DISPONIBILIZADOS de 2026 com UF MT (579 programas distintos; 153 com algum fim de recebimento a partir de hoje), dos quais 31 aceitam administração pública estadual. Os abertos para administração pública estadual já estão no radar ou são de emenda/proponente específico ou específicos (56876 GEPEM; 57006). O 57014 segue CADASTRADO, só com registros municipais de PE; o 56925 segue DISPONIBILIZADO, com registro de MT só municipal. Dos ids 57015 em diante só existe o 57015 (MEC, OSC, RS). Sem programa novo aderente.",
+        "observacao": "Em 17/12 (09h): a API carregou. Lidos os programas DISPONIBILIZADOS de 2026 com UF MT (1.100 registros, 580 programas distintos; 166 com algum fim de recebimento a partir de hoje), dos quais 32 aceitam administração pública estadual com janela aberta; todos já conhecidos (no radar, específicos ou de emenda/proponente específico). Novo desde a rodada das 06h: só o 57017 (MMA, manejo populacional de cães e gatos, só administração pública municipal, emenda até 17/12/2026). Os ids 57016, 57018 e 57019 são de SP, ES e RS (OSC ou município); nada a partir do 57020. O 57014 passou a INATIVO. Sem programa novo aderente.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -428,7 +429,7 @@
         "prioridade": "Alta",
         "url": "https://www.secitec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): carregou; a lista de editais de 2026 é a mesma da rodada das 06h (chamamento 01/2026 de incubação de startups, já descartado; processos seletivos de alunos e professores das ETECs). Sem chamada de fomento nova.",
+        "observacao": "Em 17/12 (09h): carregou; a lista de editais é a mesma da rodada das 06h de 17/12 (45 editais; chamamento 01/2026 de incubação de startups, já descartado; processos seletivos de alunos e professores das ETECs). Sem chamada de fomento nova.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -515,7 +516,7 @@
         "prioridade": "Alta",
         "url": "https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-chamada-publica-para-selecao-de-projetos-de",
         "acesso": "parcial",
-        "observacao": "Em 16/12 (09h): a notícia oficial devolveu 403 ao curl, mas foi lida por outra ferramenta de leitura. A chamada pública do PEE do Grupo Energisa ficou aberta até 09/12/2026 e já está em descartadas (energisa-mt-cpp-001-2026). Sem chamada nova.",
+        "observacao": "Em 17/12 (09h): a notícia oficial devolveu 403 ao curl, mas foi lida por outra ferramenta de leitura. A chamada pública do PEE do Grupo Energisa ficou aberta até 09/12/2026 e já está em descartadas (energisa-mt-cpp-001-2026); resultado final previsto para 15/03/2027. Sem chamada nova.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t2u, t7u",
@@ -527,7 +528,7 @@
         "prioridade": "Apoio",
         "url": "https://eur-lex.europa.eu/",
         "acesso": "parcial",
-        "observacao": "Em 16/12 (09h): o EUR-Lex devolveu HTTP 202 com corpo vazio (proteção anti-robô). Não foi possível ler o conteúdo. Nenhuma mudança de URL.",
+        "observacao": "Em 17/12 (09h): o EUR-Lex devolveu HTTP 202 com corpo vazio ao curl, mas foi lido por outra ferramenta de leitura. As edições da série C de 15, 16 e 17/12/2026 trazem só atos informativos, medidas comerciais e avisos; nenhum convite à apresentação de propostas. A série L de 17/12/2026 traz só legislação.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -600,7 +601,7 @@
         "prioridade": "Média",
         "url": "https://embrapii.org.br/chamadas-publicas/",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): o feed de chamadas públicas da Embrapii traz duas chamadas publicadas em 10/12/2026: Centro de Competência nº 02/2026 (IA para Produtividade Industrial; Etapa 1 até 19/02/2027) e nº 01/2026 (Minerais Críticos para Transição Energética; Etapa 1 até 05/03/2027), lidas nas páginas e nos PDFs oficiais e incluídas no radar. A Chamada de Unidades nº 01/2026 (Institutos Federais) segue em descartadas.",
+        "observacao": "Em 17/12 (09h): o feed de chamadas públicas da Embrapii não tem chamada nova desde 10/12/2026: as mais recentes são Centro de Competência nº 02/2026 (IA, Etapa 1 até 19/02/2027) e nº 01/2026 (Minerais Críticos, Etapa 1 até 05/03/2027), já no radar. A Chamada de Unidades nº 01/2026 (Institutos Federais) segue em descartadas.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -734,7 +735,7 @@
         "prioridade": "Alta",
         "url": "https://fas-amazonia.org/editais-e-chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a página de editais e chamadas da FAS mostra '9 chamadas já realizadas' e todas marcadas como 'Inscrições encerradas' (Turismo Sustentável, Soluções que Vêm do Território, REM MT AFPCT e TI, entre outras). Não há chamada aberta.",
+        "observacao": "Em 17/12 (09h): a página de editais e chamadas da FAS mostra as chamadas já realizadas, todas com 'Inscrições encerradas' (Turismo Sustentável, sociobioeconomia indígena, REM MT AFPCT e TI, Floresta em Pé). Não há chamada aberta.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -807,7 +808,7 @@
         "prioridade": "Média",
         "url": "https://www.funbea.org.br/chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): as 6 chamadas listadas pelo FunBEA estão marcadas como 'Fechado' e focadas no Litoral Norte de SP. Não há chamada aberta aderente.",
+        "observacao": "Em 17/12 (09h): as 6 chamadas listadas pelo FunBEA estão marcadas como 'Fechado' e focadas no Litoral Norte de SP. Não há chamada aberta aderente.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -880,7 +881,7 @@
         "prioridade": "Alta",
         "url": "https://www.amazoniamaisdez.org.br/chamadas-abertas",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a URL em português redireciona (302) para a versão em inglês (/en/chamadas-abertas). O conteúdo é o do Desafios da Amazônia (propostas finais até 08/12/2026, já em descartadas) e da chamada BR/UK de workshops de 2025, encerrada. Sem chamada nova aberta.",
+        "observacao": "Em 17/12 (09h): a página de chamadas abertas (versão em inglês) repete o Desafios da Amazônia (propostas finais até 08/12/2026, já em descartadas) e a chamada BR/UK de workshops, encerrada. Sem chamada nova aberta.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -966,7 +967,7 @@
         "prioridade": "Baixa",
         "url": "https://ampa.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a página da AMPA carregou e só traz conteúdo institucional, publicações e dados do setor do algodão. Não há chamada de fomento.",
+        "observacao": "Em 17/12 (09h): a página da AMPA carregou e só traz conteúdo institucional (diretoria, chapa 2027/2028) e dados do setor do algodão. Não há chamada de fomento.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1039,7 +1040,7 @@
         "prioridade": "Baixa",
         "url": "https://www.ocbmt.coop.br/",
         "acesso": "parcial",
-        "observacao": "Em 16/12 (09h): o curl não obteve resposta de www.ocbmt.coop.br (erro de TLS, código 000), inclusive sem www e em HTTP. A leitura por outra ferramenta carregou a página inicial, com notícias do cooperativismo (até 15/12/2026) e programas de diagnóstico para cooperativas. Não há edital de fomento.",
+        "observacao": "Em 17/12 (09h): o curl não obteve resposta de www.ocbmt.coop.br nem de ocbmt.coop.br (código 000). A leitura por outra ferramenta carregou a página inicial, com notícias do cooperativismo (até 15/12/2026) e programas de diagnóstico para cooperativas. Não há edital de fomento.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1087,7 +1088,7 @@
         "prioridade": "Alta",
         "url": "https://mariaemilia.org.br/edital-fme-transforma/",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a página do FME Transforma mostra 'Período de Inscrições: 24/08/2026 a 30/10/2026' e 'INSCRIÇÕES ENCERRADAS'. A página de editais lista também bolsas individuais de mestrado (Harvard, Johns Hopkins). Sem chamada institucional aberta.",
+        "observacao": "Em 17/12 (09h): a página do FME Transforma mostra 'Período de Inscrições: 24/08/2026 a 30/10/2026' e 'INSCRIÇÕES ENCERRADAS'. A página de editais lista também bolsas individuais de mestrado (Harvard, Johns Hopkins). Sem chamada institucional aberta.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1172,7 +1173,7 @@
         "prioridade": "Baixa",
         "url": "https://brazilfoundation.org/",
         "acesso": "parcial",
-        "observacao": "Em 16/12 (09h): a página inicial e a página de editais da BrazilFoundation carregaram; a página de editais descreve o processo ('Carta convite ou Edital') voltado a organizações da sociedade civil, sem prazo publicado. Não há edital aberto para universidade.",
+        "observacao": "Em 17/12 (09h): a página inicial e a página de editais da BrazilFoundation carregaram; a página de editais descreve o processo ('Carta convite ou Edital') voltado a organizações da sociedade civil, sem prazo publicado. Não há edital aberto para universidade.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1245,7 +1246,7 @@
         "prioridade": "Baixa",
         "url": "https://fundacaogrupovw.org.br/",
         "acesso": "parcial",
-        "observacao": "Em 16/12 (09h): a página inicial da Fundação Grupo Volkswagen carregou, com notícias de 01 a 08/12/2026. A página do 'Edital Somando Impactos 2026' (selecao.simbi.social) é formação para OSCs, com inscrições de 12/05 a 11/06/2026, encerrada. Não há chamada aberta aderente.",
+        "observacao": "Em 17/12 (09h): a página inicial da Fundação Grupo Volkswagen carregou, com notícias até 29/10/2026 em destaque. As páginas dos editais Tração, Juntos pela Mobilidade Social e Somando Impactos são voltadas a organizações sociais, sem prazo aberto publicado. Não há chamada aberta aderente.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1368,7 +1369,7 @@
         "prioridade": "Média",
         "url": "https://www.paho.org/pt/brasil",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a página da OPAS Brasil carregou, com notícias de 09 a 15/12/2026. A página 'Licitações e oportunidades OPAS' lista só contratações de serviços e produtos (lockers, equipamentos). Não há chamada de financiamento aberta.",
+        "observacao": "Em 17/12 (09h): a página da OPAS Brasil carregou, com documentos de termos de cooperação de 16/12/2026. A página 'Licitações OPAS' lista só contratações de serviços e produtos (lockers, veículos, equipamentos). Não há chamada de financiamento aberta.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1416,7 +1417,7 @@
         "prioridade": "Baixa",
         "url": "https://grants.nih.gov/",
         "acesso": "nao_carregou",
-        "observacao": "Em 16/12 (09h): o grants.nih.gov respondeu HTTP 403 ('Just a moment...', verificação anti-robô). Não foi possível verificar.",
+        "observacao": "Em 17/12 (09h): o grants.nih.gov respondeu HTTP 403 ao curl ('Just a moment...', verificação anti-robô). Outra ferramenta de leitura abriu a página do NIH Guide, mas sem lista de oportunidades. Não foi possível verificar.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
@@ -1502,7 +1503,7 @@
         "prioridade": "Média",
         "url": "https://iki-small-grants.de/funding/",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a 8ª chamada do IKI Small Grants continua aberta (15/11/2026 a 08/01/2027, já no radar), voltada a organizações locais com receita anual média entre € 60 mil e € 500 mil. Não há chamada nova.",
+        "observacao": "Em 17/12 (09h): a 8ª chamada do IKI Small Grants continua aberta (15/11/2026 a 08/01/2027, já no radar), com foco em Soluções baseadas na Natureza. Não há chamada nova.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/de",
         "bloco": "t12u",
@@ -1575,7 +1576,7 @@
         "prioridade": "Baixa",
         "url": "https://bidlab.org/en",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): os desafios listados pelo BID Lab (Amazonia BioBuilders, BlueTech for Waste Challenge, AquaCerta2) aparecem como 'Closed', com datas de 2024. Não há chamada aberta.",
+        "observacao": "Em 17/12 (09h): a página inicial do BID Lab carregou, com notícias institucionais (fóruns, investimentos em startups e fundos). Não há lista de chamadas abertas na página.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es/en",
         "bloco": "t12u",
@@ -1660,7 +1661,7 @@
         "prioridade": "Média",
         "url": "https://www.cepf.net/grants/open-calls-for-proposals",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): as chamadas abertas do CEPF são só do Turcomenistão (GEF SGP, até 21/12/2026) e das Montanhas da Ásia Central (grandes doações, até 31/12/2026). Já estão nas descartadas (cepf-calls-asia-central).",
+        "observacao": "Em 17/12 (09h): as chamadas abertas do CEPF são só do Turcomenistão (GEF SGP, até 21/12/2026) e das Montanhas da Ásia Central (grandes doações, até 31/12/2026). Já estão nas descartadas (cepf-calls-asia-central).",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1758,7 +1759,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.fomentabr.org/",
         "acesso": "parcial",
-        "observacao": "Em 16/12 (18h): carrega só o título da página (aplicação em script), sem lista de editais fora do navegador.",
+        "observacao": "Em 17/12 (09h): o curl carrega só o título da página (aplicação em script). Outra ferramenta de leitura mostrou a página inicial: 150 editais catalogados, última coleta em 04/12/2026; em destaque, três chamadas da Petrobras ('encerra em 1 dia'). Sem lista completa legível.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1782,7 +1783,7 @@
         "prioridade": "Muito alta",
         "url": "https://prp.unicamp.br/grant-office/oportunidades/chamadas-abertas/",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (18h): chamadas abertas lidas; CNPq 35, 22, 27, 38, 23 e 32, Serrapilheira 10, Finep SUS e CAPES/AUGM já no radar; Serrapilheira colaborativa já em descartadas; FAPESP/CERN, SPRINT, Plataformas Digitais e chamadas FAPESP de fluxo contínuo dependem de vínculo com a FAPESP. Nenhuma nova.",
+        "observacao": "Em 17/12 (09h): chamadas abertas lidas; a novidade na lista é a CNPq 35/2026 (desinformação digital, até 31/03/2027), já no radar; CNPq 22, 27, 38, 23 e 32, Serrapilheira 10, Finep SUS e CAPES/AUGM já no radar; Serrapilheira colaborativa já em descartadas; FAPESP/CERN, SPRINT, Plataformas Digitais e chamadas FAPESP de fluxo contínuo dependem de vínculo com a FAPESP. Nenhuma nova.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1846,7 +1847,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.tjmt.jus.br/noticias",
         "acesso": "parcial",
-        "observacao": "Em 16/12 (18h): a página de notícias só entrega o cabeçalho ao curl (aplicação em script), mas as listagens mensais pela API pública do CMS foram lidas: novembro (191 notícias) e dezembro (105, até 16/12). Sobre prestações pecuniárias aparecem só Vera (em descartadas) e Barra do Garças (no radar). No DJE-MT Ed. 12317 (11/12/2026) está o Edital 08/2026-DF de Rosário Oeste, incluído no radar.",
+        "observacao": "Em 17/12 (09h): a página de notícias só entrega o cabeçalho ao curl (aplicação em script), mas as listagens mensais pela API pública do CMS foram lidas: novembro (191 notícias) e dezembro (107, até 16/12). Sobre prestações pecuniárias aparecem só Vera (em descartadas) e Barra do Garças (no radar). O DJE-MT segue até a Ed. 12320, de 16/12/2026; a edição de 17/12 ainda não constava.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1919,7 +1920,7 @@
         "prioridade": "Média",
         "url": "https://www.cnj.jus.br/",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a página inicial e a página de chamadas públicas do CNJ carregaram. Os chamamentos são de seleção de artigos, parceiros do Observatório do Trabalho Decente (resultado publicado), auditoria interna e prospecção de imóveis. Não há chamada de fomento para universidade.",
+        "observacao": "Em 17/12 (09h): a página inicial do CNJ carregou, com notícias novas (Pena Justa Egressos, observatório ambiental, grupos reflexivos). A página de chamadas públicas diz 'Não há editais abertos no momento'; a 8ª edição da Série Justiça Pesquisa encerrou em 13/10/2026. Não há chamada de fomento para universidade.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1992,7 +1993,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/museus/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a página do IBRAM tem só as seções 'Trabalhe conosco' e 'outras iniciativas'. Não há chamada de fomento aberta.",
+        "observacao": "Em 17/12 (09h): a página do IBRAM tem só as seções 'Trabalhe conosco' e 'outras iniciativas'. Não há chamada de fomento aberta.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2065,7 +2066,7 @@
         "prioridade": "Média",
         "url": "https://pncp.gov.br/app/editais",
         "acesso": "parcial",
-        "observacao": "Em 16/12 (09h): o PNCP é uma aplicação em JavaScript. A busca pela API (chamamento, MT, recebendo propostas) trouxe 137 registros, quase todos credenciamentos de empresas por municípios (exames, combustíveis, materiais); o de Tangará da Serra nº 10/2026 é para OSC. Não há chamada de fomento para universidade.",
+        "observacao": "Em 17/12 (09h): o PNCP é uma aplicação em JavaScript e a busca /api/search não respondeu ao curl. A API de consulta (contratações com propostas em aberto, modalidade credenciamento, UF MT) trouxe 24 registros, quase todos credenciamentos de empresas por municípios; o de Tangará da Serra para OSC segue; o do CRC-MT para instituições de ensino superior (descontos em cursos) está suspenso. Não há chamada de fomento para universidade.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2138,7 +2139,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/povosindigenas/pt-br/assuntos/editais/editais-abertos",
         "acesso": "parcial",
-        "observacao": "Em 16/12 (09h): a página 'Editais abertos' do MPI carregou (modificada em 26/02/2026), mas a área de conteúdo não lista editais. Não há chamada aberta visível.",
+        "observacao": "Em 17/12 (09h): a página 'Editais abertos' do MPI carregou (modificada em 26/02/2026), mas a área de conteúdo não lista editais; a página de editais só trata do concurso público. Não há chamada aberta visível.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2211,7 +2212,7 @@
         "prioridade": "Média",
         "url": "https://api-publica.transferegov.gestao.gov.br/especiais/programas-especiais",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): o endpoint de transferências especiais respondeu com 16 programas de 2020 a 2026. Os 2 programas de 2026 são do MGI, com janelas de ciência encerradas em 15/05/2026 e 05/11/2026. Sem chamada aberta.",
+        "observacao": "Em 17/12 (09h): o endpoint de transferências especiais respondeu com 16 programas de 2020 a 2026. Os 2 programas de 2026 são do MGI, com janelas de ciência encerradas em 15/05/2026 e 05/11/2026. Sem chamada aberta.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2235,7 +2236,7 @@
         "prioridade": "Alta",
         "url": "https://fulbright.org.br/bolsas-para-brasileiros/",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a página de bolsas da Fulbright mostra a chamada institucional Fulbright DAI (adesão das SEDUCs até 17/12/2026, já descartada) e bolsas individuais abertas (Ames, Professor e Pesquisador Visitante). O PVCD 2026 (Fulbright Specialist), marcado 'Inscrições abertas' na lista, tem na própria página 'Inscrições encerradas' e 'Inscrições abertas até 29 de maio de 2026'. Não há chamada institucional nova aderente.",
+        "observacao": "Em 17/12 (09h): a página de bolsas da Fulbright mostra a chamada institucional Fulbright DAI (adesão das SEDUCs até 17/12/2026, já descartada) e bolsas individuais abertas. Não há chamada institucional nova aderente.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2320,7 +2321,7 @@
         "prioridade": "Alta",
         "url": "https://www.cyted.org/conteudo.php?idm=229",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a página da convocatoria de Redes Temáticas do CYTED repete: 'La convocatoria para Redes Temáticas CYTED del año 2026 estará abierta a partir del 6 de Abril al 15 de mayo.' Está encerrada; esperar 2027.",
+        "observacao": "Em 17/12 (09h): a página da convocatoria de Redes Temáticas do CYTED repete: 'La convocatoria para Redes Temáticas CYTED del año 2026 estará abierta a partir del 6 de Abril al 15 de mayo.' Está encerrada; esperar 2027.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es",
         "bloco": "t37u",
@@ -2393,7 +2394,7 @@
         "prioridade": "Média",
         "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a página do AWS Cloud Credit for Research diz que as propostas são avaliadas 'on a rolling basis throughout the year'. Fluxo contínuo já no radar (aws-cloud-credit-research).",
+        "observacao": "Em 17/12 (09h): a página do AWS Cloud Credit for Research diz que as propostas são avaliadas 'on a rolling basis throughout the year'. Fluxo contínuo já no radar (aws-cloud-credit-research).",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "en",
         "bloco": "t37u",
@@ -2466,7 +2467,7 @@
         "prioridade": "Alta",
         "url": "https://sdumont.lncc.br/call.php?pg=call",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (09h): a página do LNCC/SDumont mostra 'Chamada ABERTA!' para a 'Chamada de Propostas de Uso - 2026' e 'Não há prazo limite para submissão de propostas.' Fluxo contínuo já no radar (lncc-sinapad-chamada-uso-2026).",
+        "observacao": "Em 17/12 (09h): a página do LNCC/SDumont mostra 'Chamada ABERTA!' para a 'Chamada de Propostas de Uso - 2026' e 'Não há prazo limite para submissão de propostas.' Fluxo contínuo já no radar (lncc-sinapad-chamada-uso-2026).",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2530,7 +2531,8 @@
       "TJMT Rosário Oeste (Edital 08/2026-DF, DJE Ed. 12317, disponibilizado em 11/12/2026): 30 dias úteis a partir do primeiro dia útil seguinte à publicação, sem data-calendário; a estimativa de 27/01/2027 do NICAP segue a confirmar.",
       "IWT Challenge Fund Evidence Round 12: o guia diz que governos estrangeiros e suas agências não podem liderar, mas podem ser parceiros, sem tratar de universidades públicas; a elegibilidade da UNEMAT como líder segue a confirmar.",
       "Rodada das 21h de 16/12/2026 (lote 6): PNUD Brasil devolveu 403 ao curl e foi lido com navegador headless; Prosas segue sem lista de editais fora do navegador (também com navegador headless); SIGFAPEMAT só mostra a tela de login e a página de editais da FAPEMAT carrega sem lista no HTML; IPHAN lista os editais por script (lido com navegador headless). A rodada das 18h de 16/12/2026 está registrada em rodizio.ultima_rodada, mas não tem entrada em metadados.rodadas.",
-      "Rodada das 06h de 17/12/2026 (lote 1): a URL monitorada da AUF (/nouvelles/appels-a-candidatures/) devolve 403 ao curl e página 404 no navegador headless; corrigida para https://www.auf.org/appels-a-propositions/, lida com navegador headless. SEMA-MT (editais e home) segue sem conexão ao curl; o site do Programa REM MT carregou. DOU só com a página inicial. Prosas e FomentaBR seguem sem lista de editais fora do navegador; a lista de oportunidades da Finep só renderiza no navegador (headless mostrou 495 oportunidades, em maioria produtos de crédito). IOMAT: as edições em PDF foram baixadas pela lista pública de edições do portal e pesquisadas. SIGFAPEMAT só mostra login; a lista de abertos foi lida na página de categoria 'Abertos' da FAPEMAT. TJMT notícias lido pela API pública do CMS."
+      "Rodada das 06h de 17/12/2026 (lote 1): a URL monitorada da AUF (/nouvelles/appels-a-candidatures/) devolve 403 ao curl e página 404 no navegador headless; corrigida para https://www.auf.org/appels-a-propositions/, lida com navegador headless. SEMA-MT (editais e home) segue sem conexão ao curl; o site do Programa REM MT carregou. DOU só com a página inicial. Prosas e FomentaBR seguem sem lista de editais fora do navegador; a lista de oportunidades da Finep só renderiza no navegador (headless mostrou 495 oportunidades, em maioria produtos de crédito). IOMAT: as edições em PDF foram baixadas pela lista pública de edições do portal e pesquisadas. SIGFAPEMAT só mostra login; a lista de abertos foi lida na página de categoria 'Abertos' da FAPEMAT. TJMT notícias lido pela API pública do CMS.",
+      "Rodada das 09h de 17/12/2026 (lote 2): CAPES 24/2026 PCI prorrogado para 18/01/2027, 18h de Brasília, pela Alteração do Edital nº 24/2026 publicada na página do PCI em 17/12/2026. Transferegov 57014 passou a INATIVO na API pública, só com registros de PE. IWT Challenge Fund Evidence Round 12: o guia do Round 12 (versões de setembro e de dezembro de 2026) e o guia financeiro comum dos Biodiversity Challenge Funds vedam governos estrangeiros e suas agências como líderes, sem tratar de universidades; só o guia da Darwin Initiative abre exceção para universidades financiadas pelo governo. A elegibilidade da UNEMAT como líder segue a confirmar. EUR-Lex (HTTP 202 vazio ao curl), Energisa (403 ao curl) e OCB-MT (sem resposta ao curl) foram lidos por outra ferramenta; NIH Grants devolveu 403; FomentaBR e TJMT notícias não renderizam fora do navegador (TJMT lido pela API pública do CMS). PNCP: a busca /api/search não respondeu; usada a API de consulta. DJE-MT: a edição de 17/12/2026 ainda não constava na lista de edições."
     ],
     "blocos_tematicos": [
       {
@@ -2674,6 +2676,10 @@
       {
         "data": "2026-12-17",
         "descricao": "Rodada das 06h de 17/12/2026 (lote 1): CAPES 24/2026 PCI mantém 17/12/2026, 18h de Brasília (página do PCI, modificada em 14/12/2026 15:05, edital e Anexo I do cronograma idênticos aos da rodada das 21h de 16/12; sem retificação); nenhuma oportunidade vencida. Reverificados os cinco a_confirmar mais antigos: TJMT Barra do Garças e TJMT Rosário Oeste (DJE-MT segue até a Ed. 12320, de 16/12/2026, e as notícias do TJMT de novembro e dezembro não trazem data final, retificação ou prorrogação), Transferegov 56925 (DISPONIBILIZADO, janela até 31/12/2026, em MT só registro municipal), Transferegov 57014 (segue CADASTRADO, só registros municipais de PE) e Fundação Sicredi PRONON/PRONAS (comunicado de 09/12/2026 mantém até 22/12); todos seguem a confirmar, sem mudança de conteúdo. Varridos os 30 portais do lote 1, os 14 de prioridade Muito alta, o núcleo do Governo de MT, o IOMAT (edições de 16 e 17/12) e a API do Transferegov (579 programas de 2026 para MT, mesmos ids da rodada anterior). Nenhuma oportunidade nova elegível e nenhuma descartada nova. Corrigida a URL da AUF."
+      },
+      {
+        "data": "2026-12-17",
+        "descricao": "Rodada das 09h de 17/12/2026 (lote 2): a CAPES prorrogou o Edital 24/2026 PCI: a página do PCI (modificada em 17/12/2026 09:29) publicou a Alteração do Edital nº 24/2026, que leva a submissão de 17/12/2026 para 18/01/2027, 18h de Brasília (17h em Cuiabá), o cadastro na Sucupira para 11/01/2027 e a análise para 25/01/2027; item mantido aberto, prorrogado=true. Nenhuma outra oportunidade vencida; Sicredi vence em 22/12/2026, Barra do Garças e MMA Salas Verdes em 23/12/2026. Reverificados os a_confirmar: IWT Challenge Fund Evidence Round 12 (prazo mantido em 15/02/2027, 23h59 GMT; elegibilidade da UNEMAT como líder segue a confirmar), TJMT Barra do Garças (DJE-MT até a Ed. 12320, de 16/12/2026, e notícias do TJMT sem data final, retificação ou prorrogação), Transferegov 56925 (DISPONIBILIZADO, janela até 31/12/2026, em MT só registro municipal), Transferegov 57014 (passou a INATIVO, só registros de PE; segue a confirmar) e Fundação Sicredi PRONON/PRONAS (comunicado de 09/12/2026 mantém até 22/12). Varridos os 30 portais do lote 2 e a API do Transferegov (580 programas de 2026 para MT; só o 57017 é novo, municipal). Nenhuma oportunidade nova elegível e nenhuma descartada nova."
       }
     ],
     "rodizio": {
@@ -2719,8 +2725,8 @@
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
         "data": "2026-12-17",
-        "hora": "06:00",
-        "lote": 1,
+        "hora": "09:00",
+        "lote": 2,
         "novas": 0
       }
     },
@@ -4672,14 +4678,14 @@
         "Nova Mutum"
       ],
       "valor_texto": "Sem recurso direto (autoriza turmas temporárias de mestrado e doutorado; a aprovação não implica apoio orçamentário)",
-      "prazo": "2026-12-17T18:00:00-03:00",
-      "prazo_texto": "17/12/2026, 18h (horário de Brasília) = 17h em Cuiabá. Cadastro de instituição nova na Plataforma Sucupira até 10/12/2026, 18h (Brasília). Reconferido em 14/12/2026: o Anexo I (cronograma) do Edital 24/2026 e a página do PCI na CAPES mantêm a submissão até 17/12/2026, 18h de Brasília; sem retificação nem prorrogação localizada. Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial relida (CAPES modificada em 14/12/2026 13h05, apenas com o resultado do Edital 14/2025; MMA sem alteração desde 30/11/2026); sem retificação nem prorrogação. Reconferido em 14/12/2026 (18h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. Reconferido em 15/12/2026 (15h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. Reconferido em 15/12/2026 (21h, horário de Cuiabá): página do PCI e Anexo I do cronograma relidos; sem retificação nem prorrogação. Reconferido em 16/12/2026 (06h, horário de Cuiabá): página do PCI (modificada em 14/12/2026 15:05) e Anexo I do cronograma relidos; submissão até 17/12/2026, 18h de Brasília; sem retificação nem prorrogação. Reconferido em 16/12/2026 (09h, horário de Cuiabá): página do PCI (modificada em 14/12/2026 15:05, texto idêntico ao da rodada das 06h) e Anexo I do cronograma (arquivo idêntico) relidos; submissão até 17/12/2026, 18h de Brasília; sem retificação nem prorrogação. Reconferido em 16/12/2026 (12h, horário de Cuiabá): página do PCI (modificada em 14/12/2026 15:05, texto idêntico ao da rodada das 09h), Anexo I do cronograma (arquivo idêntico) e edital relidos; submissão até 17/12/2026, 18h de Brasília; sem retificação nem prorrogação.",
+      "prazo": "2027-01-18T18:00:00-03:00",
+      "prazo_texto": "17/12/2026, 18h (horário de Brasília) = 17h em Cuiabá. Cadastro de instituição nova na Plataforma Sucupira até 10/12/2026, 18h (Brasília). Reconferido em 14/12/2026: o Anexo I (cronograma) do Edital 24/2026 e a página do PCI na CAPES mantêm a submissão até 17/12/2026, 18h de Brasília; sem retificação nem prorrogação localizada. Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial relida (CAPES modificada em 14/12/2026 13h05, apenas com o resultado do Edital 14/2025; MMA sem alteração desde 30/11/2026); sem retificação nem prorrogação. Reconferido em 14/12/2026 (18h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. Reconferido em 15/12/2026 (15h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. Reconferido em 15/12/2026 (21h, horário de Cuiabá): página do PCI e Anexo I do cronograma relidos; sem retificação nem prorrogação. Reconferido em 16/12/2026 (06h, horário de Cuiabá): página do PCI (modificada em 14/12/2026 15:05) e Anexo I do cronograma relidos; submissão até 17/12/2026, 18h de Brasília; sem retificação nem prorrogação. Reconferido em 16/12/2026 (09h, horário de Cuiabá): página do PCI (modificada em 14/12/2026 15:05, texto idêntico ao da rodada das 06h) e Anexo I do cronograma (arquivo idêntico) relidos; submissão até 17/12/2026, 18h de Brasília; sem retificação nem prorrogação. Reconferido em 16/12/2026 (12h, horário de Cuiabá): página do PCI (modificada em 14/12/2026 15:05, texto idêntico ao da rodada das 09h), Anexo I do cronograma (arquivo idêntico) e edital relidos; submissão até 17/12/2026, 18h de Brasília; sem retificação nem prorrogação. PRORROGADO: a página do PCI na CAPES (modificada em 17/12/2026 09:29) passou a listar, com data de publicação na web de 17/12/2026, o documento \"Alteração - Edital nº 24/2026 - Cooperação entre Instituições\" (assinado em 16/12/2026, 17:28 de Brasília), que altera o Anexo I - Cronograma: submissão dos projetos de 14/09/2026 até às 18h de 18/01/2027 (horário de Brasília) = 17h em Cuiabá; cadastro de instituições na Plataforma Sucupira até às 18h de 11/01/2027; análise documental e de mérito a partir de 25/01/2027; divulgação dos resultados a partir de 03/05/2027. Prazo original: 17/12/2026, 18h de Brasília. O Anexo I publicado em 14/08/2026 e o edital original seguem com as datas antigas. Fonte: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2948431_sei_2948086_edital_24_2026___alteracao.pdf/@@display-file/file",
       "elegibilidade": "Promotora: IES com PPG stricto sensu reconhecido, já avaliado, com nota mínima 4 (Minter) ou 5 (Dinter). Receptora: instituição pública ou privada, nacional ou estrangeira, em região afastada de centros consolidados de ensino e pesquisa. Submissão exclusiva pela promotora na Plataforma Sucupira; turmas gratuitas quando houver instituição pública.",
       "prioridade": "Média",
       "status_verificacao": "verificado",
       "link_oficial": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/avaliacao/sistema-nacional-de-pos-graduacao-snpg/pci/projetos-de-cooperacao-entre-instituicoes-para-qualificacao-de-profissionais-de-nivel-superior-pci",
       "resumo": "Chamada da CAPES para autorizar turmas temporárias de mestrado (Minter) e doutorado (Dinter) em regiões com menor oferta de pós-graduação. A UNEMAT pode ser instituição receptora nos campi do interior, em parceria com um PPG promotor (nota 4 ou mais para Minter e 5 ou mais para Dinter), ou promotora com os próprios PPGs que tenham essa nota. Não traz recurso: a avaliação é só de mérito acadêmico.",
-      "data_atualizacao": "2026-12-14",
+      "data_atualizacao": "2026-12-17",
       "bloco": "varredura_2026-12-04_1800",
       "fluxo_continuo": false,
       "valor_por_proposta": {
@@ -4695,16 +4701,16 @@
       "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878169_edital_24_2026___pci.pdf/@@display-file/file",
       "etapas": [
         {
-          "nome": "Cadastro de instituições na Plataforma Sucupira (até 18h de Brasília)",
-          "data": "2026-12-10"
-        },
-        {
-          "nome": "Submissão dos projetos (de 14/09 até 18h de Brasília)",
-          "data": "2026-12-17"
-        },
-        {
-          "nome": "Análise documental e de mérito (a partir de)",
+          "nome": "Cadastro de instituições na Plataforma Sucupira (até 18h de Brasília; prorrogado de 10/12/2026)",
           "data": "2027-01-11"
+        },
+        {
+          "nome": "Submissão dos projetos (de 14/09 até 18h de Brasília; prorrogado de 17/12/2026)",
+          "data": "2027-01-18"
+        },
+        {
+          "nome": "Análise documental e de mérito (a partir de; antes 11/01/2027)",
+          "data": "2027-01-25"
         },
         {
           "nome": "Divulgação dos resultados (a partir de)",
@@ -4720,8 +4726,8 @@
         }
       ],
       "verificado_em": "2026-12-17",
-      "prorrogado": false,
-      "prazo_original": null
+      "prorrogado": true,
+      "prazo_original": "2026-12-17T18:00:00-03:00"
     },
     {
       "id": "tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026",
@@ -6179,13 +6185,13 @@
       ],
       "valor_texto": "não informado no edital",
       "prazo": "2026-12-31",
-      "prazo_texto": "31/12/2026: fim do recebimento de propostas voluntárias, de emenda parlamentar e de proponente específico (janela aberta em 14/12/2026), conforme a API pública do Transferegov. Reconferido em 16/12/2026 (09h, horário de Cuiabá): a API pública do Transferegov (dados atualizados em 16/12/2026 06h32) mostra o programa 57014 como CADASTRADO, sem data de disponibilização, com apenas 2 registros, ambos de UF PE e natureza 'Administração Pública Municipal'; a consulta com UF MT não retorna registro. Em 15/12 (21h) o programa estava DISPONIBILIZADO para administração pública estadual, inclusive em MT. As janelas de recebimento continuam de 14/12 a 31/12/2026. A abertura para a UNEMAT deixou de estar confirmada; segue a confirmar. Reconferido em 16/12/2026 (12h, horário de Cuiabá): a API pública do Transferegov segue mostrando o programa 57014 como CADASTRADO, com apenas 2 registros, ambos de UF PE e natureza 'Administração Pública Municipal'; a consulta com UF MT não retorna registro. Não há programa novo a partir do 57016. Segue a confirmar.",
-      "elegibilidade": "Programa disponibilizado em 14/12/2026, modalidade contrato de repasse, sem chamamento. Em MT, a natureza jurídica aceita é 'Administração Pública Estadual ou do Distrito Federal', que é a natureza cadastrada da Fundação Universidade do Estado de Mato Grosso no Transferegov. Aceita proposta voluntária, de emenda parlamentar e de proponente específico. O objeto é infraestrutura pública para feiras e exposições, rodadas de negócios, comercialização, capacitações, mostras de artesanato, economia criativa e inovação, e ações de apoio ao empreendedorismo. A aderência de um projeto da UNEMAT depende de o espaço proposto ter esse uso predominante: a confirmar. Em 16/12/2026 (09h) o programa aparece como CADASTRADO e só com registros de administração pública municipal de PE; a disponibilidade para administração pública estadual em MT precisa ser confirmada no Transferegov.",
+      "prazo_texto": "31/12/2026: fim do recebimento de propostas voluntárias, de emenda parlamentar e de proponente específico (janela aberta em 14/12/2026), conforme a API pública do Transferegov. Reconferido em 16/12/2026 (09h, horário de Cuiabá): a API pública do Transferegov (dados atualizados em 16/12/2026 06h32) mostra o programa 57014 como CADASTRADO, sem data de disponibilização, com apenas 2 registros, ambos de UF PE e natureza 'Administração Pública Municipal'; a consulta com UF MT não retorna registro. Em 15/12 (21h) o programa estava DISPONIBILIZADO para administração pública estadual, inclusive em MT. As janelas de recebimento continuam de 14/12 a 31/12/2026. A abertura para a UNEMAT deixou de estar confirmada; segue a confirmar. Reconferido em 16/12/2026 (12h, horário de Cuiabá): a API pública do Transferegov segue mostrando o programa 57014 como CADASTRADO, com apenas 2 registros, ambos de UF PE e natureza 'Administração Pública Municipal'; a consulta com UF MT não retorna registro. Não há programa novo a partir do 57016. Segue a confirmar. Reconferido em 17/12/2026 (09h, horário de Cuiabá): a API pública do Transferegov mostra o programa 57014 como INATIVO (data de disponibilização 16/12/2026), com 2 registros, ambos de UF PE e agora de natureza 'Administração Pública Estadual ou do Distrito Federal'; a consulta com UF MT não retorna registro, e o programa não aparece entre os DISPONIBILIZADOS de 2026 para MT. As janelas de recebimento seguem de 14/12 a 31/12/2026. Segue a confirmar; se continuar INATIVO, deve ser tratado como encerrado.",
+      "elegibilidade": "Programa disponibilizado em 14/12/2026, modalidade contrato de repasse, sem chamamento. Em MT, a natureza jurídica aceita é 'Administração Pública Estadual ou do Distrito Federal', que é a natureza cadastrada da Fundação Universidade do Estado de Mato Grosso no Transferegov. Aceita proposta voluntária, de emenda parlamentar e de proponente específico. O objeto é infraestrutura pública para feiras e exposições, rodadas de negócios, comercialização, capacitações, mostras de artesanato, economia criativa e inovação, e ações de apoio ao empreendedorismo. A aderência de um projeto da UNEMAT depende de o espaço proposto ter esse uso predominante: a confirmar. Em 16/12/2026 (09h) o programa aparece como CADASTRADO e só com registros de administração pública municipal de PE; a disponibilidade para administração pública estadual em MT precisa ser confirmada no Transferegov. Em 17/12/2026 (09h) o programa aparece como INATIVO na API pública, ainda só com registros de PE; a disponibilidade para a UNEMAT não está confirmada.",
       "prioridade": "Média",
       "status_verificacao": "a_confirmar",
       "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=57014",
       "resumo": "Programa do Ministério do Empreendedorismo para implantar, ampliar, reformar ou modernizar infraestruturas públicas usadas em feiras, capacitações, economia criativa, inovação e empreendedorismo. Aceita proposta voluntária de administração pública estadual em MT até 31/12/2026. Ainda não está no radar.",
-      "data_atualizacao": "2026-12-16",
+      "data_atualizacao": "2026-12-17",
       "bloco": "varredura_2026-12-15_2100",
       "fluxo_continuo": false,
       "valor_por_proposta": {
@@ -6660,7 +6666,7 @@
           "data": "2027-09-01"
         }
       ],
-      "verificado_em": "2026-12-16",
+      "verificado_em": "2026-12-17",
       "prorrogado": false,
       "prazo_original": null
     }
