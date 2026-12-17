@@ -465,7 +465,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -485,7 +485,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-1@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -508,7 +508,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-2@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -531,7 +531,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-3@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -554,7 +554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-4@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -577,7 +577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -600,7 +600,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unema
  t.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -624,7 +624,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unema
  t.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -649,7 +649,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
@@ -672,7 +672,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-1@nicap.u
  nemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
@@ -696,7 +696,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-2@nicap.u
  nemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
@@ -721,7 +721,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -744,7 +744,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-1@nicap.unemat.
  br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -770,7 +770,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-2@nicap.unemat.
  br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade

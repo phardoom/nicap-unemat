@@ -680,7 +680,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
@@ -703,7 +703,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-1@nicap.u
  nemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
@@ -727,7 +727,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-2@nicap.u
  nemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
