@@ -416,15 +416,16 @@ FICHAS: dict[str, dict[str, Any]] = {
         "proponente_unemat": "Como receptora: coordenador(a) da UNEMAT (docente, pesquisador ou pós-doutor vinculado) e anuência institucional, com a proposta submetida pelo PPG promotor parceiro. Como promotora: coordenação de PPG da UNEMAT com nota mínima 4 (Minter) ou 5 (Dinter), com homologação da Pró-Reitoria de Pesquisa e Pós-Graduação (PRPPG).",
         "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878169_edital_24_2026___pci.pdf/@@display-file/file",
         "etapas": et(
-            ("Cadastro de instituições na Plataforma Sucupira (até 18h de Brasília)", "2026-12-10"),
-            ("Submissão dos projetos (de 14/09 até 18h de Brasília)", "2026-12-17"),
-            ("Análise documental e de mérito (a partir de)", "2027-01-11"),
+            ("Cadastro de instituições na Plataforma Sucupira (até 18h de Brasília; prorrogado de 10/12/2026)", "2027-01-11"),
+            ("Submissão dos projetos (de 14/09 até 18h de Brasília; prorrogado de 17/12/2026)", "2027-01-18"),
+            ("Análise documental e de mérito (a partir de; antes 11/01/2027)", "2027-01-25"),
             ("Divulgação dos resultados (a partir de)", "2027-05-03"),
             ("Interposição de recursos (20 dias após o resultado)", None),
             ("Prazo para início da turma (24 meses após o resultado)", None),
         ),
-        "prorrogado": False,
-        "prazo_original": None,
+        "prorrogado": True,
+        "prazo_original": "2026-12-17T18:00:00-03:00",
+        "prazo": "2027-01-18T18:00:00-03:00",
     },
     "serrapilheira-chamada-10-2026-ciencia": {
         "valor_por_proposta": vp(

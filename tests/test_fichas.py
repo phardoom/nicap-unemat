@@ -120,7 +120,9 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(pdi["valor_por_proposta"]["texto"], NI)
         self.assertEqual(pdi["contrapartida"]["status"], "não informado")
         pci = por_id["capes-24-2026-pci-minter-dinter"]
-        self.assertEqual(pci["prazo"], "2026-12-17T18:00:00-03:00")
+        self.assertEqual(pci["prazo"], "2027-01-18T18:00:00-03:00")
+        self.assertTrue(pci["prorrogado"])
+        self.assertEqual(pci["prazo_original"], "2026-12-17T18:00:00-03:00")
         self.assertEqual(pci["status_verificacao"], "verificado")
         self.assertEqual(pci["grupos_fonte"], ["Agências de fomento", "Governo Federal"])
         self.assertIn("pci", pci["link_edital_pdf"])

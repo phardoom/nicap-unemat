@@ -819,8 +819,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter@nicap.unemat.br
 DTSTAMP:20261217T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
  ituições (PCI): turmas de Minter e Dinter
 DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (a aprovação não i
@@ -839,69 +839,71 @@ END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-1@nicap.unemat.br
 DTSTAMP:20261217T120000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
  ituições (PCI): turmas de Minter e Dinter — Cadastro de instituições
-  na Plataforma Sucupira (até 18h de Brasília)
+  na Plataforma Sucupira (até 18h de Brasília\; prorrogado de 10/12/2026)
 DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (a aprovação não i
  mplica apoio orçamentário para implantação\, item 6.1 do edital)\nEdit
  al: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_287
  8169_edital_24_2026___pci.pdf/@@display-file/file\nEtapa: Cadastro de inst
- ituições na Plataforma Sucupira (até 18h de Brasília)
+ ituições na Plataforma Sucupira (até 18h de Brasília\; prorrogado de 1
+ 0/12/2026)
 URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878
  169_edital_24_2026___pci.pdf/@@display-file/file
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CAPES Edital 24/2026 — Projetos de Cooperaç
  ão entre Instituições (PCI): turmas de Minter e Dinter — Cadastro de 
- instituições na Plataforma Sucupira (até 18h de Brasília)
+ instituições na Plataforma Sucupira (até 18h de Brasília\; prorrogado 
+ de 10/12/2026)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-2@nicap.unemat.br
 DTSTAMP:20261217T120000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
  ituições (PCI): turmas de Minter e Dinter — Submissão dos projetos (d
- e 14/09 até 18h de Brasília)
+ e 14/09 até 18h de Brasília\; prorrogado de 17/12/2026)
 DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (a aprovação não i
  mplica apoio orçamentário para implantação\, item 6.1 do edital)\nEdit
  al: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_287
  8169_edital_24_2026___pci.pdf/@@display-file/file\nEtapa: Submissão dos p
- rojetos (de 14/09 até 18h de Brasília)
+ rojetos (de 14/09 até 18h de Brasília\; prorrogado de 17/12/2026)
 URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878
  169_edital_24_2026___pci.pdf/@@display-file/file
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CAPES Edital 24/2026 — Projetos de Cooperaç
  ão entre Instituições (PCI): turmas de Minter e Dinter — Submissão d
- os projetos (de 14/09 até 18h de Brasília)
+ os projetos (de 14/09 até 18h de Brasília\; prorrogado de 17/12/2026)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-3@nicap.unemat.br
 DTSTAMP:20261217T120000Z
-DTSTART;VALUE=DATE:20270111
-DTEND;VALUE=DATE:20270112
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
  ituições (PCI): turmas de Minter e Dinter — Análise documental e de m
- érito (a partir de)
+ érito (a partir de\; antes 11/01/2027)
 DESCRIPTION:Órgão: CAPES\nValor: Sem recurso direto (a aprovação não i
  mplica apoio orçamentário para implantação\, item 6.1 do edital)\nEdit
  al: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_287
  8169_edital_24_2026___pci.pdf/@@display-file/file\nEtapa: Análise documen
- tal e de mérito (a partir de)
+ tal e de mérito (a partir de\; antes 11/01/2027)
 URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2878
  169_edital_24_2026___pci.pdf/@@display-file/file
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CAPES Edital 24/2026 — Projetos de Cooperaç
  ão entre Instituições (PCI): turmas de Minter e Dinter — Análise doc
- umental e de mérito (a partir de)
+ umental e de mérito (a partir de\; antes 11/01/2027)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

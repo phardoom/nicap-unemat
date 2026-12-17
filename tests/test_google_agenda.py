@@ -209,7 +209,7 @@ class TestRadarReal(unittest.TestCase):
         self.assertIsNotNone(url)
         q = _qs(url)
         self.assertEqual(q["action"], "TEMPLATE")
-        self.assertEqual(q["dates"], "20261217T170000/20261217T180000")
+        self.assertEqual(q["dates"], "20270118T170000/20270118T180000")
         self.assertIn(op["titulo"], q["text"])
 
     def test_fluxo_continuo_real_nao_gera_url(self):
