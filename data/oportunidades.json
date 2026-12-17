@@ -7,10 +7,10 @@
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 50,
-      "descartadas": 76,
+      "oportunidades": 49,
+      "descartadas": 77,
       "oportunidades_verificadas": 44,
-      "oportunidades_a_confirmar": 6,
+      "oportunidades_a_confirmar": 5,
       "segmentos": 16,
       "campus": 13,
       "grupos_fonte": 8,
@@ -42,7 +42,8 @@
         "varredura_2026-12-16_1500": 1,
         "varredura_2026-12-16_1800": 2,
         "varredura_2026-12-17_0600": 0,
-        "varredura_2026-12-17_0900": 0
+        "varredura_2026-12-17_0900": 0,
+        "varredura_2026-12-17_1200": 0
       },
       "portais_por_acesso": {
         "carregou": 139,
@@ -2680,6 +2681,10 @@
       {
         "data": "2026-12-17",
         "descricao": "Rodada das 09h de 17/12/2026 (lote 2): a CAPES prorrogou o Edital 24/2026 PCI: a página do PCI (modificada em 17/12/2026 09:29) publicou a Alteração do Edital nº 24/2026, que leva a submissão de 17/12/2026 para 18/01/2027, 18h de Brasília (17h em Cuiabá), o cadastro na Sucupira para 11/01/2027 e a análise para 25/01/2027; item mantido aberto, prorrogado=true. Nenhuma outra oportunidade vencida; Sicredi vence em 22/12/2026, Barra do Garças e MMA Salas Verdes em 23/12/2026. Reverificados os a_confirmar: IWT Challenge Fund Evidence Round 12 (prazo mantido em 15/02/2027, 23h59 GMT; elegibilidade da UNEMAT como líder segue a confirmar), TJMT Barra do Garças (DJE-MT até a Ed. 12320, de 16/12/2026, e notícias do TJMT sem data final, retificação ou prorrogação), Transferegov 56925 (DISPONIBILIZADO, janela até 31/12/2026, em MT só registro municipal), Transferegov 57014 (passou a INATIVO, só registros de PE; segue a confirmar) e Fundação Sicredi PRONON/PRONAS (comunicado de 09/12/2026 mantém até 22/12). Varridos os 30 portais do lote 2 e a API do Transferegov (580 programas de 2026 para MT; só o 57017 é novo, municipal). Nenhuma oportunidade nova elegível e nenhuma descartada nova."
+      },
+      {
+        "data": "2026-12-17",
+        "descricao": "Rodada das 12h de 17/12/2026 (lote 3): nenhuma oportunidade vencida; a mais próxima é a Fundação Sicredi PRONON/PRONAS, em 22/12/2026. O Transferegov 57014 (Ministério do Empreendedorismo) foi movido para as descartadas: a API pública do Transferegov, reconferida às 12h, segue mostrando o programa como INATIVO, com 2 registros, ambos de UF PE, e a consulta com UF MT não retorna registro; a rodada das 09h havia registrado que, se continuasse INATIVO, deveria ser tratado como encerrado. Reverificados os a_confirmar restantes (TJMT Barra do Garças, TJMT Rosário Oeste, Transferegov 56925, Fundação Sicredi e IWT Challenge Fund Evidence Round 12), sem mudança. Varridos os 30 portais do lote 3 e a API do Transferegov. Nenhuma oportunidade nova elegível."
       }
     ],
     "rodizio": {
@@ -2725,8 +2730,8 @@
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
         "data": "2026-12-17",
-        "hora": "09:00",
-        "lote": 2,
+        "hora": "12:00",
+        "lote": 3,
         "novas": 0
       }
     },
@@ -6136,86 +6141,6 @@
         }
       ],
       "verificado_em": "2026-12-15",
-      "prorrogado": false,
-      "prazo_original": null
-    },
-    {
-      "id": "transferegov-57014-memp-infraestrutura-empreendedorismo",
-      "titulo": "Transferegov 57014 — Ministério do Empreendedorismo: infraestrutura pública para feiras, capacitação, inovação e empreendedorismo",
-      "orgao": "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte via Transferegov",
-      "grupo_fonte": "Governo Federal",
-      "grupos_fonte": [
-        "Governo Federal",
-        "Recursos parlamentares"
-      ],
-      "orgao_vinculado": [
-        {
-          "nome": "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte",
-          "grupo": "Governo Federal"
-        }
-      ],
-      "segmentos": [
-        {
-          "numero": 5,
-          "nome": "Infraestrutura"
-        },
-        {
-          "numero": 6,
-          "nome": "Tecnologia e inovação"
-        },
-        {
-          "numero": 16,
-          "nome": "Desenvolvimento regional"
-        }
-      ],
-      "campus": [
-        "Cáceres",
-        "Sinop",
-        "Tangará da Serra",
-        "Alta Floresta",
-        "Nova Xavantina",
-        "Barra do Bugres",
-        "Colíder",
-        "Juara",
-        "Pontes e Lacerda",
-        "Alto Araguaia",
-        "Luciara",
-        "Diamantino",
-        "Nova Mutum"
-      ],
-      "valor_texto": "não informado no edital",
-      "prazo": "2026-12-31",
-      "prazo_texto": "31/12/2026: fim do recebimento de propostas voluntárias, de emenda parlamentar e de proponente específico (janela aberta em 14/12/2026), conforme a API pública do Transferegov. Reconferido em 16/12/2026 (09h, horário de Cuiabá): a API pública do Transferegov (dados atualizados em 16/12/2026 06h32) mostra o programa 57014 como CADASTRADO, sem data de disponibilização, com apenas 2 registros, ambos de UF PE e natureza 'Administração Pública Municipal'; a consulta com UF MT não retorna registro. Em 15/12 (21h) o programa estava DISPONIBILIZADO para administração pública estadual, inclusive em MT. As janelas de recebimento continuam de 14/12 a 31/12/2026. A abertura para a UNEMAT deixou de estar confirmada; segue a confirmar. Reconferido em 16/12/2026 (12h, horário de Cuiabá): a API pública do Transferegov segue mostrando o programa 57014 como CADASTRADO, com apenas 2 registros, ambos de UF PE e natureza 'Administração Pública Municipal'; a consulta com UF MT não retorna registro. Não há programa novo a partir do 57016. Segue a confirmar. Reconferido em 17/12/2026 (09h, horário de Cuiabá): a API pública do Transferegov mostra o programa 57014 como INATIVO (data de disponibilização 16/12/2026), com 2 registros, ambos de UF PE e agora de natureza 'Administração Pública Estadual ou do Distrito Federal'; a consulta com UF MT não retorna registro, e o programa não aparece entre os DISPONIBILIZADOS de 2026 para MT. As janelas de recebimento seguem de 14/12 a 31/12/2026. Segue a confirmar; se continuar INATIVO, deve ser tratado como encerrado.",
-      "elegibilidade": "Programa disponibilizado em 14/12/2026, modalidade contrato de repasse, sem chamamento. Em MT, a natureza jurídica aceita é 'Administração Pública Estadual ou do Distrito Federal', que é a natureza cadastrada da Fundação Universidade do Estado de Mato Grosso no Transferegov. Aceita proposta voluntária, de emenda parlamentar e de proponente específico. O objeto é infraestrutura pública para feiras e exposições, rodadas de negócios, comercialização, capacitações, mostras de artesanato, economia criativa e inovação, e ações de apoio ao empreendedorismo. A aderência de um projeto da UNEMAT depende de o espaço proposto ter esse uso predominante: a confirmar. Em 16/12/2026 (09h) o programa aparece como CADASTRADO e só com registros de administração pública municipal de PE; a disponibilidade para administração pública estadual em MT precisa ser confirmada no Transferegov. Em 17/12/2026 (09h) o programa aparece como INATIVO na API pública, ainda só com registros de PE; a disponibilidade para a UNEMAT não está confirmada.",
-      "prioridade": "Média",
-      "status_verificacao": "a_confirmar",
-      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=57014",
-      "resumo": "Programa do Ministério do Empreendedorismo para implantar, ampliar, reformar ou modernizar infraestruturas públicas usadas em feiras, capacitações, economia criativa, inovação e empreendedorismo. Aceita proposta voluntária de administração pública estadual em MT até 31/12/2026. Ainda não está no radar.",
-      "data_atualizacao": "2026-12-17",
-      "bloco": "varredura_2026-12-15_2100",
-      "fluxo_continuo": false,
-      "valor_por_proposta": {
-        "texto": "não informado no edital",
-        "numero": null,
-        "moeda": null
-      },
-      "contrapartida": {
-        "status": "não informado",
-        "detalhe": "não informado no edital"
-      },
-      "proponente_unemat": "A UNEMAT, como administração pública estadual, pode cadastrar proposta voluntária ou por emenda parlamentar, se o objeto se enquadrar no uso previsto para a infraestrutura.",
-      "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=57014",
-      "etapas": [
-        {
-          "nome": "Início do recebimento de propostas",
-          "data": "2026-12-14"
-        },
-        {
-          "nome": "Fim do recebimento de propostas (voluntárias, emenda e proponente específico)",
-          "data": "2026-12-31"
-        }
-      ],
-      "verificado_em": "2026-12-17",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -10082,6 +10007,87 @@
       "prorrogado": false,
       "prazo_original": null,
       "motivo_descarte": "Inelegível: não são aceitas propostas de órgãos e organizações governamentais; a UNEMAT não é elegível."
+    },
+    {
+      "id": "transferegov-57014-memp-infraestrutura-empreendedorismo",
+      "titulo": "Transferegov 57014 — Ministério do Empreendedorismo: infraestrutura pública para feiras, capacitação, inovação e empreendedorismo",
+      "orgao": "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte via Transferegov",
+      "grupo_fonte": "Governo Federal",
+      "grupos_fonte": [
+        "Governo Federal",
+        "Recursos parlamentares"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério do Empreendedorismo, da Microempresa e da Empresa de Pequeno Porte",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 5,
+          "nome": "Infraestrutura"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2026-12-31",
+      "prazo_texto": "31/12/2026: fim do recebimento de propostas voluntárias, de emenda parlamentar e de proponente específico (janela aberta em 14/12/2026), conforme a API pública do Transferegov. Reconferido em 16/12/2026 (09h, horário de Cuiabá): a API pública do Transferegov (dados atualizados em 16/12/2026 06h32) mostra o programa 57014 como CADASTRADO, sem data de disponibilização, com apenas 2 registros, ambos de UF PE e natureza 'Administração Pública Municipal'; a consulta com UF MT não retorna registro. Em 15/12 (21h) o programa estava DISPONIBILIZADO para administração pública estadual, inclusive em MT. As janelas de recebimento continuam de 14/12 a 31/12/2026. A abertura para a UNEMAT deixou de estar confirmada; segue a confirmar. Reconferido em 16/12/2026 (12h, horário de Cuiabá): a API pública do Transferegov segue mostrando o programa 57014 como CADASTRADO, com apenas 2 registros, ambos de UF PE e natureza 'Administração Pública Municipal'; a consulta com UF MT não retorna registro. Não há programa novo a partir do 57016. Segue a confirmar. Reconferido em 17/12/2026 (09h, horário de Cuiabá): a API pública do Transferegov mostra o programa 57014 como INATIVO (data de disponibilização 16/12/2026), com 2 registros, ambos de UF PE e agora de natureza 'Administração Pública Estadual ou do Distrito Federal'; a consulta com UF MT não retorna registro, e o programa não aparece entre os DISPONIBILIZADOS de 2026 para MT. As janelas de recebimento seguem de 14/12 a 31/12/2026. Segue a confirmar; se continuar INATIVO, deve ser tratado como encerrado.",
+      "elegibilidade": "Programa disponibilizado em 14/12/2026, modalidade contrato de repasse, sem chamamento. Em MT, a natureza jurídica aceita é 'Administração Pública Estadual ou do Distrito Federal', que é a natureza cadastrada da Fundação Universidade do Estado de Mato Grosso no Transferegov. Aceita proposta voluntária, de emenda parlamentar e de proponente específico. O objeto é infraestrutura pública para feiras e exposições, rodadas de negócios, comercialização, capacitações, mostras de artesanato, economia criativa e inovação, e ações de apoio ao empreendedorismo. A aderência de um projeto da UNEMAT depende de o espaço proposto ter esse uso predominante: a confirmar. Em 16/12/2026 (09h) o programa aparece como CADASTRADO e só com registros de administração pública municipal de PE; a disponibilidade para administração pública estadual em MT precisa ser confirmada no Transferegov. Em 17/12/2026 (09h) o programa aparece como INATIVO na API pública, ainda só com registros de PE; a disponibilidade para a UNEMAT não está confirmada.",
+      "prioridade": "Média",
+      "status_verificacao": "a_confirmar",
+      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=57014",
+      "resumo": "Programa do Ministério do Empreendedorismo para implantar, ampliar, reformar ou modernizar infraestruturas públicas usadas em feiras, capacitações, economia criativa, inovação e empreendedorismo. Aceita proposta voluntária de administração pública estadual em MT até 31/12/2026. Ainda não está no radar.",
+      "data_atualizacao": "2026-12-17",
+      "bloco": "varredura_2026-12-15_2100",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "A UNEMAT, como administração pública estadual, pode cadastrar proposta voluntária ou por emenda parlamentar, se o objeto se enquadrar no uso previsto para a infraestrutura.",
+      "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=57014",
+      "etapas": [
+        {
+          "nome": "Início do recebimento de propostas",
+          "data": "2026-12-14"
+        },
+        {
+          "nome": "Fim do recebimento de propostas (voluntárias, emenda e proponente específico)",
+          "data": "2026-12-31"
+        }
+      ],
+      "verificado_em": "2026-12-17",
+      "prorrogado": false,
+      "prazo_original": null,
+      "motivo_descarte": "Programa INATIVO na API pública do Transferegov, reconferido em 17/12/2026 (12h, horário de Cuiabá): os 2 registros do programa 57014 estão INATIVO, ambos de UF PE (Administração Pública Estadual ou do Distrito Federal), e a consulta com UF MT não retorna registro. Em 15/12/2026 o programa estava DISPONIBILIZADO para administração pública estadual em MT. A rodada de 17/12/2026 (09h) registrou que, se continuasse INATIVO, deveria ser tratado como encerrado. As janelas de recebimento iam até 31/12/2026."
     }
   ]
 }
