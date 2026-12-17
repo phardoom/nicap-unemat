@@ -973,7 +973,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -993,7 +993,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-1@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1016,7 +1016,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-2@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1039,7 +1039,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-3@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1062,7 +1062,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-4@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1085,7 +1085,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -1108,7 +1108,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unema
  t.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -1132,7 +1132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unema
  t.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -1497,7 +1497,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1517,7 +1517,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-1@nicap.unemat.b
  r
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1540,7 +1540,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-2@nicap.unemat.b
  r
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1965,7 +1965,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo@nicap.unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
@@ -1988,7 +1988,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-1@nicap.u
  nemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
@@ -2012,7 +2012,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-57014-memp-infraestrutura-empreendedorismo-etapa-2@nicap.u
  nemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 57014 — Ministério do Empreendedorismo: infr
@@ -2454,7 +2454,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas@nicap.unemat.
  br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen
@@ -2475,7 +2475,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas-etapa-1@nicap
  .unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen
@@ -2499,7 +2499,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas-etapa-2@nicap
  .unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen
@@ -2523,7 +2523,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas-etapa-3@nicap
  .unemat.br
-DTSTAMP:20261216T120000Z
+DTSTAMP:20261217T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen

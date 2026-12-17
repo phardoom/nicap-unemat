@@ -232,6 +232,10 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("SEDEC", por_nome)
         self.assertIn("SETASC", por_nome)
         self.assertIn("editais/2026", por_nome["Ministério das Mulheres — editais"]["url"])
+        self.assertEqual(
+            por_nome["AUF — Agence universitaire de la Francophonie"]["url"],
+            "https://www.auf.org/appels-a-propositions/",
+        )
 
     def test_credito_rodape_e_brasao(self):
         credito = "Desenvolvido por Me. Raphael Monteiro Pires - Agente Universitário"

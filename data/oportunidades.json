@@ -2,7 +2,7 @@
   "metadados": {
     "titulo": "Radar de financiamento externo da UNEMAT",
     "orgao_proponente": "NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT",
-    "data_referencia": "2026-12-16",
+    "data_referencia": "2026-12-17",
     "fuso_usuario": "America/Cuiaba",
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
@@ -40,12 +40,13 @@
         "varredura_2026-12-16_0900": 2,
         "varredura_2026-12-16_1200": 0,
         "varredura_2026-12-16_1500": 1,
-        "varredura_2026-12-16_1800": 2
+        "varredura_2026-12-16_1800": 2,
+        "varredura_2026-12-17_0600": 0
       },
       "portais_por_acesso": {
-        "carregou": 137,
-        "parcial": 36,
-        "nao_carregou": 4
+        "carregou": 139,
+        "parcial": 35,
+        "nao_carregou": 3
       },
       "portais_por_lote": {
         "1": 30,
@@ -2051,8 +2052,8 @@
         "nome": "IOMAT — Diário Oficial de Mato Grosso",
         "prioridade": "Alta",
         "url": "https://iomat.mt.gov.br/",
-        "acesso": "parcial",
-        "observacao": "Em 16/12 (06h): só a página institucional carrega; o download da última edição devolve HTML, e o diário não foi pesquisado.",
+        "acesso": "carregou",
+        "observacao": "Em 17/12 (06h): a página institucional carrega; pela lista pública de edições do portal, os PDFs das edições foram baixados e pesquisados: nº 29.378, de 16/12/2026 (e sua edição extra), e nº 29.379, de 17/12/2026. Aparecem o Edital de Chamamento Público nº 37/2026/SECEL/MT (Ação Hip-Hop, já em descartadas) e o Edital Complementar que retifica o cronograma da Bolsa Cultural 05/2026 MT Criativo de Intercâmbio (já em descartadas). Nenhum edital novo elegível para a UNEMAT.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2124,8 +2125,8 @@
         "nome": "Ministério da Igualdade Racial — editais",
         "prioridade": "Alta",
         "url": "https://www.gov.br/igualdaderacial/pt-br/assuntos/editais",
-        "acesso": "parcial",
-        "observacao": "Em 16/12 (06h): carregou só o cabeçalho; sem lista de editais fora do navegador.",
+        "acesso": "carregou",
+        "observacao": "Em 17/12 (06h): a página de editais (modificada em 16/12/2026) agora só aponta para as subpáginas de editais de educação, de fomento e de processos seletivos. Lida a de fomento (modificada em 16/12/2026 17:27): no topo, a Chamada CNPq/MIR 23/2026 (Lélia Gonzalez, até 01/03/2027), já no radar; os demais editais são de 2023 a 2025. Na de educação, o Edital 6/2026 Kala-Tukula seleciona lideranças individuais. Sem chamada nova.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2305,9 +2306,9 @@
       {
         "nome": "AUF — Agence universitaire de la Francophonie",
         "prioridade": "Baixa",
-        "url": "https://www.auf.org/nouvelles/appels-a-candidatures/",
-        "acesso": "nao_carregou",
-        "observacao": "Em 16/12 (06h): a página devolveu 403 (verificação anti-robô) ao curl; não lida.",
+        "url": "https://www.auf.org/appels-a-propositions/",
+        "acesso": "parcial",
+        "observacao": "Em 17/12 (06h): a URL monitorada (/nouvelles/appels-a-candidatures/) devolve 403 ao curl e, com navegador headless, a página \"404 - Page non trouvée\"; a AUF passou a listar os chamados em https://www.auf.org/appels-a-propositions/ (URL corrigida), lida com navegador headless (lido em francês). Há 4 chamados abertos: competição Femme Francophone Entrepreneure (AUF Moyen-Orient, até 10/01/2027), chamada de capítulos para livro sobre IA na educação (WDEA/AUF, até 18/01/2027), Défi découvrabilité (AUF Afrique du Nord, até 01/02/2027) e manifestação de interesse PIMEF para rede de empresas (até 15/03/2027). Nenhum é fomento elegível para a UNEMAT.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "fr",
         "bloco": "t37u",
@@ -2528,7 +2529,8 @@
       "Rodada das 18h de 16/12/2026 (lote 5 e portais de prioridade 'Muito alta'): FAPEMAT e SEDEC falharam na 1ª tentativa do curl (conexão interrompida) e carregaram na 2ª; Prosas e FomentaBR seguem sem lista de editais fora do navegador; Funding & Tenders da UE só entrega a casca em JavaScript; TJMT notícias lido pela API pública do CMS. Fundo Casa Socioambiental carregou (HTTP 200), antes registrado como não carregado.",
       "TJMT Rosário Oeste (Edital 08/2026-DF, DJE Ed. 12317, disponibilizado em 11/12/2026): 30 dias úteis a partir do primeiro dia útil seguinte à publicação, sem data-calendário; a estimativa de 27/01/2027 do NICAP segue a confirmar.",
       "IWT Challenge Fund Evidence Round 12: o guia diz que governos estrangeiros e suas agências não podem liderar, mas podem ser parceiros, sem tratar de universidades públicas; a elegibilidade da UNEMAT como líder segue a confirmar.",
-      "Rodada das 21h de 16/12/2026 (lote 6): PNUD Brasil devolveu 403 ao curl e foi lido com navegador headless; Prosas segue sem lista de editais fora do navegador (também com navegador headless); SIGFAPEMAT só mostra a tela de login e a página de editais da FAPEMAT carrega sem lista no HTML; IPHAN lista os editais por script (lido com navegador headless). A rodada das 18h de 16/12/2026 está registrada em rodizio.ultima_rodada, mas não tem entrada em metadados.rodadas."
+      "Rodada das 21h de 16/12/2026 (lote 6): PNUD Brasil devolveu 403 ao curl e foi lido com navegador headless; Prosas segue sem lista de editais fora do navegador (também com navegador headless); SIGFAPEMAT só mostra a tela de login e a página de editais da FAPEMAT carrega sem lista no HTML; IPHAN lista os editais por script (lido com navegador headless). A rodada das 18h de 16/12/2026 está registrada em rodizio.ultima_rodada, mas não tem entrada em metadados.rodadas.",
+      "Rodada das 06h de 17/12/2026 (lote 1): a URL monitorada da AUF (/nouvelles/appels-a-candidatures/) devolve 403 ao curl e página 404 no navegador headless; corrigida para https://www.auf.org/appels-a-propositions/, lida com navegador headless. SEMA-MT (editais e home) segue sem conexão ao curl; o site do Programa REM MT carregou. DOU só com a página inicial. Prosas e FomentaBR seguem sem lista de editais fora do navegador; a lista de oportunidades da Finep só renderiza no navegador (headless mostrou 495 oportunidades, em maioria produtos de crédito). IOMAT: as edições em PDF foram baixadas pela lista pública de edições do portal e pesquisadas. SIGFAPEMAT só mostra login; a lista de abertos foi lida na página de categoria 'Abertos' da FAPEMAT. TJMT notícias lido pela API pública do CMS."
     ],
     "blocos_tematicos": [
       {
@@ -2668,6 +2670,10 @@
       {
         "data": "2026-12-16",
         "descricao": "Rodada das 21h de 16/12/2026 (lote 6): CAPES 24/2026 PCI mantém 17/12/2026, 18h de Brasília (página do PCI, modificada em 14/12/2026 15:05, edital e Anexo I do cronograma idênticos aos das rodadas anteriores; sem retificação); nenhuma oportunidade vencida. Reverificados os cinco a_confirmar mais antigos: TJMT Barra do Garças e TJMT Rosário Oeste (DJE-MT segue até a Ed. 12320, de 16/12/2026, e as notícias do TJMT não trazem data final, retificação ou prorrogação), Transferegov 56925 (DISPONIBILIZADO, janela até 31/12/2026, em MT só registro municipal), Transferegov 57014 (segue CADASTRADO, só registros municipais de PE) e Fundação Sicredi PRONON/PRONAS (comunicado de 09/12/2026 mantém até 22/12); todos seguem a confirmar, sem mudança de conteúdo. Varridos os 29 portais do lote 6: nenhuma oportunidade nova elegível e nenhuma descartada nova. Na RNP, LibrasNET e a Seleção de Bolsistas PCI/CNPq passaram de editais abertos para anteriores."
+      },
+      {
+        "data": "2026-12-17",
+        "descricao": "Rodada das 06h de 17/12/2026 (lote 1): CAPES 24/2026 PCI mantém 17/12/2026, 18h de Brasília (página do PCI, modificada em 14/12/2026 15:05, edital e Anexo I do cronograma idênticos aos da rodada das 21h de 16/12; sem retificação); nenhuma oportunidade vencida. Reverificados os cinco a_confirmar mais antigos: TJMT Barra do Garças e TJMT Rosário Oeste (DJE-MT segue até a Ed. 12320, de 16/12/2026, e as notícias do TJMT de novembro e dezembro não trazem data final, retificação ou prorrogação), Transferegov 56925 (DISPONIBILIZADO, janela até 31/12/2026, em MT só registro municipal), Transferegov 57014 (segue CADASTRADO, só registros municipais de PE) e Fundação Sicredi PRONON/PRONAS (comunicado de 09/12/2026 mantém até 22/12); todos seguem a confirmar, sem mudança de conteúdo. Varridos os 30 portais do lote 1, os 14 de prioridade Muito alta, o núcleo do Governo de MT, o IOMAT (edições de 16 e 17/12) e a API do Transferegov (579 programas de 2026 para MT, mesmos ids da rodada anterior). Nenhuma oportunidade nova elegível e nenhuma descartada nova. Corrigida a URL da AUF."
       }
     ],
     "rodizio": {
@@ -2703,7 +2709,7 @@
       ],
       "fontes_muito_alta": 14,
       "nao_carregou_por_lote": {
-        "1": 1,
+        "1": 0,
         "2": 1,
         "3": 0,
         "4": 1,
@@ -2712,9 +2718,9 @@
       },
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
-        "data": "2026-12-16",
-        "hora": "21:00",
-        "lote": 6,
+        "data": "2026-12-17",
+        "hora": "06:00",
+        "lote": 1,
         "novas": 0
       }
     },
@@ -4713,7 +4719,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-16",
+      "verificado_em": "2026-12-17",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4792,7 +4798,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-16",
+      "verificado_em": "2026-12-17",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5675,7 +5681,7 @@
           "data": "2026-12-31"
         }
       ],
-      "verificado_em": "2026-12-16",
+      "verificado_em": "2026-12-17",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -6203,7 +6209,7 @@
           "data": "2026-12-31"
         }
       ],
-      "verificado_em": "2026-12-16",
+      "verificado_em": "2026-12-17",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -6494,7 +6500,7 @@
           "data": "2026-12-22"
         }
       ],
-      "verificado_em": "2026-12-16",
+      "verificado_em": "2026-12-17",
       "prorrogado": true,
       "prazo_original": "2026-09-30"
     },
@@ -6578,7 +6584,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-16",
+      "verificado_em": "2026-12-17",
       "prorrogado": false,
       "prazo_original": null
     },
