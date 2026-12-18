@@ -292,6 +292,14 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertIn("Inelegível", cern["motivo_descarte"])
         self.assertIn("individual", cern["motivo_descarte"].lower())
         self.assertNotIn("capes-30-2026-professores-cern", por_id)
+        finep_coop = next(
+            o
+            for o in self.dados["descartadas"]
+            if o["id"] == "finep-subvencao-cooperativas-reciclagem-2026"
+        )
+        self.assertIn("Inelegível", finep_coop["motivo_descarte"])
+        self.assertIn("fins lucrativos", finep_coop["motivo_descarte"])
+        self.assertNotIn("finep-subvencao-cooperativas-reciclagem-2026", por_id)
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:
