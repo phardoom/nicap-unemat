@@ -1518,7 +1518,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026@nicap.unemat.br
-DTSTAMP:20261218T120000Z
+DTSTAMP:20261219T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1538,7 +1538,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-1@nicap.unemat.b
  r
-DTSTAMP:20261218T120000Z
+DTSTAMP:20261219T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1561,7 +1561,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-2@nicap.unemat.b
  r
-DTSTAMP:20261218T120000Z
+DTSTAMP:20261219T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -2519,7 +2519,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas@nicap.unemat.
  br
-DTSTAMP:20261218T120000Z
+DTSTAMP:20261219T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen
@@ -2540,7 +2540,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas-etapa-1@nicap
  .unemat.br
-DTSTAMP:20261218T120000Z
+DTSTAMP:20261219T120000Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen
@@ -2564,7 +2564,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas-etapa-2@nicap
  .unemat.br
-DTSTAMP:20261218T120000Z
+DTSTAMP:20261219T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen
@@ -2588,7 +2588,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas-etapa-3@nicap
  .unemat.br
-DTSTAMP:20261218T120000Z
+DTSTAMP:20261219T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen
