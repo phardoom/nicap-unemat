@@ -1094,4 +1094,173 @@ DESCRIPTION:Lembrete: Prazo: Embrapii/MCTI — Chamada Pública Centro de C
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade)
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-1@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Lançamento da chamada no DOU e na página d
+ o CNPq
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Lançamento da chamada no DOU e na página do CNPq
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Lançamento da chamada no DOU 
+ e na página do CNPq
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-2@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Prazo para impugnação da chamada
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Prazo para impugnação da chamada
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Prazo para impugnação da cha
+ mada
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-3@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Data limite para submissão das propostas (2
+ 3h59 de Brasília)
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Data limite para submissão das propostas (23h59 de Bra
+ sília)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Data limite para submissão da
+ s propostas (23h59 de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-4@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Divulgação do resultado preliminar
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Divulgação do resultado preliminar
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Divulgação do resultado prel
+ iminar
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-5@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Prazo final para recurso administrativo
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Prazo final para recurso administrativo
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Prazo final para recurso admin
+ istrativo
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-6@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Divulgação da decisão final
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Divulgação da decisão final
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Divulgação da decisão final
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
 END:VCALENDAR

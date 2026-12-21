@@ -224,6 +224,23 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertFalse(move["prorrogado"])
         self.assertEqual(move["grupos_fonte"], ["Agências de fomento", "Governo Federal"])
         self.assertTrue(move["link_edital_pdf"].endswith("edital_2949935_site.pdf/@@display-file/file"))
+        russia = por_id["cnpq-iciste-40-2026-brasil-russia"]
+        self.assertEqual(russia["prazo"], "2027-02-15T23:59:00-03:00")
+        self.assertEqual(russia["status_verificacao"], "verificado")
+        self.assertFalse(russia["prorrogado"])
+        self.assertEqual(
+            russia["grupos_fonte"],
+            ["Agências de fomento", "Governo Federal", "Organismos internacionais"],
+        )
+        self.assertTrue(russia["link_edital_pdf"].endswith("ChamadaPblica4020262864695.pdf"))
+        self.assertEqual(russia["valor_por_proposta"]["numero"], 1400000)
+        juvam = por_id["tjmt-juvam-cuiaba-prestacoes-pecuniarias-01-2026"]
+        self.assertEqual(juvam["prazo"], "2027-01-29")
+        self.assertEqual(juvam["status_verificacao"], "verificado")
+        self.assertFalse(juvam["prorrogado"])
+        self.assertEqual(juvam["grupos_fonte"], ["Poder Judiciário e Ministério Público"])
+        self.assertTrue(juvam["link_oficial"].endswith("12323-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf"))
+        self.assertTrue(juvam["link_edital_pdf"].endswith("12295-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf"))
         self.assertNotIn("energisa-mt-cpp-001-2026", por_id)
         self.assertNotIn("fundo-ecos-56-2026-tremembe-ce", por_id)
         bndes = next(

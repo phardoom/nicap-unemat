@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -72,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-1@nicap.unemat.b
  r
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -95,7 +95,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-2@nicap.unemat.b
  r
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -112,6 +112,106 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
  ultura 2026 (contrato de repasse a entes públicos estaduais) — Fim da j
  anela de proponente específico
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-juvam-cuiaba-prestacoes-pecuniarias-01-2026@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambiente de Cuiab
+ á: reabertura do prazo de cadastramento de entidades para recursos de pre
+ stações pecuniárias (Edital Público nº 01/2026)
+DESCRIPTION:Órgão: TJMT\, Juizado Volante Ambiental (JUVAM) e Vara Especi
+ alizada do Meio Ambiente (VEMA) da Comarca de Cuiabá\nValor: não informa
+ do no edital\nEdital: https://hellsgate.tjmt.jus.br/dje/diarioOficial/docu
+ mento/12295-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf
+URL:https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12295-2026_CA
+ DERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambi
+ ente de Cuiabá: reabertura do prazo de cadastramento de entidades para re
+ cursos de prestações pecuniárias (Edital Público nº 01/2026)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-juvam-cuiaba-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unemat.b
+ r
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambiente de Cuiab
+ á: reabertura do prazo de cadastramento de entidades para recursos de pre
+ stações pecuniárias (Edital Público nº 01/2026) — Edital Público n
+ . 01/2026 disponibilizado no DJE-MT (Ed. 12295)
+DESCRIPTION:Órgão: TJMT\, Juizado Volante Ambiental (JUVAM) e Vara Especi
+ alizada do Meio Ambiente (VEMA) da Comarca de Cuiabá\nValor: não informa
+ do no edital\nEdital: https://hellsgate.tjmt.jus.br/dje/diarioOficial/docu
+ mento/12295-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf\nEtapa: Ed
+ ital Público n. 01/2026 disponibilizado no DJE-MT (Ed. 12295)
+URL:https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12295-2026_CA
+ DERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambi
+ ente de Cuiabá: reabertura do prazo de cadastramento de entidades para re
+ cursos de prestações pecuniárias (Edital Público nº 01/2026) — Edit
+ al Público n. 01/2026 disponibilizado no DJE-MT (Ed. 12295)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-juvam-cuiaba-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unemat.b
+ r
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambiente de Cuiab
+ á: reabertura do prazo de cadastramento de entidades para recursos de pre
+ stações pecuniárias (Edital Público nº 01/2026) — Edital de reabert
+ ura de prazo disponibilizado no DJE-MT (Ed. 12323)
+DESCRIPTION:Órgão: TJMT\, Juizado Volante Ambiental (JUVAM) e Vara Especi
+ alizada do Meio Ambiente (VEMA) da Comarca de Cuiabá\nValor: não informa
+ do no edital\nEdital: https://hellsgate.tjmt.jus.br/dje/diarioOficial/docu
+ mento/12295-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf\nEtapa: Ed
+ ital de reabertura de prazo disponibilizado no DJE-MT (Ed. 12323)
+URL:https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12295-2026_CA
+ DERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambi
+ ente de Cuiabá: reabertura do prazo de cadastramento de entidades para re
+ cursos de prestações pecuniárias (Edital Público nº 01/2026) — Edit
+ al de reabertura de prazo disponibilizado no DJE-MT (Ed. 12323)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tjmt-juvam-cuiaba-prestacoes-pecuniarias-01-2026-etapa-3@nicap.unemat.b
+ r
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambiente de Cuiab
+ á: reabertura do prazo de cadastramento de entidades para recursos de pre
+ stações pecuniárias (Edital Público nº 01/2026) — Fim do prazo de c
+ adastramento das entidades (inclusive)
+DESCRIPTION:Órgão: TJMT\, Juizado Volante Ambiental (JUVAM) e Vara Especi
+ alizada do Meio Ambiente (VEMA) da Comarca de Cuiabá\nValor: não informa
+ do no edital\nEdital: https://hellsgate.tjmt.jus.br/dje/diarioOficial/docu
+ mento/12295-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf\nEtapa: Fi
+ m do prazo de cadastramento das entidades (inclusive)
+URL:https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12295-2026_CA
+ DERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambi
+ ente de Cuiabá: reabertura do prazo de cadastramento de entidades para re
+ cursos de prestações pecuniárias (Edital Público nº 01/2026) — Fim 
+ do prazo de cadastramento das entidades (inclusive)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT

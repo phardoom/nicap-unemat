@@ -1087,7 +1087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -1110,7 +1110,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unema
  t.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -1134,7 +1134,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unema
  t.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -1159,7 +1159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1180,7 +1180,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-1@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1204,7 +1204,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-2@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1228,7 +1228,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-3@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1253,7 +1253,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-4@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1276,7 +1276,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-5@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1299,7 +1299,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-6@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1321,7 +1321,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mma-salas-verdes-chamada-01-2026-etapa-7@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Prazo: MMA — Projeto Salas Verdes\, Chamada 01/2026: criação de
@@ -1499,7 +1499,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1519,7 +1519,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-1@nicap.unemat.b
  r
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1542,7 +1542,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-2@nicap.unemat.b
  r
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -2384,7 +2384,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas@nicap.unemat.
  br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen
@@ -2405,7 +2405,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas-etapa-1@nicap
  .unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen
@@ -2429,7 +2429,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas-etapa-2@nicap
  .unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen
@@ -2453,7 +2453,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:fundacao-sicredi-projetos-incentivados-2026-pronon-pronas-etapa-3@nicap
  .unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Prazo: Fundação Sicredi — Edital de Seleção de Projetos Incen
@@ -2478,7 +2478,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
@@ -2499,7 +2499,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12-etapa-1@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
@@ -2522,7 +2522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12-etapa-2@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
@@ -2545,7 +2545,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12-etapa-4@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
@@ -2825,6 +2825,175 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
  s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África — Segu
  nda Chamada: inscrição das propostas (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade)
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-1@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Lançamento da chamada no DOU e na página d
+ o CNPq
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Lançamento da chamada no DOU e na página do CNPq
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Lançamento da chamada no DOU 
+ e na página do CNPq
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-2@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Prazo para impugnação da chamada
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Prazo para impugnação da chamada
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Prazo para impugnação da cha
+ mada
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-3@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Data limite para submissão das propostas (2
+ 3h59 de Brasília)
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Data limite para submissão das propostas (23h59 de Bra
+ sília)
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Data limite para submissão da
+ s propostas (23h59 de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-4@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Divulgação do resultado preliminar
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Divulgação do resultado preliminar
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Divulgação do resultado prel
+ iminar
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-5@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Prazo final para recurso administrativo
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Prazo final para recurso administrativo
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Prazo final para recurso admin
+ istrativo
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-iciste-40-2026-brasil-russia-etapa-6@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 — projetos c
+ onjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologias quânticas\
+ , clima e biodiversidade) — Divulgação da decisão final
+DESCRIPTION:Órgão: CNPq / MCTI\, em parceria com o ICISTE (Federação Ru
+ ssa)\nValor: Até R$ 1.400.000\,00 por proposta\, em bolsas e benefícios 
+ associados (até 3 projetos)\nEdital: https://www.gov.br/cnpq/pt-br/chamad
+ as/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262
+ 864695.pdf\nEtapa: Divulgação da decisão final
+URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
+ chamada-no-40-2026/ChamadaPblica4020262864695.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
+ — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
+ as quânticas\, clima e biodiversidade) — Divulgação da decisão final
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
