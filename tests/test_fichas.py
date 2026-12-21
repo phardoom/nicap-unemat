@@ -218,6 +218,12 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(seciteci["status_verificacao"], "a_confirmar")
         self.assertFalse(seciteci["prorrogado"])
         self.assertEqual(seciteci["grupos_fonte"], ["Governo Estadual"])
+        move = por_id["capes-31-2026-move-africa-projetos"]
+        self.assertEqual(move["prazo"], "2027-05-31T17:00:00-03:00")
+        self.assertEqual(move["status_verificacao"], "verificado")
+        self.assertFalse(move["prorrogado"])
+        self.assertEqual(move["grupos_fonte"], ["Agências de fomento", "Governo Federal"])
+        self.assertTrue(move["link_edital_pdf"].endswith("edital_2949935_site.pdf/@@display-file/file"))
         self.assertNotIn("energisa-mt-cpp-001-2026", por_id)
         self.assertNotIn("fundo-ecos-56-2026-tremembe-ce", por_id)
         bndes = next(

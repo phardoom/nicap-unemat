@@ -2611,4 +2611,266 @@ DESCRIPTION:Lembrete: Prazo: Fundação Sicredi — Edital de Seleção de
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:capes-31-2026-move-africa-projetos@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Prazo: CAPES — Programa CAPES Move Africa - Projetos\, Edital 31/
+ 2026: projetos conjuntos de pesquisa Brasil-África
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital (o edital infor
+ ma o total de até R$ 78.965.000\,00 para os 100 projetos\, a manutenção
+  de até R$ 10.000\,00 por ano por projeto e os valores das missões e bol
+ sas)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/
+ edital_2949935_site.pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 935_site.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
+ s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-31-2026-move-africa-projetos-etapa-1@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Prazo: CAPES — Programa CAPES Move Africa - Projetos\, Edital 31/
+ 2026: projetos conjuntos de pesquisa Brasil-África — Publicação da p
+ ágina do programa e do Edital 31/2026
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital (o edital infor
+ ma o total de até R$ 78.965.000\,00 para os 100 projetos\, a manutenção
+  de até R$ 10.000\,00 por ano por projeto e os valores das missões e bol
+ sas)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/
+ edital_2949935_site.pdf/@@display-file/file\nEtapa: Publicação da págin
+ a do programa e do Edital 31/2026
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 935_site.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
+ s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África — Publ
+ icação da página do programa e do Edital 31/2026
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-31-2026-move-africa-projetos-etapa-2@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Prazo: CAPES — Programa CAPES Move Africa - Projetos\, Edital 31/
+ 2026: projetos conjuntos de pesquisa Brasil-África — Primeira Chamada: 
+ cadastro de instituição no Sistema de Inscrições da CAPES (até)
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital (o edital infor
+ ma o total de até R$ 78.965.000\,00 para os 100 projetos\, a manutenção
+  de até R$ 10.000\,00 por ano por projeto e os valores das missões e bol
+ sas)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/
+ edital_2949935_site.pdf/@@display-file/file\nEtapa: Primeira Chamada: cada
+ stro de instituição no Sistema de Inscrições da CAPES (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 935_site.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
+ s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África — Prim
+ eira Chamada: cadastro de instituição no Sistema de Inscrições da CAPE
+ S (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-31-2026-move-africa-projetos-etapa-3@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Prazo: CAPES — Programa CAPES Move Africa - Projetos\, Edital 31/
+ 2026: projetos conjuntos de pesquisa Brasil-África — Primeira Chamada: 
+ dúvidas sobre o edital (até)
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital (o edital infor
+ ma o total de até R$ 78.965.000\,00 para os 100 projetos\, a manutenção
+  de até R$ 10.000\,00 por ano por projeto e os valores das missões e bol
+ sas)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/
+ edital_2949935_site.pdf/@@display-file/file\nEtapa: Primeira Chamada: dúv
+ idas sobre o edital (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 935_site.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
+ s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África — Prim
+ eira Chamada: dúvidas sobre o edital (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-31-2026-move-africa-projetos-etapa-4@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Prazo: CAPES — Programa CAPES Move Africa - Projetos\, Edital 31/
+ 2026: projetos conjuntos de pesquisa Brasil-África — Primeira Chamada: 
+ início das inscrições
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital (o edital infor
+ ma o total de até R$ 78.965.000\,00 para os 100 projetos\, a manutenção
+  de até R$ 10.000\,00 por ano por projeto e os valores das missões e bol
+ sas)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/
+ edital_2949935_site.pdf/@@display-file/file\nEtapa: Primeira Chamada: iní
+ cio das inscrições
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 935_site.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
+ s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África — Prim
+ eira Chamada: início das inscrições
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-31-2026-move-africa-projetos-etapa-5@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Prazo: CAPES — Programa CAPES Move Africa - Projetos\, Edital 31/
+ 2026: projetos conjuntos de pesquisa Brasil-África — Primeira Chamada: 
+ inscrição das propostas (17h de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital (o edital infor
+ ma o total de até R$ 78.965.000\,00 para os 100 projetos\, a manutenção
+  de até R$ 10.000\,00 por ano por projeto e os valores das missões e bol
+ sas)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/
+ edital_2949935_site.pdf/@@display-file/file\nEtapa: Primeira Chamada: insc
+ rição das propostas (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 935_site.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
+ s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África — Prim
+ eira Chamada: inscrição das propostas (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-31-2026-move-africa-projetos-etapa-6@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Prazo: CAPES — Programa CAPES Move Africa - Projetos\, Edital 31/
+ 2026: projetos conjuntos de pesquisa Brasil-África — Primeira Chamada: 
+ análise das propostas (até)
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital (o edital infor
+ ma o total de até R$ 78.965.000\,00 para os 100 projetos\, a manutenção
+  de até R$ 10.000\,00 por ano por projeto e os valores das missões e bol
+ sas)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/
+ edital_2949935_site.pdf/@@display-file/file\nEtapa: Primeira Chamada: aná
+ lise das propostas (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 935_site.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
+ s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África — Prim
+ eira Chamada: análise das propostas (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-31-2026-move-africa-projetos-etapa-7@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Prazo: CAPES — Programa CAPES Move Africa - Projetos\, Edital 31/
+ 2026: projetos conjuntos de pesquisa Brasil-África — Primeira Chamada: 
+ resultado preliminar (a partir de)
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital (o edital infor
+ ma o total de até R$ 78.965.000\,00 para os 100 projetos\, a manutenção
+  de até R$ 10.000\,00 por ano por projeto e os valores das missões e bol
+ sas)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/
+ edital_2949935_site.pdf/@@display-file/file\nEtapa: Primeira Chamada: resu
+ ltado preliminar (a partir de)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 935_site.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
+ s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África — Prim
+ eira Chamada: resultado preliminar (a partir de)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-31-2026-move-africa-projetos-etapa-8@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Prazo: CAPES — Programa CAPES Move Africa - Projetos\, Edital 31/
+ 2026: projetos conjuntos de pesquisa Brasil-África — Primeira Chamada: 
+ resultado final (a partir de)
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital (o edital infor
+ ma o total de até R$ 78.965.000\,00 para os 100 projetos\, a manutenção
+  de até R$ 10.000\,00 por ano por projeto e os valores das missões e bol
+ sas)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/
+ edital_2949935_site.pdf/@@display-file/file\nEtapa: Primeira Chamada: resu
+ ltado final (a partir de)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 935_site.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
+ s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África — Prim
+ eira Chamada: resultado final (a partir de)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-31-2026-move-africa-projetos-etapa-10@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20280215
+DTEND;VALUE=DATE:20280216
+SUMMARY:Prazo: CAPES — Programa CAPES Move Africa - Projetos\, Edital 31/
+ 2026: projetos conjuntos de pesquisa Brasil-África — Segunda Chamada: c
+ adastro de instituição (até)
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital (o edital infor
+ ma o total de até R$ 78.965.000\,00 para os 100 projetos\, a manutenção
+  de até R$ 10.000\,00 por ano por projeto e os valores das missões e bol
+ sas)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/
+ edital_2949935_site.pdf/@@display-file/file\nEtapa: Segunda Chamada: cadas
+ tro de instituição (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 935_site.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
+ s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África — Segu
+ nda Chamada: cadastro de instituição (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-31-2026-move-africa-projetos-etapa-11@nicap.unemat.br
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20280330
+DTEND;VALUE=DATE:20280331
+SUMMARY:Prazo: CAPES — Programa CAPES Move Africa - Projetos\, Edital 31/
+ 2026: projetos conjuntos de pesquisa Brasil-África — Segunda Chamada: i
+ nscrição das propostas (17h de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: não informado no edital (o edital infor
+ ma o total de até R$ 78.965.000\,00 para os 100 projetos\, a manutenção
+  de até R$ 10.000\,00 por ano por projeto e os valores das missões e bol
+ sas)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/
+ edital_2949935_site.pdf/@@display-file/file\nEtapa: Segunda Chamada: inscr
+ ição das propostas (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 935_site.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move Africa - Projeto
+ s\, Edital 31/2026: projetos conjuntos de pesquisa Brasil-África — Segu
+ nda Chamada: inscrição das propostas (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
 END:VCALENDAR

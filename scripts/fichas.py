@@ -751,6 +751,34 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prorrogado": False,
         "prazo_original": None,
     },
+    "capes-31-2026-move-africa-projetos": {
+        "valor_por_proposta": vp(
+            "não informado no edital (o edital informa o total de até R$ 78.965.000,00 para os 100 projetos, a manutenção de até R$ 10.000,00 por ano por projeto e os valores das missões e bolsas)"
+        ),
+        "contrapartida": ct(
+            "exige",
+            "Não há contrapartida financeira percentual prevista; o edital trata obras civis e despesas de rotina (luz, água, telefone etc.) como contrapartida obrigatória da instituição de execução do projeto (item sobre despesas não financiáveis) e avalia 'infraestrutura e contrapartidas' no mérito. As instituições devem disponibilizar infraestrutura, local de trabalho e acesso a bibliotecas e laboratórios (item 7.5).",
+        ),
+        "proponente_unemat": "UNEMAT como instituição principal, por meio de coordenador(a) docente permanente de PPG com doutorado de nota CAPES igual ou superior a 4, ou como instituição associada de outra IES brasileira; carta de apoio da Pró-Reitoria de Pós-Graduação. Inscrição em inscricao.capes.gov.br; cadastro da instituição, se necessário, até 15/04/2027 (Primeira Chamada).",
+        "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949935_site.pdf/@@display-file/file",
+        "etapas": et(
+            ("Publicação da página do programa e do Edital 31/2026", "2026-12-21"),
+            ("Primeira Chamada: cadastro de instituição no Sistema de Inscrições da CAPES (até)", "2027-04-15"),
+            ("Primeira Chamada: dúvidas sobre o edital (até)", "2027-04-15"),
+            ("Primeira Chamada: início das inscrições", "2027-05-03"),
+            ("Primeira Chamada: inscrição das propostas (17h de Brasília)", "2027-05-31"),
+            ("Primeira Chamada: análise das propostas (até)", "2027-07-30"),
+            ("Primeira Chamada: resultado preliminar (a partir de)", "2027-08-03"),
+            ("Primeira Chamada: resultado final (a partir de)", "2027-08-16"),
+            ("Primeira Chamada: início das atividades (a partir de março de 2028)", None),
+            ("Segunda Chamada: cadastro de instituição (até)", "2028-02-15"),
+            ("Segunda Chamada: inscrição das propostas (17h de Brasília)", "2028-03-30"),
+            ("Segunda Chamada: início das atividades (a partir de março de 2029)", None),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-05-31T17:00:00-03:00",
+    },
     "rufford-small-grants-continuo": {
         "valor_por_proposta": vp(
             "1º RSG £ 7.000; 2º RSG £ 8.000; Booster £ 12.000; Completion £ 18.000",
