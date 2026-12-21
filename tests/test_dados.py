@@ -70,6 +70,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026", ids)
         self.assertIn("iwt-challenge-fund-evidence-round-12", ids)
         self.assertIn("seciteci-credenciamento-001-2026-instituicoes-ept", ids)
+        self.assertIn("capes-31-2026-move-africa-projetos", ids)
         self.assertNotIn("energisa-mt-cpp-001-2026", ids)
         self.assertNotIn("desafios-da-amazonia-propostas-finais", ids)
         self.assertNotIn("funarte-marc-ferrez-fotografia-xviii-2026", ids)
