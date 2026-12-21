@@ -779,6 +779,46 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prazo_original": None,
         "prazo": "2027-05-31T17:00:00-03:00",
     },
+    "cnpq-iciste-40-2026-brasil-russia": {
+        "valor_por_proposta": vp(
+            "Até R$ 1.400.000,00 por proposta, em bolsas e benefícios associados (até 3 projetos)",
+            1400000,
+            "BRL",
+        ),
+        "contrapartida": ct(
+            "não informado",
+            "não informado no edital; as demais despesas necessárias à execução do projeto são de responsabilidade do(a) proponente e da instituição de execução (item 5.3.1)",
+        ),
+        "proponente_unemat": "Docente/pesquisador(a) doutor(a) da UNEMAT (ICT executora), como coordenador(a) brasileiro(a), com grupo russo parceiro que submeta proposta correspondente ao ICISTE. Submissão pela Plataforma Integrada Carlos Chagas.",
+        "link_edital_pdf": "https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-40-2026/ChamadaPblica4020262864695.pdf",
+        "etapas": et(
+            ("Lançamento da chamada no DOU e na página do CNPq", "2026-12-21"),
+            ("Prazo para impugnação da chamada", "2027-01-04"),
+            ("Data limite para submissão das propostas (23h59 de Brasília)", "2027-02-15"),
+            ("Divulgação do resultado preliminar", "2027-03-23"),
+            ("Prazo final para recurso administrativo", "2027-04-05"),
+            ("Divulgação da decisão final", "2027-04-20"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-02-15T23:59:00-03:00",
+    },
+    "tjmt-juvam-cuiaba-prestacoes-pecuniarias-01-2026": {
+        "valor_por_proposta": vp(NI),
+        "contrapartida": ct("não informado"),
+        "proponente_unemat": "UNEMAT como entidade pública estadual (Reitoria). Requerimento de cadastramento (Anexo I do edital originário) presencial no JUVAM (Av. Hélio Ponce de Arruda, s/n, Centro Político Administrativo, Cuiabá/MT) ou por meio eletrônico, com confirmação de recebimento; e-mail juvam@tjmt.jus.br, telefone/WhatsApp (65) 3648-6880.",
+        "link_edital_pdf": "https://hellsgate.tjmt.jus.br/dje/diarioOficial/documento/12295-2026_CADERNO_ADMINISTRATIVO_DO_PODER_JUDICIARIO.pdf",
+        "etapas": et(
+            ("Edital Público n. 01/2026 disponibilizado no DJE-MT (Ed. 12295)", "2026-11-06"),
+            ("Edital de reabertura de prazo disponibilizado no DJE-MT (Ed. 12323)", "2026-12-21"),
+            ("Fim do prazo de cadastramento das entidades (inclusive)", "2027-01-29"),
+            ("Visita técnica às entidades (até 60 dias após o fim do cadastramento)", None),
+            ("Apresentação de projetos (a partir de 10 dias após a publicação da relação de entidades com cadastro regular)", None),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+        "prazo": "2027-01-29",
+    },
     "rufford-small-grants-continuo": {
         "valor_por_proposta": vp(
             "1º RSG £ 7.000; 2º RSG £ 8.000; Booster £ 12.000; Completion £ 18.000",
