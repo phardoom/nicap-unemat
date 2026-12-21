@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import time
 import urllib.error
 import urllib.request
 from typing import Any
@@ -16,25 +17,41 @@ class TelegramErro(RuntimeError):
         self.bloqueado = bloqueado
 
 
-def _chamar(token: str, metodo: str, payload: dict[str, Any] | None = None, timeout: int = 60) -> dict[str, Any]:
+def _chamar(
+    token: str,
+    metodo: str,
+    payload: dict[str, Any] | None = None,
+    timeout: int = 60,
+    tentativas: int = 3,
+) -> dict[str, Any]:
     url = f"https://api.telegram.org/bot{token}/{metodo}"
     corpo = json.dumps(payload or {}).encode("utf-8")
-    req = urllib.request.Request(
-        url,
-        data=corpo,
-        method="POST",
-        headers={"Content-Type": "application/json", "Accept": "application/json"},
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            bruto = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        bloqueado = exc.code in (403, 400)
-        raise TelegramErro(metodo, exc.code, bloqueado=bloqueado) from None
-    except urllib.error.URLError as exc:
-        raise TelegramErro(metodo) from exc
+    bruto: dict[str, Any] | None = None
+    ultimo_urlerror: urllib.error.URLError | None = None
+    for i in range(max(1, tentativas)):
+        req = urllib.request.Request(
+            url,
+            data=corpo,
+            method="POST",
+            headers={"Content-Type": "application/json", "Accept": "application/json"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                bruto = json.loads(resp.read().decode("utf-8"))
+            break
+        except urllib.error.HTTPError as exc:
+            bloqueado = exc.code in (403, 400)
+            raise TelegramErro(metodo, exc.code, bloqueado=bloqueado) from None
+        except urllib.error.URLError as exc:
+            ultimo_urlerror = exc
+            if i + 1 >= tentativas:
+                raise TelegramErro(metodo) from exc
+            time.sleep(2 * (i + 1))
+    if bruto is None:
+        raise TelegramErro(metodo) from ultimo_urlerror
     if not bruto.get("ok"):
-        raise TelegramErro(metodo)
+        codigo = bruto.get("error_code")
+        raise TelegramErro(metodo, codigo if isinstance(codigo, int) else None)
     return bruto
 
 
