@@ -733,6 +733,24 @@ FICHAS: dict[str, dict[str, Any]] = {
         "prazo_original": None,
         "prazo": "2027-02-15T23:59:00+00:00",
     },
+    "seciteci-credenciamento-001-2026-instituicoes-ept": {
+        "valor_por_proposta": vp(
+            "não informado no edital (o aviso informa só o valor global estimado de R$ 44.859.777,00 e os valores por hora-aula/aluno)"
+        ),
+        "contrapartida": ct(
+            "não informado",
+            "não informado no aviso publicado; edital completo não localizado",
+        ),
+        "proponente_unemat": "UNEMAT, como instituição de ensino de direito público (Reitoria), mediante envio dos documentos de habilitação à Comissão Especial de Credenciamento (cac@secitec.mt.gov.br).",
+        "link_edital_pdf": "https://www.iomat.mt.gov.br/portal/edicoes/download/19501",
+        "etapas": et(
+            ("Publicação do aviso no DOE-MT nº 29.381", "2026-12-21"),
+            ("Início da apresentação dos documentos de habilitação", "2026-12-22"),
+            ("Prazo para impugnação do edital (até 18h)", "2026-12-30"),
+        ),
+        "prorrogado": False,
+        "prazo_original": None,
+    },
     "rufford-small-grants-continuo": {
         "valor_por_proposta": vp(
             "1º RSG £ 7.000; 2º RSG £ 8.000; Booster £ 12.000; Completion £ 18.000",
