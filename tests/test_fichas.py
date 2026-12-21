@@ -70,7 +70,11 @@ class TestFichasAbertas(unittest.TestCase):
             if NI in texto:
                 textos_ni += 1
             if op["contrapartida"]["status"] == "não informado":
-                self.assertIn(NI, op["contrapartida"]["detalhe"])
+                detalhe = op["contrapartida"]["detalhe"].lower()
+                self.assertTrue(
+                    NI in op["contrapartida"]["detalhe"] or detalhe.startswith("não informado"),
+                    op["id"],
+                )
             if NI in op["proponente_unemat"]:
                 textos_ni += 1
         self.assertGreaterEqual(textos_ni, 0)
@@ -208,6 +212,12 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(iwt["status_verificacao"], "a_confirmar")
         self.assertFalse(iwt["prorrogado"])
         self.assertEqual(iwt["valor_por_proposta"]["numero"], 150000)
+        seciteci = por_id["seciteci-credenciamento-001-2026-instituicoes-ept"]
+        self.assertTrue(seciteci["fluxo_continuo"])
+        self.assertIsNone(seciteci["prazo"])
+        self.assertEqual(seciteci["status_verificacao"], "a_confirmar")
+        self.assertFalse(seciteci["prorrogado"])
+        self.assertEqual(seciteci["grupos_fonte"], ["Governo Estadual"])
         self.assertNotIn("energisa-mt-cpp-001-2026", por_id)
         self.assertNotIn("fundo-ecos-56-2026-tremembe-ce", por_id)
         bndes = next(

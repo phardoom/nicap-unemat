@@ -2,20 +2,20 @@
   "metadados": {
     "titulo": "Radar de financiamento externo da UNEMAT",
     "orgao_proponente": "NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT",
-    "data_referencia": "2026-12-19",
+    "data_referencia": "2026-12-21",
     "fuso_usuario": "America/Cuiaba",
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 49,
+      "oportunidades": 50,
       "descartadas": 79,
       "oportunidades_verificadas": 44,
-      "oportunidades_a_confirmar": 5,
+      "oportunidades_a_confirmar": 6,
       "segmentos": 16,
       "campus": 13,
       "grupos_fonte": 8,
       "portais_monitorados": 177,
-      "oportunidades_fluxo_continuo": 9,
+      "oportunidades_fluxo_continuo": 10,
       "novas_por_bloco": {
         "t12u": 6,
         "t8u": 1,
@@ -46,7 +46,8 @@
         "varredura_2026-12-17_1200": 0,
         "varredura_2026-12-18_0900": 0,
         "varredura_2026-12-19_0900": 0,
-        "varredura_2026-12-19_1200": 0
+        "varredura_2026-12-19_1200": 0,
+        "varredura_2026-12-21_0600": 1
       },
       "portais_por_acesso": {
         "carregou": 138,
@@ -432,11 +433,11 @@
         "prioridade": "Alta",
         "url": "https://www.secitec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 19/12 (09h): carregou; a lista de editais só ganhou, desde 18/12 (09h), o Edital Retificador nº 02/2026 do Edital 013/2026 (processo seletivo de estudantes das ETECs 2027). Sem chamada de fomento nova.",
+        "observacao": "Em 21/12 (06h): a página de editais carregou, sem o Edital de Credenciamento nº 001/2026 (instituições de ensino para cursos de EPT), cujo aviso saiu no DOE-MT nº 29.381, de 21/12/2026, e foi incluído no radar. Os demais itens são processos seletivos de alunos e professores ou o edital de incubação de startups, já em descartadas.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": true,
         "lote": 2
       },
       {
@@ -2057,11 +2058,11 @@
         "prioridade": "Alta",
         "url": "https://iomat.mt.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 17/12 (06h): a página institucional carrega; pela lista pública de edições do portal, os PDFs das edições foram baixados e pesquisados: nº 29.378, de 16/12/2026 (e sua edição extra), e nº 29.379, de 17/12/2026. Aparecem o Edital de Chamamento Público nº 37/2026/SECEL/MT (Ação Hip-Hop, já em descartadas) e o Edital Complementar que retifica o cronograma da Bolsa Cultural 05/2026 MT Criativo de Intercâmbio (já em descartadas). Nenhum edital novo elegível para a UNEMAT.",
+        "observacao": "Em 21/12 (06h): pela lista pública de edições do portal, baixados e pesquisados os PDFs das edições nº 29.380, de 18/12/2026 (e três extras), e nº 29.381, de 21/12/2026. Na nº 29.381 há o aviso de publicação do Edital de Credenciamento nº 001/2026 - SECITECI/MT (instituições de ensino públicas ou privadas para cursos de EPT), incluído no radar. Na nº 29.380, retificações dos editais SECEL 021/2026 e 19/2026, já em descartadas.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
+        "chamada_aberta_aderente": true,
         "lote": 1
       },
       {
@@ -2724,6 +2725,10 @@
       {
         "data": "2026-12-19",
         "descricao": "Rodada das 18h de 19/12/2026 (lote 5 + portais de prioridade 'Muito alta'): nenhuma oportunidade aberta com prazo vencido; as mais próximas são a Fundação Sicredi PRONON/PRONAS (22/12/2026), cuja página oficial e comunicado de 09/12/2026 seguem sem nova retificação ou prorrogação, e o TJMT Barra do Garças e o MMA Salas Verdes (23/12/2026). Para o TJMT, o DJE-MT segue até a Ed. 12322, de 18/12/2026, com os mesmos cadernos, e as notícias do TJMT de novembro (191) e dezembro (131) são idênticas às das 15h, sem novidade sobre Barra do Garças, que segue a confirmar; a página da chamada Salas Verdes (atualizada em 30/11/2026), o PDF e a notícia de prorrogação de 15/12/2026 não trazem nova prorrogação além de 23/12/2026. As notas de reconferência das 18h foram acrescentadas ao prazo_texto desses três itens. Os cinco a_confirmar já haviam sido reverificados hoje; às 18h, a API do Transferegov mantém o 56925 com 54 registros DISPONIBILIZADO, só proponente específico, janela até 31/12/2026, em MT só administração pública municipal, e a página do IWT Challenge Fund Evidence Round 12 mantém o prazo de 15/02/2027; seguem a confirmar, sem nova nota. Varridos os 29 portais do lote 5 e os 14 de prioridade 'Muito alta' (43 no total), todos carregados. Na busca da API SEDIA do portal Funding & Tenders da União Europeia apareceu a ERASMUS-SPORT-2027-CB (Capacity Building in the Field of Sport, aberta em 17/12/2026, prazo 09/03/2027), restrita a países terceiros das regiões 1 e 2 (Balcãs Ocidentais e Vizinhança Leste), não elegível para o Brasil. Nenhuma oportunidade nova elegível e nenhuma descartada nova."
+      },
+      {
+        "data": "2026-12-21",
+        "descricao": "Rodada das 6h de 21/12/2026 (lote 1 + portais de prioridade 'Muito alta' + núcleo do Governo de MT e API do Transferegov): nenhuma oportunidade aberta com prazo vencido. As mais próximas seguem sem prorrogação: Fundação Sicredi PRONON/PRONAS (22/12/2026; comunicado de 09/12/2026 e página oficial relidos), TJMT Barra do Garças (23/12/2026, a confirmar; notícias do TJMT de novembro (194) e dezembro (134, até 19/12) e DJE-MT até a Ed. 12322, de 18/12/2026, sem retificação ou prorrogação) e MMA Salas Verdes (23/12/2026; notícia de prorrogação de 15/12/2026 e notícias do MMA atualizadas em 20/12/2026 sem nova prorrogação). Reconferidos os itens a confirmar Transferegov 56925 (Territórios da Cultura, até 31/12/2026), TJMT Rosário Oeste e IWT Challenge Fund Evidence Round 12 (15/02/2027), sem mudança. Varridos os 30 portais do lote 1, os 14 de prioridade 'Muito alta' e os portais do Governo de MT. Nova oportunidade: SECITECI-MT, Edital de Credenciamento nº 001/2026 para instituições de ensino ofertarem cursos de EPT (aviso no DOE-MT nº 29.381, de 21/12/2026; documentos a partir de 22/12/2026, fluxo contínuo). API do Transferegov: nenhum programa novo para MT desde 18/12/2026 (último id 57032). Nenhuma descartada nova."
       }
     ],
     "rodizio": {
@@ -2768,10 +2773,10 @@
       },
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
-        "data": "2026-12-19",
-        "hora": "18:00",
-        "lote": 5,
-        "novas": 0
+        "data": "2026-12-21",
+        "hora": "06:00",
+        "lote": 1,
+        "novas": 1
       }
     },
     "grupos_tematicos": [
@@ -6631,6 +6636,89 @@
         }
       ],
       "verificado_em": "2026-12-19",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "seciteci-credenciamento-001-2026-instituicoes-ept",
+      "titulo": "SECITECI-MT — Edital de Credenciamento nº 001/2026: credenciamento de instituições de ensino para oferta de cursos de Educação Profissional e Tecnológica (EPT)",
+      "orgao": "SECITECI-MT (Secretaria de Estado de Ciência, Tecnologia e Inovação de Mato Grosso)",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECITECI-MT (Secretaria de Estado de Ciência, Tecnologia e Inovação de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Valor global estimado de R$ 44.859.777,00 para atendimento estimado de 5.000 alunos, com valores fixados por modalidade: presencial R$ 11,43, semipresencial R$ 13,01 e EaD R$ 8,29 por hora-aula/aluno (aviso publicado no DOE-MT nº 29.381, de 21/12/2026).",
+      "prazo": null,
+      "prazo_texto": "Fluxo contínuo: apresentação dos documentos a partir de 22/12/2026 até 60 dias corridos antes do término da vigência do edital (credenciamento permanente), conforme o cronograma do item 3.1 do edital, citado no aviso do DOE-MT nº 29.381, de 21/12/2026. Impugnação do edital até as 18h de 30/12/2026. Vigência do credenciamento: 12 meses a contar da assinatura, prorrogável. Horário de início não informado no aviso.",
+      "elegibilidade": "Instituições de ensino de direito público ou de direito privado, para oferta de cursos de Educação Profissional e Tecnológica (EPT): cursos técnicos de nível médio e cursos de Formação Inicial e Continuada (FIC) em itinerários formativos, nas modalidades presencial, semipresencial e a distância, em Mato Grosso. Credenciamento regido pelo art. 79 da Lei Federal nº 14.133/2021, pelo art. 17 da LC estadual nº 612/2019 e pelo Decreto estadual nº 1.525/2022. Documentos de habilitação à Comissão Especial de Credenciamento, em PDF único, para cac@secitec.mt.gov.br. A íntegra do edital não foi localizada no site da SECITECI em 21/12/2026; requisitos detalhados a confirmar no edital.",
+      "prioridade": "Alta",
+      "status_verificacao": "a_confirmar",
+      "link_oficial": "https://www.iomat.mt.gov.br/portal/edicoes/download/19501",
+      "resumo": "Credenciamento, em fluxo contínuo, de instituições de ensino públicas ou privadas para ofertar cursos técnicos de nível médio e cursos FIC de educação profissional e tecnológica em Mato Grosso, com pagamento por hora-aula/aluno. Publicado por aviso no Diário Oficial de Mato Grosso nº 29.381, de 21/12/2026 (processo SECITECI-PRO-2025/05968); documentos a partir de 22/12/2026. A UNEMAT, instituição pública estadual de ensino, está no público indicado no aviso; confirmar no edital completo se há requisitos específicos para universidades.",
+      "data_atualizacao": "2026-12-21",
+      "bloco": "varredura_2026-12-21_0600",
+      "fluxo_continuo": true,
+      "valor_por_proposta": {
+        "texto": "não informado no edital (o aviso informa só o valor global estimado de R$ 44.859.777,00 e os valores por hora-aula/aluno)",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no aviso publicado; edital completo não localizado"
+      },
+      "proponente_unemat": "UNEMAT, como instituição de ensino de direito público (Reitoria), mediante envio dos documentos de habilitação à Comissão Especial de Credenciamento (cac@secitec.mt.gov.br).",
+      "link_edital_pdf": "https://www.iomat.mt.gov.br/portal/edicoes/download/19501",
+      "etapas": [
+        {
+          "nome": "Publicação do aviso no DOE-MT nº 29.381",
+          "data": "2026-12-21"
+        },
+        {
+          "nome": "Início da apresentação dos documentos de habilitação",
+          "data": "2026-12-22"
+        },
+        {
+          "nome": "Prazo para impugnação do edital (até 18h)",
+          "data": "2026-12-30"
+        }
+      ],
+      "verificado_em": "2026-12-21",
       "prorrogado": false,
       "prazo_original": null
     }
