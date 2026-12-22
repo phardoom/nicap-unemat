@@ -212,12 +212,7 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(iwt["status_verificacao"], "a_confirmar")
         self.assertFalse(iwt["prorrogado"])
         self.assertEqual(iwt["valor_por_proposta"]["numero"], 150000)
-        seciteci = por_id["seciteci-credenciamento-001-2026-instituicoes-ept"]
-        self.assertTrue(seciteci["fluxo_continuo"])
-        self.assertIsNone(seciteci["prazo"])
-        self.assertEqual(seciteci["status_verificacao"], "a_confirmar")
-        self.assertFalse(seciteci["prorrogado"])
-        self.assertEqual(seciteci["grupos_fonte"], ["Governo Estadual"])
+        self.assertNotIn("seciteci-credenciamento-001-2026-instituicoes-ept", por_id)
         move = por_id["capes-31-2026-move-africa-projetos"]
         self.assertEqual(move["prazo"], "2027-05-31T17:00:00-03:00")
         self.assertEqual(move["status_verificacao"], "verificado")
@@ -255,6 +250,8 @@ class TestFichasAbertas(unittest.TestCase):
             "secel-acao-hip-hop-37-2026",
             "secel-forum-bibliotecas-publicas-45-2026",
             "secel-bolsa-cultural-mt-criativo-intercambio-05-2026",
+            "secel-arranjos-regionais-longa-metragem-39-2026",
+            "secel-arranjos-regionais-obra-seriada-51-2026",
         ):
             secel = next(o for o in self.dados["descartadas"] if o["id"] == secel_id)
             self.assertIn("Inelegível", secel["motivo_descarte"])
@@ -333,6 +330,18 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertIn("Inelegível", finep_coop["motivo_descarte"])
         self.assertIn("fins lucrativos", finep_coop["motivo_descarte"])
         self.assertNotIn("finep-subvencao-cooperativas-reciclagem-2026", por_id)
+        seciteci = next(
+            o
+            for o in self.dados["descartadas"]
+            if o["id"] == "seciteci-credenciamento-001-2026-instituicoes-ept"
+        )
+        self.assertEqual(seciteci["status_verificacao"], "a_confirmar")
+        self.assertIn("sem efeito", seciteci["motivo_descarte"].lower())
+        self.assertIn("29.382", seciteci["motivo_descarte"])
+        ukri = next(o for o in self.dados["descartadas"] if o["id"] == "ukri-ckaf-spring-2027")
+        self.assertIn("Inelegível", ukri["motivo_descarte"])
+        self.assertIn("Reino Unido", ukri["motivo_descarte"])
+        self.assertNotIn("ukri-ckaf-spring-2027", por_id)
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:
