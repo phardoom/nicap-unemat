@@ -69,7 +69,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("fundacao-sicredi-projetos-incentivados-2026-pronon-pronas", ids)
         self.assertIn("tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026", ids)
         self.assertIn("iwt-challenge-fund-evidence-round-12", ids)
-        self.assertIn("seciteci-credenciamento-001-2026-instituicoes-ept", ids)
+        self.assertNotIn("seciteci-credenciamento-001-2026-instituicoes-ept", ids)
         self.assertIn("capes-31-2026-move-africa-projetos", ids)
         self.assertIn("cnpq-iciste-40-2026-brasil-russia", ids)
         self.assertIn("tjmt-juvam-cuiaba-prestacoes-pecuniarias-01-2026", ids)
@@ -101,6 +101,10 @@ class TestDadosRadar(unittest.TestCase):
         self.assertNotIn("capes-30-2026-professores-cern", ids)
         self.assertIn("finep-subvencao-cooperativas-reciclagem-2026", descartadas)
         self.assertNotIn("finep-subvencao-cooperativas-reciclagem-2026", ids)
+        self.assertIn("seciteci-credenciamento-001-2026-instituicoes-ept", descartadas)
+        self.assertIn("secel-arranjos-regionais-longa-metragem-39-2026", descartadas)
+        self.assertIn("secel-arranjos-regionais-obra-seriada-51-2026", descartadas)
+        self.assertIn("ukri-ckaf-spring-2027", descartadas)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}

@@ -2,20 +2,20 @@
   "metadados": {
     "titulo": "Radar de financiamento externo da UNEMAT",
     "orgao_proponente": "NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT",
-    "data_referencia": "2026-12-21",
+    "data_referencia": "2026-12-22",
     "fuso_usuario": "America/Cuiaba",
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 53,
-      "descartadas": 79,
+      "oportunidades": 52,
+      "descartadas": 83,
       "oportunidades_verificadas": 47,
-      "oportunidades_a_confirmar": 6,
+      "oportunidades_a_confirmar": 5,
       "segmentos": 16,
       "campus": 13,
       "grupos_fonte": 8,
       "portais_monitorados": 177,
-      "oportunidades_fluxo_continuo": 10,
+      "oportunidades_fluxo_continuo": 9,
       "novas_por_bloco": {
         "t12u": 6,
         "t8u": 1,
@@ -49,11 +49,12 @@
         "varredura_2026-12-19_1200": 0,
         "varredura_2026-12-21_0600": 1,
         "varredura_2026-12-21_1200": 1,
-        "varredura_2026-12-21_1500": 2
+        "varredura_2026-12-21_1500": 2,
+        "varredura_2026-12-22_0600": 0
       },
       "portais_por_acesso": {
-        "carregou": 138,
-        "parcial": 39
+        "carregou": 137,
+        "parcial": 40
       },
       "portais_por_lote": {
         "1": 30,
@@ -1520,8 +1521,8 @@
         "nome": "DAAD",
         "prioridade": "Média",
         "url": "https://www.daad-brasil.org/pt/bolsas/busca/",
-        "acesso": "carregou",
-        "observacao": "Em 16/12 (06h): a busca carregou; prazos de 03/09/2026 e 23/09/2026 já vencidos; segue a de 11/03/2027 (Study Visits artistas e arquitetos, já no radar).",
+        "acesso": "parcial",
+        "observacao": "Em 22/12 (06h): 403 no curl e no navegador headless; o conteúdo acessível informa ataque cibernético de 17/12/2026, sites fora do ar na virada do ano e candidaturas suspensas. Study Visits (11/03/2027) segue no radar. Em 16/12 (06h): a busca carregou; prazos de 03/09/2026 e 23/09/2026 já vencidos; segue a de 11/03/2027 (Study Visits artistas e arquitetos, já no radar).",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "de/en/pt",
         "bloco": "t12u",
@@ -1950,7 +1951,7 @@
         "prioridade": "Alta",
         "url": "https://www.secel.mt.gov.br/editais-de-cultura",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (06h): carregou; três editais novos em relação ao radar: 37/2026 Ação Hip-Hop (OSC), 45/2026 VII Fórum de Bibliotecas Públicas (OSC) e Bolsa Cultural 05/2026 MT Criativo de Intercâmbio (só PJ de direito privado com fins lucrativos), registrados em descartadas por inelegibilidade. Os demais já estavam tratados.",
+        "observacao": "Em 22/12 (06h): carregou; editais novos 39/2026 (longa-metragem, FSA Arranjos Regionais) e 51/2026 (obra seriada TV-VOD), ambos só para produtoras brasileiras independentes sediadas em MT, registrados em descartadas por inelegibilidade. Em 16/12 (06h): carregou; três editais novos em relação ao radar: 37/2026 Ação Hip-Hop (OSC), 45/2026 VII Fórum de Bibliotecas Públicas (OSC) e Bolsa Cultural 05/2026 MT Criativo de Intercâmbio (só PJ de direito privado com fins lucrativos), registrados em descartadas por inelegibilidade. Os demais já estavam tratados.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2060,11 +2061,11 @@
         "prioridade": "Alta",
         "url": "https://iomat.mt.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (06h): pela lista pública de edições do portal, baixados e pesquisados os PDFs das edições nº 29.380, de 18/12/2026 (e três extras), e nº 29.381, de 21/12/2026. Na nº 29.381 há o aviso de publicação do Edital de Credenciamento nº 001/2026 - SECITECI/MT (instituições de ensino públicas ou privadas para cursos de EPT), incluído no radar. Na nº 29.380, retificações dos editais SECEL 021/2026 e 19/2026, já em descartadas.",
+        "observacao": "Em 22/12 (06h): lida a edição nº 29.382, de 22/12/2026, que publica ato da SECITECI/MT tornando sem efeito a publicação da abertura do Edital de Credenciamento nº 001/2026 (movido para descartadas), e o Edital Complementar nº 02 ao Chamamento 30/2026 da SECEL (MT Criativo, só OSC, já em descartadas). A nº 29.381, de 21/12/2026, é idêntica à lida em 21/12. Em 21/12 (06h): pela lista pública de edições do portal, baixados e pesquisados os PDFs das edições nº 29.380, de 18/12/2026 (e três extras), e nº 29.381, de 21/12/2026. Na nº 29.381 há o aviso de publicação do Edital de Credenciamento nº 001/2026 - SECITECI/MT (instituições de ensino públicas ou privadas para cursos de EPT), incluído no radar. Na nº 29.380, retificações dos editais SECEL 021/2026 e 19/2026, já em descartadas.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": true,
+        "chamada_aberta_aderente": false,
         "lote": 1
       },
       {
@@ -2254,7 +2255,7 @@
         "prioridade": "Média",
         "url": "https://www.ukri.org/opportunity/",
         "acesso": "carregou",
-        "observacao": "Em 16/12 (06h): carregou; oportunidades do Reino Unido sem elegibilidade para instituição brasileira como proponente.",
+        "observacao": "Em 22/12 (06h): carregou; nova CKAF spring 2027 (até 27/04/2027), só para organizações de pesquisa governamentais registradas no Reino Unido, registrada em descartadas. Em 16/12 (06h): carregou; oportunidades do Reino Unido sem elegibilidade para instituição brasileira como proponente.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
@@ -2737,6 +2738,10 @@
       {
         "data": "2026-12-21",
         "descricao": "Rodada das 15h de 21/12/2026 (lote 4): nenhuma oportunidade aberta com prazo vencido; as mais próximas seguem sem prorrogação: Fundação Sicredi PRONON/PRONAS (22/12/2026; página oficial e comunicado de 09/12/2026 relidos), TJMT Barra do Garças (23/12/2026, a confirmar; DJE-MT Ed. 12323, de 21/12/2026, e notícias do TJMT de novembro (191) e dezembro (132) sem retificação, prorrogação ou data final) e MMA Salas Verdes (23/12/2026; página da chamada, PDF e notícia de prorrogação de 15/12/2026 sem nova prorrogação; depois da 1ª etapa, preenchimento dos dados até 15/01/2027). Reconferidos os itens a confirmar Transferegov 56925 (Territórios da Cultura, até 31/12/2026), TJMT Rosário Oeste (DJE-MT Ed. 12323 sem retificação), IWT Challenge Fund Evidence Round 12 (15/02/2027) e SECITECI Credenciamento 001/2026 (íntegra do edital ainda não localizada), sem mudança. Varridos os 29 portais do lote 4. Novas oportunidades: CNPq/MCTI/ICISTE, Chamada Pública nº 40/2026, projetos conjuntos Brasil–Rússia (publicada em 21/12/2026, até 15/02/2027), e TJMT JUVAM/VEMA de Cuiabá, reabertura do cadastramento de entidades para prestações pecuniárias do Edital Público nº 01/2026 (DJE-MT Ed. 12323, de 21/12/2026, até 29/01/2027). Nenhuma descartada nova."
+      },
+      {
+        "data": "2026-12-22",
+        "descricao": "Rodada das 6h de 22/12/2026 (lote 1 + portais de prioridade 'Muito alta' + núcleo do Governo de MT e API do Transferegov): nenhuma oportunidade aberta com prazo vencido. As mais próximas seguem sem prorrogação: Fundação Sicredi PRONON/PRONAS (vence em 22/12/2026; página oficial e comunicado de 09/12/2026 sem documento novo), TJMT Barra do Garças (23/12/2026, a confirmar; DJE-MT segue até a Ed. 12323, de 21/12/2026, e notícias do TJMT sem retificação ou data final) e MMA Salas Verdes (23/12/2026; sem nova prorrogação). Reconferidos os itens com verificado_em mais antigo (Leakey, IKI Medium Grants, EuroHPC EULAC4UC, Fundo Ecos 54º e Erasmus+ Jean Monnet) e os a confirmar Transferegov 56925, TJMT Rosário Oeste e IWT Challenge Fund Evidence Round 12, sem mudança. SECITECI-MT, Edital de Credenciamento nº 001/2026: o DOE-MT nº 29.382, de 22/12/2026 (pág. 63), torna sem efeito a publicação da abertura feita no DOE-MT nº 29.381, de 21/12/2026; o item foi movido para descartadas. Varridos os 30 portais do lote 1, os 14 de prioridade 'Muito alta' e os portais do Governo de MT; nenhuma oportunidade nova elegível. Registradas em descartadas, por inelegibilidade, SECEL-MT Editais 39/2026 e 51/2026 (Arranjos Regionais/FSA, só produtoras independentes de MT) e UKRI CKAF spring 2027 (só organizações de pesquisa governamentais do Reino Unido). API do Transferegov: nenhum programa novo para MT (maior id segue 57033). O DAAD Brasil segue com 403 após o ataque cibernético de 17/12/2026."
       }
     ],
     "rodizio": {
@@ -2781,10 +2786,10 @@
       },
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
-        "data": "2026-12-21",
-        "hora": "15:00",
-        "lote": 4,
-        "novas": 2
+        "data": "2026-12-22",
+        "hora": "06:00",
+        "lote": 1,
+        "novas": 0
       }
     },
     "grupos_tematicos": [
@@ -6641,89 +6646,6 @@
         {
           "nome": "Início dos projetos (a partir de)",
           "data": "2027-09-01"
-        }
-      ],
-      "verificado_em": "2026-12-21",
-      "prorrogado": false,
-      "prazo_original": null
-    },
-    {
-      "id": "seciteci-credenciamento-001-2026-instituicoes-ept",
-      "titulo": "SECITECI-MT — Edital de Credenciamento nº 001/2026: credenciamento de instituições de ensino para oferta de cursos de Educação Profissional e Tecnológica (EPT)",
-      "orgao": "SECITECI-MT (Secretaria de Estado de Ciência, Tecnologia e Inovação de Mato Grosso)",
-      "grupo_fonte": "Governo Estadual",
-      "grupos_fonte": [
-        "Governo Estadual"
-      ],
-      "orgao_vinculado": [
-        {
-          "nome": "SECITECI-MT (Secretaria de Estado de Ciência, Tecnologia e Inovação de Mato Grosso)",
-          "grupo": "Governo Estadual"
-        }
-      ],
-      "segmentos": [
-        {
-          "numero": 11,
-          "nome": "Educação básica"
-        },
-        {
-          "numero": 16,
-          "nome": "Desenvolvimento regional"
-        },
-        {
-          "numero": 4,
-          "nome": "Extensão universitária"
-        }
-      ],
-      "campus": [
-        "Cáceres",
-        "Sinop",
-        "Tangará da Serra",
-        "Alta Floresta",
-        "Nova Xavantina",
-        "Barra do Bugres",
-        "Colíder",
-        "Juara",
-        "Pontes e Lacerda",
-        "Alto Araguaia",
-        "Luciara",
-        "Diamantino",
-        "Nova Mutum"
-      ],
-      "valor_texto": "Valor global estimado de R$ 44.859.777,00 para atendimento estimado de 5.000 alunos, com valores fixados por modalidade: presencial R$ 11,43, semipresencial R$ 13,01 e EaD R$ 8,29 por hora-aula/aluno (aviso publicado no DOE-MT nº 29.381, de 21/12/2026).",
-      "prazo": null,
-      "prazo_texto": "Fluxo contínuo: apresentação dos documentos a partir de 22/12/2026 até 60 dias corridos antes do término da vigência do edital (credenciamento permanente), conforme o cronograma do item 3.1 do edital, citado no aviso do DOE-MT nº 29.381, de 21/12/2026. Impugnação do edital até as 18h de 30/12/2026. Vigência do credenciamento: 12 meses a contar da assinatura, prorrogável. Horário de início não informado no aviso. Reconferido em 21/12/2026 (15h, horário de Cuiabá): o DOE-MT mais recente segue sendo o nº 29.381, de 21/12/2026, com o mesmo aviso; a íntegra do edital segue não localizada nas páginas inicial, de editais e de licitações do site da SECITECI. Segue a confirmar.",
-      "elegibilidade": "Instituições de ensino de direito público ou de direito privado, para oferta de cursos de Educação Profissional e Tecnológica (EPT): cursos técnicos de nível médio e cursos de Formação Inicial e Continuada (FIC) em itinerários formativos, nas modalidades presencial, semipresencial e a distância, em Mato Grosso. Credenciamento regido pelo art. 79 da Lei Federal nº 14.133/2021, pelo art. 17 da LC estadual nº 612/2019 e pelo Decreto estadual nº 1.525/2022. Documentos de habilitação à Comissão Especial de Credenciamento, em PDF único, para cac@secitec.mt.gov.br. A íntegra do edital não foi localizada no site da SECITECI em 21/12/2026; requisitos detalhados a confirmar no edital.",
-      "prioridade": "Alta",
-      "status_verificacao": "a_confirmar",
-      "link_oficial": "https://www.iomat.mt.gov.br/portal/edicoes/download/19501",
-      "resumo": "Credenciamento, em fluxo contínuo, de instituições de ensino públicas ou privadas para ofertar cursos técnicos de nível médio e cursos FIC de educação profissional e tecnológica em Mato Grosso, com pagamento por hora-aula/aluno. Publicado por aviso no Diário Oficial de Mato Grosso nº 29.381, de 21/12/2026 (processo SECITECI-PRO-2025/05968); documentos a partir de 22/12/2026. A UNEMAT, instituição pública estadual de ensino, está no público indicado no aviso; confirmar no edital completo se há requisitos específicos para universidades.",
-      "data_atualizacao": "2026-12-21",
-      "bloco": "varredura_2026-12-21_0600",
-      "fluxo_continuo": true,
-      "valor_por_proposta": {
-        "texto": "não informado no edital (o aviso informa só o valor global estimado de R$ 44.859.777,00 e os valores por hora-aula/aluno)",
-        "numero": null,
-        "moeda": null
-      },
-      "contrapartida": {
-        "status": "não informado",
-        "detalhe": "não informado no aviso publicado; edital completo não localizado"
-      },
-      "proponente_unemat": "UNEMAT, como instituição de ensino de direito público (Reitoria), mediante envio dos documentos de habilitação à Comissão Especial de Credenciamento (cac@secitec.mt.gov.br).",
-      "link_edital_pdf": "https://www.iomat.mt.gov.br/portal/edicoes/download/19501",
-      "etapas": [
-        {
-          "nome": "Publicação do aviso no DOE-MT nº 29.381",
-          "data": "2026-12-21"
-        },
-        {
-          "nome": "Início da apresentação dos documentos de habilitação",
-          "data": "2026-12-22"
-        },
-        {
-          "nome": "Prazo para impugnação do edital (até 18h)",
-          "data": "2026-12-30"
         }
       ],
       "verificado_em": "2026-12-21",
@@ -10690,6 +10612,306 @@
       "prorrogado": false,
       "prazo_original": null,
       "motivo_descarte": "Inelegível para a UNEMAT como proponente: subvenção econômica restrita a empresas brasileiras com fins lucrativos (item 4.1); ICTs só podem colaborar, pagas como serviços de consultoria (itens 4.6 e 6.4)."
+    },
+    {
+      "id": "seciteci-credenciamento-001-2026-instituicoes-ept",
+      "titulo": "SECITECI-MT — Edital de Credenciamento nº 001/2026: credenciamento de instituições de ensino para oferta de cursos de Educação Profissional e Tecnológica (EPT)",
+      "orgao": "SECITECI-MT (Secretaria de Estado de Ciência, Tecnologia e Inovação de Mato Grosso)",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECITECI-MT (Secretaria de Estado de Ciência, Tecnologia e Inovação de Mato Grosso)",
+          "grupo": "Governo Estadual"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 11,
+          "nome": "Educação básica"
+        },
+        {
+          "numero": 16,
+          "nome": "Desenvolvimento regional"
+        },
+        {
+          "numero": 4,
+          "nome": "Extensão universitária"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "Valor global estimado de R$ 44.859.777,00 para atendimento estimado de 5.000 alunos, com valores fixados por modalidade: presencial R$ 11,43, semipresencial R$ 13,01 e EaD R$ 8,29 por hora-aula/aluno (aviso publicado no DOE-MT nº 29.381, de 21/12/2026).",
+      "prazo": null,
+      "prazo_texto": "Fluxo contínuo: apresentação dos documentos a partir de 22/12/2026 até 60 dias corridos antes do término da vigência do edital (credenciamento permanente), conforme o cronograma do item 3.1 do edital, citado no aviso do DOE-MT nº 29.381, de 21/12/2026. Impugnação do edital até as 18h de 30/12/2026. Vigência do credenciamento: 12 meses a contar da assinatura, prorrogável. Horário de início não informado no aviso. Reconferido em 21/12/2026 (15h, horário de Cuiabá): o DOE-MT mais recente segue sendo o nº 29.381, de 21/12/2026, com o mesmo aviso; a íntegra do edital segue não localizada nas páginas inicial, de editais e de licitações do site da SECITECI. Segue a confirmar. Reconferido em 22/12/2026 (06h, horário de Cuiabá): o DOE-MT nº 29.382, de 22/12/2026 (pág. 63), publica ato da SECITECI/MT que resolve \"TORNAR SEM EFEITO a publicação da abertura do Edital de Credenciamento nº 001/2026 - SECITECI/MT, de 21 de dezembro de 2026, D.O.E n. 29.381, pág. 40\" (https://www.iomat.mt.gov.br/portal/edicoes/download/19502). O ato não informa o motivo nem se haverá nova publicação; se o edital for republicado, o item pode voltar ao radar.",
+      "elegibilidade": "Instituições de ensino de direito público ou de direito privado, para oferta de cursos de Educação Profissional e Tecnológica (EPT): cursos técnicos de nível médio e cursos de Formação Inicial e Continuada (FIC) em itinerários formativos, nas modalidades presencial, semipresencial e a distância, em Mato Grosso. Credenciamento regido pelo art. 79 da Lei Federal nº 14.133/2021, pelo art. 17 da LC estadual nº 612/2019 e pelo Decreto estadual nº 1.525/2022. Documentos de habilitação à Comissão Especial de Credenciamento, em PDF único, para cac@secitec.mt.gov.br. A íntegra do edital não foi localizada no site da SECITECI em 21/12/2026; requisitos detalhados a confirmar no edital.",
+      "prioridade": "Alta",
+      "status_verificacao": "a_confirmar",
+      "link_oficial": "https://www.iomat.mt.gov.br/portal/edicoes/download/19501",
+      "resumo": "Credenciamento, em fluxo contínuo, de instituições de ensino públicas ou privadas para ofertar cursos técnicos de nível médio e cursos FIC de educação profissional e tecnológica em Mato Grosso, com pagamento por hora-aula/aluno. Publicado por aviso no Diário Oficial de Mato Grosso nº 29.381, de 21/12/2026 (processo SECITECI-PRO-2025/05968); documentos a partir de 22/12/2026. A UNEMAT, instituição pública estadual de ensino, está no público indicado no aviso; confirmar no edital completo se há requisitos específicos para universidades.",
+      "data_atualizacao": "2026-12-22",
+      "bloco": "varredura_2026-12-21_0600",
+      "fluxo_continuo": true,
+      "valor_por_proposta": {
+        "texto": "não informado no edital (o aviso informa só o valor global estimado de R$ 44.859.777,00 e os valores por hora-aula/aluno)",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no aviso publicado; edital completo não localizado"
+      },
+      "proponente_unemat": "UNEMAT, como instituição de ensino de direito público (Reitoria), mediante envio dos documentos de habilitação à Comissão Especial de Credenciamento (cac@secitec.mt.gov.br).",
+      "link_edital_pdf": "https://www.iomat.mt.gov.br/portal/edicoes/download/19501",
+      "etapas": [
+        {
+          "nome": "Publicação do aviso no DOE-MT nº 29.381",
+          "data": "2026-12-21"
+        },
+        {
+          "nome": "Início da apresentação dos documentos de habilitação",
+          "data": "2026-12-22"
+        },
+        {
+          "nome": "Prazo para impugnação do edital (até 18h)",
+          "data": "2026-12-30"
+        },
+        {
+          "nome": "Publicação da abertura tornada sem efeito (DOE-MT nº 29.382, pág. 63)",
+          "data": "2026-12-22"
+        }
+      ],
+      "verificado_em": "2026-12-22",
+      "prorrogado": false,
+      "prazo_original": null,
+      "motivo_descarte": "Publicação da abertura tornada sem efeito em 22/12/2026: o DOE-MT nº 29.382, de 22/12/2026 (pág. 63), publica ato da SECITECI/MT que torna sem efeito a publicação da abertura do Edital de Credenciamento nº 001/2026 - SECITECI/MT feita no DOE-MT nº 29.381, de 21/12/2026. Ato: https://www.iomat.mt.gov.br/portal/edicoes/download/19502"
+    },
+    {
+      "id": "secel-arranjos-regionais-longa-metragem-39-2026",
+      "titulo": "SECEL-MT Edital nº 39/SECEL-MT/2026 — Arranjos Regionais (FSA): produção de longa-metragem para sala de cinema",
+      "orgao": "SECEL-MT / Fundo Setorial do Audiovisual (MinC/BRDE)",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT",
+          "grupo": "Governo Estadual"
+        },
+        {
+          "nome": "Fundo Setorial do Audiovisual (FSA/MinC), agente financeiro BRDE",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "R$ 9.000.000,00 no total, para 5 projetos (Faixa 1: 1 projeto de R$ 3.000.000,00; Faixa 2: 2 projetos de R$ 2.000.000,00; Faixa 3 (baixo orçamento): 2 projetos de R$ 1.000.000,00)",
+      "prazo": "2027-02-24T23:59:00-03:00",
+      "prazo_texto": "Inscrições de 30/12/2026 a 24/02/2027, 23h59 (horário de Brasília), em fomentamt.secel.mt.gov.br, conforme o cronograma do edital (item 8.6). Edital publicado no sítio da SECEL e com aviso no DOE em 21/12/2026.",
+      "elegibilidade": "Produtoras brasileiras independentes classificadas na ANCINE, sediadas há no mínimo 2 anos no Estado de Mato Grosso (itens 2.1.1 e 2.1.2 do edital).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-39/secel-mt/2026-arranjos-regionais-produ%C3%A7%C3%A3o-de-longa-metragem-para-sala-de-cinema",
+      "resumo": "Seleção de propostas, para investimento regional do Fundo Setorial do Audiovisual (FSA), de produção independente de obras cinematográficas brasileiras de longa-metragem (ficção, animação e documentário) destinadas inicialmente às salas de exibição.",
+      "data_atualizacao": "2026-12-22",
+      "bloco": "varredura_2026-12-22_0600",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "Faixa 1: 1 projeto de R$ 3.000.000,00; Faixa 2: 2 projetos de R$ 2.000.000,00; Faixa 3 (baixo orçamento): 2 projetos de R$ 1.000.000,00",
+        "numero": null,
+        "moeda": "BRL"
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Não se aplica: proponente restrito a produtoras brasileiras independentes; a UNEMAT, autarquia estadual, não é elegível.",
+      "link_edital_pdf": "https://www.secel.mt.gov.br/documents/362998/83686938/PRODUCAO+SELETIVO+LONGA+CINEMA+-+com+recomenda%C3%A7%C3%B5es+da+PGE+-+revidado+17-12.pdf/98f1e20c-2722-bde3-1f45-dce83d4a80ca?t=1797890261552",
+      "etapas": [
+        {
+          "nome": "Publicação do edital no sítio da SECEL-MT e aviso no DOE",
+          "data": "2026-12-21"
+        },
+        {
+          "nome": "Início do prazo de impugnação",
+          "data": "2026-12-22"
+        },
+        {
+          "nome": "Fim do prazo de impugnação",
+          "data": "2026-12-24"
+        },
+        {
+          "nome": "Início das inscrições",
+          "data": "2026-12-30"
+        },
+        {
+          "nome": "Encerramento das inscrições (23h59, horário de Brasília)",
+          "data": "2027-02-24"
+        }
+      ],
+      "verificado_em": "2026-12-22",
+      "prorrogado": false,
+      "prazo_original": null,
+      "motivo_descarte": "Inelegível: propostas apresentadas por meio de produtoras brasileiras independentes sediadas em MT; a UNEMAT não é elegível."
+    },
+    {
+      "id": "secel-arranjos-regionais-obra-seriada-51-2026",
+      "titulo": "SECEL-MT Edital nº 51/SECEL-MT/2026 — Arranjos Regionais (FSA): produção de obra seriada para TV-VOD",
+      "orgao": "SECEL-MT / Fundo Setorial do Audiovisual (MinC/BRDE)",
+      "grupo_fonte": "Governo Estadual",
+      "grupos_fonte": [
+        "Governo Estadual",
+        "Fundos de financiamento"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "SECEL-MT",
+          "grupo": "Governo Estadual"
+        },
+        {
+          "nome": "Fundo Setorial do Audiovisual (FSA/MinC), agente financeiro BRDE",
+          "grupo": "Fundos de financiamento"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 12,
+          "nome": "Cultura e patrimônio"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "R$ 6.000.000,00 no total, para 3 projetos (Faixa 1: 1 projeto de R$ 3.000.000,00; Faixa 2: 1 projeto de R$ 2.000.000,00; Faixa 3 (baixo orçamento): 1 projeto de R$ 1.000.000,00)",
+      "prazo": "2027-02-24T23:59:00-03:00",
+      "prazo_texto": "Inscrições de 30/12/2026 a 24/02/2027, 23h59 (horário de Brasília), em fomentamt.secel.mt.gov.br, conforme o cronograma do edital (item 8.6). Edital publicado no sítio da SECEL e com aviso no DOE em 21/12/2026.",
+      "elegibilidade": "Produtoras brasileiras independentes classificadas na ANCINE, sediadas há no mínimo 2 anos no Estado de Mato Grosso (itens 2.1.1 e 2.1.2 do edital).",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.secel.mt.gov.br/w/edital-51/secel-mt/2026-arranjos-regionais-edital-de-produ%C3%A7%C3%A3o-de-obra-seriada-para-tv-vod",
+      "resumo": "Seleção de propostas, para investimento regional do Fundo Setorial do Audiovisual (FSA), de produção independente de obras audiovisuais seriadas brasileiras (ficção, animação e documentário) destinadas inicialmente à TV ou ao vídeo por demanda (VOD).",
+      "data_atualizacao": "2026-12-22",
+      "bloco": "varredura_2026-12-22_0600",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "Faixa 1: 1 projeto de R$ 3.000.000,00; Faixa 2: 1 projeto de R$ 2.000.000,00; Faixa 3 (baixo orçamento): 1 projeto de R$ 1.000.000,00",
+        "numero": null,
+        "moeda": "BRL"
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Não se aplica: proponente restrito a produtoras brasileiras independentes; a UNEMAT, autarquia estadual, não é elegível.",
+      "link_edital_pdf": "https://www.secel.mt.gov.br/documents/362998/83686952/PRODUCAO+SERIADA+SELETIVO+TV-VOD+final.pdf/7b3fda67-cfdc-e691-21c0-e6184db33c0e?t=1797890777789",
+      "etapas": [
+        {
+          "nome": "Publicação do edital no sítio da SECEL-MT e aviso no DOE",
+          "data": "2026-12-21"
+        },
+        {
+          "nome": "Início do prazo de impugnação",
+          "data": "2026-12-22"
+        },
+        {
+          "nome": "Fim do prazo de impugnação",
+          "data": "2026-12-24"
+        },
+        {
+          "nome": "Início das inscrições",
+          "data": "2026-12-30"
+        },
+        {
+          "nome": "Encerramento das inscrições (23h59, horário de Brasília)",
+          "data": "2027-02-24"
+        }
+      ],
+      "verificado_em": "2026-12-22",
+      "prorrogado": false,
+      "prazo_original": null,
+      "motivo_descarte": "Inelegível: propostas apresentadas por meio de produtoras brasileiras independentes sediadas em MT; a UNEMAT não é elegível."
+    },
+    {
+      "id": "ukri-ckaf-spring-2027",
+      "titulo": "UKRI/Innovate UK — Commercialising Knowledge Assets Fund (CKAF) spring 2027",
+      "orgao": "UKRI / Innovate UK (Reino Unido)",
+      "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "UK Research and Innovation (UKRI)",
+          "grupo": "Organismos internacionais"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "£ 1.400.000 no total; de £ 50.000 a £ 250.000 por projeto",
+      "prazo": "2027-04-27T11:00:00+01:00",
+      "prazo_texto": "Aberta em 18/12/2026, 9h30 (horário do Reino Unido); publicada em 21/12/2026; encerra em 27/04/2027, 11h (horário do Reino Unido, BST = UTC+1).",
+      "elegibilidade": "Somente organizações de pesquisa governamentais registradas no Reino Unido (\"UK registered government research organisations\").",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.ukri.org/opportunity/commercialising-knowledge-assets-fund-ckaf-spring-2027/",
+      "resumo": "Financia organizações de pesquisa governamentais do Reino Unido para levar ativos de conhecimento do setor público viáveis a estágio de prontidão comercial.",
+      "data_atualizacao": "2026-12-22",
+      "bloco": "varredura_2026-12-22_0600",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "De £ 50.000 a £ 250.000 por projeto",
+        "numero": null,
+        "moeda": "GBP"
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado na página"
+      },
+      "proponente_unemat": "Não se aplica: restrito a organizações de pesquisa governamentais registradas no Reino Unido.",
+      "link_edital_pdf": "https://www.ukri.org/opportunity/commercialising-knowledge-assets-fund-ckaf-spring-2027/",
+      "etapas": [
+        {
+          "nome": "Abertura (9h30, horário do Reino Unido)",
+          "data": "2026-12-18"
+        },
+        {
+          "nome": "Encerramento (11h, horário do Reino Unido)",
+          "data": "2027-04-27"
+        }
+      ],
+      "verificado_em": "2026-12-22",
+      "prorrogado": false,
+      "prazo_original": null,
+      "motivo_descarte": "Inelegível: somente organizações de pesquisa governamentais registradas no Reino Unido podem se candidatar."
     }
   ]
 }
