@@ -353,6 +353,12 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertIn("Inelegível", pioneira["motivo_descarte"])
         self.assertIn("Ciência Pioneira", pioneira["motivo_descarte"])
         self.assertNotIn("ciencia-pioneira-sementes-pioneiras-2", por_id)
+        novacao = next(
+            o for o in self.dados["descartadas"] if o["id"] == "capes-32-2026-novacao"
+        )
+        self.assertIn("Inelegível", novacao["motivo_descarte"])
+        self.assertIn("individuais", novacao["motivo_descarte"].lower())
+        self.assertNotIn("capes-32-2026-novacao", por_id)
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:

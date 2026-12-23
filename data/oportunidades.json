@@ -8,7 +8,7 @@
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
       "oportunidades": 51,
-      "descartadas": 85,
+      "descartadas": 86,
       "oportunidades_verificadas": 47,
       "oportunidades_a_confirmar": 4,
       "segmentos": 16,
@@ -51,7 +51,8 @@
         "varredura_2026-12-21_1200": 1,
         "varredura_2026-12-21_1500": 2,
         "varredura_2026-12-22_0600": 0,
-        "varredura_2026-12-23_0900": 0
+        "varredura_2026-12-23_0900": 0,
+        "varredura_2026-12-23_1200": 0
       },
       "portais_por_acesso": {
         "carregou": 137,
@@ -339,7 +340,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.finep.gov.br/oportunidades",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página de oportunidades carrega, mas a lista é montada por script; a listagem pública de chamadas da Finep foi lida (481 registros, os mesmos de 20/12 e 19/12, sem registro novo). O registro da subvenção para cooperativas de reciclagem (18/12/2026, já em descartadas) teve campos completados hoje (tema, público-alvo e contrapartida), sem mudança de situação. As notícias da Finep são idênticas às de 20/12 (12h). Para ICT seguem abertas Pesquisa Não Clínica e Clínica Estratégica para o SUS e PRONINC, já no radar.",
+        "observacao": "Em 23/12 (12h): a página de oportunidades carrega, mas a lista é montada por script; a listagem pública de chamadas da Finep foi lida (481 registros, os mesmos de 22/12 e 21/12, sem registro novo nem alterado). As notícias da Finep não trazem chamada nova. Para ICT seguem abertas Pesquisa Não Clínica e Clínica Estratégica para o SUS e PRONINC, já no radar.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -387,7 +388,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): página carregou; a lista de Editais Abertos ganhou o 'Programa Move Africa', com a página do programa publicada em 21/12/2026, 09h16: Edital nº 31/2026 (Move Africa - Projetos), incluído no radar. As notícias da CAPES foram modificadas em 21/12/2026, 09h24, com notícia sobre intercâmbio em Moçambique pelo Caminhos Amefricanos. APCN 20/2026, Brasillinois, Cátedra Chico Mendes, PCI, AUGM e Cátedra Jorge Amado já no radar.",
+        "observacao": "Em 23/12 (12h): a página de Editais Abertos é idêntica à de 22/12 e lista o 'Edital 32/2026 - Seleção de Propostas de Novação no Âmbito da Política de Novação' (propostas individuais de bolsistas e ex-bolsistas no exterior; registrado em descartadas por inelegibilidade institucional). As notícias da CAPES foram modificadas em 22/12/2026, 16h04, sem edital novo na lista. APCN 20/2026, Move Africa, Brasillinois, Cátedra Chico Mendes, PCI, AUGM e Cátedra Jorge Amado já no radar.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -449,7 +450,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/sudeco/pt-br/assuntos/projetos-para-o-desenvolvimento-local",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página carregou, idêntica à de 20/12 (12h); é institucional (projetos passíveis de apoio). A página de editais da SUDECO continua dizendo: \"Não há editais abertos no presente momento!\". Nenhuma chamada nova.",
+        "observacao": "Em 23/12 (12h): a página carregou, com o mesmo conteúdo de 22/12 (12h); é institucional (projetos passíveis de apoio). A página de editais da SUDECO continua dizendo: \"Não há editais abertos no presente momento!\". Nenhuma chamada nova.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -560,7 +561,7 @@
         "prioridade": "Média",
         "url": "https://petrobras.com.br/cultural/selecoes-publicas-culturais",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página, idêntica à de 20/12 (12h), mostra \"Confira o resultado\" da Seleção Petrobras Cultural 2026, já nas descartadas. A página de Seleções Públicas Socioambientais diz \"Não temos seleções em aberto\"; as páginas de esportes e patrocínios também estão idênticas às de 20/12. Nenhuma chamada nova.",
+        "observacao": "Em 23/12 (12h): a página tem o mesmo conteúdo de 22/12 (12h) e mostra \"Confira o resultado\" da Seleção Petrobras Cultural 2026, já nas descartadas. A página de Seleções Públicas Socioambientais mostra a Seleção Pública OGR 2026 com \"Inscrições encerradas\"; as páginas de esportes e patrocínios têm o mesmo conteúdo de 22/12. Nenhuma chamada nova.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -633,7 +634,7 @@
         "prioridade": "Média",
         "url": "https://plataformainovacao.senai.br/",
         "acesso": "parcial",
-        "observacao": "Em 21/12 (12h): o endereço monitorado (plataformainovacao.senai.br) não respondeu ao curl (falha de conexão TLS) nem ao navegador headless, e o fetch devolveu erro 500. A página oficial da Plataforma Inovação para a Indústria no Portal da Indústria também não respondeu (tempo esgotado). As categorias não puderam ser relidas nesta rodada; sem URL nova identificada.",
+        "observacao": "Em 23/12 (12h): o endereço monitorado (plataformainovacao.senai.br) não respondeu ao curl (falha de conexão TLS) nem ao navegador headless, e o fetch devolveu erro 500, como em 21/12 (12h). Foi lido o PDF oficial \"Regulamento Geral e Categorias – 2026\" da Plataforma Inovação para a Indústria (atualização de 03/11/2026), que descreve as categorias de 2026 (B+P Smart Factory BNDES/Finep, Chamada Regional, Mover etc.); não foi possível confirmar na plataforma quais estão abertas. Sem URL nova identificada.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -645,7 +646,7 @@
         "prioridade": "Baixa",
         "url": "https://www.abdi.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página inicial é idêntica à de 20/12 (12h) e destaca o \"Chamamento Público de Máquinas Agrícolas\" (consulta pública, não é fomento). A página de concursos/editais não lista edital de fomento. Nenhuma chamada nova.",
+        "observacao": "Em 23/12 (12h): a página inicial tem o mesmo conteúdo de 22/12 (12h) e destaca o \"Chamamento Público de Máquinas Agrícolas\" (consulta pública, não é fomento). A página de concursos/editais é idêntica à de 21/12 e não lista edital de fomento. Nenhuma chamada nova.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -755,7 +756,7 @@
         "prioridade": "Alta",
         "url": "https://rem.sema.mt.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): o site carregou (a primeira tentativa do curl falhou na conexão TLS; a segunda carregou), idêntico ao de 20/12 (12h). As páginas de notícias e de oportunidades (/oportunidades/, vagas e fornecedores/consultorias) também são idênticas às de 20/12. Nenhuma chamada nova.",
+        "observacao": "Em 23/12 (12h): o site carregou na segunda tentativa (a primeira falhou na conexão TLS), idêntico ao de 22/12 (12h). A página de notícias é idêntica à de 21/12; a página de oportunidades (/oportunidades/) não respondeu ao curl, mas foi lida pelo fetch e lista só vagas (CLT e estágio). Nenhuma chamada nova.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -828,7 +829,7 @@
         "prioridade": "Média",
         "url": "https://www.wwf.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página inicial carregou (o servidor enviou o conteúdo comprimido, descompactado para leitura), idêntica à de 20/12 (12h). Nenhuma chamada de financiamento aberta.",
+        "observacao": "Em 23/12 (12h): a página inicial carregou, idêntica à de 21/12 (12h). Nenhuma chamada de financiamento aberta.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -951,7 +952,7 @@
         "prioridade": "Média",
         "url": "https://sistemafamato.org.br/senarmt/",
         "acesso": "parcial",
-        "observacao": "Em 21/12 (12h): a página institucional do SENAR-MT carregou, com lista de cursos diferente da de 20/12 (12h), por rotação de cursos. O credenciamento é para prestadores de serviço. Nenhuma chamada de fomento.",
+        "observacao": "Em 23/12 (12h): a página institucional do SENAR-MT carregou, com lista de cursos diferente da de 21/12 (12h), por rotação de cursos. O credenciamento é para prestadores de serviço. Nenhuma chamada de fomento.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1011,7 +1012,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mda/pt-br/acesso-a-informacao/participacao-social/Editais-de-chamamento-publico/2026",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página lista os mesmos editais de chamamento público de 2026 da leitura de 20/12 (12h), todos com submissão encerrada. Nenhuma chamada nova.",
+        "observacao": "Em 23/12 (12h): a página lista os mesmos editais de chamamento público de 2026 da leitura de 22/12 (12h), todos com submissão encerrada. Nenhuma chamada nova.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1108,7 +1109,7 @@
         "prioridade": "Média",
         "url": "https://fundacaolemann.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página é idêntica à de 20/12 (12h): bolsas individuais de estudo e notícias; nenhum edital de fomento institucional aberto.",
+        "observacao": "Em 23/12 (12h): a página é idêntica à de 22/12 (12h): bolsas individuais de estudo e notícias; nenhum edital de fomento institucional aberto.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1193,7 +1194,7 @@
         "prioridade": "Baixa",
         "url": "https://www.fundobrasil.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): seguem abertos o Edital Geral 2027, o Edital Territórios de Direitos e o Labora/Trabalhadores Informais 2027, todos já nas descartadas (voltados a organizações da sociedade civil). A página inicial e a de editais são idênticas às de 20/12 (12h). Nenhuma chamada nova.",
+        "observacao": "Em 23/12 (12h): seguem abertos o Edital Geral, o Edital Territórios de Direitos (até 15/02/2027) e o Fortalecendo Trabalhadores Informais 2027 (até 05/02/2027), todos já nas descartadas (voltados a organizações da sociedade civil). A página inicial e a de editais são idênticas às de 22/12 (12h). Nenhuma chamada nova.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1266,7 +1267,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mec/pt-br/centrais-de-conteudo/editais",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página de editais e a de editais de 2026 são idênticas às de 20/12 (12h). Os editais mais recentes continuam sendo seleções individuais de consultores UNESCO. Nenhuma chamada de fomento para IES.",
+        "observacao": "Em 23/12 (12h): a página de editais e a de editais de 2026 são idênticas às de 22/12 (12h). Os editais mais recentes continuam sendo seleções individuais de consultores UNESCO (Editais nº 67 a 70/2026). Nenhuma chamada de fomento para IES.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1316,7 +1317,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/saude/pt-br/composicao/sectics/decit/fomento-a-pesquisa-em-saude",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página do Decit carregou, idêntica à de 20/12 (12h), sem lista de chamadas; as chamadas do Decit saem via CNPq/Finep (a Finep de pesquisa clínica no SUS está no radar). Nenhuma chamada nova.",
+        "observacao": "Em 23/12 (12h): a página do Decit carregou, idêntica à de 22/12 (12h), sem lista de chamadas; as chamadas do Decit saem via CNPq/Finep (a Finep de pesquisa clínica no SUS está no radar). Nenhuma chamada nova.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1389,7 +1390,7 @@
         "prioridade": "Baixa",
         "url": "https://www.gov.br/saude/pt-br/se/proadi-sus/projetos",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): o Proadi-SUS segue no sexto ciclo (2024-2026), com projetos executados por hospitais filantrópicos; não há chamada para IES. Página idêntica à de 20/12 (12h).",
+        "observacao": "Em 23/12 (12h): o Proadi-SUS segue no sexto ciclo (2024-2026), com projetos executados por hospitais filantrópicos; não há chamada para IES. Página idêntica à de 22/12 (12h).",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1462,7 +1463,7 @@
         "prioridade": "Alta",
         "url": "https://erasmus-plus.ec.europa.eu/",
         "acesso": "parcial",
-        "observacao": "Em 21/12 (12h): a página inicial carregou, idêntica à de 20/12 (12h). A página de oportunidades para organizações e a de novidades também são idênticas às de 20/12. Os prazos 2027 já no radar (CBHE 09/02/2027, KA171 18/02/2027, Jean Monnet 03/02/2027) não mudaram.",
+        "observacao": "Em 23/12 (12h): a página inicial carregou, idêntica à de 22/12 (12h). A página de oportunidades para organizações e a de novidades também são idênticas às de 21/12. Os prazos 2027 já no radar (CBHE 09/02/2027, KA171 18/02/2027, Jean Monnet 03/02/2027) não mudaram.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1535,7 +1536,7 @@
         "prioridade": "Média",
         "url": "https://www.britishcouncil.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a primeira tentativa do curl na página inicial falhou (erro HTTP/2) e a segunda expirou; a página inicial carregou no navegador headless, idêntica à de 20/12 (12h). A página de Ensino Superior e Pesquisa (https://www.britishcouncil.org.br/atividades/educacao) é idêntica à de 20/12: Mulheres na Ciência, Study UK Alumni Awards Brasil 2027, Alumni UK Grant Programme 2026-2027 e colaboração Reino Unido–Brasil. Nenhuma chamada de financiamento institucional aberta.",
+        "observacao": "Em 23/12 (12h): a página inicial carregou ao curl, com o mesmo conteúdo de 21/12 (12h), fora o aviso de cookies. A página de Ensino Superior e Pesquisa (https://www.britishcouncil.org.br/atividades/educacao) é idêntica à de 21/12. Nenhuma chamada de financiamento institucional aberta.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "pt/en",
         "bloco": "t12u",
@@ -1608,7 +1609,7 @@
         "prioridade": "Baixa",
         "url": "https://www.unesco.org/en",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página inicial carregou ao curl na segunda tentativa (com HTTP/1.1), sem verificação anti-robô; traz como notícia mais recente uma de 21/12/2026 sobre desigualdades futuras, sem relação com financiamento. A página de prêmios da UNESCO é idêntica à de 20/12: lista de prêmios, sem prazo de candidatura publicado. Não há chamada de financiamento.",
+        "observacao": "Em 23/12 (12h): a página inicial falhou na primeira tentativa do curl (erro TLS) e carregou na segunda (com HTTP/1.1); traz notícias de 23/12/2026 (educação profissional, diálogo comunitário, alfabetização midiática), sem relação com financiamento. A página de prêmios da UNESCO tem o mesmo conteúdo de 21/12: lista de prêmios, sem prazo de candidatura publicado. Não há chamada de financiamento.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/fr",
         "bloco": "t12u",
@@ -1693,7 +1694,7 @@
         "prioridade": "Baixa",
         "url": "https://www.grants.gov/",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a API pública search2: 'Brazil' dá 7 resultados abertos/previstos, os mesmos de 20/12 (12h); 'Amazon' segue sem resultados; 'Latin America' dá 174, os mesmos de 20/12. Nenhum aderente à UNEMAT.",
+        "observacao": "Em 23/12 (12h): a API pública search2: 'Brazil' dá 7 resultados abertos/previstos, os mesmos de 21/12 (12h); 'Amazon' segue sem resultados; 'Latin America' dá 180 (174 em 21/12). Entre os novos está o U.S. Ambassadors Fund for Cultural Preservation 2027 (USAFCP2027, publicado em 21/12/2026, elegível a instituições estrangeiras de ensino superior, prazos definidos por cada embaixada); a página do AFCP da Embaixada dos EUA no Brasil ainda mostra só a edição 2026 (prazo 08/04/2026), sem chamada 2027 para o Brasil. Não incluído; a acompanhar.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1754,7 +1755,7 @@
         "prioridade": "Muito alta",
         "url": "https://capta.org.br/fontes-de-financiamento/oportunidades/",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): carregou, idêntica à de 20/12 (12h) e à de 19/12 (12h). Itens mais recentes: Edital Impactarte (OSC, fluxo contínuo), Fundo Amazônia Indígenas (OSC, encerrado em 31/07/2026) e Floresta+ Amazônia (famílias de povos tradicionais, até 31/12/2026). Sem item novo elegível.",
+        "observacao": "Em 23/12 (12h): carregou, idêntica à de 22/12 (12h) e à de 21/12 (12h). Itens mais recentes: Edital Impactarte (OSC, fluxo contínuo), Fundo Amazônia Indígenas (OSC, encerrado em 31/07/2026) e Floresta+ Amazônia (famílias de povos tradicionais). Sem item novo elegível.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1879,7 +1880,7 @@
         "prioridade": "Alta",
         "url": "https://www.prt23.mpt.mp.br/servicos/editais-de-destinacao-de-recursos-bens",
         "acesso": "parcial",
-        "observacao": "Em 21/12 (12h): a página de editais de destinação carrega, mas a tabela é montada por script. A página do cadastro de projetos, idêntica à de 20/12 (12h), informa o Edital PRT23 n. 03/2026 com inscrições em caráter permanente, aberto a órgãos e entidades públicas; já no radar (mpt-mt-cadastro-destinacoes-03-2026). As notícias do MPT-MT são idênticas às de 20/12, sem edital novo de destinação.",
+        "observacao": "Em 23/12 (12h): a página de editais de destinação carrega, mas a tabela é montada por script. A página do cadastro de projetos, idêntica à de 22/12 (12h), informa o Edital PRT23 n. 03/2026 com inscrições em caráter permanente, aberto a órgãos e entidades públicas; já no radar (mpt-mt-cadastro-destinacoes-03-2026). As notícias do MPT-MT são idênticas às de 22/12, sem edital novo de destinação.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1964,7 +1965,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/esporte/pt-br/acoes-e-programas",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página, idêntica à de 20/12 (12h), lista programas (Segundo Tempo, PELC, Paradesporto Brasil em Rede, Lei de Incentivo ao Esporte etc.) sem chamada aberta para universidade estadual.",
+        "observacao": "Em 23/12 (12h): a página, idêntica à de 22/12 (12h), lista programas (Segundo Tempo, PELC, Paradesporto Brasil em Rede, Lei de Incentivo ao Esporte etc.) sem chamada aberta para universidade estadual.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2037,7 +2038,7 @@
         "prioridade": "Média",
         "url": "https://salic.cultura.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 21/12 (12h): o endereço redireciona para a tela de autenticação (gov.br), sem lista de chamadas. Serve para inscrever projeto incentivado; não lista editais.",
+        "observacao": "Em 23/12 (12h): o endereço redireciona para a tela de autenticação (gov.br), sem lista de chamadas. Serve para inscrever projeto incentivado; não lista editais.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2086,7 +2087,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/compras/pt-br",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): portal de compras públicas (fonte de inteligência); página idêntica à de 20/12 (12h). Não é fonte de editais de fomento.",
+        "observacao": "Em 23/12 (12h): portal de compras públicas (fonte de inteligência); página idêntica à de 22/12 (12h). Não é fonte de editais de fomento.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2159,7 +2160,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/mdh/pt-br/navegue-por-temas/cooperacao-internacional/editais-2026",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página é idêntica à de 20/12 (12h) e lista como aberto o Edital UNES 2645/2026, contratação de pessoa jurídica pela UNESCO para produzir acervo técnico-visual de ex-colônias de hanseníase. É contratação de serviço, não fomento. Os demais são consultorias encerradas.",
+        "observacao": "Em 23/12 (12h): a página lista como abertos o Edital UNES 2645/2026 (contratação de pessoa jurídica pela UNESCO para acervo técnico-visual de ex-colônias de hanseníase) e o Edital nº 07/2026 (consultoria de pessoa física sobre referências culturais e pontos de memória, inscrições de 21/12/2026 a 07/01/2027). São contratações de serviço, não fomento. Os demais são consultorias encerradas.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2232,7 +2233,7 @@
         "prioridade": "Alta",
         "url": "https://api-publica.transferegov.gestao.gov.br/parcerias/programa",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): o endpoint de parcerias carregou (219 programas, os mesmos de 20/12; maior id 219); a única mudança é o programa 208 (Proposta PROPAG, Estado de Roraima), que passou de 'Em Elaboração' para 'Disponibilizado', sem relação com MT. Nenhum programa novo para universidade estadual.",
+        "observacao": "Em 23/12 (12h): o endpoint de parcerias carregou (221 programas, os mesmos de 22/12; maior id 221). Os programas 220 e 221, disponibilizados desde 21/12, são de emenda parlamentar para saúde em Roraima (Pacaraima e SES-RR), sem relação com MT. Nenhum programa novo para universidade estadual.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2268,7 +2269,7 @@
         "prioridade": "Alta",
         "url": "https://belmontforum.org/",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): as páginas Open Opportunities e Future Opportunities são idênticas às de 20/12 (12h), exceto o carimbo de cache. Open Opportunities lista só o ALP (prazo 17/10/2025) e a Ocean 2 CRA (prazo 27/08/2026), ambos encerrados; Future Opportunities: Biodiversity 3 e Polar, sem prazo publicado.",
+        "observacao": "Em 23/12 (12h): as páginas Open Opportunities e Future Opportunities são idênticas às de 21/12 (12h). Open Opportunities lista só o ALP (prazo 17/10/2025) e a Ocean 2 CRA (prazo 27/08/2026), ambos encerrados; Future Opportunities: Biodiversity 3 e Polar, sem prazo publicado.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
@@ -2353,7 +2354,7 @@
         "prioridade": "Média",
         "url": "https://www.jica.go.jp/english/overseas/brazil/",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página do escritório no Brasil, idêntica à de 20/12 (12h), traz cooperação técnica por acordos de governo; a notícia mais recente é de 24/10/2025. Sem chamada aberta.",
+        "observacao": "Em 23/12 (12h): a página do escritório no Brasil, idêntica à de 22/12 (12h), traz cooperação técnica por acordos de governo; a notícia mais recente é de 24/10/2025. Sem chamada aberta.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
@@ -2414,7 +2415,7 @@
         "prioridade": "Média",
         "url": "https://cloud.google.com/edu/researchers",
         "acesso": "carregou",
-        "observacao": "Em 21/12 (12h): a página, idêntica à de 20/12 (12h), segue oferecendo \"Inscreva-se para receber US$ 5.000 em créditos de pesquisa\". Fluxo contínuo já no radar (google-cloud-research-credits).",
+        "observacao": "Em 23/12 (12h): a página, idêntica à de 22/12 (12h), segue oferecendo \"Inscreva-se para receber US$ 5.000 em créditos de pesquisa\". Fluxo contínuo já no radar (google-cloud-research-credits).",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "en",
         "bloco": "t37u",
@@ -2487,7 +2488,7 @@
         "prioridade": "Alta",
         "url": "https://lnls.cnpem.br/call-for-proposals-for-commissioning-experiments/",
         "acesso": "parcial",
-        "observacao": "Em 21/12 (12h): a página LNLS monitorada devolveu HTTP 403 ao curl e ao navegador headless, como em 20/12 (12h); lida pelo fetch, mantém o comissionamento científico e a modalidade Rapid Access abertos em fluxo contínuo, já no radar (cnpem-lnls-sirius-comissionamento). A página do Banco de Moléculas (CNPEM & BioMol) devolveu 403 ao curl; lida pelo fetch, segue com \"Inscrições abertas o ano todo, em fluxo contínuo\", já no radar. As páginas de oportunidades e de notícias do LNLS também devolveram 403 ao curl.",
+        "observacao": "Em 23/12 (12h): a página LNLS monitorada devolveu HTTP 403 ao curl, como em 21/12 (12h); lida pelo fetch, mantém o comissionamento científico e a modalidade Rapid Access abertos em fluxo contínuo, já no radar (cnpem-lnls-sirius-comissionamento). A página do Banco de Moléculas (CNPEM & BioMol) devolveu 403 ao curl; lida pelo fetch, segue com \"Inscrições abertas o ano todo, em fluxo contínuo\", já no radar. A página de notícias do LNLS devolveu 403; a de oportunidades do LNLS carregou e lista só vagas e bolsas antigas (2023-2024).",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "en",
         "bloco": "t37u",
@@ -2547,7 +2548,8 @@
       "Rodada das 12h de 19/12/2026 (lote 3): a página monitorada do LNLS/CNPEM (chamada de comissionamento do Sirius) devolveu HTTP 403 ao curl e ao navegador headless; a página do Banco de Moléculas foi lida no início da rodada e depois também devolveu 403. SENAI Plataforma de Inovação (plataformainovacao.senai.br) seguiu sem resposta (falha TLS); lida a página oficial da Plataforma no Portal da Indústria. British Council: a página de Ensino Superior e Pesquisa foi lida com navegador headless. REM MT: a primeira tentativa do curl falhou na conexão TLS e a segunda carregou. MPT-MT: a tabela de editais de destinação respondeu com 0 registros; lidas as páginas do cadastro permanente e das notícias. SALIC só com tela de autenticação.",
       "Rodada das 15h de 19/12/2026 (lote 4): nenhuma oportunidade vencida; as mais próximas são Fundação Sicredi PRONON/PRONAS (22/12/2026), TJMT Barra do Garças e MMA Salas Verdes (23/12/2026), sem nova prorrogação. A listagem de notícias do MMA não trouxe a lista de notícias nesta rodada; a página da chamada Salas Verdes, o PDF e a notícia de prorrogação de 15/12/2026 foram lidos, sem nova prorrogação. SEMA: curl sem resposta, lida com a verificação do certificado desativada. IICA e Fundação Telefônica Vivo devolveram 403 ao curl e foram lidos com navegador headless. Sebrae (editais), UNGM e a lista de editais do Ministério das Mulheres não renderizam fora do navegador (Mulheres lida por outra ferramenta). DJE-MT segue até a Ed. 12322, de 18/12/2026.",
       "Rodada das 12h de 21/12/2026 (lote 3): nova oportunidade CAPES Move Africa - Projetos (Edital 31/2026), publicada em 21/12/2026. SENAI Plataforma de Inovação (plataformainovacao.senai.br) seguiu sem resposta ao curl e ao navegador headless, e o fetch devolveu erro 500; a página da Plataforma no Portal da Indústria também não respondeu (tempo esgotado). CNPEM/LNLS: a página monitorada, a do Banco de Moléculas e as de oportunidades e notícias do LNLS devolveram 403 ao curl; comissionamento e Banco de Moléculas lidos pelo fetch, sem mudança. British Council: a página inicial falhou no curl e foi lida no navegador headless. REM MT: a primeira tentativa do curl falhou na conexão TLS e a segunda carregou. SECITECI: o Edital de Credenciamento nº 001/2026 (instituições de EPT) segue não localizado no site da SECITECI (editais, licitações, downloads) nem no PNCP; o DOE-MT mais recente segue sendo o nº 29.381, de 21/12/2026.",
-      "Rodada das 15h de 21/12/2026 (lote 4): novas oportunidades CNPq/MCTI/ICISTE nº 40/2026 (Brasil–Rússia, até 15/02/2027) e TJMT JUVAM/VEMA de Cuiabá (prestações pecuniárias, reabertura até 29/01/2027, achada no DJE-MT Ed. 12323). IICA e Fundação Telefônica Vivo devolveram 403 ao curl e foram lidos com navegador headless. SEMA: curl sem resposta, lida com a verificação do certificado desativada. Sebrae, Instituto Unibanco (editais), UNGM e Ministério das Mulheres lidos com navegador headless. O PDF da chamada CNPq 40/2026 expirou na primeira tentativa e foi baixado na segunda. SECITECI: a íntegra do Edital de Credenciamento nº 001/2026 segue não localizada no site da SECITECI; o DOE-MT mais recente segue sendo o nº 29.381, de 21/12/2026."
+      "Rodada das 15h de 21/12/2026 (lote 4): novas oportunidades CNPq/MCTI/ICISTE nº 40/2026 (Brasil–Rússia, até 15/02/2027) e TJMT JUVAM/VEMA de Cuiabá (prestações pecuniárias, reabertura até 29/01/2027, achada no DJE-MT Ed. 12323). IICA e Fundação Telefônica Vivo devolveram 403 ao curl e foram lidos com navegador headless. SEMA: curl sem resposta, lida com a verificação do certificado desativada. Sebrae, Instituto Unibanco (editais), UNGM e Ministério das Mulheres lidos com navegador headless. O PDF da chamada CNPq 40/2026 expirou na primeira tentativa e foi baixado na segunda. SECITECI: a íntegra do Edital de Credenciamento nº 001/2026 segue não localizada no site da SECITECI; o DOE-MT mais recente segue sendo o nº 29.381, de 21/12/2026.",
+      "Rodada das 12h de 23/12/2026 (lote 3): SENAI Plataforma de Inovação (plataformainovacao.senai.br) seguiu sem resposta ao curl e ao navegador headless, e o fetch devolveu erro 500; lido o PDF do Regulamento Geral e Categorias 2026 da Plataforma, sem confirmação das categorias abertas. CNPEM/LNLS: a página monitorada, a do Banco de Moléculas e a de notícias do LNLS devolveram 403 ao curl; comissionamento e Banco de Moléculas lidos pelo fetch, sem mudança. REM MT: a página de oportunidades não respondeu ao curl e foi lida pelo fetch (só vagas). Grants.gov: o U.S. Ambassadors Fund for Cultural Preservation 2027 foi publicado em 21/12/2026, mas a Embaixada dos EUA no Brasil ainda não divulgou a chamada 2027; a acompanhar."
     ],
     "blocos_tematicos": [
       {
@@ -2747,6 +2749,10 @@
       {
         "data": "2026-12-23",
         "descricao": "Rodada das 9h de 23/12/2026 (lote 2): a Fundação Sicredi, Edital de Seleção de Projetos Incentivados 2026 (reabertura PRONON/PRONAS), teve o prazo encerrado em 22/12/2026; a página oficial e o comunicado de 09/12/2026 seguem sem nova prorrogação, e o item foi movido para descartadas. MMA Salas Verdes (23/12/2026) e TJMT Barra do Garças (23/12/2026, a confirmar) vencem hoje e seguem sem nova prorrogação: a página da chamada, o PDF e a notícia de prorrogação de 15/12/2026 do MMA não mudaram; o DJE-MT segue até a Ed. 12324, de 22/12/2026, e as notícias do TJMT de dezembro (136) não trazem retificação de Barra do Garças. Transferegov 56925 (MinC, Territórios da Cultura): em MT o registro agora é de 'Administração Pública Estadual ou do Distrito Federal' (antes só municipal); segue só para proponente específico, até 31/12/2026, e a elegibilidade foi atualizada. Reconferidos Leakey, IKI Medium Grants, EuroHPC EULAC4UC, Fundo Ecos 54º e Erasmus+ Jean Monnet, sem mudança. Varridos os 30 portais do lote 2; nenhuma oportunidade nova elegível. Registrada em descartadas, por inelegibilidade, Ciência Pioneira — Sementes Pioneiras 2 (só grantees e líderes de projetos já apoiados pela Ciência Pioneira). Transferegov: novos programas 57035 a 57039, todos só para OSC."
+      },
+      {
+        "data": "2026-12-23",
+        "descricao": "Rodada das 12h de 23/12/2026 (lote 3): MMA Salas Verdes (23/12/2026) e TJMT Barra do Garças (23/12/2026, a confirmar) vencem hoje e seguem sem nova prorrogação, mantidos abertos: a página da chamada, o PDF e a notícia de prorrogação de 15/12/2026 do MMA não mudaram, e as notícias do MMA de 22/12 não tratam das Salas Verdes; o DJE-MT segue até a Ed. 12324, de 22/12/2026, e as notícias do TJMT de dezembro (136) não trazem retificação de Barra do Garças. Reconferidos Leakey, IKI Medium Grants, EuroHPC EULAC4UC, Fundo Ecos 54º e Erasmus+ Jean Monnet, sem mudança. Varridos os 30 portais do lote 3; nenhuma oportunidade nova elegível. Registrado em descartadas, por inelegibilidade institucional, o CAPES Edital 32/2026 (Novação), para propostas individuais de bolsistas e ex-bolsistas no exterior. Grants.gov: AFCP 2027 publicado em 21/12/2026, ainda sem chamada da Embaixada no Brasil. Transferegov parcerias: 221 programas, novos 220 e 221 de emenda para saúde em Roraima."
       }
     ],
     "rodizio": {
@@ -2792,8 +2798,8 @@
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
         "data": "2026-12-23",
-        "hora": "09:00",
-        "lote": 2,
+        "hora": "12:00",
+        "lote": 3,
         "novas": 0
       }
     },
@@ -3645,7 +3651,7 @@
       ],
       "valor_texto": "Montante fixo (lump sum): até € 35 mil (Module), € 60 mil (Chair) e € 100 mil (Centre of Excellence); o valor efetivo por país e carga horária está na tabela do Guia",
       "prazo": "2027-02-03T17:00:00+01:00",
-      "prazo_texto": "03/02/2027, 17h (horário de Bruxelas) = 13h em Brasília / 12h em Cuiabá Reconferido em 14/12/2026 (15h, horário de Cuiabá): prazo de 03/02/2027, 17h de Bruxelas confirmado em índice de busca da página oficial do Programme Guide e em página de apoio de universidade parceira (KU Leuven); sem retificação nem prorrogação localizada.",
+      "prazo_texto": "03/02/2027, 17h (horário de Bruxelas) = 13h em Brasília / 12h em Cuiabá Reconferido em 14/12/2026 (15h, horário de Cuiabá): prazo de 03/02/2027, 17h de Bruxelas confirmado em índice de busca da página oficial do Programme Guide e em página de apoio de universidade parceira (KU Leuven); sem retificação nem prorrogação localizada. Reconferido em 23/12/2026 (12h, horário de Cuiabá): o Guia do Programa Erasmus+ 2027 é idêntico ao da rodada das 9h, e a página do Guia segue com \"Version 1 of 18.11.2026\" como versão atual; as ações Jean Monnet de ensino superior mantêm 3 February, 17:00 (Brussels time), sem corrigenda.",
       "elegibilidade": "Qualquer instituição de ensino superior sediada em país terceiro não associado ao Programa, incluindo o Brasil. Candidatura individual (uma única instituição). O certificado ECHE só é exigido de IES da UE e de países associados. Os projetos duram em geral 36 meses. Um Module exige no mínimo 40 horas de ensino por ano sobre estudos da UE.",
       "prioridade": "Média",
       "status_verificacao": "verificado",
@@ -3672,7 +3678,7 @@
           "data": "2027-02-03T17:00:00+01:00"
         }
       ],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-23",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4266,7 +4272,7 @@
       ],
       "valor_texto": "€300 mil a €800 mil por projeto; orçamento total da chamada de até €8 milhões",
       "prazo": "2027-01-12T11:59:00+01:00",
-      "prazo_texto": "12/01/2027, 11h59 (horário da Europa Central) = 07h59 em Brasília / 06h59 em Cuiabá Reconferido em 14/12/2026 na página da IKI: o concurso de ideias fecha em 12/01/2027, 11h59 (CET); sem alteração.",
+      "prazo_texto": "12/01/2027, 11h59 (horário da Europa Central) = 07h59 em Brasília / 06h59 em Cuiabá Reconferido em 14/12/2026 na página da IKI: o concurso de ideias fecha em 12/01/2027, 11h59 (CET); sem alteração. Reconferido em 23/12/2026 (12h, horário de Cuiabá): a página oficial é idêntica à da rodada das 9h e mantém o envio do esboço até 12 January 2027 at 11.59 am (CET), sem alteração.",
       "elegibilidade": "Proponente líder: OSC, instituição acadêmica ou entidade sem fins lucrativos sediada na Alemanha. A UNEMAT entra como parceira de implementação no Brasil (1 ou 2 países por projeto). Prioridade temática I (green skills para ação climática local: agricultura sustentável, energia comunitária, construção de baixa emissão) é a aderente.",
       "prioridade": "Média",
       "status_verificacao": "verificado",
@@ -4291,7 +4297,7 @@
           "data": "2027-01-12"
         }
       ],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-23",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4549,7 +4555,7 @@
       ],
       "valor_texto": "a_confirmar (pequenos projetos; valor no edital)",
       "prazo": "2027-01-29T18:00:00-03:00",
-      "prazo_texto": "29/01/2027, 18h (horário de Brasília) = 17h em Cuiabá Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial do Fundo Ecos relida: Edital 54º segue com inscrições até 29/01/2027, 18h, sem alteração; sem retificação nem prorrogação localizada.",
+      "prazo_texto": "29/01/2027, 18h (horário de Brasília) = 17h em Cuiabá Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial do Fundo Ecos relida: Edital 54º segue com inscrições até 29/01/2027, 18h, sem alteração; sem retificação nem prorrogação localizada. Reconferido em 23/12/2026 (12h, horário de Cuiabá): a página de editais e a página do Edital 54º são idênticas às da rodada das 9h e mantêm \"Inscrições abertas até 29/01/2027 18:00\", sem retificação nem prorrogação.",
       "elegibilidade": "Restrito a organizações da Terra Indígena Urubu Branco (MT). A UNEMAT não é proponente; pode apoiar as organizações indígenas como parceira técnica ou em extensão.",
       "prioridade": "Baixa",
       "status_verificacao": "verificado",
@@ -4574,7 +4580,7 @@
           "data": "2027-01-29"
         }
       ],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-23",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4837,7 +4843,7 @@
       ],
       "valor_texto": "Não publicado (depende dos valores de prestações pecuniárias disponíveis na comarca)",
       "prazo": "2026-12-23",
-      "prazo_texto": "30 dias úteis contados do primeiro dia útil subsequente à publicação do edital (item 4.1 do Edital nº 01/2026-2028/GAB, lido em 08/12/2026 no PDF oficial: “As inscrições permanecerão abertas pelo prazo de 30 (trinta) dias úteis, contados do primeiro dia útil subsequente à publicação deste Edital”). O edital não traz data-calendário final, e o rodapé do DJE registra a disponibilização em 09/11/2026 (segunda-feira), não a data de publicação. Pela contagem do NICAP (dias úteis desde 10/11, descontando 20/11 e 08/12), o prazo vai até 23/12/2026; conforme o início da contagem e os feriados considerados, o 30º dia útil pode cair entre 21/12 e 24/12/2026, e o recesso forense a partir de 20/12 pode mudar a contagem. Por isso o prazo segue a confirmar; por prudência, tratar 21/12/2026 como limite ou confirmar com a Vara. Inscrição por e-mail: bga.veje@tjmt.jus.br. Reconferido em 14/12/2026: a página oficial do TJMT (notícia de 26/11/2026) não traz data-calendário final e a conferência do rodapé do DJE não foi refeita; a data final oficial NÃO foi encontrada. Agregadores privados calculam datas diferentes (um mostra 22/12/2026; outro 27/01/2027, considerando suspensão de prazos e início em 11/11/2026), sem fonte oficial. Mantido a confirmar: usar 21/12/2026 como limite prudente ou confirmar com a Vara (bga.veje@tjmt.jus.br). Reconferido em 15/12/2026 (21h, horário de Cuiabá): notícias do TJMT de novembro e dezembro e o PDF do edital relidos; nenhuma data final oficial, retificação ou prorrogação publicada. Segue a confirmar. Reconferido em 16/12/2026 (09h, horário de Cuiabá): a notícia do TJMT de 26/11/2026, lida pela API pública do CMS do portal, repete só \"prazo de inscrição é de 30 dias úteis, contados do primeiro dia útil seguinte à publicação do edital\"; as listagens de notícias de novembro (191) e dezembro (99, até 16/12) não trazem retificação, prorrogação nem data final de Barra do Garças. Segue a confirmar. Reconferido em 16/12/2026 (12h, horário de Cuiabá): as notícias do TJMT de 10/11/2026 e 26/11/2026 repetem só \"30 dias úteis, contados a partir do primeiro dia útil seguinte à publicação do edital\", e a de 10/11/2026 diz que o edital saiu no DJE da segunda-feira (9); a listagem de notícias de dezembro (até 16/12, 11h31) não traz retificação, prorrogação nem data final de Barra do Garças. Segue a confirmar. Reconferido em 19/12/2026 (18h, horário de Cuiabá): o DJE-MT segue até a Ed. 12322, de 18/12/2026, com os mesmos cadernos lidos em 18/12, sem edital, retificação ou prorrogação de prestações pecuniárias de Barra do Garças; as notícias do TJMT de novembro (191) e dezembro (131) são idênticas às da rodada das 15h, e as notícias de 10/11 e 26/11/2026 sobre o edital seguem sem data-calendário final. Segue a confirmar. Reconferido em 21/12/2026 (15h, horário de Cuiabá): o DJE-MT publicou a Ed. 12323, de 21/12/2026 (Cadernos Administrativo, com anexos, e Judicial), sem edital, retificação ou prorrogação de prestações pecuniárias de Barra do Garças; as notícias do TJMT de novembro (191) e dezembro (132, a mais recente de 21/12/2026, posse da corregedora-geral) não trazem novidade sobre o edital, e as notícias de 10/11 e 26/11/2026 seguem sem data-calendário final. Segue a confirmar.",
+      "prazo_texto": "30 dias úteis contados do primeiro dia útil subsequente à publicação do edital (item 4.1 do Edital nº 01/2026-2028/GAB, lido em 08/12/2026 no PDF oficial: “As inscrições permanecerão abertas pelo prazo de 30 (trinta) dias úteis, contados do primeiro dia útil subsequente à publicação deste Edital”). O edital não traz data-calendário final, e o rodapé do DJE registra a disponibilização em 09/11/2026 (segunda-feira), não a data de publicação. Pela contagem do NICAP (dias úteis desde 10/11, descontando 20/11 e 08/12), o prazo vai até 23/12/2026; conforme o início da contagem e os feriados considerados, o 30º dia útil pode cair entre 21/12 e 24/12/2026, e o recesso forense a partir de 20/12 pode mudar a contagem. Por isso o prazo segue a confirmar; por prudência, tratar 21/12/2026 como limite ou confirmar com a Vara. Inscrição por e-mail: bga.veje@tjmt.jus.br. Reconferido em 14/12/2026: a página oficial do TJMT (notícia de 26/11/2026) não traz data-calendário final e a conferência do rodapé do DJE não foi refeita; a data final oficial NÃO foi encontrada. Agregadores privados calculam datas diferentes (um mostra 22/12/2026; outro 27/01/2027, considerando suspensão de prazos e início em 11/11/2026), sem fonte oficial. Mantido a confirmar: usar 21/12/2026 como limite prudente ou confirmar com a Vara (bga.veje@tjmt.jus.br). Reconferido em 15/12/2026 (21h, horário de Cuiabá): notícias do TJMT de novembro e dezembro e o PDF do edital relidos; nenhuma data final oficial, retificação ou prorrogação publicada. Segue a confirmar. Reconferido em 16/12/2026 (09h, horário de Cuiabá): a notícia do TJMT de 26/11/2026, lida pela API pública do CMS do portal, repete só \"prazo de inscrição é de 30 dias úteis, contados do primeiro dia útil seguinte à publicação do edital\"; as listagens de notícias de novembro (191) e dezembro (99, até 16/12) não trazem retificação, prorrogação nem data final de Barra do Garças. Segue a confirmar. Reconferido em 16/12/2026 (12h, horário de Cuiabá): as notícias do TJMT de 10/11/2026 e 26/11/2026 repetem só \"30 dias úteis, contados a partir do primeiro dia útil seguinte à publicação do edital\", e a de 10/11/2026 diz que o edital saiu no DJE da segunda-feira (9); a listagem de notícias de dezembro (até 16/12, 11h31) não traz retificação, prorrogação nem data final de Barra do Garças. Segue a confirmar. Reconferido em 19/12/2026 (18h, horário de Cuiabá): o DJE-MT segue até a Ed. 12322, de 18/12/2026, com os mesmos cadernos lidos em 18/12, sem edital, retificação ou prorrogação de prestações pecuniárias de Barra do Garças; as notícias do TJMT de novembro (191) e dezembro (131) são idênticas às da rodada das 15h, e as notícias de 10/11 e 26/11/2026 sobre o edital seguem sem data-calendário final. Segue a confirmar. Reconferido em 21/12/2026 (15h, horário de Cuiabá): o DJE-MT publicou a Ed. 12323, de 21/12/2026 (Cadernos Administrativo, com anexos, e Judicial), sem edital, retificação ou prorrogação de prestações pecuniárias de Barra do Garças; as notícias do TJMT de novembro (191) e dezembro (132, a mais recente de 21/12/2026, posse da corregedora-geral) não trazem novidade sobre o edital, e as notícias de 10/11 e 26/11/2026 seguem sem data-calendário final. Segue a confirmar. Reconferido em 23/12/2026 (12h, horário de Cuiabá): o DJE-MT segue até a Ed. 12324, de 22/12/2026, sem edição de 23/12/2026 publicada até esta rodada e sem edital, retificação ou prorrogação de prestações pecuniárias de Barra do Garças; as notícias do TJMT de novembro (191) e dezembro (136) são idênticas às da rodada das 9h e não trazem data final oficial, retificação ou prorrogação. Mantida aberta e a confirmar.",
       "elegibilidade": "Entidades privadas sem fins lucrativos com finalidade social (constituídas há mais de um ano), entidades públicas, inclusive órgãos e entidades da União e do Estado de Mato Grosso, e Conselhos da Comunidade. Áreas: saúde, educação, segurança pública, ressocialização, assistência às vítimas, prevenção da criminalidade, Justiça Restaurativa, pessoas vulneráveis e projetos socioambientais. O cadastro vale por dois anos.",
       "prioridade": "Média",
       "status_verificacao": "a_confirmar",
@@ -4871,7 +4877,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-21",
+      "verificado_em": "2026-12-23",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5536,7 +5542,7 @@
       ],
       "valor_texto": "Sem repasse financeiro: a adesão é voluntária e o MMA não repassa recursos às Salas Verdes (Art. 5º da Portaria GM/MMA nº 524/2023, reproduzido na chamada); a instituição recebe certificado de participação do MMA.",
       "prazo": "2026-12-23",
-      "prazo_texto": "16/12/2026: último dia para solicitar acesso ao Sistema Salas Verdes pelo Sistema de Controle de Acesso do MMA (SCA/MMA), etapa obrigatória; horário não informado no edital. Em seguida: preenchimento dos dados da instituição, da Sala Verde e do Projeto Político-Pedagógico até 15/01/2027; envio da documentação de 02 a 09/03/2027; resultado final em 01/04/2027 e divulgação da lista em 02/04/2027. A notícia do MMA de 10/12/2026 reafirma 16/12/2026. Reconferido em 14/12/2026: a página da chamada (atualizada em 30/11/2026) e o PDF da Chamada 1/2026 confirmam a solicitação de acesso no SCA/MMA de 16/11 a 16/12/2026, com autorização do acesso pelo MMA até 18/12/2026; sem prorrogação ou retificação localizada. Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial relida (CAPES modificada em 14/12/2026 13h05, apenas com o resultado do Edital 14/2025; MMA sem alteração desde 30/11/2026); sem retificação nem prorrogação. Reconferido em 14/12/2026 (18h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. Reconferido em 15/12/2026 (15h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. PRORROGADO: a notícia oficial do MMA de 15/12/2026 (17h02 de Brasília = 16h02 em Cuiabá), \"Prorrogadas inscrições para primeira etapa da seleção de novas Salas Verdes até 23 de dezembro\", estende a solicitação de acesso ao sistema até 23/12/2026 (prazo original 16/12/2026); as demais etapas seguem iguais. A página da chamada e o PDF ainda mostram 16/12/2026. Fonte: https://www.gov.br/mma/pt-br/noticias/prorrogadas-inscricoes-para-primeira-etapa-da-selecao-de-novas-salas-verdes-ate-23-de-dezembro Reconferido em 19/12/2026 (18h, horário de Cuiabá): a página da chamada (atualizada em 30/11/2026), a página de chamadas das Salas Verdes, o PDF da Chamada 1/2026 e a notícia de prorrogação de 15/12/2026 seguem sem nova prorrogação além de 23/12/2026; as notícias do MMA mais recentes (19/12/2026) não tratam das Salas Verdes. Reconferido em 21/12/2026 (15h, horário de Cuiabá): a página da chamada (atualizada em 30/11/2026), a página de chamadas das Salas Verdes, o PDF da Chamada 1/2026 e a notícia de prorrogação de 15/12/2026 seguem sem nova prorrogação além de 23/12/2026; as notícias do MMA mais recentes (21/12/2026) não tratam das Salas Verdes. Depois da 1ª etapa, quem pediu acesso preenche os dados e o Projeto Político-Pedagógico até 15/01/2027.",
+      "prazo_texto": "16/12/2026: último dia para solicitar acesso ao Sistema Salas Verdes pelo Sistema de Controle de Acesso do MMA (SCA/MMA), etapa obrigatória; horário não informado no edital. Em seguida: preenchimento dos dados da instituição, da Sala Verde e do Projeto Político-Pedagógico até 15/01/2027; envio da documentação de 02 a 09/03/2027; resultado final em 01/04/2027 e divulgação da lista em 02/04/2027. A notícia do MMA de 10/12/2026 reafirma 16/12/2026. Reconferido em 14/12/2026: a página da chamada (atualizada em 30/11/2026) e o PDF da Chamada 1/2026 confirmam a solicitação de acesso no SCA/MMA de 16/11 a 16/12/2026, com autorização do acesso pelo MMA até 18/12/2026; sem prorrogação ou retificação localizada. Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial relida (CAPES modificada em 14/12/2026 13h05, apenas com o resultado do Edital 14/2025; MMA sem alteração desde 30/11/2026); sem retificação nem prorrogação. Reconferido em 14/12/2026 (18h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. Reconferido em 15/12/2026 (15h, horário de Cuiabá): página oficial relida; sem retificação nem prorrogação. PRORROGADO: a notícia oficial do MMA de 15/12/2026 (17h02 de Brasília = 16h02 em Cuiabá), \"Prorrogadas inscrições para primeira etapa da seleção de novas Salas Verdes até 23 de dezembro\", estende a solicitação de acesso ao sistema até 23/12/2026 (prazo original 16/12/2026); as demais etapas seguem iguais. A página da chamada e o PDF ainda mostram 16/12/2026. Fonte: https://www.gov.br/mma/pt-br/noticias/prorrogadas-inscricoes-para-primeira-etapa-da-selecao-de-novas-salas-verdes-ate-23-de-dezembro Reconferido em 19/12/2026 (18h, horário de Cuiabá): a página da chamada (atualizada em 30/11/2026), a página de chamadas das Salas Verdes, o PDF da Chamada 1/2026 e a notícia de prorrogação de 15/12/2026 seguem sem nova prorrogação além de 23/12/2026; as notícias do MMA mais recentes (19/12/2026) não tratam das Salas Verdes. Reconferido em 21/12/2026 (15h, horário de Cuiabá): a página da chamada (atualizada em 30/11/2026), a página de chamadas das Salas Verdes, o PDF da Chamada 1/2026 e a notícia de prorrogação de 15/12/2026 seguem sem nova prorrogação além de 23/12/2026; as notícias do MMA mais recentes (21/12/2026) não tratam das Salas Verdes. Depois da 1ª etapa, quem pediu acesso preenche os dados e o Projeto Político-Pedagógico até 15/01/2027. Reconferido em 23/12/2026 (12h, horário de Cuiabá): a página da chamada (atualizada em 30/11/2026), a página de chamadas das Salas Verdes, o PDF da Chamada 1/2026 e a notícia de prorrogação de 15/12/2026 são idênticos aos da rodada das 9h e seguem sem nova prorrogação além de 23/12/2026; as notícias do MMA mais recentes (22/12/2026) não tratam das Salas Verdes. Mantida aberta: a 1ª etapa vence hoje e, depois dela, quem pediu acesso preenche os dados e o Projeto Político-Pedagógico até 15/01/2027.",
       "elegibilidade": "Podem se vincular a uma Sala Verde instituições públicas (administração direta e indireta), instituições de pesquisa, escolas e universidades, entre outras (item 5 da chamada). Exige CNPJ, Projeto Político-Pedagógico, infraestrutura mínima (espaço físico) e equipe responsável.",
       "prioridade": "Baixa",
       "status_verificacao": "verificado",
@@ -5586,7 +5592,7 @@
           "data": "2027-04-02"
         }
       ],
-      "verificado_em": "2026-12-21",
+      "verificado_em": "2026-12-23",
       "prorrogado": true,
       "prazo_original": "2026-12-16"
     },
@@ -5793,7 +5799,7 @@
       ],
       "valor_texto": "Até US$ 20 mil (doutorandos) e até US$ 30 mil (pesquisadores com doutorado) por proposta",
       "prazo": "2027-01-10",
-      "prazo_texto": "10/01/2027 (ciclo de primavera; horário e fuso não informados na página oficial). Resultado em meados de maio de 2027. Próximo ciclo: 15/07 (outono). Conferido em 14/12/2026 na página oficial da fundação.",
+      "prazo_texto": "10/01/2027 (ciclo de primavera; horário e fuso não informados na página oficial). Resultado em meados de maio de 2027. Próximo ciclo: 15/07 (outono). Conferido em 14/12/2026 na página oficial da fundação. Reconferido em 23/12/2026 (12h, horário de Cuiabá): a página oficial é idêntica à da rodada das 9h e mantém \"January 10 for the spring cycle\", sem alteração.",
       "elegibilidade": "Doutorandos avançados (todos os requisitos cumpridos, exceto a tese) ou pesquisadores com doutorado, de qualquer nacionalidade, vinculados a uma universidade ou museu (a fundação não apoia indivíduos sem instituição). A pesquisa deve tratar de origens e evolução humanas: paleoantropologia do Mioceno ao Pleistoceno; primatas (evolução, comportamento, morfologia, ecologia, genética); caçadores-coletores modernos. Não cobre salário, equipamentos, viagens a congressos, publicação nem taxas institucionais.",
       "prioridade": "Baixa",
       "status_verificacao": "verificado",
@@ -5823,7 +5829,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-23",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5865,7 +5871,7 @@
       ],
       "valor_texto": "Orçamento total de € 250.000; até € 50.000 por projeto (100% dos custos diretos elegíveis, só pessoal, sem custos indiretos)",
       "prazo": "2027-01-25T17:00:00+01:00",
-      "prazo_texto": "25/01/2027, 17h (horário de Bruxelas/CET) = 13h em Brasília / 12h em Cuiabá. Abertura em 23/11/2026; avaliação em fevereiro de 2027; resultados em março de 2027; assinatura dos acordos em abril de 2027. Lido em 14/12/2026 no documento oficial da chamada (Versão 3.0, novembro de 2026).",
+      "prazo_texto": "25/01/2027, 17h (horário de Bruxelas/CET) = 13h em Brasília / 12h em Cuiabá. Abertura em 23/11/2026; avaliação em fevereiro de 2027; resultados em março de 2027; assinatura dos acordos em abril de 2027. Lido em 14/12/2026 no documento oficial da chamada (Versão 3.0, novembro de 2026). Reconferido em 23/12/2026 (12h, horário de Cuiabá): o documento oficial da chamada (Versão 3.0, novembro de 2026) é idêntico ao da rodada das 9h e mantém a submissão em 25 January 2027, 17:00 CET; sem retificação.",
       "elegibilidade": "Instituições de educação superior públicas ou privadas, organizações de pesquisa sem fins lucrativos e centros de HPC/IA estabelecidos no Brasil (ou Argentina, Chile, Colômbia, Costa Rica, México, Uruguai). Podem candidatar-se individualmente ou em consórcio; cada proposta cobre um único dos 4 temas (rastreamento HPC/IA; LLMs para variedades latino-americanas e saúde; simulação de terremotos e tsunamis; clima e café). Só são financiados custos de pessoal.",
       "prioridade": "Média",
       "status_verificacao": "verificado",
@@ -5907,7 +5913,7 @@
           "data": "2027-04"
         }
       ],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-23",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -10975,6 +10981,69 @@
       "prorrogado": false,
       "prazo_original": null,
       "motivo_descarte": "Inelegível como proponente: só grantees ou pesquisadores líderes de projetos atualmente apoiados pela Ciência Pioneira podem propor."
+    },
+    {
+      "id": "capes-32-2026-novacao",
+      "titulo": "CAPES Edital nº 32/2026 — Seleção de Propostas de Novação no âmbito da Política de Novação",
+      "orgao": "CAPES",
+      "grupo_fonte": "Agências de fomento",
+      "grupos_fonte": [
+        "Agências de fomento",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "CAPES",
+          "grupo": "Agências de fomento"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [],
+      "valor_texto": "não informado no edital",
+      "prazo": "2027-02-12T17:00:00-03:00",
+      "prazo_texto": "Duas chamadas: a primeira com inscrição até 17h de 12/02/2027 e a segunda até 17h de 14/07/2027 (horário de Brasília). Listado em Editais Abertos da CAPES (página idêntica à de 22/12); conferido no PDF do edital em 23/12/2026.",
+      "elegibilidade": "Bolsistas e/ou ex-bolsistas da CAPES no exterior com obrigação de retorno ao Brasil (Política de Novação, Portaria nº 287/2023). Proposta individual de pessoa física.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/capes/pt-br/acesso-a-informacao/acoes-e-programas/bolsas/bolsas-e-auxilios-internacionais/encontre-aqui/paises/multinacional/politica-de-novacao-para-bolsistas-e-ex-bolsistas-no-exterior",
+      "resumo": "Seleciona propostas de bolsistas e ex-bolsistas para substituir a obrigação de retorno ao Brasil por outras atividades de relevância estratégica para a educação, a ciência e a inovação. Não é fomento institucional.",
+      "data_atualizacao": "2026-12-23",
+      "bloco": "varredura_2026-12-23_1200",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Não se aplica: o proponente é o bolsista ou ex-bolsista pessoa física, não a instituição.",
+      "link_edital_pdf": "https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950948_sei___edital_32_23038-008761_2026_25.pdf/@@display-file/file",
+      "etapas": [
+        {
+          "nome": "Inscrição das propostas — Primeira Chamada (17h, horário de Brasília)",
+          "data": "2027-02-12"
+        },
+        {
+          "nome": "Inscrição das propostas — Segunda Chamada (17h, horário de Brasília)",
+          "data": "2027-07-14"
+        }
+      ],
+      "verificado_em": "2026-12-23",
+      "prorrogado": false,
+      "prazo_original": null,
+      "motivo_descarte": "Inelegível como proponente institucional: seleção de propostas individuais de bolsistas e ex-bolsistas da CAPES no exterior para novação da obrigação de retorno ao Brasil; não é fomento para a universidade."
     }
   ]
 }
