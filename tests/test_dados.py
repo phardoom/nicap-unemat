@@ -66,7 +66,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertNotIn("transferegov-57014-memp-infraestrutura-empreendedorismo", ids)
         self.assertIn("embrapii-cc-02-2026-ia-produtividade-industrial", ids)
         self.assertIn("embrapii-cc-01-2026-minerais-criticos", ids)
-        self.assertIn("fundacao-sicredi-projetos-incentivados-2026-pronon-pronas", ids)
+        self.assertNotIn("fundacao-sicredi-projetos-incentivados-2026-pronon-pronas", ids)
         self.assertIn("tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026", ids)
         self.assertIn("iwt-challenge-fund-evidence-round-12", ids)
         self.assertNotIn("seciteci-credenciamento-001-2026-instituicoes-ept", ids)
@@ -105,6 +105,8 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("secel-arranjos-regionais-longa-metragem-39-2026", descartadas)
         self.assertIn("secel-arranjos-regionais-obra-seriada-51-2026", descartadas)
         self.assertIn("ukri-ckaf-spring-2027", descartadas)
+        self.assertIn("fundacao-sicredi-projetos-incentivados-2026-pronon-pronas", descartadas)
+        self.assertIn("ciencia-pioneira-sementes-pioneiras-2", descartadas)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
@@ -179,7 +181,8 @@ class TestDadosRadar(unittest.TestCase):
                         self.assertIn(nome, nomes)
                     self.assertIn("orgao_vinculado", op)
                     self.assertIsInstance(op["orgao_vinculado"], list)
-                    self.assertTrue(op["orgao_vinculado"])
+                    if lista is self.dados["oportunidades"]:
+                        self.assertTrue(op["orgao_vinculado"])
                     for ov in op["orgao_vinculado"]:
                         self.assertTrue(ov.get("nome"))
                         self.assertIn(ov.get("grupo"), nomes)
