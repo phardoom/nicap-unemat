@@ -107,6 +107,8 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("ukri-ckaf-spring-2027", descartadas)
         self.assertIn("fundacao-sicredi-projetos-incentivados-2026-pronon-pronas", descartadas)
         self.assertIn("ciencia-pioneira-sementes-pioneiras-2", descartadas)
+        self.assertIn("capes-32-2026-novacao", descartadas)
+        self.assertNotIn("capes-32-2026-novacao", ids)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
