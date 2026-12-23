@@ -227,14 +227,15 @@ FICHAS: dict[str, dict[str, Any]] = {
         "etapas": [
             {"nome": "Lançamento da Chamada (DOU e página do CNPq)", "data": "2026-12-04"},
             {"nome": "Prazo para impugnação da Chamada", "data": "2026-12-14"},
-            {"nome": "Data limite para submissão das propostas (18h30 de Brasília)", "data": "2027-02-01"},
-            {"nome": "Período de julgamento", "data": "2027-03-22/2027-03-26"},
-            {"nome": "Resultado preliminar (DOU e página do CNPq)", "data": "2027-04-08"},
-            {"nome": "Prazo final para recurso administrativo", "data": "2027-04-19"},
-            {"nome": "Decisão final (DOU e página do CNPq)", "data": "2027-05-25"},
+            {"nome": "Data limite para submissão das propostas (18h30 de Brasília; prorrogado de 01/02/2027 pelo Cronograma Retificado)", "data": "2027-03-03"},
+            {"nome": "Período de julgamento (antes 22 a 26/03/2027)", "data": "2027-04-26/2027-04-30"},
+            {"nome": "Resultado preliminar (DOU e página do CNPq; antes 08/04/2027)", "data": "2027-05-13"},
+            {"nome": "Prazo final para recurso administrativo (antes 19/04/2027)", "data": "2027-05-24"},
+            {"nome": "Decisão final (DOU e página do CNPq; antes 25/05/2027)", "data": "2027-06-30"},
         ],
-        "prorrogado": False,
-        "prazo_original": None,
+        "prorrogado": True,
+        "prazo_original": "2027-02-01T18:30:00-03:00",
+        "prazo": "2027-03-03T18:30:00-03:00",
     },
     "erasmus-plus-2027-jean-monnet-ensino-superior": {
         "valor_por_proposta": vp(
