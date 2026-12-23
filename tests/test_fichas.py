@@ -153,7 +153,7 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(minc["status_verificacao"], "a_confirmar")
         self.assertFalse(minc["prorrogado"])
         self.assertIn("Administração Pública Municipal", minc["elegibilidade"])
-        self.assertIn("baixa", minc["resumo"].lower())
+        self.assertIn("indicação pelo minc", minc["resumo"].lower())
         leakey = por_id["leakey-foundation-research-grants-2027-spring"]
         self.assertEqual(leakey["prazo"], "2027-01-10")
         self.assertEqual(leakey["status_verificacao"], "verificado")
@@ -193,12 +193,7 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertFalse(minerais["prorrogado"])
         self.assertEqual(minerais["valor_por_proposta"]["numero"], 60000000.0)
         self.assertEqual(minerais["prioridade"], "Baixa")
-        sicredi = por_id["fundacao-sicredi-projetos-incentivados-2026-pronon-pronas"]
-        self.assertEqual(sicredi["prazo"], "2026-12-22")
-        self.assertEqual(sicredi["status_verificacao"], "a_confirmar")
-        self.assertTrue(sicredi["prorrogado"])
-        self.assertEqual(sicredi["prazo_original"], "2026-09-30")
-        self.assertEqual(sicredi["prioridade"], "Baixa")
+        self.assertNotIn("fundacao-sicredi-projetos-incentivados-2026-pronon-pronas", por_id)
         msca = por_id["msca-staff-exchanges-2027"]
         self.assertEqual(msca["prazo"], "2027-04-13")
         self.assertEqual(msca["status_verificacao"], "verificado")
@@ -342,6 +337,22 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertIn("Inelegível", ukri["motivo_descarte"])
         self.assertIn("Reino Unido", ukri["motivo_descarte"])
         self.assertNotIn("ukri-ckaf-spring-2027", por_id)
+        sicredi = next(
+            o
+            for o in self.dados["descartadas"]
+            if o["id"] == "fundacao-sicredi-projetos-incentivados-2026-pronon-pronas"
+        )
+        self.assertEqual(sicredi["prazo"], "2026-12-22")
+        self.assertEqual(sicredi["status_verificacao"], "a_confirmar")
+        self.assertTrue(sicredi["prorrogado"])
+        self.assertEqual(sicredi["prazo_original"], "2026-09-30")
+        self.assertEqual(sicredi["motivo_descarte"], "prazo encerrado em 22/12/2026")
+        pioneira = next(
+            o for o in self.dados["descartadas"] if o["id"] == "ciencia-pioneira-sementes-pioneiras-2"
+        )
+        self.assertIn("Inelegível", pioneira["motivo_descarte"])
+        self.assertIn("Ciência Pioneira", pioneira["motivo_descarte"])
+        self.assertNotIn("ciencia-pioneira-sementes-pioneiras-2", por_id)
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:
