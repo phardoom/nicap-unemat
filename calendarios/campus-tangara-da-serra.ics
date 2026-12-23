@@ -451,9 +451,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades@nicap.unemat.br
-DTSTAMP:20261219T120000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
  s em Eventos Climáticos Extremos (SOS Clima Brasil)
 DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
@@ -471,7 +471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-1@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -494,7 +494,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-2@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
@@ -517,93 +517,96 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-3@nicap.unemat.br
-DTSTAMP:20261219T120000Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
  s em Eventos Climáticos Extremos (SOS Clima Brasil) — Data limite para 
- submissão das propostas (18h30 de Brasília)
+ submissão das propostas (18h30 de Brasília\; prorrogado de 01/02/2027 pe
+ lo Cronograma Retificado)
 DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
  0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
  pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
  da_27_2026___Vulnerabilidades.pdf\nEtapa: Data limite para submissão das 
- propostas (18h30 de Brasília)
+ propostas (18h30 de Brasília\; prorrogado de 01/02/2027 pelo Cronograma R
+ etificado)
 URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
  chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
  ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Dat
- a limite para submissão das propostas (18h30 de Brasília)
+ a limite para submissão das propostas (18h30 de Brasília\; prorrogado de
+  01/02/2027 pelo Cronograma Retificado)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-5@nicap.unemat.br
-DTSTAMP:20261219T120000Z
-DTSTART;VALUE=DATE:20270408
-DTEND;VALUE=DATE:20270409
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
  s em Eventos Climáticos Extremos (SOS Clima Brasil) — Resultado prelimi
- nar (DOU e página do CNPq)
+ nar (DOU e página do CNPq\; antes 08/04/2027)
 DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
  0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
  pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
  da_27_2026___Vulnerabilidades.pdf\nEtapa: Resultado preliminar (DOU e pág
- ina do CNPq)
+ ina do CNPq\; antes 08/04/2027)
 URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
  chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
  ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Res
- ultado preliminar (DOU e página do CNPq)
+ ultado preliminar (DOU e página do CNPq\; antes 08/04/2027)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-6@nicap.unemat.br
-DTSTAMP:20261219T120000Z
-DTSTART;VALUE=DATE:20270419
-DTEND;VALUE=DATE:20270420
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
  s em Eventos Climáticos Extremos (SOS Clima Brasil) — Prazo final para 
- recurso administrativo
+ recurso administrativo (antes 19/04/2027)
 DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
  0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
  pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
  da_27_2026___Vulnerabilidades.pdf\nEtapa: Prazo final para recurso adminis
- trativo
+ trativo (antes 19/04/2027)
 URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
  chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
  ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Pra
- zo final para recurso administrativo
+ zo final para recurso administrativo (antes 19/04/2027)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-27-2026-ct-hidro-vulnerabilidades-etapa-7@nicap.unemat.br
-DTSTAMP:20261219T120000Z
-DTSTART;VALUE=DATE:20270525
-DTEND;VALUE=DATE:20270526
+DTSTAMP:20261223T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
 SUMMARY:Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — Vulnerabilidade
  s em Eventos Climáticos Extremos (SOS Clima Brasil) — Decisão final (D
- OU e página do CNPq)
+ OU e página do CNPq\; antes 25/05/2027)
 DESCRIPTION:Órgão: CNPq / MCTI / FNDCT (CT-HIDRO)\nValor: R$ 2.000.000\,0
  0 a R$ 5.000.000\,00 (itens 4.5 da Chamada)\nEdital: https://www.gov.br/cn
  pq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/chamada-no-27-2026/Chama
  da_27_2026___Vulnerabilidades.pdf\nEtapa: Decisão final (DOU e página do
-  CNPq)
+  CNPq\; antes 25/05/2027)
 URL:https://www.gov.br/cnpq/pt-br/chamadas/todas-as-chamadas/chamadas-2026/
  chamada-no-27-2026/Chamada_27_2026___Vulnerabilidades.pdf
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CNPq/MCTI/FNDCT CT-HIDRO Chamada 27/2026 — V
  ulnerabilidades em Eventos Climáticos Extremos (SOS Clima Brasil) — Dec
- isão final (DOU e página do CNPq)
+ isão final (DOU e página do CNPq\; antes 25/05/2027)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
@@ -656,7 +659,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-plus-2027-cbhe@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Prazo: Erasmus+ 2027 — Capacity Building in Higher Education (CBH
@@ -673,7 +676,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-plus-2027-cbhe-etapa-1@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270209
 DTEND;VALUE=DATE:20270210
 SUMMARY:Prazo: Erasmus+ 2027 — Capacity Building in Higher Education (CBH
@@ -691,7 +694,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-22-2026-sinapir@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
@@ -714,7 +717,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-22-2026-sinapir-etapa-1@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
@@ -739,7 +742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-22-2026-sinapir-etapa-2@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
@@ -763,7 +766,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-22-2026-sinapir-etapa-3@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
@@ -789,7 +792,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-22-2026-sinapir-etapa-5@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
@@ -814,7 +817,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-22-2026-sinapir-etapa-6@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
@@ -839,7 +842,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-22-2026-sinapir-etapa-7@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
 SUMMARY:Prazo: CNPq/MIR Chamada 22/2026 — Ciência e Tecnologia para Fort
@@ -1025,7 +1028,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-plus-2027-ka171@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Prazo: Erasmus+ 2027 — Mobilidade internacional de estudantes e s
@@ -1043,7 +1046,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-plus-2027-ka171-etapa-1@nicap.unemat.br
-DTSTAMP:20261214T120000Z
+DTSTAMP:20261223T120000Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Prazo: Erasmus+ 2027 — Mobilidade internacional de estudantes e s

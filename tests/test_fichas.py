@@ -94,7 +94,9 @@ class TestFichasAbertas(unittest.TestCase):
     def test_novas_do_delta(self):
         por_id = {op["id"]: op for op in self.dados["oportunidades"]}
         hidro = por_id["cnpq-27-2026-ct-hidro-vulnerabilidades"]
-        self.assertEqual(hidro["prazo"], "2027-02-01T18:30:00-03:00")
+        self.assertEqual(hidro["prazo"], "2027-03-03T18:30:00-03:00")
+        self.assertEqual(hidro["prazo_original"], "2027-02-01T18:30:00-03:00")
+        self.assertTrue(hidro["prorrogado"])
         self.assertEqual(hidro["status_verificacao"], "verificado")
         sinapir = por_id["cnpq-22-2026-sinapir"]
         self.assertEqual(sinapir["prazo"], "2027-02-15T23:59:00-03:00")
