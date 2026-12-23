@@ -2757,6 +2757,10 @@
       {
         "data": "2026-12-23",
         "descricao": "Rodada das 15h de 23/12/2026 (lote 4): o Cronograma Retificado da Chamada CNPq nº 27/2026 (CT-Hidro), publicado em 23/12/2026, prorrogou a submissão de 01/02/2027 para 03/03/2027, 18h30 de Brasília. MMA Salas Verdes (23/12/2026) e TJMT Barra do Garças (23/12/2026, a confirmar) vencem hoje e seguem sem nova prorrogação, mantidos abertos; o DJE-MT publicou a Ed. 12325, de 23/12/2026, sem retificação de Barra do Garças. Reconferidos Erasmus+ CBHE, Erasmus+ KA171, CNPq 22/2026 e IKI Large Grants, sem mudança. DAAD Study Visits: a página do DAAD Brasil redireciona para o aviso do ataque cibernético de 17/12/2026, e o prazo de 11/03/2027 ficou a confirmar. Varridos os 29 portais do lote 4; nenhuma oportunidade nova elegível."
+      },
+      {
+        "data": "2026-12-23",
+        "descricao": "Rodada das 18h de 23/12/2026 (lote 5, com os portais de prioridade Muito alta): MMA Salas Verdes (1ª etapa em 23/12/2026) e TJMT Barra do Garças (23/12/2026, a confirmar) vencem hoje e seguem sem nova prorrogação, mantidos abertos; a página da chamada, a notícia de prorrogação de 15/12/2026 e as notícias do MMA não trazem nova prorrogação, e o DJE-MT segue na Ed. 12325, de 23/12/2026, sem retificação de Barra do Garças. Reconferidos Rufford Small Grants, LNCC/SINAPAD, CNPEM & Biominas Banco de Moléculas, AWS Cloud Credit for Research e NVIDIA Academic Grant Program, sem mudança; o NVIDIA segue sem aceitar novas propostas, sem data de reabertura. A página do CAPES/AUGM (Edital 17/2026) publicou em 23/12/2026 uma prorrogação que altera apenas prazos de análise e resultado da Chamada 01; a Chamada 02 segue com inscrições até 01/07/2027, 17h de Brasília. Varridos os 29 portais do lote 5 e os 14 de prioridade Muito alta; nenhuma oportunidade nova elegível. No CNPq, a lista de chamadas abertas corrigiu o fim das inscrições da Chamada 35/2026 (desinformação) de 31/03/2026 para 31/03/2027 e registrou o Cronograma Retificado da Chamada 27/2026, já incorporado."
       }
     ],
     "rodizio": {
@@ -2802,8 +2806,8 @@
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
         "data": "2026-12-23",
-        "hora": "15:00",
-        "lote": 4,
+        "hora": "18:00",
+        "lote": 5,
         "novas": 0
       }
     },
@@ -4690,7 +4694,7 @@
       ],
       "valor_texto": "£7 mil a £18 mil por projeto (1º RSG, 2º RSG, Booster e Completion)",
       "prazo": null,
-      "prazo_texto": "Fluxo contínuo: sem prazo, candidaturas o ano todo Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial relida: sem prazo, candidaturas o ano todo, bolsas de £7.000 a £18.000; sem retificação nem prorrogação localizada.",
+      "prazo_texto": "Fluxo contínuo: sem prazo, candidaturas o ano todo Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial relida: sem prazo, candidaturas o ano todo, bolsas de £7.000 a £18.000; sem retificação nem prorrogação localizada. Reconferido em 23/12/2026 (18h, horário de Cuiabá): a página oficial de candidatura segue informando que não há prazos e que as candidaturas podem ser enviadas em qualquer época do ano, com bolsas de £7.000 a £18.000.",
       "elegibilidade": "Conservacionistas em início de carreira em países emergentes ou em desenvolvimento, com foco em mestrandos, doutorandos e recém-formados. Candidatura individual (o pesquisador, não a instituição).",
       "prioridade": "Média",
       "status_verificacao": "verificado",
@@ -4710,7 +4714,7 @@
       "proponente_unemat": "Candidatura individual do(a) conservacionista (mestrando, doutorando ou recém-formado), não da instituição.",
       "link_edital_pdf": "https://apply.ruffordsmallgrants.org/",
       "etapas": [],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-23",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4923,7 +4927,7 @@
       ],
       "valor_texto": "Sem recurso financeiro: cota de horas de supercomputador em Unidades de Alocação (1 UA = 1 núcleo de CPU por 1 hora). Programa Standard de 750.000 a 7.499.999 UAs; Premium a partir de 7.500.000 UAs (só para continuidade de projetos).",
       "prazo": null,
-      "prazo_texto": "Fluxo contínuo, sem prazo limite. A avaliação leva de 2 a 3 meses e a implantação cerca de 15 dias após a aprovação.",
+      "prazo_texto": "Fluxo contínuo, sem prazo limite. A avaliação leva de 2 a 3 meses e a implantação cerca de 15 dias após a aprovação. Reconferido em 23/12/2026 (18h, horário de Cuiabá): a página oficial segue com \"Chamada ABERTA!\" e informa que não há prazo limite para submissão (fluxo contínuo).",
       "elegibilidade": "Qualquer pesquisador vinculado a instituição brasileira, pública ou privada, com problema relevante que exija computação de larga escala. As propostas seguem o modelo do LNCC e são submetidas no sistema JEMS da SBC.",
       "prioridade": "Média",
       "status_verificacao": "verificado",
@@ -4944,7 +4948,7 @@
       "proponente_unemat": "Pesquisador(a) da UNEMAT como coordenador(a) da proposta, submetida no JEMS (SBC) com o formulário do LNCC.",
       "link_edital_pdf": "https://sdumont.lncc.br/formularios/SDumont_Formulario_de_Proposta.pdf",
       "etapas": [],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-23",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5057,7 +5061,7 @@
       ],
       "valor_texto": "Sem recurso financeiro: análises químicas e biológicas no CNPEM (metabolômica LC-MS/MS e ensaios de citotoxicidade), entrada no Banco de Moléculas e na Plataforma InovaFitoBr.",
       "prazo": null,
-      "prazo_texto": "Fluxo contínuo: inscrições o ano todo, por tempo indeterminado, no SAU Online do CNPEM.",
+      "prazo_texto": "Fluxo contínuo: inscrições o ano todo, por tempo indeterminado, no SAU Online do CNPEM. Reconferido em 23/12/2026 (18h, horário de Cuiabá): a página oficial segue com inscrições abertas o ano todo, em fluxo contínuo, por tempo indeterminado, no SAU Online do CNPEM.",
       "elegibilidade": "Pesquisadores acadêmicos de ICTs públicas ou privadas e startups de produtos naturais e bioativos, com cadastro ativo no SisGen, que arquem com o envio das amostras.",
       "prioridade": "Média",
       "status_verificacao": "verificado",
@@ -5078,7 +5082,7 @@
       "proponente_unemat": "Pesquisador(a) da UNEMAT com acesso ao patrimônio genético cadastrado no SisGen, com inscrição pelo formulário do SAU Online.",
       "link_edital_pdf": "https://pages.cnpem.br/edital-banco-moleculas/wp-content/uploads/sites/203/2025/09/Edital-Banco-de-Moleculas.pdf",
       "etapas": [],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-23",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5127,7 +5131,7 @@
       ],
       "valor_texto": "Créditos promocionais AWS: sem teto para docentes e equipe de pesquisa; até US$ 5.000 para estudantes",
       "prazo": null,
-      "prazo_texto": "Fluxo contínuo: propostas avaliadas ao longo do ano, em ciclos de 90 a 120 dias segundo a página do programa.",
+      "prazo_texto": "Fluxo contínuo: propostas avaliadas ao longo do ano, em ciclos de 90 a 120 dias segundo a página do programa. Reconferido em 23/12/2026 (18h, horário de Cuiabá): a página oficial segue informando que as propostas são avaliadas em fluxo contínuo ao longo do ano, em ciclos típicos de 90 a 120 dias.",
       "elegibilidade": "Docentes e pesquisadores em tempo integral e pós-graduandos de instituição de pesquisa credenciada, de qualquer país exceto a região da Grande China. Exige e-mail institucional e conta AWS. Só projetos finitos: prova de conceito ou benchmark, solução compartilhável ou workshop. Não cobre pesquisa em andamento nem custeio de laboratório.",
       "prioridade": "Baixa",
       "status_verificacao": "verificado",
@@ -5148,7 +5152,7 @@
       "proponente_unemat": "Docente, pesquisador(a) ou pós-graduando(a) da UNEMAT, com e-mail institucional @unemat.br, em candidatura individual.",
       "link_edital_pdf": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/",
       "etapas": [],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-23",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5197,7 +5201,7 @@
       ],
       "valor_texto": "Sem recurso financeiro: até 30.000 horas de GPU NVIDIA H100 80 GB ou até 8 GPUs RTX PRO 6000 (Simulação e Modelagem); até 30.000 horas H100 (Treinamento de IA); 2 DGX Spark e até 30.000 horas H100 (Inferência, Agentes e Software de Sistemas).",
       "prazo": null,
-      "prazo_texto": "Submissão trimestral (uma proposta por pessoa a cada trimestre, no máximo quatro por ano). A página não publica data de encerramento.",
+      "prazo_texto": "Submissão trimestral (uma proposta por pessoa a cada trimestre, no máximo quatro por ano). A página não publica data de encerramento. Reconferido em 23/12/2026 (18h, horário de Cuiabá): a página oficial segue com o aviso de que o Academic Grant Program não está aceitando novas propostas no momento, sem data de reabertura; mantido no radar como pausa entre janelas.",
       "elegibilidade": "Docente em tempo integral de instituição credenciada que outorga doutorado; submissões aceitas do mundo todo. A proposta deve seguir o modelo e a CFP da área. Ex-contemplados precisam informar resultados antes de pedir de novo.",
       "prioridade": "Baixa",
       "status_verificacao": "verificado",
@@ -5218,7 +5222,7 @@
       "proponente_unemat": "Docente em tempo integral da UNEMAT, de preferência ligado a programa de pós-graduação, com submissão pelo portal academicgrants.nvidia.com.",
       "link_edital_pdf": "https://dam-cdn.nvd.orangelogic.com/AssetLink/t2pe2vy7b037u3771a88gr5msec1ch5x.pdf",
       "etapas": [],
-      "verificado_em": "2026-12-14",
+      "verificado_em": "2026-12-23",
       "prorrogado": false,
       "prazo_original": null
     },
