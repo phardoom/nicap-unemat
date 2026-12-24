@@ -140,12 +140,7 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(serra["prazo"], "2027-02-15T15:00:00-03:00")
         self.assertEqual(serra["status_verificacao"], "verificado")
         self.assertFalse(serra["prorrogado"])
-        mma = por_id["mma-salas-verdes-chamada-01-2026"]
-        self.assertEqual(mma["prazo"], "2026-12-23")
-        self.assertEqual(mma["prazo_original"], "2026-12-16")
-        self.assertEqual(mma["status_verificacao"], "verificado")
-        self.assertTrue(mma["prorrogado"])
-        self.assertEqual(mma["grupos_fonte"], ["Governo Federal"])
+        self.assertNotIn("mma-salas-verdes-chamada-01-2026", por_id)
         augm = por_id["capes-augm-edital-17-2026-chamada-02"]
         self.assertEqual(augm["prazo"], "2027-07-01T17:00:00-03:00")
         self.assertEqual(augm["status_verificacao"], "verificado")
@@ -361,6 +356,15 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertIn("Inelegível", novacao["motivo_descarte"])
         self.assertIn("individuais", novacao["motivo_descarte"].lower())
         self.assertNotIn("capes-32-2026-novacao", por_id)
+        mma = next(
+            o for o in self.dados["descartadas"] if o["id"] == "mma-salas-verdes-chamada-01-2026"
+        )
+        self.assertEqual(mma["prazo"], "2026-12-23")
+        self.assertEqual(mma["prazo_original"], "2026-12-16")
+        self.assertEqual(mma["status_verificacao"], "verificado")
+        self.assertTrue(mma["prorrogado"])
+        self.assertEqual(mma["motivo_descarte"], "prazo encerrado em 23/12/2026")
+        self.assertNotIn("mma-salas-verdes-chamada-01-2026", por_id)
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:
