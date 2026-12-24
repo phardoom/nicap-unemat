@@ -628,7 +628,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026@nicap.unemat.br
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261224T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -651,7 +651,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-1@nicap.unemat.
  br
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261224T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -677,7 +677,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-2@nicap.unemat.
  br
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261224T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -702,7 +702,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12@nicap.unemat.br
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261224T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
@@ -723,7 +723,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12-etapa-1@nicap.unemat.br
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261224T120000Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
@@ -746,7 +746,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12-etapa-2@nicap.unemat.br
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261224T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
@@ -769,7 +769,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12-etapa-4@nicap.unemat.br
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261224T120000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
