@@ -55,7 +55,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertNotIn("finep-cooperamais-tecnologia-ict", ids)
         self.assertNotIn("cnpq-capes-30-2026-mai-dai", ids)
         self.assertIn("serrapilheira-chamada-10-2026-ciencia", ids)
-        self.assertIn("mma-salas-verdes-chamada-01-2026", ids)
+        self.assertNotIn("mma-salas-verdes-chamada-01-2026", ids)
         self.assertIn("capes-augm-edital-17-2026-chamada-02", ids)
         self.assertIn("transferegov-56925-minc-territorios-cultura-2026", ids)
         self.assertIn("leakey-foundation-research-grants-2027-spring", ids)
@@ -109,6 +109,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("ciencia-pioneira-sementes-pioneiras-2", descartadas)
         self.assertIn("capes-32-2026-novacao", descartadas)
         self.assertNotIn("capes-32-2026-novacao", ids)
+        self.assertIn("mma-salas-verdes-chamada-01-2026", descartadas)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}
