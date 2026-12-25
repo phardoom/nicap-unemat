@@ -211,7 +211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20261225T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -234,7 +234,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unema
  t.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20261225T120000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -258,7 +258,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unema
  t.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20261225T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -283,7 +283,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20261225T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -306,7 +306,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-1@nicap.unemat.
  br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20261225T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -332,7 +332,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-2@nicap.unemat.
  br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20261225T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
