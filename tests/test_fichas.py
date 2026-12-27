@@ -45,7 +45,14 @@ class TestFichasAbertas(unittest.TestCase):
                 self.assertIsInstance(ct, dict)
                 self.assertIn(
                     ct["status"],
-                    ("exige", "exigida", "não exige", "não exigida", "não informado"),
+                    (
+                        "exige",
+                        "exigida",
+                        "não exige",
+                        "não exigida",
+                        "não informado",
+                        "não se aplica",
+                    ),
                 )
                 self.assertTrue(ct.get("detalhe"))
                 self.assertTrue(op["proponente_unemat"])

@@ -7,7 +7,7 @@ X-WR-CALNAME:NICAP UNEMAT — câmpus Alta Floresta
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-petrobras-31-2026-inspiracao-etapa-1@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: CNPq/Petrobras Chamada 31/2026 — Projeto InspirAÇÃO — 
@@ -52,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-20-2026-apcn@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
@@ -72,7 +72,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-20-2026-apcn-etapa-1@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
@@ -92,7 +92,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-20-2026-apcn-etapa-2@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Prazo: CAPES Edital 20/2026 — Chamada para propostas de curso nov
@@ -112,9 +112,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado@nicap.unemat.br
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
  026
 DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual: cátedra US$ 5.000/mê
@@ -134,9 +134,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-1@nicap.unemat.br
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261222
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
  026 — Cadastro de instituição no Sistema de Inscrições da CAPES
 DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual: cátedra US$ 5.000/mê
@@ -158,9 +158,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-2@nicap.unemat.br
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
  026 — Dúvidas e questionamentos
 DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual: cátedra US$ 5.000/mê
@@ -180,9 +180,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-3@nicap.unemat.br
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270429
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
  026 — Inscrição das propostas
 DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual: cátedra US$ 5.000/mê
@@ -202,31 +202,31 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-11-2026-catedra-jorge-amado-etapa-4@nicap.unemat.br
-DTSTAMP:20261223T120000Z
-DTSTART;VALUE=DATE:20270630
-DTEND;VALUE=DATE:20270701
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
 SUMMARY:Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)\, Edital 11/2
- 026 — Divulgação do resultado final (até 30 de junho de 2027)
+ 026 — Divulgação do resultado final (até 29 de outubro de 2027)
 DESCRIPTION:Órgão: CAPES\nValor: Bolsa individual: cátedra US$ 5.000/mê
  s\, com possibilidade de indicar pós-doutorando (US$ 2.100/mês) e doutor
  ando-sanduíche (US$ 1.300/mês)\; total do edital até R$ 959.131\,11 (it
  ens 5.1 e 6.1)\nEdital: https://www.gov.br/capes/pt-br/centrais-de-conteud
  o/editais/23042026_Edital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display
- -file/file\nEtapa: Divulgação do resultado final (até 30 de junho de 20
- 27)
+ -file/file\nEtapa: Divulgação do resultado final (até 29 de outubro de 
+ 2027)
 URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/23042026_Ed
  ital_2806958_SEI_2806040_Edital_11_2026.pdf/@@display-file/file
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Jorge Amado (Cuba)
- \, Edital 11/2026 — Divulgação do resultado final (até 30 de junho de
-  2027)
+ \, Edital 11/2026 — Divulgação do resultado final (até 29 de outubro 
+ de 2027)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-55942-mec-fnde-ies-nao-federais@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
@@ -245,7 +245,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-55942-mec-fnde-ies-nao-federais-etapa-1@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
@@ -267,7 +267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-33-2026-bolsas-produtividade@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Prazo: CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ\, PQ S
@@ -287,7 +287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-33-2026-bolsas-produtividade-etapa-1@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:Prazo: CNPq Chamada 33/2026 — Bolsas de Produtividade (PQ\, PQ S
@@ -1244,7 +1244,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026@nicap.unemat.br
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1264,7 +1264,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-1@nicap.unemat.b
  r
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -1287,7 +1287,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56925-minc-territorios-cultura-2026-etapa-2@nicap.unemat.b
  r
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
@@ -2644,6 +2644,624 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: MCTI/CNPq/ICISTE Chamada Pública nº 40/2026 
  — projetos conjuntos de pesquisa Brasil–Rússia (fotônica\, tecnologi
  as quânticas\, clima e biodiversidade) — Divulgação da decisão final
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-35-2026-catedra-bonn@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Prazo: CAPES — Programa Cátedra Bonn (Universidade de Bonn)\, Ed
+ ital 35/2026\, Chamada 01
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.193\,72 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952233_sei___230
+ 38-002807_2026_01.pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 233_sei___23038-002807_2026_01.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Bonn (Universidade
+  de Bonn)\, Edital 35/2026\, Chamada 01
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-35-2026-catedra-bonn-etapa-1@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Prazo: CAPES — Programa Cátedra Bonn (Universidade de Bonn)\, Ed
+ ital 35/2026\, Chamada 01 — Publicação do extrato do Edital 35/2026 no
+  DOU
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.193\,72 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952233_sei___230
+ 38-002807_2026_01.pdf/@@display-file/file\nEtapa: Publicação do extrato 
+ do Edital 35/2026 no DOU
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 233_sei___23038-002807_2026_01.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Bonn (Universidade
+  de Bonn)\, Edital 35/2026\, Chamada 01 — Publicação do extrato do Edi
+ tal 35/2026 no DOU
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-35-2026-catedra-bonn-etapa-2@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Prazo: CAPES — Programa Cátedra Bonn (Universidade de Bonn)\, Ed
+ ital 35/2026\, Chamada 01 — Chamada 01: cadastro de instituição (até)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.193\,72 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952233_sei___230
+ 38-002807_2026_01.pdf/@@display-file/file\nEtapa: Chamada 01: cadastro de 
+ instituição (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 233_sei___23038-002807_2026_01.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Bonn (Universidade
+  de Bonn)\, Edital 35/2026\, Chamada 01 — Chamada 01: cadastro de instit
+ uição (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-35-2026-catedra-bonn-etapa-3@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:Prazo: CAPES — Programa Cátedra Bonn (Universidade de Bonn)\, Ed
+ ital 35/2026\, Chamada 01 — Chamada 01: dúvidas (até)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.193\,72 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952233_sei___230
+ 38-002807_2026_01.pdf/@@display-file/file\nEtapa: Chamada 01: dúvidas (at
+ é)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 233_sei___23038-002807_2026_01.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Bonn (Universidade
+  de Bonn)\, Edital 35/2026\, Chamada 01 — Chamada 01: dúvidas (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-35-2026-catedra-bonn-etapa-4@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:Prazo: CAPES — Programa Cátedra Bonn (Universidade de Bonn)\, Ed
+ ital 35/2026\, Chamada 01 — Chamada 01: inscrição das propostas (17h d
+ e Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.193\,72 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952233_sei___230
+ 38-002807_2026_01.pdf/@@display-file/file\nEtapa: Chamada 01: inscrição 
+ das propostas (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 233_sei___23038-002807_2026_01.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Bonn (Universidade
+  de Bonn)\, Edital 35/2026\, Chamada 01 — Chamada 01: inscrição das pr
+ opostas (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-35-2026-catedra-bonn-etapa-5@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Prazo: CAPES — Programa Cátedra Bonn (Universidade de Bonn)\, Ed
+ ital 35/2026\, Chamada 01 — Chamada 01: divulgação do resultado (até)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.193\,72 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952233_sei___230
+ 38-002807_2026_01.pdf/@@display-file/file\nEtapa: Chamada 01: divulgação
+  do resultado (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 233_sei___23038-002807_2026_01.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Bonn (Universidade
+  de Bonn)\, Edital 35/2026\, Chamada 01 — Chamada 01: divulgação do re
+ sultado (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-35-2026-catedra-bonn-etapa-7@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20280223
+DTEND;VALUE=DATE:20280224
+SUMMARY:Prazo: CAPES — Programa Cátedra Bonn (Universidade de Bonn)\, Ed
+ ital 35/2026\, Chamada 01 — Chamada 02: inscrição das propostas (17h d
+ e Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.193\,72 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952233_sei___230
+ 38-002807_2026_01.pdf/@@display-file/file\nEtapa: Chamada 02: inscrição 
+ das propostas (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 233_sei___23038-002807_2026_01.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Bonn (Universidade
+  de Bonn)\, Edital 35/2026\, Chamada 01 — Chamada 02: inscrição das pr
+ opostas (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-35-2026-catedra-bonn-etapa-8@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20290221
+DTEND;VALUE=DATE:20290222
+SUMMARY:Prazo: CAPES — Programa Cátedra Bonn (Universidade de Bonn)\, Ed
+ ital 35/2026\, Chamada 01 — Chamada 03: inscrição das propostas (17h d
+ e Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.193\,72 estimados por chamada\, c
+ obrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://ww
+ w.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952233_sei___230
+ 38-002807_2026_01.pdf/@@display-file/file\nEtapa: Chamada 03: inscrição 
+ das propostas (17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 233_sei___23038-002807_2026_01.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Bonn (Universidade
+  de Bonn)\, Edital 35/2026\, Chamada 01 — Chamada 03: inscrição das pr
+ opostas (17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-33-2026-move-africa-mobilidade@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Prazo: CAPES — Programa CAPES Move África\, Mobilidade de Pós-g
+ raduandos\, Edital 33/2026
+DESCRIPTION:Órgão: CAPES\nValor: R$ 5.000\,00 por bolsista recebido\, rep
+ assados ao coordenador do PPG via AUXPE (item 4.2)\nEdital: https://www.go
+ v.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950731_sei___edital_
+ 33_23038-004191_2026_02.pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950
+ 731_sei___edital_33_23038-004191_2026_02.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move África\, Mobili
+ dade de Pós-graduandos\, Edital 33/2026
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-33-2026-move-africa-mobilidade-etapa-1@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Prazo: CAPES — Programa CAPES Move África\, Mobilidade de Pós-g
+ raduandos\, Edital 33/2026 — Publicação da página do programa
+DESCRIPTION:Órgão: CAPES\nValor: R$ 5.000\,00 por bolsista recebido\, rep
+ assados ao coordenador do PPG via AUXPE (item 4.2)\nEdital: https://www.go
+ v.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950731_sei___edital_
+ 33_23038-004191_2026_02.pdf/@@display-file/file\nEtapa: Publicação da p
+ ágina do programa
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950
+ 731_sei___edital_33_23038-004191_2026_02.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move África\, Mobili
+ dade de Pós-graduandos\, Edital 33/2026 — Publicação da página do pr
+ ograma
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-33-2026-move-africa-mobilidade-etapa-2@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:Prazo: CAPES — Programa CAPES Move África\, Mobilidade de Pós-g
+ raduandos\, Edital 33/2026 — Publicação do extrato do Edital 33/2026 n
+ o DOU
+DESCRIPTION:Órgão: CAPES\nValor: R$ 5.000\,00 por bolsista recebido\, rep
+ assados ao coordenador do PPG via AUXPE (item 4.2)\nEdital: https://www.go
+ v.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950731_sei___edital_
+ 33_23038-004191_2026_02.pdf/@@display-file/file\nEtapa: Publicação do ex
+ trato do Edital 33/2026 no DOU
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950
+ 731_sei___edital_33_23038-004191_2026_02.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move África\, Mobili
+ dade de Pós-graduandos\, Edital 33/2026 — Publicação do extrato do Ed
+ ital 33/2026 no DOU
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-33-2026-move-africa-mobilidade-etapa-3@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+SUMMARY:Prazo: CAPES — Programa CAPES Move África\, Mobilidade de Pós-g
+ raduandos\, Edital 33/2026 — Primeira Chamada: início da indicação de
+  vagas pelas IES
+DESCRIPTION:Órgão: CAPES\nValor: R$ 5.000\,00 por bolsista recebido\, rep
+ assados ao coordenador do PPG via AUXPE (item 4.2)\nEdital: https://www.go
+ v.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950731_sei___edital_
+ 33_23038-004191_2026_02.pdf/@@display-file/file\nEtapa: Primeira Chamada: 
+ início da indicação de vagas pelas IES
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950
+ 731_sei___edital_33_23038-004191_2026_02.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move África\, Mobili
+ dade de Pós-graduandos\, Edital 33/2026 — Primeira Chamada: início da 
+ indicação de vagas pelas IES
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-33-2026-move-africa-mobilidade-etapa-4@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+SUMMARY:Prazo: CAPES — Programa CAPES Move África\, Mobilidade de Pós-g
+ raduandos\, Edital 33/2026 — Primeira Chamada: fim da indicação de vag
+ as pelas IES
+DESCRIPTION:Órgão: CAPES\nValor: R$ 5.000\,00 por bolsista recebido\, rep
+ assados ao coordenador do PPG via AUXPE (item 4.2)\nEdital: https://www.go
+ v.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950731_sei___edital_
+ 33_23038-004191_2026_02.pdf/@@display-file/file\nEtapa: Primeira Chamada: 
+ fim da indicação de vagas pelas IES
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950
+ 731_sei___edital_33_23038-004191_2026_02.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move África\, Mobili
+ dade de Pós-graduandos\, Edital 33/2026 — Primeira Chamada: fim da indi
+ cação de vagas pelas IES
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-33-2026-move-africa-mobilidade-etapa-5@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:Prazo: CAPES — Programa CAPES Move África\, Mobilidade de Pós-g
+ raduandos\, Edital 33/2026 — Primeira Chamada: publicação da lista de 
+ vagas (a partir de)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 5.000\,00 por bolsista recebido\, rep
+ assados ao coordenador do PPG via AUXPE (item 4.2)\nEdital: https://www.go
+ v.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950731_sei___edital_
+ 33_23038-004191_2026_02.pdf/@@display-file/file\nEtapa: Primeira Chamada: 
+ publicação da lista de vagas (a partir de)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950
+ 731_sei___edital_33_23038-004191_2026_02.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move África\, Mobili
+ dade de Pós-graduandos\, Edital 33/2026 — Primeira Chamada: publicaçã
+ o da lista de vagas (a partir de)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-33-2026-move-africa-mobilidade-etapa-6@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+SUMMARY:Prazo: CAPES — Programa CAPES Move África\, Mobilidade de Pós-g
+ raduandos\, Edital 33/2026 — Primeira Chamada: homologação pela pró-r
+ eitoria (início)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 5.000\,00 por bolsista recebido\, rep
+ assados ao coordenador do PPG via AUXPE (item 4.2)\nEdital: https://www.go
+ v.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950731_sei___edital_
+ 33_23038-004191_2026_02.pdf/@@display-file/file\nEtapa: Primeira Chamada: 
+ homologação pela pró-reitoria (início)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950
+ 731_sei___edital_33_23038-004191_2026_02.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move África\, Mobili
+ dade de Pós-graduandos\, Edital 33/2026 — Primeira Chamada: homologaç
+ ão pela pró-reitoria (início)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-33-2026-move-africa-mobilidade-etapa-7@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+SUMMARY:Prazo: CAPES — Programa CAPES Move África\, Mobilidade de Pós-g
+ raduandos\, Edital 33/2026 — Primeira Chamada: homologação pela pró-r
+ eitoria (fim)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 5.000\,00 por bolsista recebido\, rep
+ assados ao coordenador do PPG via AUXPE (item 4.2)\nEdital: https://www.go
+ v.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950731_sei___edital_
+ 33_23038-004191_2026_02.pdf/@@display-file/file\nEtapa: Primeira Chamada: 
+ homologação pela pró-reitoria (fim)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950
+ 731_sei___edital_33_23038-004191_2026_02.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move África\, Mobili
+ dade de Pós-graduandos\, Edital 33/2026 — Primeira Chamada: homologaç
+ ão pela pró-reitoria (fim)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-33-2026-move-africa-mobilidade-etapa-9@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+SUMMARY:Prazo: CAPES — Programa CAPES Move África\, Mobilidade de Pós-g
+ raduandos\, Edital 33/2026 — Segunda Chamada: início da indicação de 
+ vagas pelas IES
+DESCRIPTION:Órgão: CAPES\nValor: R$ 5.000\,00 por bolsista recebido\, rep
+ assados ao coordenador do PPG via AUXPE (item 4.2)\nEdital: https://www.go
+ v.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950731_sei___edital_
+ 33_23038-004191_2026_02.pdf/@@display-file/file\nEtapa: Segunda Chamada: i
+ nício da indicação de vagas pelas IES
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950
+ 731_sei___edital_33_23038-004191_2026_02.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move África\, Mobili
+ dade de Pós-graduandos\, Edital 33/2026 — Segunda Chamada: início da i
+ ndicação de vagas pelas IES
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-33-2026-move-africa-mobilidade-etapa-10@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20271214
+DTEND;VALUE=DATE:20271215
+SUMMARY:Prazo: CAPES — Programa CAPES Move África\, Mobilidade de Pós-g
+ raduandos\, Edital 33/2026 — Segunda Chamada: fim da indicação de vaga
+ s pelas IES
+DESCRIPTION:Órgão: CAPES\nValor: R$ 5.000\,00 por bolsista recebido\, rep
+ assados ao coordenador do PPG via AUXPE (item 4.2)\nEdital: https://www.go
+ v.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950731_sei___edital_
+ 33_23038-004191_2026_02.pdf/@@display-file/file\nEtapa: Segunda Chamada: f
+ im da indicação de vagas pelas IES
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2950
+ 731_sei___edital_33_23038-004191_2026_02.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa CAPES Move África\, Mobili
+ dade de Pós-graduandos\, Edital 33/2026 — Segunda Chamada: fim da indic
+ ação de vagas pelas IES
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-34-2026-move-la-america@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Prazo: CAPES — Programa Move La América 2027\, Edital 34/2026
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 5.000\,00 por projeto de pesquis
+ a ou extensão vinculado ao bolsista recebido\, repassados ao coordenador 
+ do PPG via AUXPE (item 4.2)\nEdital: https://www.gov.br/capes/pt-br/centra
+ is-de-conteudo/editais/edital_2952224_sei___edital_34_23038-003292_2026_58
+ .pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 224_sei___edital_34_23038-003292_2026_58.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Move La América 2027\, Edi
+ tal 34/2026
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-34-2026-move-la-america-etapa-1@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Prazo: CAPES — Programa Move La América 2027\, Edital 34/2026 
+ — Publicação do extrato do Edital 34/2026 no DOU
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 5.000\,00 por projeto de pesquis
+ a ou extensão vinculado ao bolsista recebido\, repassados ao coordenador 
+ do PPG via AUXPE (item 4.2)\nEdital: https://www.gov.br/capes/pt-br/centra
+ is-de-conteudo/editais/edital_2952224_sei___edital_34_23038-003292_2026_58
+ .pdf/@@display-file/file\nEtapa: Publicação do extrato do Edital 34/2026
+  no DOU
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 224_sei___edital_34_23038-003292_2026_58.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Move La América 2027\, Edi
+ tal 34/2026 — Publicação do extrato do Edital 34/2026 no DOU
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-34-2026-move-la-america-etapa-2@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Prazo: CAPES — Programa Move La América 2027\, Edital 34/2026 
+ — Indicação de vagas pelas IES (início)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 5.000\,00 por projeto de pesquis
+ a ou extensão vinculado ao bolsista recebido\, repassados ao coordenador 
+ do PPG via AUXPE (item 4.2)\nEdital: https://www.gov.br/capes/pt-br/centra
+ is-de-conteudo/editais/edital_2952224_sei___edital_34_23038-003292_2026_58
+ .pdf/@@display-file/file\nEtapa: Indicação de vagas pelas IES (início)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 224_sei___edital_34_23038-003292_2026_58.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Move La América 2027\, Edi
+ tal 34/2026 — Indicação de vagas pelas IES (início)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-34-2026-move-la-america-etapa-3@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Prazo: CAPES — Programa Move La América 2027\, Edital 34/2026 
+ — Indicação de vagas pelas IES (fim)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 5.000\,00 por projeto de pesquis
+ a ou extensão vinculado ao bolsista recebido\, repassados ao coordenador 
+ do PPG via AUXPE (item 4.2)\nEdital: https://www.gov.br/capes/pt-br/centra
+ is-de-conteudo/editais/edital_2952224_sei___edital_34_23038-003292_2026_58
+ .pdf/@@display-file/file\nEtapa: Indicação de vagas pelas IES (fim)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 224_sei___edital_34_23038-003292_2026_58.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Move La América 2027\, Edi
+ tal 34/2026 — Indicação de vagas pelas IES (fim)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-34-2026-move-la-america-etapa-4@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:Prazo: CAPES — Programa Move La América 2027\, Edital 34/2026 
+ — Publicação da lista de vagas (a partir de)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 5.000\,00 por projeto de pesquis
+ a ou extensão vinculado ao bolsista recebido\, repassados ao coordenador 
+ do PPG via AUXPE (item 4.2)\nEdital: https://www.gov.br/capes/pt-br/centra
+ is-de-conteudo/editais/edital_2952224_sei___edital_34_23038-003292_2026_58
+ .pdf/@@display-file/file\nEtapa: Publicação da lista de vagas (a partir 
+ de)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 224_sei___edital_34_23038-003292_2026_58.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Move La América 2027\, Edi
+ tal 34/2026 — Publicação da lista de vagas (a partir de)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-34-2026-move-la-america-etapa-5@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Prazo: CAPES — Programa Move La América 2027\, Edital 34/2026 
+ — Homologação pela pró-reitoria (início)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 5.000\,00 por projeto de pesquis
+ a ou extensão vinculado ao bolsista recebido\, repassados ao coordenador 
+ do PPG via AUXPE (item 4.2)\nEdital: https://www.gov.br/capes/pt-br/centra
+ is-de-conteudo/editais/edital_2952224_sei___edital_34_23038-003292_2026_58
+ .pdf/@@display-file/file\nEtapa: Homologação pela pró-reitoria (início
+ )
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 224_sei___edital_34_23038-003292_2026_58.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Move La América 2027\, Edi
+ tal 34/2026 — Homologação pela pró-reitoria (início)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-34-2026-move-la-america-etapa-6@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+SUMMARY:Prazo: CAPES — Programa Move La América 2027\, Edital 34/2026 
+ — Homologação pela pró-reitoria (fim)
+DESCRIPTION:Órgão: CAPES\nValor: Até R$ 5.000\,00 por projeto de pesquis
+ a ou extensão vinculado ao bolsista recebido\, repassados ao coordenador 
+ do PPG via AUXPE (item 4.2)\nEdital: https://www.gov.br/capes/pt-br/centra
+ is-de-conteudo/editais/edital_2952224_sei___edital_34_23038-003292_2026_58
+ .pdf/@@display-file/file\nEtapa: Homologação pela pró-reitoria (fim)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2952
+ 224_sei___edital_34_23038-003292_2026_58.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Move La América 2027\, Edi
+ tal 34/2026 — Homologação pela pró-reitoria (fim)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-47-premio-jose-reis-2027@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Prazo: CNPq — 47º Prêmio José Reis de Divulgação Científica
+  e Tecnológica (categorias Pesquisador(a) Escritor(a) e Mídias Digitais)
+DESCRIPTION:Órgão: CNPq\nValor: R$ 20.000\,00 por categoria premiada (ite
+ m 8.1)\nEdital: https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-
+ programas/premios/edital-pjr-2027-pdf
+URL:https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/pre
+ mios/edital-pjr-2027-pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq — 47º Prêmio José Reis de Divulgaç
+ ão Científica e Tecnológica (categorias Pesquisador(a) Escritor(a) e M
+ ídias Digitais)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-47-premio-jose-reis-2027-etapa-1@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Prazo: CNPq — 47º Prêmio José Reis de Divulgação Científica
+  e Tecnológica (categorias Pesquisador(a) Escritor(a) e Mídias Digitais)
+  — Lançamento do edital no DOU e início das inscrições
+DESCRIPTION:Órgão: CNPq\nValor: R$ 20.000\,00 por categoria premiada (ite
+ m 8.1)\nEdital: https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-
+ programas/premios/edital-pjr-2027-pdf\nEtapa: Lançamento do edital no DOU
+  e início das inscrições
+URL:https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/pre
+ mios/edital-pjr-2027-pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq — 47º Prêmio José Reis de Divulgaç
+ ão Científica e Tecnológica (categorias Pesquisador(a) Escritor(a) e M
+ ídias Digitais) — Lançamento do edital no DOU e início das inscriçõ
+ es
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cnpq-47-premio-jose-reis-2027-etapa-2@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Prazo: CNPq — 47º Prêmio José Reis de Divulgação Científica
+  e Tecnológica (categorias Pesquisador(a) Escritor(a) e Mídias Digitais)
+  — Data limite para submissão das inscrições (23h59 de Brasília)
+DESCRIPTION:Órgão: CNPq\nValor: R$ 20.000\,00 por categoria premiada (ite
+ m 8.1)\nEdital: https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-
+ programas/premios/edital-pjr-2027-pdf\nEtapa: Data limite para submissão 
+ das inscrições (23h59 de Brasília)
+URL:https://www.gov.br/cnpq/pt-br/acesso-a-informacao/acoes-e-programas/pre
+ mios/edital-pjr-2027-pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CNPq — 47º Prêmio José Reis de Divulgaç
+ ão Científica e Tecnológica (categorias Pesquisador(a) Escritor(a) e M
+ ídias Digitais) — Data limite para submissão das inscrições (23h59 d
+ e Brasília)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
