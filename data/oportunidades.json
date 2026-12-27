@@ -7,9 +7,9 @@
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 54,
+      "oportunidades": 64,
       "descartadas": 87,
-      "oportunidades_verificadas": 49,
+      "oportunidades_verificadas": 59,
       "oportunidades_a_confirmar": 5,
       "segmentos": 16,
       "campus": 13,
@@ -55,7 +55,8 @@
         "varredura_2026-12-23_1200": 0,
         "varredura_2026-12-24_1200": 0,
         "varredura_2026-12-24_1500": 0,
-        "varredura_2026-12-27_0600": 4
+        "varredura_2026-12-27_0600": 4,
+        "varredura_2026-12-27_0900": 10
       },
       "portais_por_acesso": {
         "parcial": 43,
@@ -379,7 +380,7 @@
         "prioridade": "Muito alta",
         "url": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?uf_programa=MT&sit_programa=DISPONIBILIZADO",
         "acesso": "carregou",
-        "observacao": "Em 27/12 (06h): Não há programa com id maior que 57044: as consultas por id 57045 a 57048, 57050, 57060, 57100, 57200 e 58000 voltaram vazias. Não há programa disponibilizado em 25, 26 ou 27/12/2026; o último é o 57044, de 24/12/2026, já conhecido. A consulta monitorada (uf_programa=MT, DISPONIBILIZADO) devolve 36.189 linhas, mas sem ordem por id, então a verificação de id novo foi feita por id e por data de disponibilização.",
+        "observacao": "Em 27/12 (09h): não há programa com id maior que 57044; as consultas por id 57045 a 57048, 57049, 57050, 57055, 57060, 57080, 57100, 57200 e 58000 voltaram vazias. Não há programa disponibilizado em 25, 26 ou 27/12/2026. O programa 56585 segue DISPONIBILIZADO, com fim da janela de emenda parlamentar em 30/12/2026.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -441,7 +442,7 @@
         "prioridade": "Alta",
         "url": "https://www.secitec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 27/12 (06h): A lista traz processos seletivos de alunos e professores, o Edital 12/2026 (cadastro de reserva) e o chamamento de incubação de startups 01/2026 (já em descartadas). Sem chamada de fomento nova.",
+        "observacao": "Em 27/12 (09h): a lista de editais traz processos seletivos de alunos e professores, o Edital 12/2026 (cadastro de reserva) e o chamamento de incubação de startups 01/2026 (já em descartadas). Sem chamada de fomento nova.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -528,7 +529,7 @@
         "prioridade": "Alta",
         "url": "https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-chamada-publica-para-selecao-de-projetos-de",
         "acesso": "parcial",
-        "observacao": "Em 26/12 (09h): a notícia oficial carregou pelo curl e segue sendo a chamada pública do PEE aberta em 09/10/2026, com inscrições até 09/12 (já encerrada; a CPP 001/2026 da Energisa MT está em descartadas). Sem chamada nova.",
+        "observacao": "Em 27/12 (09h): o curl devolveu 403; a notícia oficial foi lida por outra ferramenta e segue sendo a chamada pública do PEE aberta em 09/10/2026, já encerrada e em descartadas. Sem chamada nova.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t2u, t7u",
@@ -540,7 +541,7 @@
         "prioridade": "Apoio",
         "url": "https://eur-lex.europa.eu/",
         "acesso": "parcial",
-        "observacao": "Em 26/12 (09h): o EUR-Lex devolveu HTTP 202 com corpo vazio ao curl; com navegador headless, a página lista os OJ de 23, 24, 25 e 26/12/2026, mas só o de 23/12/2026 traz documentos (legislação, pareceres e comunicações). Não há convite à apresentação de propostas.",
+        "observacao": "Em 27/12 (09h): o EUR-Lex devolveu HTTP 202 com corpo vazio ao curl; a página inicial lida por outra ferramenta lista os OJ de 23 a 27/12/2026. Os documentos em inglês são regulamentos e decisões, sem convite à apresentação de propostas.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -613,7 +614,7 @@
         "prioridade": "Média",
         "url": "https://embrapii.org.br/chamadas-publicas/",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): o feed de chamadas públicas da Embrapii não tem chamada nova desde 10/12/2026. As mais recentes são os Centros de Competência nº 02/2026 (IA) e nº 01/2026 (Minerais Críticos), já no radar.",
+        "observacao": "Em 27/12 (09h): o feed de chamadas públicas da Embrapii não tem chamada nova desde 10/12/2026. As mais recentes são os Centros de Competência nº 02/2026 (IA) e nº 01/2026 (Minerais Críticos), já no radar.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -747,7 +748,7 @@
         "prioridade": "Alta",
         "url": "https://fas-amazonia.org/editais-e-chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página de editais e chamadas da FAS está idêntica à de 21/12 (09h) e mostra só chamadas já realizadas, com inscrições encerradas. Não há chamada aberta.",
+        "observacao": "Em 27/12 (09h): a página de editais e chamadas da FAS mostra só chamadas já realizadas, com inscrições encerradas. Não há chamada aberta.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -820,7 +821,7 @@
         "prioridade": "Média",
         "url": "https://www.funbea.org.br/chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página de chamadas do FunBEA está idêntica à de 21/12 (09h) e segue focada no Litoral Norte de SP. Não há chamada aberta aderente.",
+        "observacao": "Em 27/12 (09h): a página de chamadas do FunBEA segue focada no Litoral Norte de SP. Não há chamada aberta aderente.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -893,7 +894,7 @@
         "prioridade": "Alta",
         "url": "https://www.amazoniamaisdez.org.br/chamadas-abertas",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página de chamadas abertas da Amazônia+10 só mudou marcação técnica desde 21/12 (09h): o Desafios da Amazônia (propostas finais até 08/12/2026) segue em fase de avaliação. Sem chamada nova aberta.",
+        "observacao": "Em 27/12 (09h): a página de chamadas abertas da Amazônia+10 mantém o Desafios da Amazônia (propostas finais até 08/12/2026) em fase de avaliação e a chamada British Council de workshops, encerrada em 21/10/2025. Sem chamada nova aberta.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -979,7 +980,7 @@
         "prioridade": "Baixa",
         "url": "https://ampa.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página da AMPA só mudou a data do cache desde 21/12 (09h) e só traz conteúdo institucional do setor do algodão. Não há chamada de fomento.",
+        "observacao": "Em 27/12 (09h): a página da AMPA só traz conteúdo institucional do setor do algodão. Não há chamada de fomento.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1052,7 +1053,7 @@
         "prioridade": "Baixa",
         "url": "https://www.ocbmt.coop.br/",
         "acesso": "parcial",
-        "observacao": "Em 26/12 (09h): o curl e o navegador headless falharam na conexão TLS de www.ocbmt.coop.br. A leitura por fetch carregou a página inicial, com notícias do cooperativismo (a mais recente de 15/12/2026). Não há edital de fomento.",
+        "observacao": "Em 27/12 (09h): o curl falhou na conexão TLS; a página inicial foi lida por outra ferramenta e traz notícias institucionais do cooperativismo, a mais recente de 15/12/2026. Não há chamada de fomento.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1100,7 +1101,7 @@
         "prioridade": "Alta",
         "url": "https://mariaemilia.org.br/edital-fme-transforma/",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página do FME Transforma está idêntica à de 21/12 (09h) e mostra inscrições encerradas (24/08 a 30/10/2026). Sem chamada aberta.",
+        "observacao": "Em 27/12 (09h): a página do Edital FME Transforma nº 02/2026 segue com inscrições encerradas.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1185,7 +1186,7 @@
         "prioridade": "Baixa",
         "url": "https://brazilfoundation.org/",
         "acesso": "parcial",
-        "observacao": "Em 26/12 (09h): a página inicial da BrazilFoundation só trocou destaques de notícias de fim de ano desde 21/12 (09h); a página do edital descreve o processo de seleção, sem chamada aberta. Não há edital aberto aderente.",
+        "observacao": "Em 27/12 (09h): a página inicial da BrazilFoundation traz conteúdo institucional e notícias de fim de ano, sem edital aberto aderente.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1258,7 +1259,7 @@
         "prioridade": "Baixa",
         "url": "https://fundacaogrupovw.org.br/",
         "acesso": "parcial",
-        "observacao": "Em 26/12 (09h): a página inicial da Fundação Grupo Volkswagen só mudou a data do cache desde 21/12 (09h); o Edital Tração teve inscrições até 20/05/2026. Sem chamada aberta.",
+        "observacao": "Em 27/12 (09h): a página inicial da Fundação Grupo Volkswagen cita editais anteriores, inclusive de apoio a OSCs, sem chamada aberta nova aderente à UNEMAT.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1381,7 +1382,7 @@
         "prioridade": "Média",
         "url": "https://www.paho.org/pt/brasil",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página da OPAS Brasil está idêntica à de 21/12 (09h), com notícias de 15 e 16/12/2026. Não há chamada de fomento aberta.",
+        "observacao": "Em 27/12 (09h): a página da OPAS Brasil traz notícias e o link de licitações e oportunidades, sem chamada de fomento aberta aderente identificada.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1429,7 +1430,7 @@
         "prioridade": "Baixa",
         "url": "https://grants.nih.gov/",
         "acesso": "parcial",
-        "observacao": "Em 26/12 (09h): o grants.nih.gov respondeu HTTP 403 ao curl e a página inicial ficou na verificação do Cloudflare no navegador headless; o NIH Guide carregou com navegador headless e lista avisos recentes (22/12/2026), sem chamada nova aderente identificada.",
+        "observacao": "Em 27/12 (09h): o grants.nih.gov respondeu HTTP 403 ao curl; o NIH Guide carregou por outra ferramenta, sem chamada nova aderente identificada nesta leitura.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
@@ -1515,7 +1516,7 @@
         "prioridade": "Média",
         "url": "https://iki-small-grants.de/funding/",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página do IKI Small Grants só mudou a data do cache desde 21/12 (09h). A 8ª chamada continua aberta, encerrando em 8 January 2027, já no radar.",
+        "observacao": "Em 27/12 (09h): a página oficial mantém a 8ª chamada internacional, com encerramento em 8 de janeiro de 2027, já no radar.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/de",
         "bloco": "t12u",
@@ -1588,7 +1589,7 @@
         "prioridade": "Baixa",
         "url": "https://bidlab.org/en",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página inicial do BID Lab está idêntica à de 21/12 (09h); os desafios de inovação listados estão encerrados. Sem desafio novo aderente.",
+        "observacao": "Em 27/12 (09h): a página inicial do BID Lab não traz chamada aberta aderente nova.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es/en",
         "bloco": "t12u",
@@ -1673,7 +1674,7 @@
         "prioridade": "Média",
         "url": "https://www.cepf.net/grants/open-calls-for-proposals",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página de chamadas abertas do CEPF está idêntica à de 21/12 (09h) e segue só com chamadas fora do Brasil (Turcomenistão, encerrada em 21/12/2026, e Montanhas da Ásia Central, até 31/12/2026). Sem chamada aberta aderente.",
+        "observacao": "Em 27/12 (09h): a página de chamadas abertas do CEPF segue só com chamadas fora do Brasil (Turcomenistão, encerrada em 21/12/2026, e Montanhas da Ásia Central, até 31/12/2026). Sem chamada aberta aderente.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1771,7 +1772,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.fomentabr.org/",
         "acesso": "parcial",
-        "observacao": "Em 27/12 (06h): Lido com navegador headless. Última coleta indicada: 17/12/2026. Destaques: FAPEG 19/2026 (bolsistas em hubs de Goiás), FAPEMIG 004/2026 e PCRH, todos de outros estados. Sem chamada nova elegível.",
+        "observacao": "Em 27/12 (09h): a página inicial é um aplicativo sem lista no HTML; a API pública /api/calls respondeu com 649 registros, última descoberta em 17/12/2026. Os desafios abertos da Petrobras (Conexões para Inovação) foram confirmados na página oficial de Cooperações Tecnológicas.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1795,7 +1796,7 @@
         "prioridade": "Muito alta",
         "url": "https://prp.unicamp.br/grant-office/oportunidades/chamadas-abertas/",
         "acesso": "carregou",
-        "observacao": "Em 27/12 (06h): Chamadas listadas já conhecidas (Ciência Pioneira, CNPq 40, 35, 22, 27, 38, 23 e 32/2026, Move Africa Projetos, Serrapilheira 10, Finep SUS, AUGM) ou restritas a São Paulo/FAPESP (CEPID, SPRINT, CERN, software livre, DFG, BBSRC, UKRI) ou à Wellcome (descartada). Sem chamada nova elegível.",
+        "observacao": "Em 27/12 (09h): a lista de chamadas abertas do Grant Office da Unicamp repete chamadas já no radar (CNPq, CAPES, Finep, Serrapilheira) e chamadas FAPESP restritas a pesquisadores de São Paulo. A Ciência Pioneira Sementes Pioneiras 2 já está em descartadas. Sem oportunidade nova elegível.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1859,7 +1860,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.tjmt.jus.br/noticias",
         "acesso": "parcial",
-        "observacao": "Em 27/12 (06h): O curl e o navegador headless falharam na conexão TLS; a página foi lida pelo leitor web. A notícia mais recente segue sendo a de 24/12/2026 (recesso forense). A lista de notícias de dezembro de 2026 (137 itens) não traz edital novo de prestações pecuniárias depois dos já registrados (Barra do Garças, Rosário Oeste, JUVAM Cuiabá; Vera em descartadas).",
+        "observacao": "Em 27/12 (09h): o curl falhou na conexão TLS; as notícias foram lidas por outra ferramenta. A notícia mais recente segue sendo a de 24/12/2026 (recesso forense). A lista de dezembro não traz edital novo de prestações pecuniárias. Barra do Garças segue só com prazo de 30 dias úteis, sem data-calendário final.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1932,7 +1933,7 @@
         "prioridade": "Média",
         "url": "https://www.cnj.jus.br/",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página inicial do CNJ traz notícias institucionais novas desde 21/12 (09h), sem chamada de fomento ou de prestações pecuniárias.",
+        "observacao": "Em 27/12 (09h): a página inicial do CNJ não traz chamada de fomento aberta aderente.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2005,7 +2006,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/museus/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página do IBRAM está idêntica à de 21/12 (09h) e não lista editais de chamamento. Não há chamada de fomento aberta.",
+        "observacao": "Em 27/12 (09h): a página de editais de chamamento público do IBRAM não lista chamada aberta aderente.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2078,7 +2079,7 @@
         "prioridade": "Média",
         "url": "https://pncp.gov.br/app/editais",
         "acesso": "parcial",
-        "observacao": "Em 26/12 (09h): a API de consulta do PNCP respondeu (credenciamento, UF MT, propostas até 31/01/2027): 22 registros, os mesmos das rodadas anteriores. Não há chamada de fomento para universidade.",
+        "observacao": "Em 27/12 (09h): a API de consulta do PNCP respondeu (credenciamento, UF MT, propostas até 31/01/2027): 22 registros, os mesmos das rodadas anteriores. Não há chamada de fomento para universidade.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2151,7 +2152,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/povosindigenas/pt-br/assuntos/editais/editais-abertos",
         "acesso": "parcial",
-        "observacao": "Em 26/12 (09h): a página 'Editais abertos' do MPI está idêntica à de 21/12 (09h) e não lista editais. Não há chamada aberta visível.",
+        "observacao": "Em 27/12 (09h): a página de editais abertos do MPI não lista edital aberto.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2224,7 +2225,7 @@
         "prioridade": "Média",
         "url": "https://api-publica.transferegov.gestao.gov.br/especiais/programas-especiais",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): o endpoint de transferências especiais respondeu com o mesmo conteúdo de 21/12 (09h): 16 programas, de 2020 a 2026. Sem chamada aberta.",
+        "observacao": "Em 27/12 (09h): a API de programas especiais devolveu 16 programas, o mais recente de 2026 (MGI), com ciência encerrada em 05/11/2026. Sem programa novo aberto para universidade.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2248,7 +2249,7 @@
         "prioridade": "Alta",
         "url": "https://fulbright.org.br/bolsas-para-brasileiros/",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página de bolsas da Fulbright está idêntica à de 21/12 (09h); a maioria das chamadas aparece como prevista para 2027. A única com 'Inscrições abertas' é a bolsa individual de Pesquisa em Minerais Críticos no Ames National Laboratory (até 31/01/2027), já conhecida e não institucional. Sem chamada institucional aberta.",
+        "observacao": "Em 27/12 (09h): a página de bolsas da Fulbright mantém a maioria das chamadas como prevista para 2027. A única com inscrições abertas é a bolsa individual de Pesquisa em Minerais Críticos, já conhecida e não institucional.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2333,7 +2334,7 @@
         "prioridade": "Alta",
         "url": "https://www.cyted.org/conteudo.php?idm=229",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página da convocatoria de Redes Temáticas do CYTED está idêntica à de 21/12 (09h) e repete que a convocatoria 2026 esteve aberta de 6 de abril a 15 de maio. Encerrada; esperar 2027.",
+        "observacao": "Em 27/12 (09h): a página da convocatoria de Redes Temáticas do CYTED repete que a convocatoria 2026 esteve aberta de 6 de abril a 15 de maio. Encerrada; esperar 2027.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es",
         "bloco": "t37u",
@@ -2406,7 +2407,7 @@
         "prioridade": "Média",
         "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página do AWS Cloud Credit for Research está idêntica à de 21/12 (09h) e segue em fluxo contínuo, já no radar.",
+        "observacao": "Em 27/12 (09h): a página do AWS Cloud Credit for Research segue em fluxo contínuo, já no radar.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "en",
         "bloco": "t37u",
@@ -2479,7 +2480,7 @@
         "prioridade": "Alta",
         "url": "https://sdumont.lncc.br/call.php?pg=call",
         "acesso": "carregou",
-        "observacao": "Em 26/12 (09h): a página do LNCC/SDumont está idêntica à de 21/12 (09h) e mantém a Chamada de Propostas de Uso 2026 aberta, sem prazo limite. Fluxo contínuo já no radar.",
+        "observacao": "Em 27/12 (09h): a página do LNCC/SDumont mantém a Chamada de Propostas de Uso 2026 aberta, sem prazo limite. Fluxo contínuo já no radar.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2559,7 +2560,8 @@
       "Rodada das 15h de 24/12/2026 (lote 4): SEMA: o curl falhou de novo na página monitorada de editais (conexão TLS interrompida); lida com navegador headless, sem conteúdo de editais, e a página /site/index.php/processos-seletivos segue com 'Nenhum arquivo cadastrado' em Chamamento Público. IICA: 403 ao curl, lido com navegador headless. Instituto Unibanco, Ministério das Mulheres e UNGM: lidos com navegador headless. DAAD: páginas seguem fora do ar (403) após o ataque cibernético de 17/12/2026. TJMT Barra do Garças: nenhuma data final oficial localizada.",
       "Rodada das 06h de 25/12/2026 (lote 1 e portais de prioridade 'Muito alta'): TJMT e DJE-MT falharam no curl (TLS); as notícias do TJMT foram lidas pela API do CMS, e o DJE-MT respondeu 503. DAAD segue fora do ar (403). MPMT falhou no curl (TLS) e a página inicial foi lida por outra ferramenta. TJMT Barra do Garças: o dia 24/12/2026 terminou sem data final oficial; mantida aberta e a confirmar porque o recesso forense pode alterar a contagem.",
       "Rodada das 09h de 25/12/2026 (lote 2): TJMT e DJE-MT falharam no curl (TLS); as notícias do TJMT foram lidas pela API do CMS, e o DJE-MT respondeu 503. DAAD segue na página provisória do ataque cibernético. OCB-MT falhou no curl (TLS) e a página inicial foi lida por outra ferramenta. NIH Guide bloqueado pela verificação do Cloudflare. TJMT Barra do Garças segue aberta e a confirmar, sem data final oficial.",
-      "Rodada das 15h de 25/12/2026 (lote 4): SEMA: o curl falhou de novo na página monitorada de editais (conexão TLS interrompida); lida com navegador headless, sem conteúdo de editais, e a página /site/index.php/processos-seletivos segue com 'Nenhum arquivo cadastrado' em Chamamento Público. IICA: 403 ao curl, lido com navegador headless. TJMT e DJE-MT falharam no curl (TLS); as notícias do TJMT foram lidas pela API do CMS, e o DJE-MT respondeu 503. DAAD segue fora do ar (403) e na página provisória do ataque cibernético de 17/12/2026. TJMT Barra do Garças segue aberta e a confirmar, sem data final oficial."
+      "Rodada das 15h de 25/12/2026 (lote 4): SEMA: o curl falhou de novo na página monitorada de editais (conexão TLS interrompida); lida com navegador headless, sem conteúdo de editais, e a página /site/index.php/processos-seletivos segue com 'Nenhum arquivo cadastrado' em Chamamento Público. IICA: 403 ao curl, lido com navegador headless. TJMT e DJE-MT falharam no curl (TLS); as notícias do TJMT foram lidas pela API do CMS, e o DJE-MT respondeu 503. DAAD segue fora do ar (403) e na página provisória do ataque cibernético de 17/12/2026. TJMT Barra do Garças segue aberta e a confirmar, sem data final oficial.",
+      "Rodada das 09h de 27/12/2026 (lote 2): TJMT e DJE-MT falharam no curl (TLS); as notícias do TJMT foram lidas por outra ferramenta, e o DJE-MT respondeu 503. DAAD segue na página provisória do ataque cibernético de 17/12/2026. Energisa devolveu 403 ao curl e foi lida por outra ferramenta. OCB-MT falhou no curl (TLS) e foi lida por outra ferramenta. NIH Grants devolveu 403 ao curl. EUR-Lex devolveu HTTP 202 vazio ao curl e foi lido por outra ferramenta. Os títulos de alguns desafios da Petrobras aparecem truncados na listagem oficial."
     ],
     "blocos_tematicos": [
       {
@@ -2851,6 +2853,10 @@
       {
         "data": "2026-12-27",
         "descricao": "Rodada das 06h de 27/12/2026 (lote 1, com os portais de prioridade Muito alta e o núcleo do governo de Mato Grosso): 4 oportunidades novas e 1 prorrogação; nenhuma encerrada. Novas: CAPES Cátedra Bonn, Edital 35/2026, Chamada 01, inscrições até 24/02/2027, 17h de Brasília; CAPES Move África, Mobilidade de Pós-graduandos, Edital 33/2026, indicação de vagas pelas IES de 02 a 24/03/2027; CAPES Move La América 2027, Edital 34/2026, indicação de vagas pelas IES de 01 a 30/06/2027; CNPq 47º Prêmio José Reis de Divulgação Científica e Tecnológica, inscrições até 03/03/2027, 23h59 de Brasília. Prorrogada: CAPES Cátedra Jorge Amado, Edital 11/2026, de 30/12/2026 para 28/04/2027, 17h de Brasília, pela Alteração assinada em 23/12/2026. TJMT Barra do Garças mantida aberta e a confirmar: notícia e edital seguem só com 30 dias úteis, sem data-calendário final; o DJE-MT respondeu 503. Transferegov 56585 segue com fim da janela em 30/12/2026; 56580, 55942, 56088 e 56925 seguem até 31/12/2026. Reconferidos sem mudança de prazo: CNPq 33/2026, Finep PRONINC/2026, CNPq/Petrobras 31/2026, Serrapilheira 10/2026 e CAPES 20/2026. A API do Transferegov não tem programa novo depois do id 57044. FAPEMAT sem chamada aberta nova. O site do DAAD segue indisponível após o ataque cibernético de 17/12/2026."
+      },
+      {
+        "data": "2026-12-27",
+        "descricao": "Rodada das 09h de 27/12/2026 (lote 2): nenhuma oportunidade encerrada ou prorrogada. TJMT Barra do Garças mantida aberta e a confirmar: a notícia oficial segue só com 30 dias úteis, sem data-calendário final; as notícias do TJMT vão até 24/12/2026 e não trazem retificação; o DJE-MT respondeu 503; o DJEN não traz edital novo de prestações pecuniárias. Transferegov 56585 segue com fim da janela em 30/12/2026. Reconferidos sem mudança de prazo: CNPq 23/2026, CNPq 38/2026, CNPq/ANR 32/2026, Finep Pesquisa Clínica SUS e IWT Challenge Fund Evidence Round 12. Varridos os 30 portais do lote 2. Novas: 10 desafios abertos de Cooperações Tecnológicas da Petrobras (Conexões para Inovação), com público-alvo que inclui universidades."
       }
     ],
     "rodizio": {
@@ -2896,9 +2902,9 @@
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
         "data": "2026-12-27",
-        "hora": "06:00",
-        "lote": 1,
-        "novas": 4
+        "hora": "09:00",
+        "lote": 2,
+        "novas": 10
       }
     },
     "grupos_tematicos": [
@@ -4029,7 +4035,7 @@
           "data": "2027-03-01"
         }
       ],
-      "verificado_em": "2026-12-19",
+      "verificado_em": "2026-12-27",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4095,7 +4101,7 @@
           "data": "2027-03-02"
         }
       ],
-      "verificado_em": "2026-12-19",
+      "verificado_em": "2026-12-27",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4174,7 +4180,7 @@
           "data": "2027-03-04"
         }
       ],
-      "verificado_em": "2026-12-19",
+      "verificado_em": "2026-12-27",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4249,7 +4255,7 @@
           "data": "2027-03-31"
         }
       ],
-      "verificado_em": "2026-12-19",
+      "verificado_em": "2026-12-27",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -6587,7 +6593,7 @@
           "data": "2027-09-01"
         }
       ],
-      "verificado_em": "2026-12-26",
+      "verificado_em": "2026-12-27",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -7277,6 +7283,716 @@
         {
           "nome": "Resultado final (maio de 2027)",
           "data": null
+        }
+      ],
+      "verificado_em": "2026-12-27",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "petrobras-conexoes-geomodelagem-deformacionais-2027",
+      "titulo": "Petrobras — Conexões para Inovação: Geomodelagem de processos geológicos deformacionais e sua incorporação na mod...",
+      "orgao": "Petrobras — Programa Conexões para Inovação",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2027-01-22",
+      "prazo_texto": "22/01/2027 (data limite de recebimento da proposta na fase de pré-propostas; horário não informado na listagem oficial). Lido em 27/12/2026 (09h, horário de Cuiabá) na página oficial de Cooperações Tecnológicas, com status Aberto.",
+      "elegibilidade": "A página oficial de Cooperações Tecnológicas informa como público-alvo universidades, empresas de todos os portes e instituições de ciência e tecnologia, no Brasil e no exterior, com suporte financeiro para desenvolvimento do projeto de PD&I. O tema é um desafio tecnológico definido pela Petrobras.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "resumo": "Desenvolver, validar e incorporar metodologias para caracterizar zonas de falha e representá-las na modelagem de reservatórios. Desafio aberto do módulo Cooperações Tecnológicas da Petrobras, voltado também a universidades. Valor por proposta não informado na listagem oficial. Aderência da UNEMAT depende de competência no tema específico de óleo, gás e energia.",
+      "data_atualizacao": "2026-12-27",
+      "bloco": "varredura_2026-12-27_0900",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Universidade ou ICT, conforme o público-alvo da página oficial de Cooperações Tecnológicas (universidades, empresas e instituições de ciência e tecnologia). A submissão é feita pela plataforma indicada no desafio.",
+      "link_edital_pdf": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "etapas": [
+        {
+          "nome": "Data limite de recebimento da proposta (pré-propostas)",
+          "data": "2027-01-22"
+        }
+      ],
+      "verificado_em": "2026-12-27",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "petrobras-conexoes-inspecao-drops-2027",
+      "titulo": "Petrobras — Conexões para Inovação: Solução para Inspeção de Detecção de Riscos de quedas de objetos (DROPs)...",
+      "orgao": "Petrobras — Programa Conexões para Inovação",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2027-01-22",
+      "prazo_texto": "22/01/2027 (data limite de recebimento da proposta na fase de pré-propostas; horário não informado na listagem oficial). Lido em 27/12/2026 (09h, horário de Cuiabá) na página oficial de Cooperações Tecnológicas, com status Aberto.",
+      "elegibilidade": "A página oficial de Cooperações Tecnológicas informa como público-alvo universidades, empresas de todos os portes e instituições de ciência e tecnologia, no Brasil e no exterior, com suporte financeiro para desenvolvimento do projeto de PD&I. O tema é um desafio tecnológico definido pela Petrobras.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "resumo": "Desenvolver e demonstrar, em TRL/CRL 7-8, uma solução digital de inspeção DROPs capaz de detectar, classificar e alarmar condições propícias a queda de objetos. Desafio aberto do módulo Cooperações Tecnológicas da Petrobras, voltado também a universidades. Valor por proposta não informado na listagem oficial. Aderência da UNEMAT depende de competência no tema específico de óleo, gás e energia.",
+      "data_atualizacao": "2026-12-27",
+      "bloco": "varredura_2026-12-27_0900",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Universidade ou ICT, conforme o público-alvo da página oficial de Cooperações Tecnológicas (universidades, empresas e instituições de ciência e tecnologia). A submissão é feita pela plataforma indicada no desafio.",
+      "link_edital_pdf": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "etapas": [
+        {
+          "nome": "Data limite de recebimento da proposta (pré-propostas)",
+          "data": "2027-01-22"
+        }
+      ],
+      "verificado_em": "2026-12-27",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "petrobras-conexoes-modelos-fundacionais-ia-sismico-2027",
+      "titulo": "Petrobras — Conexões para Inovação: Modelos Fundacionais e Agentes de IA para Processamento Sísmico, Geração de C...",
+      "orgao": "Petrobras — Programa Conexões para Inovação",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2027-01-15",
+      "prazo_texto": "15/01/2027 (data limite de recebimento da proposta na fase de pré-propostas; horário não informado na listagem oficial). Lido em 27/12/2026 (09h, horário de Cuiabá) na página oficial de Cooperações Tecnológicas, com status Aberto.",
+      "elegibilidade": "A página oficial de Cooperações Tecnológicas informa como público-alvo universidades, empresas de todos os portes e instituições de ciência e tecnologia, no Brasil e no exterior, com suporte financeiro para desenvolvimento do projeto de PD&I. O tema é um desafio tecnológico definido pela Petrobras.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "resumo": "Desenvolver e implantar, em 36 meses, uma plataforma on-premises de modelos fundacionais e agentes de IA para processamento sísmico. Desafio aberto do módulo Cooperações Tecnológicas da Petrobras, voltado também a universidades. Valor por proposta não informado na listagem oficial. Aderência da UNEMAT depende de competência no tema específico de óleo, gás e energia.",
+      "data_atualizacao": "2026-12-27",
+      "bloco": "varredura_2026-12-27_0900",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Universidade ou ICT, conforme o público-alvo da página oficial de Cooperações Tecnológicas (universidades, empresas e instituições de ciência e tecnologia). A submissão é feita pela plataforma indicada no desafio.",
+      "link_edital_pdf": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "etapas": [
+        {
+          "nome": "Data limite de recebimento da proposta (pré-propostas)",
+          "data": "2027-01-15"
+        }
+      ],
+      "verificado_em": "2026-12-27",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "petrobras-conexoes-hipercontextualizacao-ia-og-2027",
+      "titulo": "Petrobras — Conexões para Inovação: Hipercontextualização de Conhecimento de O&G para IA",
+      "orgao": "Petrobras — Programa Conexões para Inovação",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2027-01-20",
+      "prazo_texto": "20/01/2027 (data limite de recebimento da proposta na fase de pré-propostas; horário não informado na listagem oficial). Lido em 27/12/2026 (09h, horário de Cuiabá) na página oficial de Cooperações Tecnológicas, com status Aberto.",
+      "elegibilidade": "A página oficial de Cooperações Tecnológicas informa como público-alvo universidades, empresas de todos os portes e instituições de ciência e tecnologia, no Brasil e no exterior, com suporte financeiro para desenvolvimento do projeto de PD&I. O tema é um desafio tecnológico definido pela Petrobras.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "resumo": "Desenvolver, em parceria, uma capacidade corporativa reutilizável de hipercontextualização de IA para o domínio de óleo e gás. Desafio aberto do módulo Cooperações Tecnológicas da Petrobras, voltado também a universidades. Valor por proposta não informado na listagem oficial. Aderência da UNEMAT depende de competência no tema específico de óleo, gás e energia.",
+      "data_atualizacao": "2026-12-27",
+      "bloco": "varredura_2026-12-27_0900",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Universidade ou ICT, conforme o público-alvo da página oficial de Cooperações Tecnológicas (universidades, empresas e instituições de ciência e tecnologia). A submissão é feita pela plataforma indicada no desafio.",
+      "link_edital_pdf": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "etapas": [
+        {
+          "nome": "Data limite de recebimento da proposta (pré-propostas)",
+          "data": "2027-01-20"
+        }
+      ],
+      "verificado_em": "2026-12-27",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "petrobras-conexoes-foresight-integrado-2027",
+      "titulo": "Petrobras — Conexões para Inovação: Foresight Integrado - Desenvolvimento de metodologias inovadoras que subsidie...",
+      "orgao": "Petrobras — Programa Conexões para Inovação",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2027-01-17",
+      "prazo_texto": "17/01/2027 (data limite de recebimento da proposta na fase de pré-propostas; horário não informado na listagem oficial). Lido em 27/12/2026 (09h, horário de Cuiabá) na página oficial de Cooperações Tecnológicas, com status Aberto.",
+      "elegibilidade": "A página oficial de Cooperações Tecnológicas informa como público-alvo universidades, empresas de todos os portes e instituições de ciência e tecnologia, no Brasil e no exterior, com suporte financeiro para desenvolvimento do projeto de PD&I. O tema é um desafio tecnológico definido pela Petrobras.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "resumo": "Desenvolver e customizar metodologias inovadoras para identificar, captar e analisar sinais de mudança, tendências e megatendências. Desafio aberto do módulo Cooperações Tecnológicas da Petrobras, voltado também a universidades. Valor por proposta não informado na listagem oficial. Aderência da UNEMAT depende de competência no tema específico de óleo, gás e energia.",
+      "data_atualizacao": "2026-12-27",
+      "bloco": "varredura_2026-12-27_0900",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Universidade ou ICT, conforme o público-alvo da página oficial de Cooperações Tecnológicas (universidades, empresas e instituições de ciência e tecnologia). A submissão é feita pela plataforma indicada no desafio.",
+      "link_edital_pdf": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "etapas": [
+        {
+          "nome": "Data limite de recebimento da proposta (pré-propostas)",
+          "data": "2027-01-17"
+        }
+      ],
+      "verificado_em": "2026-12-27",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "petrobras-conexoes-acidos-arn-naftenatos-2027",
+      "titulo": "Petrobras — Conexões para Inovação: Quantificação de Ácidos ARN em Petróleo e Predição de Deposição de Naftenatos...",
+      "orgao": "Petrobras — Programa Conexões para Inovação",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2027-01-16",
+      "prazo_texto": "16/01/2027 (data limite de recebimento da proposta na fase de pré-propostas; horário não informado na listagem oficial). Lido em 27/12/2026 (09h, horário de Cuiabá) na página oficial de Cooperações Tecnológicas, com status Aberto.",
+      "elegibilidade": "A página oficial de Cooperações Tecnológicas informa como público-alvo universidades, empresas de todos os portes e instituições de ciência e tecnologia, no Brasil e no exterior, com suporte financeiro para desenvolvimento do projeto de PD&I. O tema é um desafio tecnológico definido pela Petrobras.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "resumo": "Investigar a composição molecular, a quantificação e o potencial de precipitação dos ácidos naftênicos polipróticos do tipo ARN. Desafio aberto do módulo Cooperações Tecnológicas da Petrobras, voltado também a universidades. Valor por proposta não informado na listagem oficial. Aderência da UNEMAT depende de competência no tema específico de óleo, gás e energia.",
+      "data_atualizacao": "2026-12-27",
+      "bloco": "varredura_2026-12-27_0900",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Universidade ou ICT, conforme o público-alvo da página oficial de Cooperações Tecnológicas (universidades, empresas e instituições de ciência e tecnologia). A submissão é feita pela plataforma indicada no desafio.",
+      "link_edital_pdf": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "etapas": [
+        {
+          "nome": "Data limite de recebimento da proposta (pré-propostas)",
+          "data": "2027-01-16"
+        }
+      ],
+      "verificado_em": "2026-12-27",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "petrobras-conexoes-uranio-dolomitas-2027",
+      "titulo": "Petrobras — Conexões para Inovação: Modelagem da mobilidade do Urânio no sistema U/Pb em Dolomitas",
+      "orgao": "Petrobras — Programa Conexões para Inovação",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2027-01-06",
+      "prazo_texto": "06/01/2027 (data limite de recebimento da proposta na fase de pré-propostas; horário não informado na listagem oficial). Lido em 27/12/2026 (09h, horário de Cuiabá) na página oficial de Cooperações Tecnológicas, com status Aberto.",
+      "elegibilidade": "A página oficial de Cooperações Tecnológicas informa como público-alvo universidades, empresas de todos os portes e instituições de ciência e tecnologia, no Brasil e no exterior, com suporte financeiro para desenvolvimento do projeto de PD&I. O tema é um desafio tecnológico definido pela Petrobras.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "resumo": "Estudar em que condições termodinâmicas o urânio e o chumbo são incorporados ou expulsos da estrutura cristalina de dolomitas. Desafio aberto do módulo Cooperações Tecnológicas da Petrobras, voltado também a universidades. Valor por proposta não informado na listagem oficial. Aderência da UNEMAT depende de competência no tema específico de óleo, gás e energia.",
+      "data_atualizacao": "2026-12-27",
+      "bloco": "varredura_2026-12-27_0900",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Universidade ou ICT, conforme o público-alvo da página oficial de Cooperações Tecnológicas (universidades, empresas e instituições de ciência e tecnologia). A submissão é feita pela plataforma indicada no desafio.",
+      "link_edital_pdf": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "etapas": [
+        {
+          "nome": "Data limite de recebimento da proposta (pré-propostas)",
+          "data": "2027-01-06"
+        }
+      ],
+      "verificado_em": "2026-12-27",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "petrobras-conexoes-geometrias-reservatorios-fluviais-2027",
+      "titulo": "Petrobras — Conexões para Inovação: Geometrias Internas, Proveniência e Qualidade de Resevatórios em Sistemas Flu...",
+      "orgao": "Petrobras — Programa Conexões para Inovação",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2027-01-06",
+      "prazo_texto": "06/01/2027 (data limite de recebimento da proposta na fase de pré-propostas; horário não informado na listagem oficial). Lido em 27/12/2026 (09h, horário de Cuiabá) na página oficial de Cooperações Tecnológicas, com status Aberto.",
+      "elegibilidade": "A página oficial de Cooperações Tecnológicas informa como público-alvo universidades, empresas de todos os portes e instituições de ciência e tecnologia, no Brasil e no exterior, com suporte financeiro para desenvolvimento do projeto de PD&I. O tema é um desafio tecnológico definido pela Petrobras.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "resumo": "Caracterizar geometrias, proveniência e qualidade de reservatórios em afloramentos análogos a sistemas fluvio-deltaico-turbidíticos. Desafio aberto do módulo Cooperações Tecnológicas da Petrobras, voltado também a universidades. Valor por proposta não informado na listagem oficial. Aderência da UNEMAT depende de competência no tema específico de óleo, gás e energia.",
+      "data_atualizacao": "2026-12-27",
+      "bloco": "varredura_2026-12-27_0900",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Universidade ou ICT, conforme o público-alvo da página oficial de Cooperações Tecnológicas (universidades, empresas e instituições de ciência e tecnologia). A submissão é feita pela plataforma indicada no desafio.",
+      "link_edital_pdf": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "etapas": [
+        {
+          "nome": "Data limite de recebimento da proposta (pré-propostas)",
+          "data": "2027-01-06"
+        }
+      ],
+      "verificado_em": "2026-12-27",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "petrobras-conexoes-geohazards-tectonica-sal-2027",
+      "titulo": "Petrobras — Conexões para Inovação: Desenvolvimento de metodologia integrada para avaliação de Geohazards associa...",
+      "orgao": "Petrobras — Programa Conexões para Inovação",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2027-02-04",
+      "prazo_texto": "04/02/2027 (data limite de recebimento da proposta na fase de pré-propostas; horário não informado na listagem oficial). Lido em 27/12/2026 (09h, horário de Cuiabá) na página oficial de Cooperações Tecnológicas, com status Aberto.",
+      "elegibilidade": "A página oficial de Cooperações Tecnológicas informa como público-alvo universidades, empresas de todos os portes e instituições de ciência e tecnologia, no Brasil e no exterior, com suporte financeiro para desenvolvimento do projeto de PD&I. O tema é um desafio tecnológico definido pela Petrobras.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "resumo": "Desenvolver, aplicar e avaliar metodologia integrada para investigar a influência da tectônica de sal sobre tensões, migração de fluidos, sobrepressões e estabilidade de taludes offshore. Desafio aberto do módulo Cooperações Tecnológicas da Petrobras, voltado também a universidades. Valor por proposta não informado na listagem oficial. Aderência da UNEMAT depende de competência no tema específico de óleo, gás e energia.",
+      "data_atualizacao": "2026-12-27",
+      "bloco": "varredura_2026-12-27_0900",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Universidade ou ICT, conforme o público-alvo da página oficial de Cooperações Tecnológicas (universidades, empresas e instituições de ciência e tecnologia). A submissão é feita pela plataforma indicada no desafio.",
+      "link_edital_pdf": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "etapas": [
+        {
+          "nome": "Data limite de recebimento da proposta (pré-propostas)",
+          "data": "2027-02-04"
+        }
+      ],
+      "verificado_em": "2026-12-27",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "petrobras-conexoes-inspecao-umbilicais-downline-2027",
+      "titulo": "Petrobras — Conexões para Inovação: Inspeção de umbilicais de serviço (downline) para intervenções em poços subma...",
+      "orgao": "Petrobras — Programa Conexões para Inovação",
+      "grupo_fonte": "Setor privado",
+      "grupos_fonte": [
+        "Setor privado"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Petrobras",
+          "grupo": "Setor privado"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": "2027-01-11",
+      "prazo_texto": "11/01/2027 (data limite de recebimento da proposta na fase de pré-propostas; horário não informado na listagem oficial). Lido em 27/12/2026 (09h, horário de Cuiabá) na página oficial de Cooperações Tecnológicas, com status Aberto.",
+      "elegibilidade": "A página oficial de Cooperações Tecnológicas informa como público-alvo universidades, empresas de todos os portes e instituições de ciência e tecnologia, no Brasil e no exterior, com suporte financeiro para desenvolvimento do projeto de PD&I. O tema é um desafio tecnológico definido pela Petrobras.",
+      "prioridade": "Baixa",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "resumo": "Desenvolver sistema de inspeção capaz de detectar e dimensionar descontinuidades internas em umbilicais TCP e HCR. Desafio aberto do módulo Cooperações Tecnológicas da Petrobras, voltado também a universidades. Valor por proposta não informado na listagem oficial. Aderência da UNEMAT depende de competência no tema específico de óleo, gás e energia.",
+      "data_atualizacao": "2026-12-27",
+      "bloco": "varredura_2026-12-27_0900",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Universidade ou ICT, conforme o público-alvo da página oficial de Cooperações Tecnológicas (universidades, empresas e instituições de ciência e tecnologia). A submissão é feita pela plataforma indicada no desafio.",
+      "link_edital_pdf": "https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?language=pt_BR",
+      "etapas": [
+        {
+          "nome": "Data limite de recebimento da proposta (pré-propostas)",
+          "data": "2027-01-11"
         }
       ],
       "verificado_em": "2026-12-27",
