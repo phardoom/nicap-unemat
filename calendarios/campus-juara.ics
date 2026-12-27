@@ -3569,4 +3569,326 @@ DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Inspe
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:capes-senad-7-2026-cria@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PROEXT-PG Políti
+ ca sobre Drogas\, Núcleos Estaduais e Distrital do Programa CRIA: Preven
+ ção e Cidadania
+DESCRIPTION:Órgão: CAPES / SENAD-MJSP\nValor: até R$ 1.009.600\,00 por p
+ rojeto\, somando bolsas e custeio (custeio até R$ 100.000\,00)\nEdital: h
+ ttps://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949207_
+ sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 207_sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PRO
+ EXT-PG Política sobre Drogas\, Núcleos Estaduais e Distrital do Programa
+  CRIA: Prevenção e Cidadania
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-senad-7-2026-cria-etapa-1@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PROEXT-PG Políti
+ ca sobre Drogas\, Núcleos Estaduais e Distrital do Programa CRIA: Preven
+ ção e Cidadania — Publicação do edital
+DESCRIPTION:Órgão: CAPES / SENAD-MJSP\nValor: até R$ 1.009.600\,00 por p
+ rojeto\, somando bolsas e custeio (custeio até R$ 100.000\,00)\nEdital: h
+ ttps://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949207_
+ sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file\nEtapa: Publica
+ ção do edital
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 207_sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PRO
+ EXT-PG Política sobre Drogas\, Núcleos Estaduais e Distrital do Programa
+  CRIA: Prevenção e Cidadania — Publicação do edital
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-senad-7-2026-cria-etapa-2@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PROEXT-PG Políti
+ ca sobre Drogas\, Núcleos Estaduais e Distrital do Programa CRIA: Preven
+ ção e Cidadania — Impugnação do edital (até)
+DESCRIPTION:Órgão: CAPES / SENAD-MJSP\nValor: até R$ 1.009.600\,00 por p
+ rojeto\, somando bolsas e custeio (custeio até R$ 100.000\,00)\nEdital: h
+ ttps://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949207_
+ sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file\nEtapa: Impugna
+ ção do edital (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 207_sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PRO
+ EXT-PG Política sobre Drogas\, Núcleos Estaduais e Distrital do Programa
+  CRIA: Prevenção e Cidadania — Impugnação do edital (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-senad-7-2026-cria-etapa-3@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PROEXT-PG Políti
+ ca sobre Drogas\, Núcleos Estaduais e Distrital do Programa CRIA: Preven
+ ção e Cidadania — Adesão institucional das IES (até 18h de Brasília
+ )
+DESCRIPTION:Órgão: CAPES / SENAD-MJSP\nValor: até R$ 1.009.600\,00 por p
+ rojeto\, somando bolsas e custeio (custeio até R$ 100.000\,00)\nEdital: h
+ ttps://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949207_
+ sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file\nEtapa: Adesão
+  institucional das IES (até 18h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 207_sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PRO
+ EXT-PG Política sobre Drogas\, Núcleos Estaduais e Distrital do Programa
+  CRIA: Prevenção e Cidadania — Adesão institucional das IES (até 18h
+  de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-senad-7-2026-cria-etapa-4@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+SUMMARY:Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PROEXT-PG Políti
+ ca sobre Drogas\, Núcleos Estaduais e Distrital do Programa CRIA: Preven
+ ção e Cidadania — Divulgação das instituições participantes (até)
+DESCRIPTION:Órgão: CAPES / SENAD-MJSP\nValor: até R$ 1.009.600\,00 por p
+ rojeto\, somando bolsas e custeio (custeio até R$ 100.000\,00)\nEdital: h
+ ttps://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949207_
+ sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file\nEtapa: Divulga
+ ção das instituições participantes (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 207_sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PRO
+ EXT-PG Política sobre Drogas\, Núcleos Estaduais e Distrital do Programa
+  CRIA: Prevenção e Cidadania — Divulgação das instituições partici
+ pantes (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-senad-7-2026-cria-etapa-5@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PROEXT-PG Políti
+ ca sobre Drogas\, Núcleos Estaduais e Distrital do Programa CRIA: Preven
+ ção e Cidadania — Submissão das propostas (até 23h59 de Brasília)
+DESCRIPTION:Órgão: CAPES / SENAD-MJSP\nValor: até R$ 1.009.600\,00 por p
+ rojeto\, somando bolsas e custeio (custeio até R$ 100.000\,00)\nEdital: h
+ ttps://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949207_
+ sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file\nEtapa: Submiss
+ ão das propostas (até 23h59 de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 207_sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PRO
+ EXT-PG Política sobre Drogas\, Núcleos Estaduais e Distrital do Programa
+  CRIA: Prevenção e Cidadania — Submissão das propostas (até 23h59 de
+  Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-senad-7-2026-cria-etapa-6@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PROEXT-PG Políti
+ ca sobre Drogas\, Núcleos Estaduais e Distrital do Programa CRIA: Preven
+ ção e Cidadania — Resultado da análise técnica (até)
+DESCRIPTION:Órgão: CAPES / SENAD-MJSP\nValor: até R$ 1.009.600\,00 por p
+ rojeto\, somando bolsas e custeio (custeio até R$ 100.000\,00)\nEdital: h
+ ttps://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949207_
+ sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file\nEtapa: Resulta
+ do da análise técnica (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 207_sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PRO
+ EXT-PG Política sobre Drogas\, Núcleos Estaduais e Distrital do Programa
+  CRIA: Prevenção e Cidadania — Resultado da análise técnica (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-senad-7-2026-cria-etapa-7@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+SUMMARY:Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PROEXT-PG Políti
+ ca sobre Drogas\, Núcleos Estaduais e Distrital do Programa CRIA: Preven
+ ção e Cidadania — Resultado preliminar (até)
+DESCRIPTION:Órgão: CAPES / SENAD-MJSP\nValor: até R$ 1.009.600\,00 por p
+ rojeto\, somando bolsas e custeio (custeio até R$ 100.000\,00)\nEdital: h
+ ttps://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949207_
+ sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file\nEtapa: Resulta
+ do preliminar (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 207_sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PRO
+ EXT-PG Política sobre Drogas\, Núcleos Estaduais e Distrital do Programa
+  CRIA: Prevenção e Cidadania — Resultado preliminar (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-senad-7-2026-cria-etapa-8@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+SUMMARY:Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PROEXT-PG Políti
+ ca sobre Drogas\, Núcleos Estaduais e Distrital do Programa CRIA: Preven
+ ção e Cidadania — Resultado final (até)
+DESCRIPTION:Órgão: CAPES / SENAD-MJSP\nValor: até R$ 1.009.600\,00 por p
+ rojeto\, somando bolsas e custeio (custeio até R$ 100.000\,00)\nEdital: h
+ ttps://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949207_
+ sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file\nEtapa: Resulta
+ do final (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/edital_2949
+ 207_sei_2948027_edital_conjunto_7_2026.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES/SENAD Edital Conjunto nº 7/2026 — PRO
+ EXT-PG Política sobre Drogas\, Núcleos Estaduais e Distrital do Programa
+  CRIA: Prevenção e Cidadania — Resultado final (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-20-2024-catedra-tubingen-chamada-03@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Prazo: CAPES — Programa Cátedra Tübingen (Universidade de Tübi
+ ngen)\, Edital 20/2024\, Chamada pública 03 (2026/2027)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.034\,20 aproximados por chamada\,
+  cobrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://
+ www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13082024_Edital_243850
+ 6_SEI_2437481_Edital_20_2024.pdf/@@display-file/file
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13082024_Ed
+ ital_2438506_SEI_2437481_Edital_20_2024.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Tübingen (Univers
+ idade de Tübingen)\, Edital 20/2024\, Chamada pública 03 (2026/2027)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-20-2024-catedra-tubingen-chamada-03-etapa-1@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+SUMMARY:Prazo: CAPES — Programa Cátedra Tübingen (Universidade de Tübi
+ ngen)\, Edital 20/2024\, Chamada pública 03 (2026/2027) — Chamada 03: i
+ nício das inscrições
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.034\,20 aproximados por chamada\,
+  cobrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://
+ www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13082024_Edital_243850
+ 6_SEI_2437481_Edital_20_2024.pdf/@@display-file/file\nEtapa: Chamada 03: i
+ nício das inscrições
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13082024_Ed
+ ital_2438506_SEI_2437481_Edital_20_2024.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Tübingen (Univers
+ idade de Tübingen)\, Edital 20/2024\, Chamada pública 03 (2026/2027) —
+  Chamada 03: início das inscrições
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-20-2024-catedra-tubingen-chamada-03-etapa-2@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Prazo: CAPES — Programa Cátedra Tübingen (Universidade de Tübi
+ ngen)\, Edital 20/2024\, Chamada pública 03 (2026/2027) — Chamada 03: i
+ nscrição das propostas (até 17h de Brasília)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.034\,20 aproximados por chamada\,
+  cobrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://
+ www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13082024_Edital_243850
+ 6_SEI_2437481_Edital_20_2024.pdf/@@display-file/file\nEtapa: Chamada 03: i
+ nscrição das propostas (até 17h de Brasília)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13082024_Ed
+ ital_2438506_SEI_2437481_Edital_20_2024.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Tübingen (Univers
+ idade de Tübingen)\, Edital 20/2024\, Chamada pública 03 (2026/2027) —
+  Chamada 03: inscrição das propostas (até 17h de Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-20-2024-catedra-tubingen-chamada-03-etapa-3@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Prazo: CAPES — Programa Cátedra Tübingen (Universidade de Tübi
+ ngen)\, Edital 20/2024\, Chamada pública 03 (2026/2027) — Chamada 03: a
+ nálise das propostas (até)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.034\,20 aproximados por chamada\,
+  cobrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://
+ www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13082024_Edital_243850
+ 6_SEI_2437481_Edital_20_2024.pdf/@@display-file/file\nEtapa: Chamada 03: a
+ nálise das propostas (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13082024_Ed
+ ital_2438506_SEI_2437481_Edital_20_2024.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Tübingen (Univers
+ idade de Tübingen)\, Edital 20/2024\, Chamada pública 03 (2026/2027) —
+  Chamada 03: análise das propostas (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:capes-20-2024-catedra-tubingen-chamada-03-etapa-4@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Prazo: CAPES — Programa Cátedra Tübingen (Universidade de Tübi
+ ngen)\, Edital 20/2024\, Chamada pública 03 (2026/2027) — Chamada 03: d
+ ivulgação do resultado (até)
+DESCRIPTION:Órgão: CAPES\nValor: R$ 639.034\,20 aproximados por chamada\,
+  cobrindo a cátedra e os bolsistas indicados (item 5.1)\nEdital: https://
+ www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13082024_Edital_243850
+ 6_SEI_2437481_Edital_20_2024.pdf/@@display-file/file\nEtapa: Chamada 03: d
+ ivulgação do resultado (até)
+URL:https://www.gov.br/capes/pt-br/centrais-de-conteudo/editais/13082024_Ed
+ ital_2438506_SEI_2437481_Edital_20_2024.pdf/@@display-file/file
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: CAPES — Programa Cátedra Tübingen (Univers
+ idade de Tübingen)\, Edital 20/2024\, Chamada pública 03 (2026/2027) —
+  Chamada 03: divulgação do resultado (até)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -52,6 +52,7 @@ class TestFichasAbertas(unittest.TestCase):
                         "não exigida",
                         "não informado",
                         "não se aplica",
+                        "não obrigatória",
                     ),
                 )
                 self.assertTrue(ct.get("detalhe"))
