@@ -492,7 +492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-23-2026-lelia-gonzalez@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desiguald
@@ -511,7 +511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-23-2026-lelia-gonzalez-etapa-1@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:Prazo: CNPq Chamada 23/2026 — Programa Lélia Gonzalez (desiguald
@@ -531,7 +531,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-38-2026-feminicidio@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminic
@@ -550,7 +550,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-38-2026-feminicidio-etapa-1@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 SUMMARY:Prazo: CNPq Chamada 38/2026 — CT&I para enfrentamento ao feminic
@@ -569,7 +569,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-pesquisa-clinica-sus@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
@@ -588,7 +588,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-pesquisa-clinica-sus-etapa-1@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
@@ -610,7 +610,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:finep-pesquisa-clinica-sus-etapa-2@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270304
 DTEND;VALUE=DATE:20270305
 SUMMARY:Prazo: Finep — Pesquisa não clínica e clínica estratégica par
@@ -629,7 +629,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-anr-32-2026-brasil-franca@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
@@ -649,7 +649,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-anr-32-2026-brasil-franca-etapa-1@nicap.unemat.br
-DTSTAMP:20261219T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Prazo: MCTI/CNPq/ANR Chamada 32/2026 — projetos conjuntos Brasil
@@ -1750,7 +1750,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12@nicap.unemat.br
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
@@ -1771,7 +1771,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12-etapa-1@nicap.unemat.br
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20260930
 DTEND;VALUE=DATE:20261001
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
@@ -1794,7 +1794,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12-etapa-2@nicap.unemat.br
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
@@ -1817,7 +1817,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iwt-challenge-fund-evidence-round-12-etapa-4@nicap.unemat.br
-DTSTAMP:20261226T120000Z
+DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 SUMMARY:Prazo: Illegal Wildlife Trade Challenge Fund — Evidence\, Round 1
@@ -2509,6 +2509,431 @@ DESCRIPTION:Lembrete: Prazo: CNPq — 47º Prêmio José Reis de Divulgaç
  ão Científica e Tecnológica (categorias Pesquisador(a) Escritor(a) e M
  ídias Digitais) — Data limite para submissão das inscrições (23h59 d
  e Brasília)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-geomodelagem-deformacionais-2027@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Geomodelagem de pro
+ cessos geológicos deformacionais e sua incorporação na mod...
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Geomo
+ delagem de processos geológicos deformacionais e sua incorporação na mo
+ d...
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-geomodelagem-deformacionais-2027-etapa-1@nicap.unema
+ t.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Geomodelagem de pro
+ cessos geológicos deformacionais e sua incorporação na mod... — Data 
+ limite de recebimento da proposta (pré-propostas)
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR\nEtapa: Data limite de rec
+ ebimento da proposta (pré-propostas)
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Geomo
+ delagem de processos geológicos deformacionais e sua incorporação na mo
+ d... — Data limite de recebimento da proposta (pré-propostas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-inspecao-drops-2027@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Solução para Insp
+ eção de Detecção de Riscos de quedas de objetos (DROPs)...
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Solu
+ ção para Inspeção de Detecção de Riscos de quedas de objetos (DROPs)
+ ...
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-inspecao-drops-2027-etapa-1@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Solução para Insp
+ eção de Detecção de Riscos de quedas de objetos (DROPs)... — Data li
+ mite de recebimento da proposta (pré-propostas)
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR\nEtapa: Data limite de rec
+ ebimento da proposta (pré-propostas)
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Solu
+ ção para Inspeção de Detecção de Riscos de quedas de objetos (DROPs)
+ ... — Data limite de recebimento da proposta (pré-propostas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-modelos-fundacionais-ia-sismico-2027@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Modelos Fundacionai
+ s e Agentes de IA para Processamento Sísmico\, Geração de C...
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Model
+ os Fundacionais e Agentes de IA para Processamento Sísmico\, Geração de
+  C...
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-modelos-fundacionais-ia-sismico-2027-etapa-1@nicap.u
+ nemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Modelos Fundacionai
+ s e Agentes de IA para Processamento Sísmico\, Geração de C... — Data
+  limite de recebimento da proposta (pré-propostas)
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR\nEtapa: Data limite de rec
+ ebimento da proposta (pré-propostas)
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Model
+ os Fundacionais e Agentes de IA para Processamento Sísmico\, Geração de
+  C... — Data limite de recebimento da proposta (pré-propostas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-hipercontextualizacao-ia-og-2027@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Hipercontextualiza
+ ção de Conhecimento de O&G para IA
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Hiper
+ contextualização de Conhecimento de O&G para IA
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-hipercontextualizacao-ia-og-2027-etapa-1@nicap.unema
+ t.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Hipercontextualiza
+ ção de Conhecimento de O&G para IA — Data limite de recebimento da pro
+ posta (pré-propostas)
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR\nEtapa: Data limite de rec
+ ebimento da proposta (pré-propostas)
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Hiper
+ contextualização de Conhecimento de O&G para IA — Data limite de receb
+ imento da proposta (pré-propostas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-foresight-integrado-2027@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Foresight Integrado
+  - Desenvolvimento de metodologias inovadoras que subsidie...
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Fores
+ ight Integrado - Desenvolvimento de metodologias inovadoras que subsidie..
+ .
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-foresight-integrado-2027-etapa-1@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Foresight Integrado
+  - Desenvolvimento de metodologias inovadoras que subsidie... — Data lim
+ ite de recebimento da proposta (pré-propostas)
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR\nEtapa: Data limite de rec
+ ebimento da proposta (pré-propostas)
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Fores
+ ight Integrado - Desenvolvimento de metodologias inovadoras que subsidie..
+ . — Data limite de recebimento da proposta (pré-propostas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-acidos-arn-naftenatos-2027@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Quantificação de 
+ Ácidos ARN em Petróleo e Predição de Deposição de Naftenatos...
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Quant
+ ificação de Ácidos ARN em Petróleo e Predição de Deposição de Naft
+ enatos...
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-acidos-arn-naftenatos-2027-etapa-1@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Quantificação de 
+ Ácidos ARN em Petróleo e Predição de Deposição de Naftenatos... — 
+ Data limite de recebimento da proposta (pré-propostas)
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR\nEtapa: Data limite de rec
+ ebimento da proposta (pré-propostas)
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Quant
+ ificação de Ácidos ARN em Petróleo e Predição de Deposição de Naft
+ enatos... — Data limite de recebimento da proposta (pré-propostas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-uranio-dolomitas-2027@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Modelagem da mobili
+ dade do Urânio no sistema U/Pb em Dolomitas
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Model
+ agem da mobilidade do Urânio no sistema U/Pb em Dolomitas
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-uranio-dolomitas-2027-etapa-1@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Modelagem da mobili
+ dade do Urânio no sistema U/Pb em Dolomitas — Data limite de recebiment
+ o da proposta (pré-propostas)
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR\nEtapa: Data limite de rec
+ ebimento da proposta (pré-propostas)
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Model
+ agem da mobilidade do Urânio no sistema U/Pb em Dolomitas — Data limite
+  de recebimento da proposta (pré-propostas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-geometrias-reservatorios-fluviais-2027@nicap.unemat.
+ br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Geometrias Internas
+ \, Proveniência e Qualidade de Resevatórios em Sistemas Flu...
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Geome
+ trias Internas\, Proveniência e Qualidade de Resevatórios em Sistemas Fl
+ u...
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-geometrias-reservatorios-fluviais-2027-etapa-1@nicap
+ .unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Geometrias Internas
+ \, Proveniência e Qualidade de Resevatórios em Sistemas Flu... — Data 
+ limite de recebimento da proposta (pré-propostas)
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR\nEtapa: Data limite de rec
+ ebimento da proposta (pré-propostas)
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Geome
+ trias Internas\, Proveniência e Qualidade de Resevatórios em Sistemas Fl
+ u... — Data limite de recebimento da proposta (pré-propostas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-geohazards-tectonica-sal-2027@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Desenvolvimento de 
+ metodologia integrada para avaliação de Geohazards associa...
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Desen
+ volvimento de metodologia integrada para avaliação de Geohazards associa
+ ...
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-geohazards-tectonica-sal-2027-etapa-1@nicap.unemat.b
+ r
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Desenvolvimento de 
+ metodologia integrada para avaliação de Geohazards associa... — Data l
+ imite de recebimento da proposta (pré-propostas)
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR\nEtapa: Data limite de rec
+ ebimento da proposta (pré-propostas)
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Desen
+ volvimento de metodologia integrada para avaliação de Geohazards associa
+ ... — Data limite de recebimento da proposta (pré-propostas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-inspecao-umbilicais-downline-2027@nicap.unemat.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Inspeção de umbil
+ icais de serviço (downline) para intervenções em poços subma...
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Inspe
+ ção de umbilicais de serviço (downline) para intervenções em poços s
+ ubma...
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:petrobras-conexoes-inspecao-umbilicais-downline-2027-etapa-1@nicap.unem
+ at.br
+DTSTAMP:20261227T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Prazo: Petrobras — Conexões para Inovação: Inspeção de umbil
+ icais de serviço (downline) para intervenções em poços subma... — Da
+ ta limite de recebimento da proposta (pré-propostas)
+DESCRIPTION:Órgão: Petrobras — Programa Conexões para Inovação\nValo
+ r: não informado no edital\nEdital: https://conexoes-inovacao.petrobras.c
+ om.br/s/cooperacoes-tecnologicas?language=pt_BR\nEtapa: Data limite de rec
+ ebimento da proposta (pré-propostas)
+URL:https://conexoes-inovacao.petrobras.com.br/s/cooperacoes-tecnologicas?l
+ anguage=pt_BR
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Inspe
+ ção de umbilicais de serviço (downline) para intervenções em poços s
+ ubma... — Data limite de recebimento da proposta (pré-propostas)
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
