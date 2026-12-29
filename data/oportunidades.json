@@ -7,15 +7,15 @@
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 66,
+      "oportunidades": 68,
       "descartadas": 87,
-      "oportunidades_verificadas": 61,
+      "oportunidades_verificadas": 63,
       "oportunidades_a_confirmar": 5,
       "segmentos": 16,
       "campus": 13,
       "grupos_fonte": 8,
       "portais_monitorados": 177,
-      "oportunidades_fluxo_continuo": 9,
+      "oportunidades_fluxo_continuo": 11,
       "novas_por_bloco": {
         "t12u": 6,
         "t8u": 1,
@@ -57,11 +57,12 @@
         "varredura_2026-12-24_1500": 0,
         "varredura_2026-12-27_0600": 4,
         "varredura_2026-12-27_0900": 10,
-        "varredura_2026-12-27_1200": 2
+        "varredura_2026-12-27_1200": 2,
+        "varredura_2026-12-29_1500": 2
       },
       "portais_por_acesso": {
-        "carregou": 138,
-        "parcial": 39
+        "carregou": 139,
+        "parcial": 38
       },
       "portais_por_lote": {
         "1": 30,
@@ -357,7 +358,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.fapemat.mt.gov.br/pt/editais_1",
         "acesso": "parcial",
-        "observacao": "Em 29/12 (06h): A página de editais não traz a lista no HTML. Na categoria Abertos seguem apenas o Edital 009/2022, a Centelha 3 e o PIETec 05/2026, já descartados. Notícias até 25/12/2026, sem edital novo.",
+        "observacao": "Em 29/12 (15h): na aba Abertos seguem apenas Laboratórios Multiusuários (009/2022), Centelha 3 (012/2025) e PIETec (05/2026), já descartados. Notícias até 25/12/2026, sem edital novo.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -405,7 +406,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
         "acesso": "carregou",
-        "observacao": "Em 29/12 (06h): As 12 chamadas abertas são as já registradas ou descartadas. A notícia de 28/12 trata da adesão do CNPq à declaração DORA, sem fomento.",
+        "observacao": "Em 29/12 (15h): as 12 chamadas abertas já estão no radar ou em descartadas (35, 31, 23, 22, 38, 27, 40, 32 e 33/2026 abertas; 37, 39 e 36/2026 descartadas). Nenhuma chamada nova.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -467,7 +468,7 @@
         "prioridade": "Alta",
         "url": "https://www.fundoamazonia.gov.br/pt/como-apresentar-projetos/chamadas-publicas/",
         "acesso": "parcial",
-        "observacao": "Em 28/12 (15h): o endereço redirecionou para a página de manutenção do BNDES. A lista de chamadas não pôde ser lida nesta rodada; mantida a leitura de 27/12 (15h), sem chamada nova aderente.",
+        "observacao": "Em 29/12 (15h): o endereço redirecionou para a página de manutenção do BNDES. A lista de chamadas não pôde ser lida.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -578,7 +579,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/aneel/pt-br/assuntos/programa-de-pesquisa-desenvolvimento-e-inovacao/chamadas-de-projetos-de-pdi-estrategicos",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): a página segue modificada em 02/06/2026 e lista como última a Chamada 023/2024 (hidrogênio). Nenhuma aberta.",
+        "observacao": "Em 29/12 (15h): a página segue com a Chamada 023/2024 (hidrogênio) como a mais recente listada, modificada em 02/06/2026. Nenhuma aberta.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -662,8 +663,8 @@
         "nome": "SEBRAE",
         "prioridade": "Média",
         "url": "https://sebrae.com.br/",
-        "acesso": "parcial",
-        "observacao": "Em 28/12 (15h): a home carregou sem lista de editais de fomento. Nenhum edital novo para a UNEMAT identificado.",
+        "acesso": "carregou",
+        "observacao": "Em 29/12 (15h): conteúdo institucional sobre pequenos negócios, sem chamada de financiamento para universidades.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -675,7 +676,7 @@
         "prioridade": "Baixa",
         "url": "https://softex.br/",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): a home traz notícias de 28/12/2026 sobre PPIs, a revista de 30 anos e o Brasil Quantum Camp. Sem chamada aberta para ICT/universidade.",
+        "observacao": "Em 29/12 (15h): iniciativas institucionais e notícias, sem nova chamada aberta para ICT ou universidade.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
@@ -699,7 +700,7 @@
         "prioridade": "Alta",
         "url": "https://chamadas.funbio.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): o portal segue sem seleções abertas (“Teremos novas seleções abertas em breve”).",
+        "observacao": "Em 29/12 (15h): seleções abertas e próximas informam que novas seleções serão abertas em breve. Nenhuma seleção aberta.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -773,7 +774,7 @@
         "prioridade": "Alta",
         "url": "https://www.sema.mt.gov.br/site/index.php/unidades-administrativas/aquisicoes-e-contratos/editais",
         "acesso": "parcial",
-        "observacao": "Em 29/12 (06h): O curl falhou por erro de certificado TLS. A leitura por outra ferramenta mostrou apenas dados de contato, sem lista de editais. A IOMAT de hoje só traz, para a SEMA, aditivo de vigência já existente.",
+        "observacao": "Em 29/12 (15h): falha de conexão no acesso direto; a leitura alternativa mostrou o cabeçalho Editais e dados de contato, sem lista de editais.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -846,7 +847,7 @@
         "prioridade": "Média",
         "url": "https://brasil.conservation.org/",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): home com a retrospectiva 2026; sem chamada de fomento.",
+        "observacao": "Em 29/12 (15h): retrospectiva de 2026 e avisos de aquisição e consultoria, que são contratações de fornecedores, não fomento.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
@@ -993,7 +994,7 @@
         "prioridade": "Média",
         "url": "https://imamt.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): home carregou, sem chamada aberta identificada.",
+        "observacao": "Em 29/12 (15h): menus institucionais, projetos e notícias antigas; nenhum edital aberto.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1066,7 +1067,7 @@
         "prioridade": "Média",
         "url": "https://iica.int/es",
         "acesso": "parcial",
-        "observacao": "Em 28/12 (15h): o curl recebeu 403; a home foi lida em espanhol. Notícias até 11/12/2026. Sem chamada de fomento para universidades.",
+        "observacao": "Em 29/12 (15h): o acesso direto retornou 403; a página foi lida em espanhol. Notícias agrícolas de dezembro de 2026; a seção de convocatorias não exibiu chamadas.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "es",
         "bloco": "t9u",
@@ -1126,7 +1127,7 @@
         "prioridade": "Média",
         "url": "https://www.institutounibanco.org.br/",
         "acesso": "parcial",
-        "observacao": "Em 28/12 (15h): a home e a página de editais (/editais-iu) são montadas por script e não trouxeram a lista. Mantida a leitura anterior dos três editais de 29/07/2026. Sem chamada nova confirmada.",
+        "observacao": "Em 29/12 (15h): a home depende de JavaScript e não trouxe a lista de editais. Não foi confirmada chamada atual elegível.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1150,8 +1151,8 @@
         "nome": "Fundação Telefônica Vivo",
         "prioridade": "Média",
         "url": "https://www.fundacaotelefonicavivo.org.br/",
-        "acesso": "parcial",
-        "observacao": "Em 28/12 (15h): o curl recebeu 403; a home foi lida e mostra os programas educacionais, sem edital novo elegível.",
+        "acesso": "carregou",
+        "observacao": "Em 29/12 (15h): notícias de educação digital. Recursos incentivados voltados a organizações da sociedade civil, com aviso de que haverá mais informações quando as inscrições abrirem.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1224,7 +1225,7 @@
         "prioridade": "Baixa",
         "url": "https://www.sicredi.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): a página de leis de incentivo da Fundação Sicredi segue com “Inscrições encerradas, exceto para projetos enquadrados nos programas PRONON e PRONAS/PCD”, e o comunicado de prorrogação continua o de 09/12/2026. Sem comunicado novo.",
+        "observacao": "Em 29/12 (15h): o Edital de Projetos Incentivados 2026 segue encerrado, exceto PRONON e PRONAS/PCD. Sem comunicado novo de chamada elegível.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1296,8 +1297,8 @@
         "nome": "SEDUC",
         "prioridade": "Alta",
         "url": "https://www3.seduc.mt.gov.br/editais",
-        "acesso": "carregou",
-        "observacao": "Em 29/12 (06h): Mesma lista: processos seletivos escolares, eleição do CEAE e chamamento para Organização da Sociedade Civil. Sem chamada nova para a UNEMAT.",
+        "acesso": "parcial",
+        "observacao": "Em 29/12 (15h): a página de editais não abriu (falha de conexão e HTTP 504 na leitura alternativa). Não foi possível verificar os editais nesta rodada.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1334,11 +1335,11 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): a lista de 2026 segue com os mesmos chamamentos (nº 29/2026 SAES, locações de imóveis dos DSEI, Mais Médicos, SABIA-SUS, VER-SUS etc.). Sem chamada nova de fomento para a UNEMAT.",
+        "observacao": "Em 29/12 (15h): incluídos o Edital SGTES/MS nº 06/2026 (bolsas de residência em área profissional da saúde) e o nº 04/2026 (bolsas de residência médica), ambos abertos em fluxo contínuo para instituições públicas estaduais. O chamamento 29/2026 é restrito à sociedade civil.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": true,
         "lote": 4
       },
       {
@@ -1407,7 +1408,7 @@
         "prioridade": "Média",
         "url": "https://wellcome.org/research-funding/schemes",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): página de esquemas (lida em inglês) sem mudança de conteúdo. Os esquemas abertos exigem organização administradora no Reino Unido ou em país de renda baixa ou média da África, do Sul da Ásia ou do Sudeste Asiático.",
+        "observacao": "Em 29/12 (15h): esquemas abertos exigem instituição no Reino Unido ou em país de renda baixa ou média da África, do Sul da Ásia ou do Sudeste Asiático. Mental Health e Climate Impacts estão fechados.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
@@ -1480,7 +1481,7 @@
         "prioridade": "Média",
         "url": "https://idrc-crdi.ca/en/funding",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): a página (lida em inglês) segue com “It looks like we have no open calls at the moment.”",
+        "observacao": "Em 29/12 (15h): as versões em inglês e francês informam que não há chamadas abertas.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/fr",
         "bloco": "t12u",
@@ -1553,7 +1554,7 @@
         "prioridade": "Baixa",
         "url": "https://twas.org/opportunities/deadlines",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): página de prazos (lida em inglês) com bolsas e prêmios individuais: 28/02/2027, 01/04/2027 e 15/11/2027. Só mudou a contagem de dias.",
+        "observacao": "Em 29/12 (15h): bolsas individuais já descartadas e prêmios individuais por indicação, sem chamada institucional.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1638,7 +1639,7 @@
         "prioridade": "Média",
         "url": "https://sgp.undp.org/",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): home com o relatório anual 2025-2026 e o boletim COMDEKS de dezembro de 2026; sem chamada aberta publicada.",
+        "observacao": "Em 29/12 (15h): notícias e relatório anual; sem chamada aberta. O programa é voltado a organizações não governamentais e comunitárias.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1711,7 +1712,7 @@
         "prioridade": "Baixa",
         "url": "https://www.ungm.org/public/Notice",
         "acesso": "parcial",
-        "observacao": "Em 28/12 (15h): a página de avisos carregou, com o aviso de navegador não suportado e sem a lista de oportunidades no HTML. Mantida a leitura anterior: sem chamada de fomento.",
+        "observacao": "Em 29/12 (15h): o formulário de busca abriu, sem a lista de avisos. Não foi possível examinar as oportunidades.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
@@ -1785,7 +1786,7 @@
         "prioridade": "Muito alta",
         "url": "https://funir.mg.gov.br/servicos/radar-de-oportunidades",
         "acesso": "carregou",
-        "observacao": "Em 29/12 (06h): Lidas as 6 páginas do radar (a 7ª não tem mais editais); nenhum título ou documento novo em relação à rodada anterior.",
+        "observacao": "Em 29/12 (15h): lidas as 6 páginas. Tela Verde segue sem repasse financeiro. Patrocínios CAIXA e Havan são canais contínuos de patrocínio já listados no agregador em rodadas anteriores, sem edital novo. Ambev Brasilidades e BNDES Matchfunding seguem inelegíveis.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1897,7 +1898,7 @@
         "prioridade": "Média",
         "url": "https://www.trf1.jus.br/sjmt/home/",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): home carregou; sem edital de prestação pecuniária identificado.",
+        "observacao": "Em 29/12 (15h): notícias até 18/12/2026, avisos de sessões e inspeções. Nenhum edital atual de prestações pecuniárias aberto a entidades.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2019,7 +2020,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): a lista segue com Programa Funarte Aberta, Ibercena, Ibermúsicas, Laç(z)os Artísticos CPLP, Memória das Artes e Marc Ferrez. Sem chamada nova elegível.",
+        "observacao": "Em 29/12 (15h): Funarte Aberta recebe inscrições até 31/08/2027, mas não admite universidade pública como proponente. Demais chamadas encerradas ou com selecionados publicados.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2104,7 +2105,7 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mdr/pt-br/acesso-a-informacao/licitacoes-e-contratos/chamamentos-publicos",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): página com chamamentos antigos, concorrências e avisos de sessão pública. Sem chamada aderente.",
+        "observacao": "Em 29/12 (15h): credenciamento 08/2026 restrito a instituições financeiras; demais itens são avisos de contratação e chamamentos antigos.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2177,7 +2178,7 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/mulheres/pt-br/acesso-a-informacao/editais/2026",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): página modificada em 07/12/2026. Em “Inscrições abertas” só o Edital 13/2026 (CEAD-UFRRJ, especialização). Os demais, inclusive o Edital nº 4/2026 (Cuidotecas em universidades públicas estaduais), estão em “Inscrições fechadas”. Nenhuma chamada nova elegível.",
+        "observacao": "Em 29/12 (15h): os editais consultados estão encerrados. Cuidotecas em universidades estaduais (Edital nº 4/2026) encerrou em 15/09/2026.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
@@ -2286,7 +2287,7 @@
         "prioridade": "Média",
         "url": "https://www.hfsp.org/",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): home (lida em inglês) com notícias até 18/12/2026 e sem chamada nova; o Brasil não é país-membro.",
+        "observacao": "Em 29/12 (15h): Research Grants anunciado, mas o sistema só abre em meados de janeiro de 2027. Nenhuma chamada aberta nesta data.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
@@ -2371,7 +2372,7 @@
         "prioridade": "Baixa",
         "url": "https://www.nsf.gov/funding/",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): página geral de funding; sem chamada específica para instituições brasileiras.",
+        "observacao": "Em 29/12 (15h): página geral de funding; a lista completa de oportunidades não abriu. Nenhuma chamada nova confirmada para a UNEMAT.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
@@ -2432,7 +2433,7 @@
         "prioridade": "Baixa",
         "url": "https://www.microsoft.com/en-us/research/academic-programs/",
         "acesso": "carregou",
-        "observacao": "Em 28/12 (15h): página com o mesmo conteúdo; sem indicação de abertura nova da Microsoft Research Fellowship.",
+        "observacao": "Em 29/12 (15h): a fellowship citada refere-se a 2026 sem nova janela; demais programas encerrados ou de 2023.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "en",
         "bloco": "t37u",
@@ -2569,7 +2570,8 @@
       "Rodada das 18h de 28/12/2026 (lote 5, com os portais de prioridade Muito alta): TJMT falhou no curl (TLS); as notícias do TJMT e o PDF do edital de Barra do Garças foram lidos por outra ferramenta. O DJE-MT respondeu 503, e o PDF do edital de Rosário Oeste não pôde ser relido. DAAD Brasil segue na página provisória do ataque cibernético de 17/12/2026 (Stand 21.12.2026). FomentaBR segue sem lista de editais fora do navegador. O feed do blog da Prosas respondeu 429; a Central de Editais da Prosas foi lida por outra ferramenta.",
       "Rodada das 21h de 28/12/2026 (lote 6): TJMT falhou no curl (TLS); as notícias do TJMT foram lidas por outra ferramenta. O PDF do DJE-MT de JUVAM Cuiabá respondeu 503. O documento da chamada do BID sobre turismo respondeu 403, então elegibilidade e valor não foram confirmados. PNUD Brasil devolveu 403 ao curl e foi lido por outra ferramenta. A lista da Prosas não veio no HTML e foi lida por outra ferramenta. Nenhuma oportunidade nova, prorrogada ou encerrada.",
       "Rodada das 06h de 29/12/2026 (lote 1, com os portais de prioridade Muito alta e o núcleo do governo de Mato Grosso): TJMT falhou no curl (TLS); as notícias do TJMT e o PDF do edital de Barra do Garças foram lidos por outra ferramenta. O DJE-MT respondeu 503, e os PDFs de JUVAM Cuiabá e Rosário Oeste não puderam ser relidos. DAAD segue na página provisória do ataque cibernético de 17/12/2026 (Stand 21.12.2026). SEMA falhou no curl por erro de certificado TLS e a leitura alternativa mostrou só dados de contato. SIGFAPEMAT segue só com a tela de login. Nenhuma oportunidade nova, prorrogada ou encerrada.",
-      "Rodada das 12h de 29/12/2026 (lote 3): a Plataforma de Inovação do SENAI não respondeu ao curl e o fetch devolveu erro 500. British Council falhou no curl e CNPEM/LNLS devolveu 403; ambos foram lidos por outra ferramenta. MPT-MT: a consulta à tabela de editais de destinação retornou 0 registros; lidas as notícias institucionais. SALIC só com tela de autenticação. O PDF do DJE-MT de Rosário Oeste respondeu 503. DAAD segue na página provisória do ataque cibernético."
+      "Rodada das 12h de 29/12/2026 (lote 3): a Plataforma de Inovação do SENAI não respondeu ao curl e o fetch devolveu erro 500. British Council falhou no curl e CNPEM/LNLS devolveu 403; ambos foram lidos por outra ferramenta. MPT-MT: a consulta à tabela de editais de destinação retornou 0 registros; lidas as notícias institucionais. SALIC só com tela de autenticação. O PDF do DJE-MT de Rosário Oeste respondeu 503. DAAD segue na página provisória do ataque cibernético.",
+      "Rodada das 15h de 29/12/2026 (lote 4): o Fundo Amazônia redirecionou para a página de manutenção do BNDES. A SEDUC não abriu (falha de conexão e HTTP 504). SEMA, Instituto Unibanco e UN Global Marketplace abriram sem a lista de oportunidades. O PDF do DJE-MT de Rosário Oeste não abriu. DAAD segue na página provisória do ataque cibernético."
     ],
     "blocos_tematicos": [
       {
@@ -2897,6 +2899,10 @@
       {
         "data": "2026-12-29",
         "descricao": "Rodada das 12h de 29/12/2026 (lote 3): nenhuma oportunidade nova, prorrogada ou encerrada. TJMT Barra do Garças mantida aberta e a confirmar: o PDF do edital e as notícias oficiais seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final, retificação ou prorrogação; o DJE-MT respondeu 503. Reconferidos sem mudança de prazo: Transferegov 56585 (fim da janela em 30/12/2026), CAPES Cátedra Tübingen, Chamada 03 (até 30/12/2026, 17h de Brasília), Transferegov 56580, 55942, 56088 e 56925 (até 31/12/2026) e IWT Challenge Fund Evidence Round 12 (até 15/02/2027, 23h59 GMT). Rosário Oeste segue a confirmar: o PDF do DJE-MT respondeu 503 e não houve retificação localizada. DAAD artistas e arquitetos segue a confirmar: o site continua na página provisória do ataque cibernético. Varridos os 30 portais do lote 3; 29 tiveram conteúdo lido, e a Plataforma de Inovação do SENAI não pôde ser lida. Nenhuma chamada nova elegível. A API do Transferegov Parcerias segue com 221 programas; 22 programas de emendas do Estado de Roraima passaram a ter fim em 30/12/2026, sem aderência para a UNEMAT."
+      },
+      {
+        "data": "2026-12-29",
+        "descricao": "Rodada das 15h de 29/12/2026 (lote 4): duas oportunidades novas, ambas do Ministério da Saúde e em fluxo contínuo: Edital SGTES/MS nº 06/2026 (bolsas de Residência em Área Profissional da Saúde) e Edital SGTES/MS nº 04/2026 (bolsas de Residência Médica), abertas para instituições públicas estaduais. Nenhuma prorrogação ou encerramento. TJMT Barra do Garças mantida aberta e a confirmar, sem data-calendário final oficial. Reconferidos sem mudança de prazo: Transferegov 56585 (fim em 30/12/2026), CAPES Cátedra Tübingen, Chamada 03 (até 30/12/2026, 17h de Brasília) e Transferegov 56580, 55942, 56088 e 56925 (até 31/12/2026). Rosário Oeste segue a confirmar: o PDF do DJE-MT não abriu. DAAD artistas e arquitetos segue a confirmar: o site continua na página provisória do ataque cibernético. IWT Challenge Fund Evidence Round 12 segue a confirmar quanto à liderança da UNEMAT, com prazo em 15/02/2027. Varridos os 29 portais do lote 4; Fundo Amazônia estava em manutenção e a SEDUC não abriu."
       }
     ],
     "rodizio": {
@@ -2942,9 +2948,9 @@
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
         "data": "2026-12-29",
-        "hora": "12:00",
-        "lote": 3,
-        "novas": 0
+        "hora": "15:00",
+        "lote": 4,
+        "novas": 2
       }
     },
     "grupos_tematicos": [
@@ -8241,6 +8247,160 @@
         {
           "nome": "Chamada 03: início da indicação das bolsas (setembro a outubro de 2027)",
           "data": null
+        }
+      ],
+      "verificado_em": "2026-12-29",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "ms-sgtes-06-2026-bolsas-residencia-area-profissional",
+      "titulo": "Ministério da Saúde — Edital SGTES/MS nº 06/2026: bolsas para Residência em Área Profissional da Saúde (fluxo contínuo)",
+      "orgao": "Ministério da Saúde / SGTES",
+      "grupo_fonte": "Governo Federal",
+      "grupos_fonte": [
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério da Saúde / SGTES",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": null,
+      "prazo_texto": "Fluxo contínuo e permanente, com sistema de adesão sempre aberto (item 3.1 do edital); adesões desde 10/02/2026. Sem data final informada. A listagem oficial marca o chamamento como Aberto em 29/12/2026.",
+      "elegibilidade": "Instituições federais, órgãos e instituições públicas municipais, estaduais e distritais, e instituições privadas sem fins lucrativos. A instituição deve estar credenciada como ofertante do programa, com vagas autorizadas pela CNRMS, e ter no mínimo 75% da carga horária em cenários de prática do SUS; há condições adicionais para saúde mental/psiquiatria.",
+      "prioridade": "Alta",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-no-06-2026-sgtes",
+      "resumo": "Financiamento, pelo Ministério da Saúde, de bolsas de Residência em Área Profissional da Saúde (uniprofissional e multiprofissional), mediante adesão no SIG-Residências. O item 3.1 do edital define a adesão como fluxo contínuo e permanente, com o sistema sempre aberto. A concessão depende de vagas novas autorizadas pela CNRMS em 2024, 2025 ou 2026 (item 2.4). A página oficial marca o chamamento como Aberto.",
+      "data_atualizacao": "2026-12-29",
+      "bloco": "varredura_2026-12-29_1500",
+      "fluxo_continuo": true,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "UNEMAT, por meio da Pró-Reitoria de Pesquisa e Pós-Graduação, se o programa de Residência em Área Profissional da Saúde estiver credenciado e com vagas autorizadas pela CNRMS. A UNEMAT oferta a Residência Multiprofissional em Atenção Integral à Saúde da Mulher em Cáceres e Tangará da Serra.",
+      "link_edital_pdf": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-no-06-2026-sgtes/edital-no-6-2026",
+      "etapas": [
+        {
+          "nome": "Publicação do edital",
+          "data": "2026-02-03"
+        },
+        {
+          "nome": "Início da adesão contínua",
+          "data": "2026-02-10"
+        }
+      ],
+      "verificado_em": "2026-12-29",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "ms-sgtes-04-2026-bolsas-residencia-medica",
+      "titulo": "Ministério da Saúde — Edital SGTES/MS nº 04/2026: bolsas para Residência Médica (fluxo contínuo)",
+      "orgao": "Ministério da Saúde / SGTES",
+      "grupo_fonte": "Governo Federal",
+      "grupos_fonte": [
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério da Saúde / SGTES",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 3,
+          "nome": "Pós-graduação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "não informado no edital",
+      "prazo": null,
+      "prazo_texto": "Fluxo contínuo e permanente, com sistema de adesão sempre aberto (item 3.1 do edital). Sem data final informada. A listagem oficial marca o chamamento como Aberto em 29/12/2026.",
+      "elegibilidade": "Instituições federais, órgãos e instituições públicas municipais, estaduais e distritais, e instituições privadas sem fins lucrativos. A instituição deve estar credenciada como ofertante do programa, com vagas autorizadas pela CNRM, e ter no mínimo 75% da carga horária em cenários de prática do SUS; há condições adicionais para saúde mental/psiquiatria.",
+      "prioridade": "Alta",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-no-04-2026-sgtes",
+      "resumo": "Financiamento, pelo Ministério da Saúde, de bolsas de Residência Médica, mediante adesão no SIG-Residências. O item 3.1 do edital define a adesão como fluxo contínuo e permanente, com o sistema sempre aberto. A página oficial marca o chamamento como Aberto. Há retificação de 2026 que só corrige o e-mail de recursos.",
+      "data_atualizacao": "2026-12-29",
+      "bloco": "varredura_2026-12-29_1500",
+      "fluxo_continuo": true,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "UNEMAT, por meio da Pró-Reitoria de Pesquisa e Pós-Graduação / COREME, se o programa de Residência Médica estiver credenciado e com vagas autorizadas pela CNRM. A UNEMAT apresenta o Programa de Residência Médica em Ginecologia e Obstetrícia.",
+      "link_edital_pdf": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-no-04-2026-sgtes/edital-no-4-2026",
+      "etapas": [
+        {
+          "nome": "Publicação do edital",
+          "data": "2026-02-03"
+        },
+        {
+          "nome": "Resultado da 3ª chamada (adesões já analisadas)",
+          "data": "2026-12-31"
+        },
+        {
+          "nome": "Homologação do resultado da 3ª chamada",
+          "data": "2027-01-11"
         }
       ],
       "verificado_em": "2026-12-29",
