@@ -522,7 +522,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026@nicap.unemat.br
-DTSTAMP:20261228T120000Z
+DTSTAMP:20261229T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -545,7 +545,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-1@nicap.unemat.
  br
-DTSTAMP:20261228T120000Z
+DTSTAMP:20261229T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -571,7 +571,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-2@nicap.unemat.
  br
-DTSTAMP:20261228T120000Z
+DTSTAMP:20261229T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -596,7 +596,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-juvam-cuiaba-prestacoes-pecuniarias-01-2026@nicap.unemat.br
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261229T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambiente de Cuiab
@@ -619,7 +619,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-juvam-cuiaba-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unemat.b
  r
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261229T120000Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambiente de Cuiab
@@ -645,7 +645,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-juvam-cuiaba-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unemat.b
  r
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261229T120000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambiente de Cuiab
@@ -671,7 +671,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-juvam-cuiaba-prestacoes-pecuniarias-01-2026-etapa-3@nicap.unemat.b
  r
-DTSTAMP:20261221T120000Z
+DTSTAMP:20261229T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Prazo: TJMT\, JUVAM e Vara Especializada do Meio Ambiente de Cuiab
