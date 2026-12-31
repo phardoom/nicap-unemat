@@ -7,9 +7,9 @@
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 65,
+      "oportunidades": 66,
       "descartadas": 90,
-      "oportunidades_verificadas": 60,
+      "oportunidades_verificadas": 61,
       "oportunidades_a_confirmar": 5,
       "segmentos": 16,
       "campus": 13,
@@ -59,11 +59,12 @@
         "varredura_2026-12-27_0900": 10,
         "varredura_2026-12-27_1200": 2,
         "varredura_2026-12-29_1500": 2,
-        "varredura_2026-12-31_0600": 0
+        "varredura_2026-12-31_0600": 0,
+        "varredura_2026-12-31_0900": 1
       },
       "portais_por_acesso": {
-        "carregou": 146,
-        "parcial": 31
+        "carregou": 147,
+        "parcial": 30
       },
       "portais_por_lote": {
         "1": 30,
@@ -386,7 +387,7 @@
         "prioridade": "Muito alta",
         "url": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?uf_programa=MT&sit_programa=DISPONIBILIZADO",
         "acesso": "parcial",
-        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): nenhum programa disponibilizado em 30/12 ou 31/12/2026; nenhum dos ids de 57066 a 57160 retornou programa. 56585 termina em 30/12/2026; 56580, 55942 e 56925 em 31/12/2026. A listagem geral de MT tem 724 páginas; só uma amostra foi lida, mas as consultas por data e por id foram concluídas.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a consulta por data de disponibilização trouxe, em 29/12/2026, os programas 57052 e 57055, e, em 30/12/2026, os programas 57066 e 57068, todos só para organização da sociedade civil e de beneficiário específico. Em 30/12 também foram disponibilizados 57067 (OSC), 57069 (proposta voluntária só para OSC, com a FAPED já selecionada) e 57070 (Novo PAC Maternidades, proponente específico, até 31/12/2026). O 57044, de 24/12/2026, é emenda para ponte em Barra de São Miguel/AL, via TED à CODEVASF. Nenhum programa disponibilizado em 31/12/2026. Nenhum id de 57071 a 57219 retornou programa novo aderente. Sem oportunidade nova elegível para a UNEMAT. 56580, 55942 e 56925 seguem disponibilizados até 31/12/2026.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -451,7 +452,7 @@
         "prioridade": "Alta",
         "url": "https://www.secitec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Processos seletivos de alunos e professores e chamamento de incubação de startups 01-2026, já descartado. Sem chamada nova de fomento.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página de editais da SECITECI segue com processos seletivos de alunos e professores e com o chamamento de incubação de startups 01-2026, já descartado. Sem chamada nova de fomento.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -540,24 +541,26 @@
         "prioridade": "Alta",
         "url": "https://www.energisa.com.br/noticias/sustentabilidade/grupo-energisa-abre-chamada-publica-para-selecao-de-projetos-de",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (09h): o curl devolveu 403; a notícia oficial foi lida por outra ferramenta e segue sendo a chamada pública do PEE aberta em 09/10/2026, encerrada em 09/12/2026 e já em descartadas. Sem chamada nova.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): o curl devolveu 403; a notícia oficial foi lida por outra ferramenta e segue sendo a chamada pública do PEE aberta em 09/10/2026, encerrada em 09/12/2026. Sem chamada nova.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t2u, t7u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "EUR-Lex (Diário Oficial da UE)",
         "prioridade": "Apoio",
         "url": "https://eur-lex.europa.eu/",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (09h): o EUR-Lex devolveu HTTP 202 com corpo vazio ao curl. As visões diárias do JO de 30/12/2026, lidas por outra ferramenta, trazem na série L decisões de execução sobre dermatose nodular contagiosa e corrigenda, e na série C auxílios estatais, taxas de câmbio e corrigenda. Sem convite à apresentação de propostas.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): o EUR-Lex devolveu HTTP 202 com corpo vazio ao curl. As visões diárias do JO de 31/12/2026 trazem, na série L, regulamento de auxílios e decisão sobre normas de máquinas, e, na série C, comunicações sobre auxílios estatais, taxas de câmbio e lista de primary dealers. Sem convite à apresentação de propostas.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Petrobras Socioambiental",
@@ -626,12 +629,13 @@
         "prioridade": "Média",
         "url": "https://embrapii.org.br/chamadas-publicas/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): o feed de chamadas públicas da Embrapii tem lastBuildDate em 18/12/2026 e não traz chamada nova desde 10/12/2026. As mais recentes são os Centros de Competência nº 02/2026 (IA) e nº 01/2026 (Minerais Críticos), já no radar.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): o feed de chamadas públicas da Embrapii tem lastBuildDate em 18/12/2026 e não traz chamada nova desde 10/12/2026. As mais recentes são os Centros de Competência nº 02/2026 (IA) e nº 01/2026 (Minerais Críticos), já no radar.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
         "chamada_aberta_aderente": true,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "RNP",
@@ -762,12 +766,13 @@
         "prioridade": "Alta",
         "url": "https://fas-amazonia.org/editais-e-chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página de editais e chamadas da FAS mostra só chamadas já realizadas, com inscrições encerradas. Não há chamada aberta.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): o curl recebeu HTTP 429; a página de editais e chamadas foi lida por outra ferramenta e mostra só chamadas já realizadas, com inscrições encerradas. Não há chamada aberta.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Programa REM Mato Grosso",
@@ -837,12 +842,13 @@
         "prioridade": "Média",
         "url": "https://www.funbea.org.br/chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página de chamadas do FunBEA segue com chamadas anteriores, várias restritas ao Litoral Norte de SP, sem chamada aberta aderente nova.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): o curl recebeu HTTP 429; a página de chamadas foi lida por outra ferramenta e todas as chamadas listadas estão fechadas, várias restritas ao Litoral Norte de SP. Sem chamada aberta aderente.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "WWF Brasil",
@@ -911,12 +917,13 @@
         "prioridade": "Alta",
         "url": "https://www.amazoniamaisdez.org.br/chamadas-abertas",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página de chamadas abertas carregou e mantém o Desafios da Amazônia, com propostas finais até 08/12/2026, em fase de avaliação, e a chamada de workshops BR/UK encerrada em 21/10/2025. Sem chamada nova aberta.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página de chamadas abertas mantém o Desafios da Amazônia, com propostas finais até 08/12/2026, em fase de avaliação, e a chamada de workshops BR/UK encerrada em 21/10/2025. Sem chamada nova aberta.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundação Agrisus",
@@ -1000,12 +1007,13 @@
         "prioridade": "Baixa",
         "url": "https://ampa.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página da AMPA só traz conteúdo institucional do setor do algodão. Não há chamada de fomento.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página da AMPA só traz conteúdo institucional do setor do algodão. Não há chamada de fomento.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Instituto Mato-grossense do Algodão – IMAmt",
@@ -1073,13 +1081,14 @@
         "nome": "OCB-MT",
         "prioridade": "Baixa",
         "url": "https://www.ocbmt.coop.br/",
-        "acesso": "parcial",
-        "observacao": "Em 30/12 (09h): o curl falhou na conexão TLS; a página inicial foi lida por outra ferramenta e traz notícias institucionais do cooperativismo, a mais recente de 15/12/2026. Não há chamada de fomento.",
+        "acesso": "carregou",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): o curl falhou na conexão; a página inicial foi lida por outra ferramenta e traz notícias institucionais do cooperativismo, a mais recente de 15/12/2026. Sem chamada de fomento.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "IICA",
@@ -1123,12 +1132,13 @@
         "prioridade": "Alta",
         "url": "https://mariaemilia.org.br/edital-fme-transforma/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página do Edital FME Transforma segue com inscrições encerradas (período de 24/08/2026 a 30/10/2026).",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página do Edital FME Transforma segue com inscrições encerradas (período de 24/08/2026 a 30/10/2026).",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundação Lemann",
@@ -1209,12 +1219,13 @@
         "prioridade": "Baixa",
         "url": "https://brazilfoundation.org/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página inicial da BrazilFoundation traz conteúdo institucional e editais antigos, sem edital aberto aderente.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página inicial da BrazilFoundation traz conteúdo institucional e editais antigos, sem edital aberto aderente.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundo Brasil de Direitos Humanos",
@@ -1283,12 +1294,13 @@
         "prioridade": "Baixa",
         "url": "https://fundacaogrupovw.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página inicial da Fundação Grupo Volkswagen cita editais anteriores (Somando Impactos e Juntos pela Mobilidade Social), sem chamada aberta nova aderente à UNEMAT.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página inicial da Fundação Grupo Volkswagen cita editais anteriores, sem chamada aberta nova.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "MEC",
@@ -1409,12 +1421,13 @@
         "prioridade": "Média",
         "url": "https://www.paho.org/pt/brasil",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página da OPAS Brasil traz conteúdo institucional, com notícias até 16/12/2026, e links de licitações e vagas, sem chamada de fomento aberta aderente.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página da OPAS Brasil traz conteúdo institucional, sem chamada de fomento aberta aderente.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "PROADI-SUS",
@@ -1457,12 +1470,13 @@
         "prioridade": "Baixa",
         "url": "https://grants.nih.gov/",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (09h): o grants.nih.gov respondeu HTTP 403 ao curl e a página do NIH Guide não trouxe a lista de avisos. Sem chamada nova aderente identificada nesta leitura.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): o grants.nih.gov respondeu HTTP 403 ao curl e a página do NIH Guide não trouxe a lista de avisos. Sem chamada nova aderente identificada nesta leitura.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
         "chamada_aberta_aderente": null,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fogarty International Center",
@@ -1544,12 +1558,13 @@
         "prioridade": "Média",
         "url": "https://iki-small-grants.de/funding/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página oficial mantém a 8ª chamada internacional, com encerramento do período de inscrição em 8 de janeiro de 2027, já no radar.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página oficial mantém a 8ª chamada internacional, com encerramento do período de inscrição em 8 de janeiro de 2027, já no radar.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/de",
         "bloco": "t12u",
         "chamada_aberta_aderente": true,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "DAAD",
@@ -1618,12 +1633,13 @@
         "prioridade": "Baixa",
         "url": "https://bidlab.org/en",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página inicial do BID Lab lista notícias, o GET Forum 2026 e desafios anteriores, sem chamada aberta aderente nova.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página inicial do BID Lab lista desafios anteriores encerrados, sem chamada aberta aderente nova.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es/en",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "FAO",
@@ -1704,12 +1720,13 @@
         "prioridade": "Média",
         "url": "https://www.cepf.net/grants/open-calls-for-proposals",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página de chamadas abertas do CEPF segue só com a chamada das Montanhas da Ásia Central (cartas de intenção até 31/12/2026), fora do Brasil. Sem chamada aberta aderente.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página de chamadas abertas do CEPF segue só com a chamada das Montanhas da Ásia Central (cartas de intenção até 31/12/2026), fora do Brasil. Sem chamada aberta aderente.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Darwin Initiative",
@@ -1804,7 +1821,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.fomentabr.org/",
         "acesso": "parcial",
-        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Agregador. Página inicial carregada, mas sem lista de editais, inclusive na leitura alternativa.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): agregador. A página inicial carregada não traz lista de editais, inclusive na leitura alternativa.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1830,7 +1847,7 @@
         "prioridade": "Muito alta",
         "url": "https://prp.unicamp.br/grant-office/oportunidades/chamadas-abertas/",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Agregador. Conteúdo idêntico ao da rodada de 30/12 (18h); mistura chamadas já registradas com chamadas da FAPESP e outras.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): agregador. A lista mistura chamadas já registradas com chamadas FAPESP restritas a São Paulo e com a Ciência Pioneira Sementes Pioneiras 2 e a chamada colaborativa Serrapilheira, já descartadas por serem só para grantees. Sem outra chamada nova aderente.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1895,7 +1912,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.tjmt.jus.br/noticias",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A página depende de JavaScript; as listas foram lidas pela API pública do TJMT. Dezembro tem 143 notícias, a mais recente de 30/12/2026. Sem edital novo de prestações pecuniárias e sem atualização sobre Barra do Garças.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página depende de JavaScript; as listas foram lidas pela API pública do TJMT. Dezembro tem 140 notícias, a mais recente de 30/12/2026. Janeiro de 2027 está vazio. Sem edital novo de prestações pecuniárias e sem atualização sobre Barra do Garças. O DJE-MT respondeu 503.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1970,12 +1987,13 @@
         "prioridade": "Média",
         "url": "https://www.cnj.jus.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página inicial do CNJ traz notícias institucionais, a mais recente de 28/12/2026, sem chamada de fomento aberta aderente.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página inicial do CNJ traz notícias institucionais e menus de chamadas, prêmios e consultas, sem chamada de fomento aberta aderente identificada.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Ministério da Justiça e Segurança Pública — editais (SAJU)",
@@ -2045,12 +2063,13 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/museus/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página de editais de chamamento público do IBRAM não lista chamada aberta aderente.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página de editais de chamamento público do IBRAM não lista chamada aberta aderente.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Funarte — chamadas públicas 2026",
@@ -2120,12 +2139,13 @@
         "prioridade": "Média",
         "url": "https://pncp.gov.br/app/editais",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (09h): a API de consulta do PNCP respondeu para credenciamento, UF MT, propostas em aberto. Os registros são contratações e credenciamentos de municípios, não fomento para universidade.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página do PNCP é aplicação JavaScript e não trouxe lista de editais no HTML. Sem chamada nova aderente identificada nesta leitura.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": null,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Compras.gov.br (inteligência)",
@@ -2194,12 +2214,13 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/povosindigenas/pt-br/assuntos/editais/editais-abertos",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página de editais abertos do MPI não lista edital aberto.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página de editais abertos do MPI não lista edital aberto.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Ministério dos Direitos Humanos e da Cidadania — editais",
@@ -2268,12 +2289,13 @@
         "prioridade": "Média",
         "url": "https://api-publica.transferegov.gestao.gov.br/especiais/programas-especiais",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a API trouxe 16 programas; o mais recente é o 26, do MGI, com prazo de ciência encerrado em 05/11/2026.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a API trouxe 16 programas; o mais recente é o 26, do MGI, com prazo de ciência encerrado em 05/11/2026.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Transferegov (API pública) — Gestão de Parcerias",
@@ -2292,12 +2314,13 @@
         "prioridade": "Alta",
         "url": "https://fulbright.org.br/bolsas-para-brasileiros/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página de bolsas da Fulbright mantém a maioria das chamadas como prevista para 2027. A adesão das SEDUCs à chamada institucional Fulbright DAI era até 17/12/2026. A bolsa individual de Pesquisa em Minerais Críticos segue com inscrições abertas, conhecida e não institucional.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página de bolsas da Fulbright marca como aberta a bolsa Pesquisa em Minerais Críticos no Ames National Laboratory, com inscrições até 31/01/2027. Incluída nesta rodada. As demais seguem previstas para 2027. A chamada institucional Fulbright DAI segue restrita a SEDUCs.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": false,
-        "lote": 2
+        "chamada_aberta_aderente": true,
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "UKRI — funding finder",
@@ -2379,12 +2402,13 @@
         "prioridade": "Alta",
         "url": "https://www.cyted.org/conteudo.php?idm=229",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página da convocatoria de Redes Temáticas do CYTED segue com a convocatoria 2026, aberta de 6 de abril a 15 de maio. Encerrada; esperar 2027.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página da convocatoria de Redes Temáticas do CYTED segue com a convocatoria 2026, aberta de 6 de abril a 15 de maio. Encerrada; esperar 2027.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "OEI Brasil",
@@ -2453,12 +2477,13 @@
         "prioridade": "Média",
         "url": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página do AWS Cloud Credit for Research segue em fluxo contínuo, já no radar.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página do AWS Cloud Credit for Research segue publicada; o programa em fluxo contínuo já está no radar.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "en",
         "bloco": "t37u",
         "chamada_aberta_aderente": true,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Google Cloud for Researchers",
@@ -2527,12 +2552,13 @@
         "prioridade": "Alta",
         "url": "https://sdumont.lncc.br/call.php?pg=call",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página do LNCC/SDumont mantém a Chamada de Propostas de Uso 2026 aberta, sem prazo limite. Fluxo contínuo já no radar.",
+        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página do LNCC/SDumont mantém a Chamada de Propostas de Uso 2026 aberta, sem prazo limite. Fluxo contínuo já no radar.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": true,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "CNPEM — chamadas de uso de infraestrutura (Sirius/LNLS e Banco de Moléculas)",
@@ -2985,6 +3011,10 @@
       {
         "data": "2026-12-31",
         "descricao": "Rodada das 6h de 31/12/2026 (lote 1): nenhuma oportunidade nova ou prorrogada. Encerrada: Emenda parlamentar — MS: Saúde digital, telessaúde e inovação no SUS (Transferegov 56585), porque a API pública do Transferegov mantém o fim da janela de emenda parlamentar em 30/12/2026, sem prorrogação, e esse dia já terminou; movida para descartadas com o motivo prazo encerrado em 30/12/2026. Reconferidos sem mudança de prazo: Transferegov 56580, 55942 e 56925 (até 31/12/2026, ainda no dia do prazo). TJMT Barra do Garças mantida aberta e a confirmar, sem data-calendário final oficial. Reconferidos sem mudança: Erasmus+ 2027 CBHE e KA171, CNPq 22/2026 Sinapir, IKI Medium Grants e IKI Large Grants. Varredura do lote 1, dos portais de prioridade Muito alta, do núcleo do Governo de Mato Grosso e da API do Transferegov sem oportunidade nova aderente. SEDUC (editais) não abriu; SEMA-MT (editais) carregou sem lista de editais no conteúdo."
+      },
+      {
+        "data": "2026-12-31",
+        "descricao": "Rodada das 9h de 31/12/2026 (lote 2): incluída a bolsa Fulbright — Pesquisa em Minerais Críticos no Ames National Laboratory, com inscrições abertas até 31/01/2027, confirmada na página oficial e no PDF da chamada. Nenhuma oportunidade prorrogada ou encerrada. Reconferidos sem mudança de prazo: Transferegov 56580, 55942 e 56925 (até 31/12/2026, ainda no dia do prazo). TJMT Barra do Garças mantida aberta e a confirmar, sem data-calendário final oficial. Reconferidos sem mudança: Leakey Foundation (10/01/2027), Fundo Ecos Edital 54º (29/01/2027), EuroHPC EULAC4UC (25/01/2027, 17h CET), CNPq 35/2026 (31/03/2027) e CAPES/AUGM Chamada 02 (01/07/2027, 17h de Brasília). Varredura do lote 2 sem outra oportunidade nova aderente. Programas recentes do Transferegov são de beneficiário específico para OSC, proposta já direcionada, ou obra fora de MT."
       }
     ],
     "rodizio": {
@@ -3020,19 +3050,19 @@
       ],
       "fontes_muito_alta": 14,
       "nao_carregou_por_lote": {
-        "1": 0,
-        "2": 0,
         "3": 0,
         "4": 0,
-        "5": 1,
-        "6": 0
+        "6": 0,
+        "2": 0,
+        "5": 0,
+        "1": 0
       },
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
         "data": "2026-12-31",
-        "hora": "06:00",
-        "lote": 1,
-        "novas": 0
+        "hora": "09:00",
+        "lote": 2,
+        "novas": 1
       }
     },
     "grupos_tematicos": [
@@ -4661,7 +4691,7 @@
       ],
       "valor_texto": "a_confirmar (pequenos projetos; valor no edital)",
       "prazo": "2027-01-29T18:00:00-03:00",
-      "prazo_texto": "29/01/2027, 18h (horário de Brasília) = 17h em Cuiabá Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial do Fundo Ecos relida: Edital 54º segue com inscrições até 29/01/2027, 18h, sem alteração; sem retificação nem prorrogação localizada. Reconferido em 23/12/2026 (12h, horário de Cuiabá): a página de editais e a página do Edital 54º são idênticas às da rodada das 9h e mantêm \"Inscrições abertas até 29/01/2027 18:00\", sem retificação nem prorrogação.",
+      "prazo_texto": "29/01/2027, 18h (horário de Brasília) = 17h em Cuiabá Reconferido em 14/12/2026 (15h, horário de Cuiabá): página oficial do Fundo Ecos relida: Edital 54º segue com inscrições até 29/01/2027, 18h, sem alteração; sem retificação nem prorrogação localizada. Reconferido em 23/12/2026 (12h, horário de Cuiabá): a página de editais e a página do Edital 54º são idênticas às da rodada das 9h e mantêm \"Inscrições abertas até 29/01/2027 18:00\", sem retificação nem prorrogação. Reconferido em 31/12/2026 (09h, horário de Cuiabá): a página de editais do Fundo Ecos mantém o Edital 54º com inscrições abertas até 29/01/2027, 18:00, sem prorrogação.",
       "elegibilidade": "Restrito a organizações da Terra Indígena Urubu Branco (MT). A UNEMAT não é proponente; pode apoiar as organizações indígenas como parceira técnica ou em extensão.",
       "prioridade": "Baixa",
       "status_verificacao": "verificado",
@@ -4686,7 +4716,7 @@
           "data": "2027-01-29"
         }
       ],
-      "verificado_em": "2026-12-23",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5658,7 +5688,7 @@
       ],
       "valor_texto": "Até R$ 21.011.779,80 por chamada (até 15 projetos, 4 anos de vigência); até R$ 1.400.785,32 por projeto",
       "prazo": "2027-07-01T17:00:00-03:00",
-      "prazo_texto": "01/07/2027, 17h (horário de Brasília) = 16h em Cuiabá. As inscrições da Chamada 02 abrem em 01/02/2027; cadastro de instituição até 22/06/2027; dúvidas até 25/06/2027 (item 4.2 do Edital 17/2026). A Chamada 01 (2026/2027) encerrou em 02/07/2026. Reconferido em 23/12/2026 (21h, horário de Cuiabá): a página do Programa CAPES/AUGM lista, com publicação na web em 23/12/2026, o documento 'Edital nº 17/2026 - Prorrogação', que altera só o cronograma da Chamada pública 01 (2026/2027): análise das propostas até janeiro de 2027 e divulgação do resultado até 02/02/2027; a Chamada 02 (2027/2028) segue com inscrições de 01/02/2027 até 01/07/2027, 17h de Brasília. Sem mudança para a Chamada 02.",
+      "prazo_texto": "01/07/2027, 17h (horário de Brasília) = 16h em Cuiabá. As inscrições da Chamada 02 abrem em 01/02/2027; cadastro de instituição até 22/06/2027; dúvidas até 25/06/2027 (item 4.2 do Edital 17/2026). A Chamada 01 (2026/2027) encerrou em 02/07/2026. Reconferido em 23/12/2026 (21h, horário de Cuiabá): a página do Programa CAPES/AUGM lista, com publicação na web em 23/12/2026, o documento 'Edital nº 17/2026 - Prorrogação', que altera só o cronograma da Chamada pública 01 (2026/2027): análise das propostas até janeiro de 2027 e divulgação do resultado até 02/02/2027; a Chamada 02 (2027/2028) segue com inscrições de 01/02/2027 até 01/07/2027, 17h de Brasília. Sem mudança para a Chamada 02. Reconferido em 31/12/2026 (09h, horário de Cuiabá): a página do Programa CAPES/AUGM mantém as inscrições da Chamada 02 até às 17h de 01/07/2027 (horário de Brasília). O documento de prorrogação publicado em 23/12/2026 altera só o cronograma da Chamada 01.",
       "elegibilidade": "Proposta institucional. A instituição principal (pública ou privada sem fins lucrativos) deve ter programa(s) de doutorado com nota CAPES igual ou superior a 4 (ou doutorado novo reconhecido pelo CNE). O coordenador brasileiro precisa ser docente permanente com vínculo permanente, membro permanente de programa de nota igual ou superior a 4 e doutor há pelo menos 5 anos. A parceria é com universidades membros da AUGM. A UNEMAT pode participar como instituição associada ou principal, conforme a nota de seus programas de doutorado: a confirmar.",
       "prioridade": "Média",
       "status_verificacao": "verificado",
@@ -5704,7 +5734,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-23",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5810,7 +5840,7 @@
       ],
       "valor_texto": "Até US$ 20 mil (doutorandos) e até US$ 30 mil (pesquisadores com doutorado) por proposta",
       "prazo": "2027-01-10",
-      "prazo_texto": "10/01/2027 (ciclo de primavera; horário e fuso não informados na página oficial). Resultado em meados de maio de 2027. Próximo ciclo: 15/07 (outono). Conferido em 14/12/2026 na página oficial da fundação. Reconferido em 23/12/2026 (12h, horário de Cuiabá): a página oficial é idêntica à da rodada das 9h e mantém \"January 10 for the spring cycle\", sem alteração.",
+      "prazo_texto": "10/01/2027 (ciclo de primavera; horário e fuso não informados na página oficial). Resultado em meados de maio de 2027. Próximo ciclo: 15/07 (outono). Conferido em 14/12/2026 na página oficial da fundação. Reconferido em 23/12/2026 (12h, horário de Cuiabá): a página oficial é idêntica à da rodada das 9h e mantém \"January 10 for the spring cycle\", sem alteração. Reconferido em 31/12/2026 (09h, horário de Cuiabá): a página oficial mantém \"January 10 for the spring cycle\", sem prorrogação.",
       "elegibilidade": "Doutorandos avançados (todos os requisitos cumpridos, exceto a tese) ou pesquisadores com doutorado, de qualquer nacionalidade, vinculados a uma universidade ou museu (a fundação não apoia indivíduos sem instituição). A pesquisa deve tratar de origens e evolução humanas: paleoantropologia do Mioceno ao Pleistoceno; primatas (evolução, comportamento, morfologia, ecologia, genética); caçadores-coletores modernos. Não cobre salário, equipamentos, viagens a congressos, publicação nem taxas institucionais.",
       "prioridade": "Baixa",
       "status_verificacao": "verificado",
@@ -5840,7 +5870,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-23",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5882,7 +5912,7 @@
       ],
       "valor_texto": "Orçamento total de € 250.000; até € 50.000 por projeto (100% dos custos diretos elegíveis, só pessoal, sem custos indiretos)",
       "prazo": "2027-01-25T17:00:00+01:00",
-      "prazo_texto": "25/01/2027, 17h (horário de Bruxelas/CET) = 13h em Brasília / 12h em Cuiabá. Abertura em 23/11/2026; avaliação em fevereiro de 2027; resultados em março de 2027; assinatura dos acordos em abril de 2027. Lido em 14/12/2026 no documento oficial da chamada (Versão 3.0, novembro de 2026). Reconferido em 23/12/2026 (12h, horário de Cuiabá): o documento oficial da chamada (Versão 3.0, novembro de 2026) é idêntico ao da rodada das 9h e mantém a submissão em 25 January 2027, 17:00 CET; sem retificação.",
+      "prazo_texto": "25/01/2027, 17h (horário de Bruxelas/CET) = 13h em Brasília / 12h em Cuiabá. Abertura em 23/11/2026; avaliação em fevereiro de 2027; resultados em março de 2027; assinatura dos acordos em abril de 2027. Lido em 14/12/2026 no documento oficial da chamada (Versão 3.0, novembro de 2026). Reconferido em 23/12/2026 (12h, horário de Cuiabá): o documento oficial da chamada (Versão 3.0, novembro de 2026) é idêntico ao da rodada das 9h e mantém a submissão em 25 January 2027, 17:00 CET; sem retificação. Reconferido em 31/12/2026 (09h, horário de Cuiabá): o PDF oficial da chamada mantém o prazo de submissão em 25 January 2027, 17:00:00 CET, sem prorrogação.",
       "elegibilidade": "Instituições de educação superior públicas ou privadas, organizações de pesquisa sem fins lucrativos e centros de HPC/IA estabelecidos no Brasil (ou Argentina, Chile, Colômbia, Costa Rica, México, Uruguai). Podem candidatar-se individualmente ou em consórcio; cada proposta cobre um único dos 4 temas (rastreamento HPC/IA; LLMs para variedades latino-americanas e saúde; simulação de terremotos e tsunamis; clima e café). Só são financiados custos de pessoal.",
       "prioridade": "Média",
       "status_verificacao": "verificado",
@@ -5924,7 +5954,7 @@
           "data": "2027-04"
         }
       ],
-      "verificado_em": "2026-12-23",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5969,7 +5999,7 @@
       ],
       "valor_texto": "R$ 3 mi globais (R$ 2,85 mi para 10 projetos em rede); R$ 285 mil por proposta, 24 meses",
       "prazo": "2027-03-31T23:59:00-03:00",
-      "prazo_texto": "31/03/2027, até 23h59 (horário de Brasília; 22h59 em Cuiabá). A página de abertas do CNPq traz '31/03/2026' por erro de digitação; o PDF da chamada (item 2) fixa 31/03/2027. Impugnação até 28/12/2026. Reconferido em 23/12/2026 (21h, horário de Cuiabá): a página da chamada e a lista de chamadas abertas do CNPq mostram inscrições de 15/12/2026 a 31/03/2027 (atualizadas em 23/12/2026, 17h08, com a correção do erro de digitação '31/03/2026' já vista às 18h); o PDF da chamada é o mesmo de 15/12/2026, sem retificação. Prazo mantido em 31/03/2027.",
+      "prazo_texto": "31/03/2027, até 23h59 (horário de Brasília; 22h59 em Cuiabá). A página de abertas do CNPq traz '31/03/2026' por erro de digitação; o PDF da chamada (item 2) fixa 31/03/2027. Impugnação até 28/12/2026. Reconferido em 23/12/2026 (21h, horário de Cuiabá): a página da chamada e a lista de chamadas abertas do CNPq mostram inscrições de 15/12/2026 a 31/03/2027 (atualizadas em 23/12/2026, 17h08, com a correção do erro de digitação '31/03/2026' já vista às 18h); o PDF da chamada é o mesmo de 15/12/2026, sem retificação. Prazo mantido em 31/03/2027. Reconferido em 31/12/2026 (09h, horário de Cuiabá): o PDF oficial da Chamada 35/2026 mantém a data-limite de submissão em 31/03/2027, até as 23h59, sem prorrogação.",
       "elegibilidade": "Redes de pesquisa interinstitucionais: mínimo de 3 doutores(as) de ICTs distintas na mesma região geográfica; ICT Principal com pós-graduação stricto sensu e pelo menos 2 ICTs Associadas, todas cadastradas no Diretório de Instituições do CNPq. Coordenador(a) com título de doutor, Lattes atualizado e vínculo formal. Dois eixos (Linha I e Linha II), 1 projeto por região do País em cada linha.",
       "prioridade": "Média",
       "status_verificacao": "verificado",
@@ -6023,7 +6053,7 @@
           "data": "2027-07-15"
         }
       ],
-      "verificado_em": "2026-12-23",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -8264,6 +8294,89 @@
         }
       ],
       "verificado_em": "2026-12-29",
+      "prorrogado": false,
+      "prazo_original": null
+    },
+    {
+      "id": "fulbright-ames-minerais-criticos-2027",
+      "titulo": "Fulbright — Pesquisa em Minerais Críticos no Ames National Laboratory (ciclo 2027-2028)",
+      "orgao": "Comissão Fulbright Brasil",
+      "grupo_fonte": "Organismos internacionais",
+      "grupos_fonte": [
+        "Organismos internacionais"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ames National Laboratory (EUA)",
+          "grupo": "Organismos internacionais"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 2,
+          "nome": "Pesquisa científica"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        },
+        {
+          "numero": 14,
+          "nome": "Internacionalização"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Sinop",
+        "Tangará da Serra",
+        "Alta Floresta",
+        "Nova Xavantina",
+        "Barra do Bugres",
+        "Colíder",
+        "Juara",
+        "Pontes e Lacerda",
+        "Alto Araguaia",
+        "Luciara",
+        "Diamantino",
+        "Nova Mutum"
+      ],
+      "valor_texto": "US$ 4.000 por mês para moradia e manutenção, por 3 a 9 meses, mais US$ 2.000 de auxílio-instalação, passagem aérea internacional, seguro ASPE e taxas do visto J-1",
+      "prazo": "2027-01-31",
+      "prazo_texto": "31/01/2027 (submission deadline; horário e fuso não informados na chamada). Conferido em 31/12/2026 (09h, horário de Cuiabá) na página oficial da Fulbright Brasil e no PDF da chamada: inscrições abertas até 31 de janeiro de 2027.",
+      "elegibilidade": "Cidadãos brasileiros com doutorado, sem dupla nacionalidade norte-americana, com produção na área de minerais críticos, em especial concentração, separação e uso de terras raras. Preferência a docentes ou pesquisadores com contrato integral e ativo em instituição brasileira de ensino superior ou pesquisa. É preciso permanecer no Brasil durante seleção, afiliação e partida, e atender aos requisitos de acesso do laboratório. Até 4 bolsas, de 3 a 9 meses, com início após agosto de 2027 e antes de janeiro de 2028.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://fulbright.org.br/bolsas-para-brasileiros/pesquisa-em-minerais-criticos-no-ames-national-laboratory/",
+      "resumo": "Bolsa individual Fulbright para professores e pesquisadores brasileiros com doutorado realizarem pesquisa sobre minerais críticos e terras raras no Ames National Laboratory, nos EUA. A candidatura é do próprio pesquisador, com carta de apoio da instituição de afiliação. Pode interessar a docentes da UNEMAT com doutorado nessa área.",
+      "data_atualizacao": "2026-12-31",
+      "bloco": "varredura_2026-12-31_0900",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "US$ 4.000 por mês, por 3 a 9 meses, mais US$ 2.000 de auxílio-instalação, passagem aérea internacional, seguro e taxas do visto",
+        "numero": 4000,
+        "moeda": "USD"
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Candidatura individual de professor(a) ou pesquisador(a) com doutorado e vínculo com a UNEMAT; a instituição de afiliação fornece carta de apoio, mas não é a proponente.",
+      "link_edital_pdf": "https://fulbright.org.br/wp-content/uploads/2026/11/Ames-Call.pdf",
+      "etapas": [
+        {
+          "nome": "Prazo de submissão",
+          "data": "2027-01-31"
+        },
+        {
+          "nome": "Divulgação dos selecionados",
+          "data": "2027-04"
+        },
+        {
+          "nome": "Atividades no Ames National Laboratory",
+          "data": "2027-08"
+        }
+      ],
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     }
