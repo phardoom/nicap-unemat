@@ -2,14 +2,14 @@
   "metadados": {
     "titulo": "Radar de financiamento externo da UNEMAT",
     "orgao_proponente": "NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT",
-    "data_referencia": "2026-12-30",
+    "data_referencia": "2026-12-31",
     "fuso_usuario": "America/Cuiaba",
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
     "contagens": {
-      "oportunidades": 66,
-      "descartadas": 89,
-      "oportunidades_verificadas": 61,
+      "oportunidades": 65,
+      "descartadas": 90,
+      "oportunidades_verificadas": 60,
       "oportunidades_a_confirmar": 5,
       "segmentos": 16,
       "campus": 13,
@@ -58,11 +58,12 @@
         "varredura_2026-12-27_0600": 4,
         "varredura_2026-12-27_0900": 10,
         "varredura_2026-12-27_1200": 2,
-        "varredura_2026-12-29_1500": 2
+        "varredura_2026-12-29_1500": 2,
+        "varredura_2026-12-31_0600": 0
       },
       "portais_por_acesso": {
-        "carregou": 140,
-        "parcial": 37
+        "carregou": 146,
+        "parcial": 31
       },
       "portais_por_lote": {
         "1": 30,
@@ -346,78 +347,78 @@
         "prioridade": "Muito alta",
         "url": "https://www.finep.gov.br/oportunidades",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): a API de chamadas segue com 481 registros. A única modificação desde a leitura anterior é a 5ª Chamada Pública Conjunta Finep-RCN, já conhecida. Abertas conhecidas: Pesquisa SUS e PRONINC, já no radar.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A API de chamadas tem 481 registros, sem novos ou modificados em relação à leitura anterior. PRONINC e Pesquisa SUS já estão no radar.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": true,
         "lote": 3,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "FAPEMAT",
         "prioridade": "Muito alta",
         "url": "https://www.fapemat.mt.gov.br/pt/editais_1",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (18h): a página de editais abertos segue sem lista no HTML, igual à leitura de 29/12 (18h). Notícias sem edital novo identificável. O SIGFAPEMAT mostra apenas a tela de login.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A página de editais não mostra a lista nem no HTML nem na leitura alternativa. As notícias da FAPEMAT vão até 25/12/2026, sem edital novo identificado.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": null,
         "lote": 4,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Transferegov",
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/transferegov/pt-br",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): portal institucional sem programa novo no HTML estático.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Portal institucional de notícias e serviços; sem programa novo identificado.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": null,
         "lote": 6,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Transferegov (API pública)",
         "prioridade": "Muito alta",
         "url": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?uf_programa=MT&sit_programa=DISPONIBILIZADO",
-        "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): nenhum programa disponibilizado em 30/12/2026. Os disponibilizados em 29/12/2026 seguem os já avaliados (MAPA/MEC, proponente específico, OSC). Não há id posterior ao 57065. O 56585 segue DISPONIBILIZADO até 30/12/2026; 56580, 55942 e 56925 seguem até 31/12/2026.",
+        "acesso": "parcial",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): nenhum programa disponibilizado em 30/12 ou 31/12/2026; nenhum dos ids de 57066 a 57160 retornou programa. 56585 termina em 30/12/2026; 56580, 55942 e 56925 em 31/12/2026. A listagem geral de MT tem 724 páginas; só uma amostra foi lida, mas as consultas por data e por id foram concluídas.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": true,
         "lote": 2,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "CAPES",
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): a lista de editais abertos está igual à de 29/12 (18h). A Cátedra Tübingen, Chamada 03, encerrou às 17h de Brasília de 30/12/2026, sem prorrogação, e foi movida para descartadas.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Lista de editais abertos idêntica à da rodada de 30/12 (18h).",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": true,
         "lote": 3,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "CNPq",
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): a lista de chamadas abertas está igual à de 29/12 (18h), sem chamada nova.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Lista de chamadas abertas idêntica à da rodada de 30/12 (18h); chamadas já registradas ou descartadas. Sinapir continua listada.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": true,
         "lote": 4,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "MCTI",
@@ -437,25 +438,26 @@
         "prioridade": "Muito alta",
         "url": "https://sigfap.fapemat.mt.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (18h): o SIGFAPEMAT segue mostrando apenas a tela de login.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A página mostra apenas a tela de login; não há lista pública de editais.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": null,
         "lote": 6,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "SECITECI",
         "prioridade": "Alta",
         "url": "https://www.secitec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (09h): a página de editais da SECITECI mantém processos seletivos de alunos e professores e o chamamento de incubação de startups 01/2026, já descartado. Sem chamada nova de fomento.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Processos seletivos de alunos e professores e chamamento de incubação de startups 01-2026, já descartado. Sem chamada nova de fomento.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": false,
-        "lote": 2
+        "lote": 2,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "SUDECO",
@@ -499,12 +501,13 @@
         "prioridade": "Alta",
         "url": "https://www.in.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): o portal do DOU e a pesquisa da Imprensa Nacional não responderam (falha de conexão e HTTP 500). A página inicial da Imprensa Nacional abriu, sem a edição do dia. Não foi possível ler o DOU de 30/12/2026.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A raiz redireciona para https://www.gov.br/imprensanacional/pt-br. Foram lidas pelo JSON embutido no leitor oficial as seções 1 e 3 do DOU de 30/12 e 31/12/2026. O MEC republicou o Edital 09/2026 Mais Professores, para empresas oferecerem descontos comerciais a professores; retificações da SECADI tratam de comissões. Sem chamada nova de fomento aderente.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": null,
-        "lote": 1
+        "chamada_aberta_aderente": false,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "CONFAP",
@@ -597,12 +600,13 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/aneel/pt-br/assuntos/programa-de-eficiencia-energetica/chamadas-publicas",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): página explicativa sobre chamadas públicas do PEE, sem chamada nova.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Página explicativa sobre chamadas públicas do PEE; não lista chamada atual.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "ANP – Investimentos em PD&I",
@@ -693,13 +697,14 @@
         "nome": "ENAP – Desafios",
         "prioridade": "Baixa",
         "url": "https://desafios.enap.gov.br/",
-        "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): conteúdo sem desafio novo de fomento aberto identificado.",
+        "acesso": "carregou",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A página mostra principalmente navegação institucional, concursos e cursos. O link Desafios em /inovacao/desafios/ retornou 404. Nenhum desafio de fomento aberto identificado.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "FUNBIO",
@@ -743,13 +748,14 @@
         "nome": "Fundação Grupo Boticário",
         "prioridade": "Alta",
         "url": "https://fundacaogrupoboticario.org.br/",
-        "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): página inicial sem edital de fomento atual.",
+        "acesso": "carregou",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Página inicial institucional e de notícias ambientais; sem edital atual identificado.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundação Amazônia Sustentável – FAS",
@@ -780,12 +786,13 @@
         "prioridade": "Alta",
         "url": "https://www.sema.mt.gov.br/site/index.php/unidades-administrativas/aquisicoes-e-contratos/editais",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (15h): o curl falhou (conexão interrompida). A leitura alternativa abriu a página de editais, mas só com cabeçalho e rodapé, sem lista de editais.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Erro de certificado SSL no curl; a leitura alternativa expirou. A página inicial da SEMA também falhou no curl.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": null,
-        "lote": 4
+        "lote": 4,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "MMA — chamamentos públicos",
@@ -817,12 +824,13 @@
         "prioridade": "Alta",
         "url": "https://serrapilheira.org/todas-as-chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): mesmas chamadas anteriores da Serrapilheira, já registradas ou descartadas.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A 10ª Chamada de Ciência já está no radar. A chamada colaborativa 2026 e a Formação em Ecologia Quantitativa 2027 já estão em descartadas.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": true,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "FunBEA",
@@ -890,12 +898,13 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/ana/pt-br/assuntos/acontece-na-ana/chamada-publica-para-selecao-de-bolsas",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): lista da ANA sem chamada nova aberta aderente.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A página apresenta chamadas ANA/CNPq em 'Chamadas encerradas'; após o título 'Chamadas Abertas' não há chamada listada.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Amazônia+10",
@@ -926,25 +935,27 @@
         "nome": "Fundação MT",
         "prioridade": "Média",
         "url": "https://www.fundacaomt.com.br/",
-        "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): página institucional e eventos; sem edital de fomento.",
+        "acesso": "parcial",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Página institucional de pesquisa agropecuária; pouco conteúdo textual no HTML. Sem edital de fomento identificado.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": false,
-        "lote": 1
+        "chamada_aberta_aderente": null,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Embrapa",
         "prioridade": "Média",
         "url": "https://www.embrapa.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): página inicial da Embrapa sem chamada nova de fomento aderente.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Página inicial com notícias e links institucionais; sem chamada de fomento nova identificada.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
-        "chamada_aberta_aderente": null,
-        "lote": 1
+        "chamada_aberta_aderente": false,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "FAMATO",
@@ -975,13 +986,14 @@
         "nome": "APROSOJA-MT",
         "prioridade": "Média",
         "url": "https://aprosoja.com.br/",
-        "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): página institucional; sem edital identificado.",
+        "acesso": "carregou",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Página inicial institucional; sem edital identificado.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "AMPA",
@@ -1036,25 +1048,26 @@
         "prioridade": "Média",
         "url": "https://www.sedec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 30/12 (06h): lista inalterada; o último chamamento continua sendo o 003/2026 FENACCE.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Item mais recente é o chamamento 003/2026, de 18/06/2026; os demais são pregões antigos. Sem chamada nova.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "CONAB",
         "prioridade": "Baixa",
         "url": "https://www.gov.br/conab/pt-br/acesso-a-informacao/licitacoes-e-contratos/editais-de-chamamento",
-        "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): página de editais de chamamento sem lista de chamadas novas no HTML.",
+        "acesso": "carregou",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): As listas da SUREG-MT e da Matriz mostram chamamentos de contratação ou credenciamento de serviços; na Matriz, o mais recentemente modificado é de credenciamento de serviços de saúde. Sem fomento aderente.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "OCB-MT",
@@ -1097,12 +1110,13 @@
         "prioridade": "Alta",
         "url": "https://fbb.org.br/editais-de-projetos/editais-publicos/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): página de editais públicos da Fundação Banco do Brasil sem edital novo aderente.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A página informa: 'Ainda não há editais públicos abertos.'",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundação Maria Emília",
@@ -1182,12 +1196,13 @@
         "prioridade": "Média",
         "url": "https://fundacaomariacecilia.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): página institucional sem edital novo.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Página inicial com publicações e notícias sobre primeira infância; sem edital identificado.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "BrazilFoundation",
@@ -1254,13 +1269,14 @@
         "nome": "Instituto Votorantim",
         "prioridade": "Baixa",
         "url": "https://www.institutovotorantim.org.br/",
-        "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): página inicial institucional; sem lista de editais.",
+        "acesso": "carregou",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Página institucional e relatório anual; sem edital identificado.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundação Grupo Volkswagen",
@@ -1304,25 +1320,26 @@
         "prioridade": "Alta",
         "url": "https://www3.seduc.mt.gov.br/editais",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (15h): a página de editais da SEDUC não abriu (falha de conexão e HTTP 504 na leitura alternativa).",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Duas tentativas por curl falharam com conexão interrompida; a leitura alternativa retornou 504. A página inicial www.seduc.mt.gov.br também falhou.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": null,
         "lote": 4,
-        "verificado_em": "2026-12-21"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "SETASC",
         "prioridade": "Média",
         "url": "https://www.setasc.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): lista inalterada; o item mais recente continua sendo o chamamento 06/2026, para entidades sociais distribuírem alimentos.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): O item mais recente continua sendo o chamamento 06/2026, para entidades sociais sem fins lucrativos distribuírem alimentos. Sem chamada nova aderente.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
-        "lote": 6
+        "lote": 6,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Ministério da Saúde – DECIT",
@@ -1353,24 +1370,26 @@
         "prioridade": "Alta",
         "url": "https://saude.mt.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): página inicial da SES sem edital de fomento novo.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Notícias da página inicial até 30/12/2026; sem edital de fomento identificado.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
         "chamada_aberta_aderente": false,
-        "lote": 6
+        "lote": 6,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "PPSUS",
         "prioridade": "Alta",
         "url": "https://www.gov.br/saude/pt-br/composicao/sectics/ppsus",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): página institucional do PPSUS, sem chamada nova de Mato Grosso.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Página descritiva do programa PPSUS; sem chamada aberta identificada.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fiocruz",
@@ -1450,12 +1469,13 @@
         "prioridade": "Baixa",
         "url": "https://fic.nih.gov/Funding/NonNIH/Pages/default.aspx",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): página do Fogarty sem oportunidade nova aderente.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): O diretório Non-NIH Funding Opportunities exibe 'There are no funding opportunities matching the selected criteria.' A lista dinâmica não pôde ser avaliada.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
-        "chamada_aberta_aderente": false,
-        "lote": 1
+        "chamada_aberta_aderente": null,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "FIOTEC",
@@ -1536,12 +1556,13 @@
         "prioridade": "Média",
         "url": "https://www.daad-brasil.org/pt/bolsas/busca/",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): a busca de bolsas do DAAD Brasil segue na página provisória sobre o ataque cibernético, com Stand 21.12.2026. Sistemas seguem descritos como desligados; prazos até 10/01/2027 seriam prorrogados.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): O curl falhou (conexão interrompida). A leitura alternativa mostrou aviso do DAAD sobre o ciberataque de 17/12/2026, que suspendeu as candidaturas; informa prorrogação de prazos que terminam até 10 de janeiro, sem detalhar prazos individuais. A busca de bolsas não estava disponível.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "de/en/pt",
         "bloco": "t12u",
-        "chamada_aberta_aderente": true,
-        "lote": 1
+        "chamada_aberta_aderente": null,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "British Council",
@@ -1609,12 +1630,13 @@
         "prioridade": "Baixa",
         "url": "https://www.fao.org/home/en/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): página inicial da FAO sem chamada nova.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Página inicial com notícias institucionais; sem chamada de fomento identificada.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/es/fr",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "UNESCO",
@@ -1694,12 +1716,13 @@
         "prioridade": "Média",
         "url": "https://www.darwininitiative.org.uk/how-to-apply/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): página da Darwin Initiative sem nova rodada aberta aderente.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A página informa que a Round 32 está encerrada.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Grants.gov",
@@ -1755,78 +1778,78 @@
         "prioridade": "Muito alta",
         "url": "https://produtos.prosas.com.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): a central de editais segue sem lista no HTML estático, igual à leitura anterior.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): O HTML estático não traz a lista; a leitura alternativa mostrou 20 editais de agregador, a maioria local de outros estados, com encerramento em 31/12/2026 ou início de janeiro de 2027. Nenhum novo aderente proposto.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": null,
         "lote": 6,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Capta (ISPN) — oportunidades e editais abertos",
         "prioridade": "Muito alta",
         "url": "https://capta.org.br/fontes-de-financiamento/oportunidades/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): a página de oportunidades está igual à de 29/12 (18h), sem chamada nova aderente identificada.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Agregador. Conteúdo idêntico ao da rodada de 30/12 (18h); sem chamada nova aderente identificada.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": null,
         "lote": 3,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "FomentaBR",
         "prioridade": "Muito alta",
         "url": "https://www.fomentabr.org/",
-        "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): a página não entrega lista fora do navegador, igual à leitura anterior.",
+        "acesso": "parcial",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Agregador. Página inicial carregada, mas sem lista de editais, inclusive na leitura alternativa.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": null,
         "lote": 2,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "FUNIR — Radar de Oportunidades (Ubá-MG)",
         "prioridade": "Muito alta",
         "url": "https://funir.mg.gov.br/servicos/radar-de-oportunidades",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o radar da FUNIR, páginas 1 a 6, está igual ao de 29/12 (18h), sem chamada nova aderente.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Agregador. A primeira página é idêntica à da rodada de 30/12 (18h). Itens como Matchfunding BNDES Diversidade Cultural são, segundo o agregador, para pessoas jurídicas privadas sem fins lucrativos. Sem chamada nova aderente.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": true,
         "lote": 4,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Grant Office Unicamp — chamadas abertas",
         "prioridade": "Muito alta",
         "url": "https://prp.unicamp.br/grant-office/oportunidades/chamadas-abertas/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): as chamadas abertas estão iguais às de 29/12 (18h). A Chamada CNPq 40/2026 Brasil–Rússia já está no radar.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Agregador. Conteúdo idêntico ao da rodada de 30/12 (18h); mistura chamadas já registradas com chamadas da FAPESP e outras.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": true,
         "lote": 2,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "EURAXESS Latin America and the Caribbean",
         "prioridade": "Muito alta",
         "url": "https://euraxess.ec.europa.eu/worldwide/lac",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): a página está igual à de 29/12 (18h), sem chamada nova aderente.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Agregador. Conteúdo idêntico ao da rodada de 30/12 (18h). MSCA Staff Exchanges 2027 já está no radar.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "en",
         "bloco": "t37u",
-        "chamada_aberta_aderente": false,
+        "chamada_aberta_aderente": true,
         "lote": 6,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "FAPESP — chamadas de propostas",
@@ -1846,12 +1869,13 @@
         "prioridade": "Alta",
         "url": "https://www.firjan.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): página da FIRJAN sem chamada aderente nova.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Notícias institucionais; edital noticiado é para empresas associadas participarem da Super Rio ExpoFood 2027. Sem fomento aderente.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Meu Fomento",
@@ -1870,26 +1894,27 @@
         "nome": "TJMT — notícias das comarcas (prestações pecuniárias)",
         "prioridade": "Muito alta",
         "url": "https://www.tjmt.jus.br/noticias",
-        "acesso": "parcial",
-        "observacao": "Em 30/12 (18h): as notícias do TJMT vão até 30/12/2026 e não trazem edital novo de prestações pecuniárias nem retificação de Barra do Garças ou Rosário Oeste.",
+        "acesso": "carregou",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A página depende de JavaScript; as listas foram lidas pela API pública do TJMT. Dezembro tem 143 notícias, a mais recente de 30/12/2026. Sem edital novo de prestações pecuniárias e sem atualização sobre Barra do Garças.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": true,
         "lote": 2,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "MPMT",
         "prioridade": "Alta",
         "url": "https://www.mpmt.mp.br/",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): notícias do MPMT sem edital novo de destinação de recursos identificado.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Notícias da página inicial sem edital novo de destinação de recursos. O Banco de Projetos (https://portal.mpmt.mp.br/bapre) não exibiu conteúdo no HTML.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": null,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "MPT-MT (PRT 23ª Região) — editais de destinação de recursos ou bens",
@@ -1956,25 +1981,27 @@
         "nome": "Ministério da Justiça e Segurança Pública — editais (SAJU)",
         "prioridade": "Média",
         "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/saju/editais-e-convenios",
-        "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): página de instrumentos de transferência do MJ, sem chamada nova.",
+        "acesso": "carregou",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Página com links informativos sobre contratos de repasse, TEDs e MROSC; a página do MROSC é explicativa. Sem edital aberto identificado.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
-        "lote": 1
+        "chamada_aberta_aderente": false,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "SECEL-MT — editais de cultura",
         "prioridade": "Alta",
         "url": "https://www.secel.mt.gov.br/editais-de-cultura",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): lista inalterada; itens recentes são os Editais 51 e 39/2026, já descartados.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Os primeiros editais, 51 e 39/2026, já estão em descartadas; vários outros também estão descartados. Sem edital novo aderente identificado.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Ministério do Esporte — ações e programas",
@@ -2041,13 +2068,14 @@
         "nome": "ANCINE — chamadas públicas do FSA",
         "prioridade": "Média",
         "url": "https://www.gov.br/ancine/pt-br/fsa/chamadas-publicas-capa",
-        "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): capa do FSA sem chamada nova aderente.",
+        "acesso": "carregou",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A capa leva a https://www.gov.br/ancine/pt-br/fsa/como-participar/chamadas-publicas-disponiveis-1, modificada em 02/12/2026; as inscrições listadas terminaram antes de 31/12/2026.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
-        "lote": 1
+        "chamada_aberta_aderente": false,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "SALIC (Lei Rouanet)",
@@ -2079,12 +2107,13 @@
         "prioridade": "Alta",
         "url": "https://iomat.mt.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): publicada a edição ordinária nº 29.387, de 30/12/2026, e há edição extra da nº 29.386, de 29/12/2026. Nenhuma contém chamada nova de fomento aderente; a extra traz processo seletivo simplificado para contratação temporária.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Edições mais recentes: nº 29.387, de 30/12/2026 (ordinária, Extra e Extra 2). Não há edição de 31/12/2026 listada. As três foram baixadas e pesquisadas por termos de fomento; nenhuma chamada nova aderente identificada.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "PNCP — Portal Nacional de Contratações Públicas (inteligência)",
@@ -2151,13 +2180,14 @@
         "nome": "Ministério da Igualdade Racial — editais",
         "prioridade": "Alta",
         "url": "https://www.gov.br/igualdaderacial/pt-br/assuntos/editais",
-        "acesso": "parcial",
-        "observacao": "Em 30/12 (06h): página de editais da Igualdade Racial sem chamada nova além das já registradas.",
+        "acesso": "carregou",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Nas páginas de editais de fomento e de educação, a Chamada CNPq/MIR 23/2026 segue até 01/03/2027 e já está no radar; o Programa Kala Tukula já tem resultado. Sem chamada nova aderente.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
-        "lote": 1
+        "chamada_aberta_aderente": true,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Ministério dos Povos Indígenas — editais abertos",
@@ -2225,12 +2255,13 @@
         "prioridade": "Média",
         "url": "https://www12.senado.leg.br/orcamento/sigabrasil",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): portal de informações orçamentárias, sem chamada.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Portal de consulta orçamentária; não é lista de editais.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
-        "lote": 1
+        "chamada_aberta_aderente": false,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Transferegov (API pública) — Transferências Especiais",
@@ -2273,12 +2304,13 @@
         "prioridade": "Média",
         "url": "https://www.ukri.org/opportunity/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): funding finder da UKRI sem oportunidade nova aderente identificada.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Entre as chamadas mais recentes, várias exigem candidatura por organização sediada no Reino Unido (ex.: UK International Ocean Drilling Programme) ou são colaborações com China, Coreia ou Japão. Sem chamada nova aderente identificada.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
-        "lote": 1
+        "chamada_aberta_aderente": false,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Belmont Forum — open opportunities",
@@ -2334,12 +2366,13 @@
         "prioridade": "Baixa",
         "url": "https://www.auf.org/appels-a-propositions/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): a leitura em francês mostrou as mesmas 4 chamadas anteriores (Femme Francophone Entrepreneure, transformação pedagógica com IA, défi découvrabilité do Marrocos e PIMEF empresas).",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): O curl retornou 403; a leitura alternativa abriu a página em francês. São 4 chamadas: Femme Francophone Entrepreneure (Oriente Médio, 10/01/2027), transformação pedagógica com IA (18/01/2027), Marrocos (01/02/2027) e PIMEF para empresas (15/03/2027). Mesmas 4 da rodada anterior; nenhuma inclusão proposta.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "fr",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
-        "lote": 1
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "CYTED — convocatoria Redes Temáticas",
@@ -2358,12 +2391,13 @@
         "prioridade": "Média",
         "url": "https://oei.int/oficinas/brasil/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): notícias da OEI Brasil sem convocatória nova aderente.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Notícias institucionais em espanhol; a mais recente é de 18/12/2026. Sem edital aberto identificado.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
-        "lote": 1
+        "chamada_aberta_aderente": false,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "JICA Brasil",
@@ -2480,12 +2514,13 @@
         "prioridade": "Baixa",
         "url": "https://nic.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (06h): página do NIC.br sem chamada de fomento nova.",
+        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Destaque para propostas de atividades do Dia Zero do 17º Fórum da Internet no Brasil, que é chamada de programação de evento, não de fomento.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "pt",
         "bloco": "t37u",
-        "chamada_aberta_aderente": null,
-        "lote": 1
+        "chamada_aberta_aderente": false,
+        "lote": 1,
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "LNCC — SINAPAD/SDumont, chamada de propostas de uso",
@@ -2585,7 +2620,8 @@
       "Rodada das 18h de 29/12/2026 (lote 5, com os portais de prioridade Muito alta): TJMT falhou no curl (TLS); as notícias do TJMT e o PDF do edital de Barra do Garças foram lidos por outra ferramenta. O DJE-MT respondeu 503, e o PDF do edital de Rosário Oeste não pôde ser relido. DAAD Brasil segue na página provisória do ataque cibernético de 17/12/2026 (Stand 21.12.2026). FomentaBR segue sem lista de editais fora do navegador, mas a API pública /api/calls respondeu. A lista da Prosas não veio no HTML e foi lida por outra ferramenta. TJMT Barra do Garças mantida aberta e a confirmar, sem data final oficial.",
       "Rodada das 09h de 30/12/2026 (lote 2): Energisa devolveu 403 ao curl e foi lida por outra ferramenta. EUR-Lex devolveu HTTP 202 com corpo vazio ao curl; as séries L e C de 30/12/2026 foram lidas por outra ferramenta. OCB-MT e TJMT falharam no curl (TLS) e foram lidos por outra ferramenta. NIH Grants devolveu 403. A API pública de editais do FomentaBR informou que os editais estão disponíveis só no site; a lista de abertos foi lida na página pública. O PDF do DJE-MT de Rosário Oeste respondeu 503. DAAD segue na página provisória do ataque cibernético.",
       "Rodada das 12h de 30/12 (lote 3): SENAI Plataforma de Inovação não pôde ser lido (falha de conexão TLS no curl e erro 500 no fetch); British Council foi lido somente por fetch. O PDF do DJE-MT com o edital de Rosário Oeste respondeu 503 ao fetch, e o DAAD Brasil segue na página provisória sobre o ataque cibernético.",
-      "Rodada das 15h de 30/12/2026 (lote 4): SEDUC (editais) não abriu (falha de conexão e HTTP 504). SEMA-MT (editais) falhou no curl e a leitura alternativa não trouxe lista. IICA e Fundação Telefônica Vivo responderam 403. Instituto Unibanco e UNGM sem lista no HTML. FAPEMAT editais sem a lista no HTML; SIGFAPEMAT só com login. TJMT Rosário Oeste: PDF do DJE-MT respondeu 503."
+      "Rodada das 15h de 30/12/2026 (lote 4): SEDUC (editais) não abriu (falha de conexão e HTTP 504). SEMA-MT (editais) falhou no curl e a leitura alternativa não trouxe lista. IICA e Fundação Telefônica Vivo responderam 403. Instituto Unibanco e UNGM sem lista no HTML. FAPEMAT editais sem a lista no HTML; SIGFAPEMAT só com login. TJMT Rosário Oeste: PDF do DJE-MT respondeu 503.",
+      "Rodada das 6h de 31/12/2026 (lote 1): SEDUC (editais) não abriu (falha de conexão). SEMA-MT (editais) abriu, mas o conteúdo da página não trouxe lista de editais. FAPEMAT editais sem a lista no HTML; SIGFAPEMAT só com login. DAAD busca de bolsas indisponível na página provisória do ataque cibernético."
     ],
     "blocos_tematicos": [
       {
@@ -2945,6 +2981,10 @@
       {
         "data": "2026-12-30",
         "descricao": "Rodada das 18h de 30/12/2026 (lote 5): nenhuma oportunidade nova ou prorrogada. Encerrada: CAPES Cátedra Tübingen, Chamada pública 03 (2026/2027), porque a página oficial mantém as inscrições até às 17h de Brasília de 30/12/2026, sem prorrogação, e esse horário já havia passado; movida para descartadas com o motivo prazo encerrado em 30/12/2026. Reconferidos sem mudança de prazo: Transferegov 56585 (fim em 30/12/2026, ainda no dia do prazo), 56580, 55942 e 56925 (até 31/12/2026). DAAD artistas e arquitetos segue a confirmar: o site continua na página provisória do ataque cibernético. TJMT Barra do Garças mantida aberta e a confirmar, sem data-calendário final. TJMT Rosário Oeste não pôde ser relido no DJE-MT (503) e segue a confirmar. IWT Challenge Fund Evidence Round 12 segue aberto até 15/02/2027 e a confirmar quanto à liderança da UNEMAT. Varridos os 29 portais do lote 5 e os de prioridade muito alta. Nenhuma chamada nova aderente. 66 abertas / 89 descartadas."
+      },
+      {
+        "data": "2026-12-31",
+        "descricao": "Rodada das 6h de 31/12/2026 (lote 1): nenhuma oportunidade nova ou prorrogada. Encerrada: Emenda parlamentar — MS: Saúde digital, telessaúde e inovação no SUS (Transferegov 56585), porque a API pública do Transferegov mantém o fim da janela de emenda parlamentar em 30/12/2026, sem prorrogação, e esse dia já terminou; movida para descartadas com o motivo prazo encerrado em 30/12/2026. Reconferidos sem mudança de prazo: Transferegov 56580, 55942 e 56925 (até 31/12/2026, ainda no dia do prazo). TJMT Barra do Garças mantida aberta e a confirmar, sem data-calendário final oficial. Reconferidos sem mudança: Erasmus+ 2027 CBHE e KA171, CNPq 22/2026 Sinapir, IKI Medium Grants e IKI Large Grants. Varredura do lote 1, dos portais de prioridade Muito alta, do núcleo do Governo de Mato Grosso e da API do Transferegov sem oportunidade nova aderente. SEDUC (editais) não abriu; SEMA-MT (editais) carregou sem lista de editais no conteúdo."
       }
     ],
     "rodizio": {
@@ -2989,9 +3029,9 @@
       },
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
-        "data": "2026-12-30",
-        "hora": "18:00",
-        "lote": 5,
+        "data": "2026-12-31",
+        "hora": "06:00",
+        "lote": 1,
         "novas": 0
       }
     },
@@ -3273,68 +3313,6 @@
       "prazo_original": "2026-12-30T17:00:00-03:00"
     },
     {
-      "id": "transferegov-56585-ms-telessaude",
-      "titulo": "Emenda parlamentar — MS: Saúde digital, telessaúde e inovação no SUS (Transferegov 56585)",
-      "orgao": "Ministério da Saúde via Transferegov",
-      "grupo_fonte": "Recursos parlamentares",
-      "grupos_fonte": [
-        "Recursos parlamentares",
-        "Governo Federal"
-      ],
-      "orgao_vinculado": [
-        {
-          "nome": "Ministério da Saúde",
-          "grupo": "Governo Federal"
-        }
-      ],
-      "segmentos": [
-        {
-          "numero": 10,
-          "nome": "Saúde"
-        },
-        {
-          "numero": 6,
-          "nome": "Tecnologia e inovação"
-        }
-      ],
-      "campus": [
-        "Cáceres",
-        "Diamantino",
-        "Tangará da Serra"
-      ],
-      "valor_texto": "Não publicado (depende da emenda)",
-      "prazo": "2026-12-30",
-      "prazo_texto": "30/12/2026 Reconferido em 24/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026. Reconferido em 29/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026; sem prorrogação. Reconferido em 30/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026; sem prorrogação. Reconferido em 30/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026; sem prorrogação. Reconferido em 30/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026; sem prorrogação. Reconferido em 30/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026; sem prorrogação. O dia 30/12/2026 ainda não terminou.",
-      "elegibilidade": "Aceita Estados, municípios e entidades privadas sem fins lucrativos; propostas só pelo InvestSUS e com emenda parlamentar. Enquadramento da UNEMAT: a confirmar.",
-      "prioridade": "Média",
-      "status_verificacao": "verificado",
-      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56585",
-      "resumo": "Janela de emenda parlamentar para saúde digital e telessaúde no SUS, aberta até 30/12/2026. Só anda com indicação parlamentar; o enquadramento da UNEMAT está a confirmar.",
-      "data_atualizacao": "2026-12-04",
-      "bloco": "radar_inicial",
-      "fluxo_continuo": false,
-      "valor_por_proposta": {
-        "texto": "não informado no edital",
-        "numero": null,
-        "moeda": null
-      },
-      "contrapartida": {
-        "status": "não informado",
-        "detalhe": "não informado no edital"
-      },
-      "proponente_unemat": "Propostas pelo InvestSUS, com emenda parlamentar. Enquadramento da UNEMAT: não informado no edital / a confirmar no Transferegov.",
-      "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56585",
-      "etapas": [
-        {
-          "nome": "Janela para propostas com emenda",
-          "data": "2026-12-30"
-        }
-      ],
-      "verificado_em": "2026-12-30",
-      "prorrogado": false,
-      "prazo_original": null
-    },
-    {
       "id": "transferegov-56580-ms-pdi-saude-emenda",
       "titulo": "Emenda parlamentar — MS: Pesquisa, desenvolvimento, inovação e avaliação de tecnologias em saúde (Transferegov 56580)",
       "orgao": "Ministério da Saúde via Transferegov",
@@ -3388,7 +3366,7 @@
       "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56580",
       "resumo": "Janela de emenda parlamentar do Ministério da Saúde para pesquisa, inovação e avaliação de tecnologias em saúde, aberta de 19/05 a 31/12/2026. Só anda com indicação de um parlamentar; o enquadramento da UNEMAT está a confirmar. Programa irmão do 56585 (telessaúde), já no radar.",
       "data_atualizacao": "2026-12-04",
-      "verificado_em": "2026-12-30",
+      "verificado_em": "2026-12-31",
       "bloco": "varredura_gov_2026-12-04",
       "fluxo_continuo": false,
       "prorrogado": false,
@@ -3473,7 +3451,7 @@
           "data": "2026-12-31"
         }
       ],
-      "verificado_em": "2026-12-30",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -3881,7 +3859,7 @@
           "data": "2027-02-09"
         }
       ],
-      "verificado_em": "2026-12-23",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -3989,7 +3967,7 @@
           "data": "2027-03-22"
         }
       ],
-      "verificado_em": "2026-12-23",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4425,7 +4403,7 @@
           "data": "2027-01-12"
         }
       ],
-      "verificado_em": "2026-12-23",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4495,7 +4473,7 @@
           "data": "2027-02-09"
         }
       ],
-      "verificado_em": "2026-12-23",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4645,7 +4623,7 @@
           "data": "2027-02-18"
         }
       ],
-      "verificado_em": "2026-12-23",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5005,7 +4983,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2026-12-30",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5793,7 +5771,7 @@
           "data": "2026-12-31"
         }
       ],
-      "verificado_em": "2026-12-30",
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -12675,6 +12653,69 @@
         }
       ],
       "verificado_em": "2026-12-30",
+      "prorrogado": false,
+      "prazo_original": null,
+      "motivo_descarte": "prazo encerrado em 30/12/2026"
+    },
+    {
+      "id": "transferegov-56585-ms-telessaude",
+      "titulo": "Emenda parlamentar — MS: Saúde digital, telessaúde e inovação no SUS (Transferegov 56585)",
+      "orgao": "Ministério da Saúde via Transferegov",
+      "grupo_fonte": "Recursos parlamentares",
+      "grupos_fonte": [
+        "Recursos parlamentares",
+        "Governo Federal"
+      ],
+      "orgao_vinculado": [
+        {
+          "nome": "Ministério da Saúde",
+          "grupo": "Governo Federal"
+        }
+      ],
+      "segmentos": [
+        {
+          "numero": 10,
+          "nome": "Saúde"
+        },
+        {
+          "numero": 6,
+          "nome": "Tecnologia e inovação"
+        }
+      ],
+      "campus": [
+        "Cáceres",
+        "Diamantino",
+        "Tangará da Serra"
+      ],
+      "valor_texto": "Não publicado (depende da emenda)",
+      "prazo": "2026-12-30",
+      "prazo_texto": "30/12/2026 Reconferido em 24/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026. Reconferido em 29/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026; sem prorrogação. Reconferido em 30/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026; sem prorrogação. Reconferido em 30/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026; sem prorrogação. Reconferido em 30/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026; sem prorrogação. Reconferido em 30/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026; sem prorrogação. O dia 30/12/2026 ainda não terminou. Reconferido em 31/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 30/12/2026; sem prorrogação. O prazo de 30/12/2026 já terminou.",
+      "elegibilidade": "Aceita Estados, municípios e entidades privadas sem fins lucrativos; propostas só pelo InvestSUS e com emenda parlamentar. Enquadramento da UNEMAT: a confirmar.",
+      "prioridade": "Média",
+      "status_verificacao": "verificado",
+      "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56585",
+      "resumo": "Janela de emenda parlamentar para saúde digital e telessaúde no SUS, aberta até 30/12/2026. Só anda com indicação parlamentar; o enquadramento da UNEMAT está a confirmar.",
+      "data_atualizacao": "2026-12-31",
+      "bloco": "radar_inicial",
+      "fluxo_continuo": false,
+      "valor_por_proposta": {
+        "texto": "não informado no edital",
+        "numero": null,
+        "moeda": null
+      },
+      "contrapartida": {
+        "status": "não informado",
+        "detalhe": "não informado no edital"
+      },
+      "proponente_unemat": "Propostas pelo InvestSUS, com emenda parlamentar. Enquadramento da UNEMAT: não informado no edital / a confirmar no Transferegov.",
+      "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56585",
+      "etapas": [
+        {
+          "nome": "Janela para propostas com emenda",
+          "data": "2026-12-30"
+        }
+      ],
+      "verificado_em": "2026-12-31",
       "prorrogado": false,
       "prazo_original": null,
       "motivo_descarte": "prazo encerrado em 30/12/2026"
