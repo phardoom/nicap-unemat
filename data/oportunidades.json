@@ -9,8 +9,8 @@
     "contagens": {
       "oportunidades": 66,
       "descartadas": 90,
-      "oportunidades_verificadas": 61,
-      "oportunidades_a_confirmar": 5,
+      "oportunidades_verificadas": 60,
+      "oportunidades_a_confirmar": 6,
       "segmentos": 16,
       "campus": 13,
       "grupos_fonte": 8,
@@ -62,7 +62,8 @@
         "varredura_2026-12-31_0600": 0,
         "varredura_2026-12-31_0900": 1,
         "varredura_2026-12-31_1200": 0,
-        "varredura_2026-12-31_1500": 0
+        "varredura_2026-12-31_1500": 0,
+        "varredura_2026-12-31_1800": 0
       },
       "portais_por_acesso": {
         "carregou": 148,
@@ -350,7 +351,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.finep.gov.br/oportunidades",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (12h, horário de Cuiabá): A página monitorada exibe a estrutura do portal; as chamadas foram lidas na API pública da Finep, com 481 registros e nenhum novo desde 30/12. A chamada Finep-RCN teve atualização textual; a etapa nacional só aceita projetos com Selo Eureka. PRONINC e Pesquisa SUS já estão no radar.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): a API pública da Finep trouxe 481 registros, idênticos aos lidos hoje às 12h. Nenhuma chamada nova.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -363,7 +364,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.fapemat.mt.gov.br/pt/editais_1",
         "acesso": "parcial",
-        "observacao": "Em 31/12/2026 (15h, horário de Cuiabá): a página de editais carregou, mas não mostra a lista de editais. As notícias da FAPEMAT incluem, em 31/12/2026, o balanço de investimentos em infraestrutura de ICTs de MT, sem edital novo de submissão.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): a página de editais carregou, mas não mostra a lista de editais. Nas notícias da FAPEMAT, a mais recente, de 31/12/2026, trata de recursos para instituições de Ciência e Tecnologia de MT; é o balanço já visto e não informa edital novo de submissão.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -376,7 +377,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/transferegov/pt-br",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Portal institucional de notícias e serviços; sem programa novo identificado.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): portal institucional de notícias e serviços, igual à leitura anterior; sem programa novo identificado.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -389,7 +390,7 @@
         "prioridade": "Muito alta",
         "url": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?uf_programa=MT&sit_programa=DISPONIBILIZADO",
         "acesso": "parcial",
-        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a consulta por data de disponibilização trouxe, em 29/12/2026, os programas 57052 e 57055, e, em 30/12/2026, os programas 57066 e 57068, todos só para organização da sociedade civil e de beneficiário específico. Em 30/12 também foram disponibilizados 57067 (OSC), 57069 (proposta voluntária só para OSC, com a FAPED já selecionada) e 57070 (Novo PAC Maternidades, proponente específico, até 31/12/2026). O 57044, de 24/12/2026, é emenda para ponte em Barra de São Miguel/AL, via TED à CODEVASF. Nenhum programa disponibilizado em 31/12/2026. Nenhum id de 57071 a 57219 retornou programa novo aderente. Sem oportunidade nova elegível para a UNEMAT. 56580, 55942 e 56925 seguem disponibilizados até 31/12/2026.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): a URL monitorada carregou a primeira página (725 páginas; a varredura completa é da rodada das 6h). Nenhum programa disponibilizado em 31/12/2026. Os programas de 30/12/2026 são 57066, 57067, 57068 e 57069 (Organização da Sociedade Civil) e 57070 (Novo PAC Maternidades, proponente específico, até 31/12/2026). O 55965 (Fundo de Direitos Difusos), visto em página final da consulta, indica em MT consórcio público e proponente específico, até 31/12/2026. Sem oportunidade nova elegível para a UNEMAT. 56580, 55942 e 56925 seguem disponibilizados até 31/12/2026. Consulta aos ids 57071 a 57239: 0 id(s) com registros e 0 erro(s).",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -402,7 +403,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (12h, horário de Cuiabá): Lista de editais abertos igual à de 30/12 (12h), com Cátedra Jorge Amado, APCN, AUGM, PCI e Brasillinois entre os itens já conhecidos. Nenhuma chamada nova identificada.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. a lista de editais abertos mantém os itens já conhecidos. Nenhuma chamada nova identificada.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -415,7 +416,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (15h, horário de Cuiabá): a lista de chamadas abertas traz as chamadas 35, 31, 37, 23, 39, 22, 38, 36, 27, 40, 32 e 33/2026, já registradas ou descartadas. Nenhuma chamada nova.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): a lista de chamadas abertas traz os mesmos editais já registrados ou descartados. A Chamada CNPq/MIR 22/2026, já no radar, ganhou atualização em 31/12/2026 e link para um FAQ (FAQ22_2026.pdf); as inscrições continuam indicadas de 14/12/2026 a 15/02/2027. Nenhuma chamada nova.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -428,20 +429,20 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mcti/pt-br/centrais-de-conteudo/comunicados-mcti",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): a página de editais e comunicados carregou; os comunicados seguem sobre Formict (2024 e 2025) e os editais listados são antigos. Sem chamada nova elegível.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. comunicados sobre Formict e editais antigos. Sem chamada nova elegível.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "SIGFAPEMAT",
         "prioridade": "Muito alta",
         "url": "https://sigfap.fapemat.mt.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): A página mostra apenas a tela de login; não há lista pública de editais.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): a página mostra apenas a tela de login; não há lista pública de editais.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -517,26 +518,26 @@
         "prioridade": "Alta",
         "url": "https://confap.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): a home lista a chamada de apoio complementar à MSCA (Intercâmbio de Pessoal) 2027, já avaliada (FAPEMAT fora das 11 FAPs participantes; a MSCA Staff Exchanges já está no radar). Sem chamada nova elegível para a UNEMAT.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): a home e a página de editais mantêm as mesmas chamadas; mudaram apenas os links rotativos de cooperação. A chamada de apoio complementar à MSCA 2027 já foi avaliada. Sem chamada nova elegível para a UNEMAT.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": null,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "União Europeia (Funding & Tenders)",
         "prioridade": "Estratégica",
         "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (18h): a API de busca do portal (SEDIA) devolveu 1093 resultados, os mesmos identificadores e prazos de 29/12 (18h). Sem chamada nova.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): a API de busca do portal (SEDIA) devolveu 1093 resultados, com os mesmos identificadores e prazos de 30/12 (18h). Sem chamada nova.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t2u, t12u",
         "chamada_aberta_aderente": true,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Energisa",
@@ -619,13 +620,13 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/anp/pt-br/assuntos/tecnologia-meio-ambiente/pesquisa-desenvolvimento-inovacao/investimentos-em-pd-i",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): página institucional da cláusula de PD&I, sem chamada aberta.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. página institucional da cláusula de PD&I, sem chamada aberta.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "EMBRAPII",
@@ -733,13 +734,13 @@
         "prioridade": "Alta",
         "url": "https://casa.org.br/chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): a página de chamadas lista chamadas encerradas. Sem chamada aberta.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. a página de chamadas lista chamadas encerradas. Sem chamada aberta.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundo Ecos – ISPN",
@@ -809,13 +810,13 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mma/pt-br/acesso-a-informacao/participacao-social/3-5-editais-de-chamamento-publico",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): a lista de chamamentos traz os mesmos editais conhecidos ou encerrados, inclusive o edital da CONASQ 2026-2028 e o resultado do EDITAL GM/MMA nº 1/2026. Sem chamada nova elegível.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. a lista traz editais conhecidos ou encerrados, inclusive a CONASQ 2026-2028 e o resultado do EDITAL GM/MMA nº 1/2026. Sem chamada nova elegível.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundo Nacional do Meio Ambiente (FNMA)",
@@ -885,13 +886,13 @@
         "prioridade": "Baixa",
         "url": "https://www.sosma.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): home institucional, sem chamada de fomento aberta.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. home institucional, sem chamada de fomento aberta.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Instituto Clima e Sociedade – iCS",
@@ -936,13 +937,13 @@
         "prioridade": "Alta",
         "url": "https://agrisus.org.br/edital/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): o 2º edital de 2026 abriu de 09/06 a 09/07/2026 e está encerrado. Sem chamada aberta.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. o 2º edital de 2026 ocorreu de 09/06 a 09/07/2026 e está encerrado. Sem chamada aberta.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundação MT",
@@ -975,13 +976,13 @@
         "prioridade": "Baixa",
         "url": "https://sistemafamato.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): notícias e cursos do sistema; em relação a 28/12 (18h), mudou apenas a lista de cursos exibida. Sem chamada de fomento.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): notícias e cursos do sistema; em relação a 30/12 (18h), mudou apenas a lista de cursos exibida. Sem chamada de fomento.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "SENAR-MT",
@@ -1063,7 +1064,7 @@
         "prioridade": "Média",
         "url": "https://www.sedec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Item mais recente é o chamamento 003/2026, de 18/06/2026; os demais são pregões antigos. Sem chamada nova.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. chamamento 003/2026 e pregões antigos. Sem chamada nova.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
@@ -1178,13 +1179,13 @@
         "prioridade": "Baixa",
         "url": "https://www.fadc.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): o Edital 2027 Creche para Todas as Crianças segue restrito a creches do Norte e Nordeste, já em descartadas.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. o Edital 2027 Creche para Todas as Crianças segue restrito a creches do Norte e Nordeste, já em descartadas.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundação Telefônica Vivo",
@@ -1254,13 +1255,13 @@
         "prioridade": "Baixa",
         "url": "https://www.institutoacp.org.br/",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): página institucional de apoio a OSCs, sem chamada nova elegível.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. página institucional de apoio a organizações da sociedade civil, sem chamada nova elegível.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundação Sicredi",
@@ -1330,13 +1331,13 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-abertas",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): a lista de editais abertos traz só o Edital Biblioteca Comunitária é Cultura Viva, certificação de bibliotecas mantidas por organizações da sociedade civil, associações, ONGs, grupos ou coletivos. Não é fomento elegível para",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. a lista de editais abertos traz só o Edital Biblioteca Comunitária é Cultura Viva, de certificação de bibliotecas. Sem chamada nova elegível.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "SEDUC",
@@ -1420,13 +1421,13 @@
         "prioridade": "Média",
         "url": "https://fiocruz.br/coordenacao-de-fomento-pesquisa",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): a coordenação de fomento lista editais antigos (Pibic/Pibiti e Chamada Fundação Rockefeller). Sem chamada nova elegível.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. a coordenação de fomento lista editais antigos (Pibic/Pibiti e Chamada Fundação Rockefeller). Sem chamada nova elegível.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "OPAS",
@@ -1509,13 +1510,13 @@
         "prioridade": "Baixa",
         "url": "https://www.fiotec.fiocruz.br/pt",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): notícias, projetos em destaque e vagas; a notícia nova informa matrículas abertas para o curso sobre Mpox, que não é chamada de fomento. Sem chamada de fomento aberta.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. notícias, projetos e vagas; sem chamada de fomento aberta.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Erasmus+",
@@ -1547,13 +1548,13 @@
         "prioridade": "Média",
         "url": "https://www.giz.de/de",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): lido em alemão: página institucional; a página de Ausschreibungen remete a plataformas de contratação de serviços, obras e fornecimentos. Sem chamada nova elegível.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): lido em alemão: conteúdo igual ao da leitura anterior. a página de Ausschreibungen remete à contratação de serviços, obras e fornecimentos. Sem chamada nova elegível.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "de/en",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "IKI – Alemanha",
@@ -1623,13 +1624,13 @@
         "prioridade": "Baixa",
         "url": "https://www.worldbank.org/ext/en/home",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): lido em inglês: página institucional, sem chamada de fomento aberta para a UNEMAT.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): lido em inglês: conteúdo igual ao da leitura anterior. notícias institucionais, sem chamada de fomento aberta para a UNEMAT.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "BID",
@@ -1711,13 +1712,13 @@
         "prioridade": "Baixa",
         "url": "https://www.greenclimate.fund/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): lido em inglês: destaques institucionais, sem mudança em relação a 28/12 (18h). Sem chamada nova elegível.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): lido em inglês: conteúdo igual ao da leitura anterior. destaques institucionais. Sem chamada nova elegível.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Rufford Foundation",
@@ -1787,13 +1788,13 @@
         "prioridade": "Média",
         "url": "https://naturefunding.org/countries/brazil/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): lido em inglês: agregador com as mesmas chamadas de 28/12 (18h); mudaram apenas a contagem de dias, a data de conferência e conversões de moeda. As chamadas abertas de maior porte já estão no radar (IKI, IWT e Rufford). Sem ",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): lido em inglês: agregador; passaram de 99 para 100 resultados. O novo item é o Restoration Stewards Program, do Global Landscapes Forum, voltado a jovens líderes; a página do financiador não apresentou chamada de fomento para instituições. Fora esse item, as diferenças foram contagens de dias, datas de conferência e conversões de moeda.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
         "chamada_aberta_aderente": true,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "National Geographic Society",
@@ -1812,7 +1813,7 @@
         "prioridade": "Muito alta",
         "url": "https://produtos.prosas.com.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): O HTML estático não traz a lista; a leitura alternativa mostrou 20 editais de agregador, a maioria local de outros estados, com encerramento em 31/12/2026 ou início de janeiro de 2027. Nenhum novo aderente proposto.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): agregador. O HTML estático não traz a lista; a leitura alternativa mostrou 20 editais, em sua maioria locais de outros estados, com datas entre 31/12/2026 e 03/01/2027. Nenhum novo aderente.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1825,7 +1826,7 @@
         "prioridade": "Muito alta",
         "url": "https://capta.org.br/fontes-de-financiamento/oportunidades/",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (12h, horário de Cuiabá): Agregador usado somente para descoberta. Conteúdo igual ao de 30/12 (12h), com predominância de editais antigos ou voltados a organizações da sociedade civil. Nenhuma chamada nova aderente identificada.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): agregador usado somente para descoberta. Lista igual à de hoje às 12h, com predominância de editais antigos ou voltados a organizações da sociedade civil. Nenhuma chamada nova aderente.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1838,7 +1839,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.fomentabr.org/",
         "acesso": "parcial",
-        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): agregador. A página inicial carregada não traz lista de editais, inclusive na leitura alternativa.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): agregador. A página inicial não traz lista de editais. A API pública /api/calls devolveu 649 registros, o mais recente descoberto em 17/12/2026; os abertos são já conhecidos, regionais de outros estados ou antigos. Nenhuma chamada nova aderente.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1851,7 +1852,7 @@
         "prioridade": "Muito alta",
         "url": "https://funir.mg.gov.br/servicos/radar-de-oportunidades",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (15h, horário de Cuiabá): agregador. A primeira página repete itens já no radar ou inelegíveis (Tela Verde sem repasse financeiro; Prêmio Isabel Salgado para OSC; PRONINC já registrado; Fundo Brasil já descartado). O Edital Ambev Brasilidades 2027, visto em página seguinte, já havia sido afastado porque os mecanismos estaduais de incentivo listados não incluem Mato Grosso. Sem chamada nova aderente confirmada.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): agregador. As páginas 1 a 6 estão iguais às leituras anteriores. A primeira página repete itens já no radar ou inelegíveis. Nenhuma chamada nova aderente confirmada.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1864,7 +1865,7 @@
         "prioridade": "Muito alta",
         "url": "https://prp.unicamp.br/grant-office/oportunidades/chamadas-abertas/",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): agregador. A lista mistura chamadas já registradas com chamadas FAPESP restritas a São Paulo e com a Ciência Pioneira Sementes Pioneiras 2 e a chamada colaborativa Serrapilheira, já descartadas por serem só para grantees. Sem outra chamada nova aderente.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): agregador usado somente para descoberta. Lista igual à de hoje (06h), com chamadas já registradas, chamadas FAPESP restritas a São Paulo e outras já descartadas. Nenhuma chamada nova aderente.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1877,7 +1878,7 @@
         "prioridade": "Muito alta",
         "url": "https://euraxess.ec.europa.eu/worldwide/lac",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (06h, horário de Cuiabá): Agregador. Conteúdo idêntico ao da rodada de 30/12 (18h). MSCA Staff Exchanges 2027 já está no radar.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): agregador lido em inglês. Conteúdo igual ao da leitura anterior, salvo endereços dinâmicos de notícias e eventos. MSCA Staff Exchanges 2027 já está no radar.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "en",
         "bloco": "t37u",
@@ -1890,13 +1891,13 @@
         "prioridade": "Alta",
         "url": "https://fapesp.br/chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): chamadas abertas lidas (Comunicar Ciência até 06/01/2027, PIPE, BIOTA, SPRINT, FAPESP/CONFAP/RAMP, Pasteur de Montevidéu etc.), voltadas a pesquisadores vinculados a instituições de São Paulo. Sem chamada nova elegível para ",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. chamadas abertas voltadas a pesquisadores vinculados a instituições de São Paulo. Sem chamada nova elegível para a UNEMAT.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "FIRJAN",
@@ -1916,20 +1917,20 @@
         "prioridade": "Alta",
         "url": "https://meufomento.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): serviço de triagem de editais; não publica lista aberta de chamadas.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. serviço de triagem de editais; não publica lista aberta de chamadas.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": null,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "TJMT — notícias das comarcas (prestações pecuniárias)",
         "prioridade": "Muito alta",
         "url": "https://www.tjmt.jus.br/noticias",
         "acesso": "carregou",
-        "observacao": "Em 31/12/2026 (09h, horário de Cuiabá): a página depende de JavaScript; as listas foram lidas pela API pública do TJMT. Dezembro tem 140 notícias, a mais recente de 30/12/2026. Janeiro de 2027 está vazio. Sem edital novo de prestações pecuniárias e sem atualização sobre Barra do Garças. O DJE-MT respondeu 503.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): a página depende de JavaScript; as listas foram lidas pela API pública do TJMT. Dezembro tem 140 notícias, a mais recente de 30/12/2026. Janeiro de 2027 está vazio. Sem edital novo de prestações pecuniárias e sem atualização sobre Barra do Garças. O DJE-MT respondeu 503.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1980,13 +1981,13 @@
         "prioridade": "Média",
         "url": "https://www.mpf.mp.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): a home carrega com destaques institucionais; as notícias novas tratam do fornecimento de água e alimentos a aldeias no Pará e de projeto de lei sobre pessoas politicamente expostas. Sem chamada de fomento aberta.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): a home traz notícias novas sobre presídios no Maranhão, mpox em Alagoas e terras indígenas no Amazonas. A página da PR-MT está igual à leitura anterior. Sem chamada de fomento aberta.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": null,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Fundo de Defesa de Direitos Difusos (FDD/MJSP) — seleções em andamento",
@@ -2056,13 +2057,13 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/turismo/pt-br/acesso-a-informacao/acoes-e-programas",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): a página de ações e programas (modificada em 04/03/2026) não lista editais.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. a página de ações e programas (modificada em 04/03/2026) não lista editais.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": null,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "IPHAN — editais e seleções",
@@ -2132,13 +2133,13 @@
         "prioridade": "Média",
         "url": "https://institutoculturalvale.org/editais/",
         "acesso": "parcial",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): a página de editais não trouxe chamada aberta; a Chamada Instituto Cultural Vale 2026 já está descartada.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. a página de editais não trouxe chamada aberta; a Chamada Instituto Cultural Vale 2026 já está descartada.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "IOMAT — Diário Oficial de Mato Grosso",
@@ -2196,13 +2197,13 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/cidades/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): a lista de chamamentos traz os mesmos editais já conhecidos, de 2024 a 2026. Encerrados ou restritos a municípios e OSCs. Sem chamada nova elegível.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. a lista traz os mesmos editais conhecidos, de 2024 a 2026, encerrados ou restritos a municípios e OSCs. Sem chamada nova elegível.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": null,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Ministério das Comunicações",
@@ -2272,13 +2273,13 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/gestao/pt-br/acesso-a-informacao/participacao-social/editais-de-chamamento-publico",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): chamamentos administrativos. Sem chamada de fomento aberta.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. chamamentos administrativos. Sem chamada de fomento aberta.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Portal da Transparência (inteligência)",
@@ -2386,13 +2387,13 @@
         "prioridade": "Baixa",
         "url": "https://www.globalinnovation.fund/apply-for-funding",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): lido em inglês: a última janela fechou em 15/01/2025. Sem nova chamada aberta.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): lido em inglês: conteúdo igual ao da leitura anterior. a última janela fechou em 15/01/2025. Sem nova chamada aberta.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Campus France Brasil",
@@ -2475,13 +2476,13 @@
         "prioridade": "Média",
         "url": "https://cisb.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): lido em inglês: página institucional; notícia mais recente de 12/10/2026. Sem chamada nova elegível.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): lido em inglês: conteúdo igual ao da leitura anterior. página institucional; sem chamada nova elegível.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
         "chamada_aberta_aderente": null,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "Global Affairs Canada — funding for international initiatives",
@@ -2538,13 +2539,13 @@
         "prioridade": "Média",
         "url": "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/",
         "acesso": "carregou",
-        "observacao": "Em 30/12 (18h): o conteúdo lido está igual ao de 29/12 (18h), sem chamada nova aberta e aderente. Antes: Em 29/12 (18h): lido em inglês: a página repete que o Academic Grant Program não está aceitando novas propostas. A oportunidade segue no radar como pausa entre janelas.",
+        "observacao": "Em 31/12/2026 (18h, horário de Cuiabá): lido em inglês: conteúdo igual ao da leitura anterior. o Academic Grant Program não está aceitando novas propostas. A oportunidade segue no radar como pausa entre janelas.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "en",
         "bloco": "t37u",
         "chamada_aberta_aderente": true,
         "lote": 5,
-        "verificado_em": "2026-12-30"
+        "verificado_em": "2026-12-31"
       },
       {
         "nome": "CGI.br — editais",
@@ -2671,7 +2672,8 @@
       "Rodada das 09h de 30/12/2026 (lote 2): Energisa devolveu 403 ao curl e foi lida por outra ferramenta. EUR-Lex devolveu HTTP 202 com corpo vazio ao curl; as séries L e C de 30/12/2026 foram lidas por outra ferramenta. OCB-MT e TJMT falharam no curl (TLS) e foram lidos por outra ferramenta. NIH Grants devolveu 403. A API pública de editais do FomentaBR informou que os editais estão disponíveis só no site; a lista de abertos foi lida na página pública. O PDF do DJE-MT de Rosário Oeste respondeu 503. DAAD segue na página provisória do ataque cibernético.",
       "Rodada das 12h de 30/12 (lote 3): SENAI Plataforma de Inovação não pôde ser lido (falha de conexão TLS no curl e erro 500 no fetch); British Council foi lido somente por fetch. O PDF do DJE-MT com o edital de Rosário Oeste respondeu 503 ao fetch, e o DAAD Brasil segue na página provisória sobre o ataque cibernético.",
       "Rodada das 15h de 30/12/2026 (lote 4): SEDUC (editais) não abriu (falha de conexão e HTTP 504). SEMA-MT (editais) falhou no curl e a leitura alternativa não trouxe lista. IICA e Fundação Telefônica Vivo responderam 403. Instituto Unibanco e UNGM sem lista no HTML. FAPEMAT editais sem a lista no HTML; SIGFAPEMAT só com login. TJMT Rosário Oeste: PDF do DJE-MT respondeu 503.",
-      "Rodada das 6h de 31/12/2026 (lote 1): SEDUC (editais) não abriu (falha de conexão). SEMA-MT (editais) abriu, mas o conteúdo da página não trouxe lista de editais. FAPEMAT editais sem a lista no HTML; SIGFAPEMAT só com login. DAAD busca de bolsas indisponível na página provisória do ataque cibernético."
+      "Rodada das 6h de 31/12/2026 (lote 1): SEDUC (editais) não abriu (falha de conexão). SEMA-MT (editais) abriu, mas o conteúdo da página não trouxe lista de editais. FAPEMAT editais sem a lista no HTML; SIGFAPEMAT só com login. DAAD busca de bolsas indisponível na página provisória do ataque cibernético.",
+      "Rodada das 18h de 31/12/2026 (lote 5, com os portais de prioridade Muito alta): o DJE-MT respondeu 503. FAPEMAT editais sem a lista no HTML; SIGFAPEMAT só com login. TJMT Barra do Garças mantida aberta e a confirmar, sem data final oficial."
     ],
     "blocos_tematicos": [
       {
@@ -3047,6 +3049,10 @@
       {
         "data": "2026-12-31",
         "descricao": "Rodada das 15h de 31/12/2026 (lote 4): nenhuma oportunidade nova, prorrogada ou encerrada. Reconferidos sem mudança de prazo: Transferegov 56580, 55942 e 56925 (até 31/12/2026, ainda no dia do prazo; API pública mantém DISPONIBILIZADO e o fim da janela em 31/12/2026). TJMT Barra do Garças mantida aberta e a confirmar: as notícias oficiais seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final, retificação ou prorrogação. Reconferidos sem mudança: IWT Challenge Fund Evidence Round 12 (até 15/02/2027). DAAD Study Visits de artistas e arquitetos segue na página provisória após o ataque cibernético e continua a confirmar. TJMT Rosário Oeste: o PDF do DJE-MT respondeu 503 e não houve retificação nas notícias; mantido e a confirmar. Varridos os 29 portais do lote 4. SEDUC não abriu (504). SEMA abriu sem lista de editais. IICA e Fundação Telefônica Vivo responderam 403 no acesso direto. No radar da FUNIR, nenhuma chamada nova aderente confirmada. HFSP Research Grants: candidatura só abre em meados de janeiro de 2027. 66 abertas / 90 descartadas."
+      },
+      {
+        "data": "2026-12-31",
+        "descricao": "Rodada das 18h de 31/12/2026 (lote 5): nenhuma oportunidade nova, prorrogada ou encerrada. Reconferidos sem mudança de prazo: Transferegov 56580, 55942 e 56925 (até 31/12/2026, ainda no dia do prazo; API pública mantém DISPONIBILIZADO e o fim da janela em 31/12/2026). No Transferegov 56580, a API pública indica para MT apenas Organização da Sociedade Civil, ao contrário do registro anterior, que citava Administração Pública Estadual; elegibilidade corrigida e item marcado a confirmar. TJMT Barra do Garças mantida aberta e a confirmar: as notícias oficiais seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final, retificação ou prorrogação; DJE-MT respondeu 503. Sem reconferência adicional, pois nenhum item tinha verificação anterior a 24/12/2026 ou prazo a_confirmar. Varridos os 29 portais do lote 5 e os 14 de prioridade muito alta. CNPq 22/2026 publicou FAQ, sem mudança no prazo indicado. FAPEMAT sem lista de editais e SIGFAPEMAT só com login. 66 abertas / 90 descartadas."
       }
     ],
     "rodizio": {
@@ -3092,8 +3098,8 @@
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
         "data": "2026-12-31",
-        "hora": "15:00",
-        "lote": 4,
+        "hora": "18:00",
+        "lote": 5,
         "novas": 0
       }
     },
@@ -3419,15 +3425,15 @@
         "detalhe": "não informado no edital"
       },
       "prazo": "2026-12-31",
-      "prazo_texto": "31/12/2026 (fim da janela de emenda parlamentar no Transferegov; horário não informado no programa) Reconferido em 24/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026. Reconferido em 29/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 31/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Ainda no dia do prazo.",
-      "elegibilidade": "Programa do Ministério da Saúde para realização e fomento do desenvolvimento científico e tecnológico em saúde (CT&IS). Natureza jurídica aceita para MT: Administração Pública Estadual (e outras). Só são aceitas propostas de emenda parlamentar, cadastradas no Portal do Fundo Nacional de Saúde (PORTALFNS). Enquadramento da UNEMAT como proponente: a confirmar.",
-      "proponente_unemat": "Proposta cadastrada no Portal do Fundo Nacional de Saúde, com indicação de emenda parlamentar. Enquadramento da UNEMAT (fundação pública estadual): a confirmar no Transferegov / Fundo Nacional de Saúde.",
+      "prazo_texto": "31/12/2026 (fim da janela de emenda parlamentar no Transferegov; horário não informado no programa) Reconferido em 24/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026. Reconferido em 29/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 31/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Ainda no dia do prazo. Reconferido em 31/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação e sem horário limite informado. Mantida aberta no dia do prazo.",
+      "elegibilidade": "Programa do Ministério da Saúde para realização e fomento do desenvolvimento científico e tecnológico em saúde (CT&IS). Na API pública do Transferegov em 31/12/2026 (18h, horário de Cuiabá), os dois registros de MT indicam apenas Organização da Sociedade Civil; Administração Pública Estadual ou do Distrito Federal aparece somente para AC e PI. O registro anterior do radar indicava Administração Pública Estadual para MT. Só são aceitas propostas de emenda parlamentar, cadastradas no Portal do Fundo Nacional de Saúde (PORTALFNS). Enquadramento da UNEMAT como proponente: a confirmar.",
+      "proponente_unemat": "Proposta cadastrada no Portal do Fundo Nacional de Saúde, com indicação de emenda parlamentar. Enquadramento da UNEMAT (fundação pública estadual): a confirmar no Transferegov / Fundo Nacional de Saúde. Em 31/12/2026, a API pública não lista Administração Pública Estadual para MT neste programa; participação direta da UNEMAT como proponente a confirmar com prioridade.",
       "prioridade": "Média",
-      "status_verificacao": "verificado",
+      "status_verificacao": "a_confirmar",
       "link_oficial": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56580",
       "link_edital_pdf": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?id_programa=56580",
       "resumo": "Janela de emenda parlamentar do Ministério da Saúde para pesquisa, inovação e avaliação de tecnologias em saúde, aberta de 19/05 a 31/12/2026. Só anda com indicação de um parlamentar; o enquadramento da UNEMAT está a confirmar. Programa irmão do 56585 (telessaúde), já no radar.",
-      "data_atualizacao": "2026-12-04",
+      "data_atualizacao": "2026-12-31",
       "verificado_em": "2026-12-31",
       "bloco": "varredura_gov_2026-12-04",
       "fluxo_continuo": false,
@@ -3487,7 +3493,7 @@
       ],
       "valor_texto": "Não publicado (depende da emenda)",
       "prazo": "2026-12-31",
-      "prazo_texto": "31/12/2026 Reconferido em 24/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026. Reconferido em 29/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 31/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Ainda no dia do prazo.",
+      "prazo_texto": "31/12/2026 Reconferido em 24/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026. Reconferido em 29/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Reconferido em 31/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação. Ainda no dia do prazo. Reconferido em 31/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de emenda parlamentar em 31/12/2026; sem prorrogação e sem horário limite informado. Mantida aberta no dia do prazo.",
       "elegibilidade": "Auxílio a instituições públicas não federais de ensino superior para construção, ampliação e manutenção. Natureza 'Administração Pública Estadual'; exige emenda indicada. Enquadramento da UNEMAT: a confirmar.",
       "prioridade": "Muito alta",
       "status_verificacao": "verificado",
@@ -5011,7 +5017,7 @@
       ],
       "valor_texto": "Não publicado (depende dos valores de prestações pecuniárias disponíveis na comarca)",
       "prazo": "2026-12-23",
-      "prazo_texto": "30 dias úteis contados do primeiro dia útil subsequente à publicação do edital (item 4.1 do Edital nº 01/2026-2028/GAB, lido em 08/12/2026 no PDF oficial: “As inscrições permanecerão abertas pelo prazo de 30 (trinta) dias úteis, contados do primeiro dia útil subsequente à publicação deste Edital”). O edital não traz data-calendário final, e o rodapé do DJE registra a disponibilização em 09/11/2026 (segunda-feira), não a data de publicação. Pela contagem do NICAP (dias úteis desde 10/11, descontando 20/11 e 08/12), o prazo vai até 23/12/2026; conforme o início da contagem e os feriados considerados, o 30º dia útil pode cair entre 21/12 e 24/12/2026, e o recesso forense a partir de 20/12 pode mudar a contagem. Por isso o prazo segue a confirmar; por prudência, tratar 21/12/2026 como limite ou confirmar com a Vara (bga.veje@tjmt.jus.br). Agregadores privados calculam datas diferentes (um mostra 22/12/2026; outro 27/01/2027, considerando suspensão de prazos e início em 11/11/2026), sem fonte oficial. Histórico resumido: nas reconferências de 14/12 a 24/12/2026 (12h), as notícias do TJMT de 10/11/2026 e 26/11/2026 repetiram só o prazo de 30 dias úteis, sem data-calendário final, e as listagens de notícias de novembro e dezembro e o DJE-MT não trouxeram retificação, prorrogação nem data final oficial. Reconferido em 24/12/2026 (15h, horário de Cuiabá): o PDF do edital é o mesmo arquivo já lido; a notícia oficial de 26/11/2026 e as listagens de notícias do TJMT de novembro (191) e dezembro (136, as mais recentes de 23/12/2026) são idênticas às da rodada das 12h; o DJE-MT segue até a Ed. 12325, de 23/12/2026, sem edição posterior (recesso forense) e sem edital, retificação ou prorrogação de prestações pecuniárias de Barra do Garças. Nenhuma fonte oficial fixou a data final. Como o 30º dia útil pode cair até 24/12/2026 e o dia 24/12 ainda está em curso, mantida aberta e a confirmar. Reconferido em 24/12/2026 (18h, horário de Cuiabá): o PDF do edital é o mesmo arquivo já lido; a notícia oficial de Barra do Garças e a listagem de notícias do TJMT de novembro são idênticas às da rodada das 15h, e a de dezembro só ganhou uma notícia institucional de 24/12 sobre o acesso aos sistemas durante o recesso forense. O DJE-MT (API de edições e PDFs das edições) respondeu 503 \"Site em manutenção\", então não foi possível conferir edição posterior à 12325, de 23/12/2026. Nenhuma fonte oficial fixou a data final. Como o 30º dia útil pode cair até 24/12/2026 e o dia 24/12 ainda está em curso, mantida aberta e a confirmar. Reconferido em 24/12/2026 (21h, horário de Cuiabá): a notícia oficial de Barra do Garças (26/11/2026) segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; a listagem de notícias do TJMT de dezembro vai até 24/12/2026 e não traz retificação, prorrogação nem notícia sobre Barra do Garças. O PDF do edital e o DJE-MT não puderam ser relidos nesta rodada (falha TLS no curl e DJE-MT com 503). Nenhuma fonte oficial fixou a data final. Como o 30º dia útil pode cair até 24/12/2026 e o dia 24/12 ainda está em curso, mantida aberta e a confirmar. Reconferido em 25/12/2026 (06h, horário de Cuiabá): a notícia oficial segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. O dia 24/12/2026, limite superior da estimativa do NICAP, já terminou, mas o recesso forense pode alterar a contagem dos dias úteis e nenhuma fonte oficial fixou a data final; por isso não foi arquivada. Mantida aberta e a confirmar. Reconferido em 25/12/2026 (09h, horário de Cuiabá): a notícia oficial segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 25/12/2026 (12h, horário de Cuiabá): a notícia oficial segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 25/12/2026 (15h, horário de Cuiabá): a notícia oficial segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 26/12/2026 (06h, horário de Cuiabá): as duas notícias oficiais (10/11 e 26/11/2026) e o PDF do edital seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 26/12/2026 (09h, horário de Cuiabá): as duas notícias oficiais (10/11 e 26/11/2026) e o PDF do edital seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT seguiu indisponível (falha de conexão no curl e 503 no fetch); no DJEN (comunicaapi do CNJ), as comunicações do TJMT de dezembro não trazem edital, retificação ou prorrogação de prestações pecuniárias de Barra do Garças. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 26/12/2026 (12h, horário de Cuiabá): a notícia oficial de 26/11/2026, lida por fetch, segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; a listagem de notícias do TJMT de dezembro (137) não traz notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O PDF do edital, a API de notícias e o DJE-MT falharam no curl (conexão TLS). No DJEN (comunicaapi do CNJ), as buscas por “Edital nº 01/2026-2028” e por “credenciamento de entidades” não retornaram comunicação, e as comunicações de prestações pecuniárias de 20 a 26/12/2026 não tratam de edital, retificação ou prorrogação de Barra do Garças. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 26/12/2026 (15h, horário de Cuiabá): a notícia oficial de 26/11/2026 segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; a listagem de notícias do TJMT de dezembro vai até 24/12/2026 e não traz retificação, prorrogação nem notícia posterior sobre Barra do Garças. O DJE-MT respondeu 503. No DJEN, as buscas por “Edital nº 01/2026-2028” e por “credenciamento de entidades” entre 18/12 e 26/12/2026 não retornaram comunicação, e as comunicações de prestações pecuniárias desse intervalo não tratam de edital, retificação ou prorrogação de Barra do Garças. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 29/12/2026 (12h, horário de Cuiabá): o PDF do edital e as notícias oficiais de 10/11 e 26/11/2026 seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final. As notícias do TJMT vão até 28/12/2026, sem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. No DJEN, as buscas por Edital nº 01/2026-2028 e por credenciamento de entidades não retornaram comunicação. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 30/12/2026 (06h, horário de Cuiabá): a notícia oficial de 26/11/2026 segue informando apenas o prazo de 30 dias úteis, sem data-calendário final. As notícias do TJMT vão até 28/12/2026, sem retificação ou prorrogação de Barra do Garças. Mantida aberta e a confirmar. Reconferido em 30/12/2026 (12h, horário de Cuiabá): a notícia oficial de 26/11/2026 e o PDF do edital seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final. As notícias do TJMT vão até 30/12/2026, sem retificação, prorrogação ou encerramento de Barra do Garças. No DJEN, as buscas por Edital nº 01/2026-2028 e por credenciamento de entidades não retornaram comunicação. Sem fonte oficial que confirme o encerramento; mantida aberta e a confirmar. Reconferido em 30/12/2026 (15h, horário de Cuiabá): a notícia oficial de 26/11/2026 segue informando apenas o prazo de 30 dias úteis, sem data-calendário final. Mantida aberta e a confirmar. Reconferido em 30/12/2026 (18h, horário de Cuiabá): as notícias do TJMT vão até 30/12/2026 e não trazem retificação, prorrogação ou encerramento de Barra do Garças. O PDF do edital é digitalizado e não traz data-calendário extraível. Mantida aberta e a confirmar. Reconferido em 31/12/2026 (15h, horário de Cuiabá): a notícia oficial de 26/11/2026 e a de 10/11/2026 seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final. As notícias do TJMT vão até 30/12/2026, sem retificação, prorrogação ou encerramento de Barra do Garças. Mantida aberta e a confirmar.",
+      "prazo_texto": "30 dias úteis contados do primeiro dia útil subsequente à publicação do edital (item 4.1 do Edital nº 01/2026-2028/GAB, lido em 08/12/2026 no PDF oficial: “As inscrições permanecerão abertas pelo prazo de 30 (trinta) dias úteis, contados do primeiro dia útil subsequente à publicação deste Edital”). O edital não traz data-calendário final, e o rodapé do DJE registra a disponibilização em 09/11/2026 (segunda-feira), não a data de publicação. Pela contagem do NICAP (dias úteis desde 10/11, descontando 20/11 e 08/12), o prazo vai até 23/12/2026; conforme o início da contagem e os feriados considerados, o 30º dia útil pode cair entre 21/12 e 24/12/2026, e o recesso forense a partir de 20/12 pode mudar a contagem. Por isso o prazo segue a confirmar; por prudência, tratar 21/12/2026 como limite ou confirmar com a Vara (bga.veje@tjmt.jus.br). Agregadores privados calculam datas diferentes (um mostra 22/12/2026; outro 27/01/2027, considerando suspensão de prazos e início em 11/11/2026), sem fonte oficial. Histórico resumido: nas reconferências de 14/12 a 24/12/2026 (12h), as notícias do TJMT de 10/11/2026 e 26/11/2026 repetiram só o prazo de 30 dias úteis, sem data-calendário final, e as listagens de notícias de novembro e dezembro e o DJE-MT não trouxeram retificação, prorrogação nem data final oficial. Reconferido em 24/12/2026 (15h, horário de Cuiabá): o PDF do edital é o mesmo arquivo já lido; a notícia oficial de 26/11/2026 e as listagens de notícias do TJMT de novembro (191) e dezembro (136, as mais recentes de 23/12/2026) são idênticas às da rodada das 12h; o DJE-MT segue até a Ed. 12325, de 23/12/2026, sem edição posterior (recesso forense) e sem edital, retificação ou prorrogação de prestações pecuniárias de Barra do Garças. Nenhuma fonte oficial fixou a data final. Como o 30º dia útil pode cair até 24/12/2026 e o dia 24/12 ainda está em curso, mantida aberta e a confirmar. Reconferido em 24/12/2026 (18h, horário de Cuiabá): o PDF do edital é o mesmo arquivo já lido; a notícia oficial de Barra do Garças e a listagem de notícias do TJMT de novembro são idênticas às da rodada das 15h, e a de dezembro só ganhou uma notícia institucional de 24/12 sobre o acesso aos sistemas durante o recesso forense. O DJE-MT (API de edições e PDFs das edições) respondeu 503 \"Site em manutenção\", então não foi possível conferir edição posterior à 12325, de 23/12/2026. Nenhuma fonte oficial fixou a data final. Como o 30º dia útil pode cair até 24/12/2026 e o dia 24/12 ainda está em curso, mantida aberta e a confirmar. Reconferido em 24/12/2026 (21h, horário de Cuiabá): a notícia oficial de Barra do Garças (26/11/2026) segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; a listagem de notícias do TJMT de dezembro vai até 24/12/2026 e não traz retificação, prorrogação nem notícia sobre Barra do Garças. O PDF do edital e o DJE-MT não puderam ser relidos nesta rodada (falha TLS no curl e DJE-MT com 503). Nenhuma fonte oficial fixou a data final. Como o 30º dia útil pode cair até 24/12/2026 e o dia 24/12 ainda está em curso, mantida aberta e a confirmar. Reconferido em 25/12/2026 (06h, horário de Cuiabá): a notícia oficial segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. O dia 24/12/2026, limite superior da estimativa do NICAP, já terminou, mas o recesso forense pode alterar a contagem dos dias úteis e nenhuma fonte oficial fixou a data final; por isso não foi arquivada. Mantida aberta e a confirmar. Reconferido em 25/12/2026 (09h, horário de Cuiabá): a notícia oficial segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 25/12/2026 (12h, horário de Cuiabá): a notícia oficial segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 25/12/2026 (15h, horário de Cuiabá): a notícia oficial segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 26/12/2026 (06h, horário de Cuiabá): as duas notícias oficiais (10/11 e 26/11/2026) e o PDF do edital seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 26/12/2026 (09h, horário de Cuiabá): as duas notícias oficiais (10/11 e 26/11/2026) e o PDF do edital seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final; as listagens de notícias do TJMT de novembro (191) e dezembro (137) não trazem notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O DJE-MT seguiu indisponível (falha de conexão no curl e 503 no fetch); no DJEN (comunicaapi do CNJ), as comunicações do TJMT de dezembro não trazem edital, retificação ou prorrogação de prestações pecuniárias de Barra do Garças. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 26/12/2026 (12h, horário de Cuiabá): a notícia oficial de 26/11/2026, lida por fetch, segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; a listagem de notícias do TJMT de dezembro (137) não traz notícia posterior a 24/12/2026 nem retificação ou prorrogação de Barra do Garças. O PDF do edital, a API de notícias e o DJE-MT falharam no curl (conexão TLS). No DJEN (comunicaapi do CNJ), as buscas por “Edital nº 01/2026-2028” e por “credenciamento de entidades” não retornaram comunicação, e as comunicações de prestações pecuniárias de 20 a 26/12/2026 não tratam de edital, retificação ou prorrogação de Barra do Garças. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 26/12/2026 (15h, horário de Cuiabá): a notícia oficial de 26/11/2026 segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; a listagem de notícias do TJMT de dezembro vai até 24/12/2026 e não traz retificação, prorrogação nem notícia posterior sobre Barra do Garças. O DJE-MT respondeu 503. No DJEN, as buscas por “Edital nº 01/2026-2028” e por “credenciamento de entidades” entre 18/12 e 26/12/2026 não retornaram comunicação, e as comunicações de prestações pecuniárias desse intervalo não tratam de edital, retificação ou prorrogação de Barra do Garças. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 29/12/2026 (12h, horário de Cuiabá): o PDF do edital e as notícias oficiais de 10/11 e 26/11/2026 seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final. As notícias do TJMT vão até 28/12/2026, sem retificação ou prorrogação de Barra do Garças. O DJE-MT respondeu 503. No DJEN, as buscas por Edital nº 01/2026-2028 e por credenciamento de entidades não retornaram comunicação. Sem data final oficial, e o recesso forense pode alterar a contagem dos dias úteis; mantida aberta e a confirmar. Reconferido em 30/12/2026 (06h, horário de Cuiabá): a notícia oficial de 26/11/2026 segue informando apenas o prazo de 30 dias úteis, sem data-calendário final. As notícias do TJMT vão até 28/12/2026, sem retificação ou prorrogação de Barra do Garças. Mantida aberta e a confirmar. Reconferido em 30/12/2026 (12h, horário de Cuiabá): a notícia oficial de 26/11/2026 e o PDF do edital seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final. As notícias do TJMT vão até 30/12/2026, sem retificação, prorrogação ou encerramento de Barra do Garças. No DJEN, as buscas por Edital nº 01/2026-2028 e por credenciamento de entidades não retornaram comunicação. Sem fonte oficial que confirme o encerramento; mantida aberta e a confirmar. Reconferido em 30/12/2026 (15h, horário de Cuiabá): a notícia oficial de 26/11/2026 segue informando apenas o prazo de 30 dias úteis, sem data-calendário final. Mantida aberta e a confirmar. Reconferido em 30/12/2026 (18h, horário de Cuiabá): as notícias do TJMT vão até 30/12/2026 e não trazem retificação, prorrogação ou encerramento de Barra do Garças. O PDF do edital é digitalizado e não traz data-calendário extraível. Mantida aberta e a confirmar. Reconferido em 31/12/2026 (15h, horário de Cuiabá): a notícia oficial de 26/11/2026 e a de 10/11/2026 seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final. As notícias do TJMT vão até 30/12/2026, sem retificação, prorrogação ou encerramento de Barra do Garças. Mantida aberta e a confirmar. Reconferido em 31/12/2026 (18h, horário de Cuiabá): as notícias oficiais de 10/11/2026 e 26/11/2026 seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final. O PDF oficial continua digitalizado. As notícias do TJMT vão até 30/12/2026, e as comunicações do DJEN de 24 a 31/12/2026 não trazem retificação, prorrogação ou encerramento de Barra do Garças; o DJE-MT respondeu 503. Mantida aberta e a confirmar.",
       "elegibilidade": "Entidades privadas sem fins lucrativos com finalidade social (constituídas há mais de um ano), entidades públicas, inclusive órgãos e entidades da União e do Estado de Mato Grosso, e Conselhos da Comunidade. Áreas: saúde, educação, segurança pública, ressocialização, assistência às vítimas, prevenção da criminalidade, Justiça Restaurativa, pessoas vulneráveis e projetos socioambientais. O cadastro vale por dois anos.",
       "prioridade": "Média",
       "status_verificacao": "a_confirmar",
@@ -5803,7 +5809,7 @@
       ],
       "valor_texto": "Não publicado no programa",
       "prazo": "2026-12-31",
-      "prazo_texto": "31/12/2026 (fim da janela de proponente específico/beneficiário especial no Transferegov; início em 27/11/2026). Horário não informado no programa. Reconferido em 15/12/2026 (21h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; sem mudança. Reconferido em 16/12/2026 (09h, horário de Cuiabá) na API pública do Transferegov: 54 registros DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; sem mudança. Reconferido em 16/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: 54 registros DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; sem mudança. Reconferido em 16/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: 54 registros DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; em MT só há registro de Administração Pública Municipal. Reconferido em 21/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: 54 registros DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; em MT só há registro de Administração Pública Municipal. Sem mudança. Reconferido em 23/12/2026 (09h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; em MT o registro agora é de 'Administração Pública Estadual ou do Distrito Federal' (antes, só Administração Pública Municipal). Reconferido em 24/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, só para proponente específico, janela até 31/12/2026; em MT há registro de 'Administração Pública Estadual ou do Distrito Federal'. Sem mudança. Reconferido em 24/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; em MT há registro de 'Administração Pública Estadual ou do Distrito Federal'. Sem mudança. Reconferido em 24/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, só para proponente específico, janela até 31/12/2026; em MT há registro de 'Administração Pública Estadual ou do Distrito Federal'. Sem mudança. Reconferido em 24/12/2026 (21h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, só para proponente específico, janela até 31/12/2026; em MT há registro de 'Administração Pública Estadual ou do Distrito Federal'. Sem mudança. Reconferido em 25/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, janela até 31/12/2026; em MT há registro de 'Administração Pública Estadual ou do Distrito Federal'. Sem mudança. Reconferido em 25/12/2026 (09h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário especial em 31/12/2026, sem alteração. Reconferido em 25/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, fim da janela de beneficiário especial em 31/12/2026; em MT os registros são de Administração Pública Municipal. Sem mudança de prazo. Reconferido em 25/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, fim da janela de beneficiário especial em 31/12/2026; em MT os registros são de Administração Pública Municipal. Sem mudança de prazo. Reconferido em 26/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, fim da janela de beneficiário especial em 31/12/2026; em MT os registros são de Administração Pública Municipal. Sem mudança de prazo. Reconferido em 26/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, fim da janela de beneficiário específico em 31/12/2026; em MT os registros são de Administração Pública Municipal. Sem mudança de prazo. Reconferido em 29/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, só para proponente específico, fim da janela de beneficiário específico em 31/12/2026; sem prorrogação. A API não informa qual ente foi indicado pelo MinC em MT; segue a confirmar. Reconferido em 30/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário específico em 31/12/2026; sem prorrogação. A API não informa qual ente foi indicado pelo MinC em MT; segue a confirmar. Reconferido em 30/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário específico em 31/12/2026; sem prorrogação. A API não informa qual ente foi indicado pelo MinC em MT; segue a confirmar. Reconferido em 30/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário especial em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário específico em 31/12/2026; sem prorrogação. Reconferido em 31/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário específico em 31/12/2026; sem prorrogação. A API não informa qual ente foi indicado pelo MinC em MT; segue a confirmar. Ainda no dia do prazo.",
+      "prazo_texto": "31/12/2026 (fim da janela de proponente específico/beneficiário especial no Transferegov; início em 27/11/2026). Horário não informado no programa. Reconferido em 15/12/2026 (21h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; sem mudança. Reconferido em 16/12/2026 (09h, horário de Cuiabá) na API pública do Transferegov: 54 registros DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; sem mudança. Reconferido em 16/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: 54 registros DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; sem mudança. Reconferido em 16/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: 54 registros DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; em MT só há registro de Administração Pública Municipal. Reconferido em 21/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: 54 registros DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; em MT só há registro de Administração Pública Municipal. Sem mudança. Reconferido em 23/12/2026 (09h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; em MT o registro agora é de 'Administração Pública Estadual ou do Distrito Federal' (antes, só Administração Pública Municipal). Reconferido em 24/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, só para proponente específico, janela até 31/12/2026; em MT há registro de 'Administração Pública Estadual ou do Distrito Federal'. Sem mudança. Reconferido em 24/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, só para proponente específico, janela de 27/11 a 31/12/2026; em MT há registro de 'Administração Pública Estadual ou do Distrito Federal'. Sem mudança. Reconferido em 24/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, só para proponente específico, janela até 31/12/2026; em MT há registro de 'Administração Pública Estadual ou do Distrito Federal'. Sem mudança. Reconferido em 24/12/2026 (21h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, só para proponente específico, janela até 31/12/2026; em MT há registro de 'Administração Pública Estadual ou do Distrito Federal'. Sem mudança. Reconferido em 25/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, janela até 31/12/2026; em MT há registro de 'Administração Pública Estadual ou do Distrito Federal'. Sem mudança. Reconferido em 25/12/2026 (09h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário especial em 31/12/2026, sem alteração. Reconferido em 25/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, fim da janela de beneficiário especial em 31/12/2026; em MT os registros são de Administração Pública Municipal. Sem mudança de prazo. Reconferido em 25/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, fim da janela de beneficiário especial em 31/12/2026; em MT os registros são de Administração Pública Municipal. Sem mudança de prazo. Reconferido em 26/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, fim da janela de beneficiário especial em 31/12/2026; em MT os registros são de Administração Pública Municipal. Sem mudança de prazo. Reconferido em 26/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: 54 registros, DISPONIBILIZADO, fim da janela de beneficiário específico em 31/12/2026; em MT os registros são de Administração Pública Municipal. Sem mudança de prazo. Reconferido em 29/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, só para proponente específico, fim da janela de beneficiário específico em 31/12/2026; sem prorrogação. A API não informa qual ente foi indicado pelo MinC em MT; segue a confirmar. Reconferido em 30/12/2026 (06h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário específico em 31/12/2026; sem prorrogação. A API não informa qual ente foi indicado pelo MinC em MT; segue a confirmar. Reconferido em 30/12/2026 (12h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário específico em 31/12/2026; sem prorrogação. A API não informa qual ente foi indicado pelo MinC em MT; segue a confirmar. Reconferido em 30/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário especial em 31/12/2026; sem prorrogação. Reconferido em 30/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário específico em 31/12/2026; sem prorrogação. Reconferido em 31/12/2026 (15h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário específico em 31/12/2026; sem prorrogação. A API não informa qual ente foi indicado pelo MinC em MT; segue a confirmar. Ainda no dia do prazo. Reconferido em 31/12/2026 (18h, horário de Cuiabá) na API pública do Transferegov: DISPONIBILIZADO, fim da janela de beneficiário específico em 31/12/2026; sem prorrogação e sem horário limite informado. Mantida aberta no dia do prazo.",
       "elegibilidade": "Programa DISPONIBILIZADO em 27/11/2026, modalidade contrato de repasse; os projetos são executados unicamente por entes públicos (Portaria Conjunta MGI/MF/CGU nº 28/2024). A qualificação é 'Proposta de Proponente Específico do Concedente': só entra o ente indicado pelo MinC. Na API pública do Transferegov (23/12/2026, 09h), em MT o programa aparece com natureza jurídica 'Administração Pública Estadual ou do Distrito Federal' (nas consultas de 16/12 e 21/12/2026, em MT só havia registro de Administração Pública Municipal). A API não informa qual ente foi indicado; a participação da UNEMAT, administração pública estadual, depende de indicação do MinC: a confirmar com o MinC.",
       "prioridade": "Baixa",
       "status_verificacao": "a_confirmar",
