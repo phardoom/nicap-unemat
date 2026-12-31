@@ -421,7 +421,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eurohpc-eulac4uc-2027-casos-de-uso-conjuntos@nicap.unemat.br
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Prazo: EuroHPC JU — EU-LAC Supercomputing Network for AI: chamada
@@ -443,7 +443,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eurohpc-eulac4uc-2027-casos-de-uso-conjuntos-etapa-1@nicap.unemat.br
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Prazo: EuroHPC JU — EU-LAC Supercomputing Network for AI: chamada
@@ -465,7 +465,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eurohpc-eulac4uc-2027-casos-de-uso-conjuntos-etapa-2@nicap.unemat.br
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Prazo: EuroHPC JU — EU-LAC Supercomputing Network for AI: chamada
@@ -488,7 +488,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-35-2026-desinformacao-digital@nicap.unemat.br
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
@@ -509,7 +509,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-35-2026-desinformacao-digital-etapa-1@nicap.unemat.br
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
@@ -531,7 +531,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-35-2026-desinformacao-digital-etapa-2@nicap.unemat.br
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
@@ -553,7 +553,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-35-2026-desinformacao-digital-etapa-3@nicap.unemat.br
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
@@ -576,7 +576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-35-2026-desinformacao-digital-etapa-6@nicap.unemat.br
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
@@ -598,7 +598,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-35-2026-desinformacao-digital-etapa-7@nicap.unemat.br
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
@@ -621,7 +621,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cnpq-35-2026-desinformacao-digital-etapa-8@nicap.unemat.br
-DTSTAMP:20261223T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
 SUMMARY:Prazo: CNPq Chamada 35/2026 — Desinformação digital\, regulaç
@@ -1648,6 +1648,44 @@ ACTION:DISPLAY
 DESCRIPTION:Lembrete: Prazo: Petrobras — Conexões para Inovação: Inspe
  ção de umbilicais de serviço (downline) para intervenções em poços s
  ubma... — Data limite de recebimento da proposta (pré-propostas)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulbright-ames-minerais-criticos-2027@nicap.unemat.br
+DTSTAMP:20261231T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Prazo: Fulbright — Pesquisa em Minerais Críticos no Ames Nationa
+ l Laboratory (ciclo 2027-2028)
+DESCRIPTION:Órgão: Comissão Fulbright Brasil\nValor: US$ 4.000 por mês\
+ , por 3 a 9 meses\, mais US$ 2.000 de auxílio-instalação\, passagem aé
+ rea internacional\, seguro e taxas do visto\nEdital: https://fulbright.org
+ .br/wp-content/uploads/2026/11/Ames-Call.pdf
+URL:https://fulbright.org.br/wp-content/uploads/2026/11/Ames-Call.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Fulbright — Pesquisa em Minerais Críticos n
+ o Ames National Laboratory (ciclo 2027-2028)
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fulbright-ames-minerais-criticos-2027-etapa-1@nicap.unemat.br
+DTSTAMP:20261231T120000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Prazo: Fulbright — Pesquisa em Minerais Críticos no Ames Nationa
+ l Laboratory (ciclo 2027-2028) — Prazo de submissão
+DESCRIPTION:Órgão: Comissão Fulbright Brasil\nValor: US$ 4.000 por mês\
+ , por 3 a 9 meses\, mais US$ 2.000 de auxílio-instalação\, passagem aé
+ rea internacional\, seguro e taxas do visto\nEdital: https://fulbright.org
+ .br/wp-content/uploads/2026/11/Ames-Call.pdf\nEtapa: Prazo de submissão
+URL:https://fulbright.org.br/wp-content/uploads/2026/11/Ames-Call.pdf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lembrete: Prazo: Fulbright — Pesquisa em Minerais Críticos n
+ o Ames National Laboratory (ciclo 2027-2028) — Prazo de submissão
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
