@@ -6,48 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:NICAP UNEMAT — Saúde
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
-UID:transferegov-56585-ms-telessaude@nicap.unemat.br
-DTSTAMP:20261230T120000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Prazo: Emenda parlamentar — MS: Saúde digital\, telessaúde e in
- ovação no SUS (Transferegov 56585)
-DESCRIPTION:Órgão: Ministério da Saúde via Transferegov\nValor: não in
- formado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br/
- discricionarias/todos-programas?id_programa=56585
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=56585
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MS: Saúde digital\, te
- lessaúde e inovação no SUS (Transferegov 56585)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:transferegov-56585-ms-telessaude-etapa-1@nicap.unemat.br
-DTSTAMP:20261230T120000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:Prazo: Emenda parlamentar — MS: Saúde digital\, telessaúde e in
- ovação no SUS (Transferegov 56585) — Janela para propostas com emenda
-DESCRIPTION:Órgão: Ministério da Saúde via Transferegov\nValor: não in
- formado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br/
- discricionarias/todos-programas?id_programa=56585\nEtapa: Janela para prop
- ostas com emenda
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=56585
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MS: Saúde digital\, te
- lessaúde e inovação no SUS (Transferegov 56585) — Janela para propost
- as com emenda
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:transferegov-56580-ms-pdi-saude-emenda@nicap.unemat.br
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
@@ -67,7 +27,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56580-ms-pdi-saude-emenda-etapa-1@nicap.unemat.br
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20260519
 DTEND;VALUE=DATE:20260520
 SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
@@ -89,7 +49,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:transferegov-56580-ms-pdi-saude-emenda-etapa-2@nicap.unemat.br
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
@@ -211,7 +171,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026@nicap.unemat.br
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -234,7 +194,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-1@nicap.unema
  t.br
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
@@ -258,7 +218,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026-etapa-2@nicap.unema
  t.br
-DTSTAMP:20261230T120000Z
+DTSTAMP:20261231T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Prazo: TJMT\, Comarca de Barra do Garças: credenciamento de entida
