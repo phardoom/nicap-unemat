@@ -225,111 +225,6 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:transferegov-56580-ms-pdi-saude-emenda@nicap.unemat.br
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
- ação e avaliação de tecnologias em saúde (Transferegov 56580)
-DESCRIPTION:Órgão: Ministério da Saúde via Transferegov\nValor: não in
- formado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br/
- discricionarias/todos-programas?id_programa=56580
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=56580
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MS: Pesquisa\, desenvol
- vimento\, inovação e avaliação de tecnologias em saúde (Transferegov 
- 56580)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:transferegov-56580-ms-pdi-saude-emenda-etapa-1@nicap.unemat.br
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20260519
-DTEND;VALUE=DATE:20260520
-SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
- ação e avaliação de tecnologias em saúde (Transferegov 56580) — In
- ício da janela para propostas com emenda
-DESCRIPTION:Órgão: Ministério da Saúde via Transferegov\nValor: não in
- formado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br/
- discricionarias/todos-programas?id_programa=56580\nEtapa: Início da janel
- a para propostas com emenda
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=56580
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MS: Pesquisa\, desenvol
- vimento\, inovação e avaliação de tecnologias em saúde (Transferegov 
- 56580) — Início da janela para propostas com emenda
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:transferegov-56580-ms-pdi-saude-emenda-etapa-2@nicap.unemat.br
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo: Emenda parlamentar — MS: Pesquisa\, desenvolvimento\, inov
- ação e avaliação de tecnologias em saúde (Transferegov 56580) — Fim
-  da janela para propostas com emenda
-DESCRIPTION:Órgão: Ministério da Saúde via Transferegov\nValor: não in
- formado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br/
- discricionarias/todos-programas?id_programa=56580\nEtapa: Fim da janela pa
- ra propostas com emenda
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=56580
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MS: Pesquisa\, desenvol
- vimento\, inovação e avaliação de tecnologias em saúde (Transferegov 
- 56580) — Fim da janela para propostas com emenda
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:transferegov-55942-mec-fnde-ies-nao-federais@nicap.unemat.br
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
- no superior não federais (Transferegov 55942)
-DESCRIPTION:Órgão: MEC / FNDE via Transferegov\nValor: não informado no 
- edital\nEdital: https://api-publica.transferegov.gestao.gov.br/discriciona
- rias/todos-programas?id_programa=55942
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=55942
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MEC/FNDE: Apoio às ent
- idades de ensino superior não federais (Transferegov 55942)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:transferegov-55942-mec-fnde-ies-nao-federais-etapa-1@nicap.unemat.br
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
- no superior não federais (Transferegov 55942) — Janela para propostas c
- om emenda
-DESCRIPTION:Órgão: MEC / FNDE via Transferegov\nValor: não informado no 
- edital\nEdital: https://api-publica.transferegov.gestao.gov.br/discriciona
- rias/todos-programas?id_programa=55942\nEtapa: Janela para propostas com e
- menda
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=55942
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MEC/FNDE: Apoio às ent
- idades de ensino superior não federais (Transferegov 55942) — Janela pa
- ra propostas com emenda
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:cnpq-33-2026-bolsas-produtividade@nicap.unemat.br
 DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270107
@@ -987,7 +882,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1007,7 +902,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-1@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1032,7 +927,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-2@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1055,7 +950,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-3@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1078,7 +973,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-4@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1250,71 +1145,6 @@ DESCRIPTION:Lembrete: Prazo: CAPES/AUGM — Edital 17/2026\, Chamada públi
  ca 02 (2027/2028): projetos conjuntos de pesquisa com universidades do Gru
  po Montevidéu — Análise das propostas e divulgação do resultado (at
  é)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:transferegov-56925-minc-territorios-cultura-2026@nicap.unemat.br
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
- ontrato de repasse a entes públicos estaduais)
-DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
- nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
- /discricionarias/todos-programas?id_programa=56925
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=56925
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
- ultura 2026 (contrato de repasse a entes públicos estaduais)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:transferegov-56925-minc-territorios-cultura-2026-etapa-1@nicap.unemat.b
- r
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
- ontrato de repasse a entes públicos estaduais) — Início da janela de p
- roponente específico
-DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
- nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
- /discricionarias/todos-programas?id_programa=56925\nEtapa: Início da jane
- la de proponente específico
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=56925
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
- ultura 2026 (contrato de repasse a entes públicos estaduais) — Início 
- da janela de proponente específico
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:transferegov-56925-minc-territorios-cultura-2026-etapa-2@nicap.unemat.b
- r
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo: Transferegov 56925 — MinC: Territórios da Cultura 2026 (c
- ontrato de repasse a entes públicos estaduais) — Fim da janela de propo
- nente específico
-DESCRIPTION:Órgão: Ministério da Cultura via Transferegov\nValor: não i
- nformado no edital\nEdital: https://api-publica.transferegov.gestao.gov.br
- /discricionarias/todos-programas?id_programa=56925\nEtapa: Fim da janela d
- e proponente específico
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=56925
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Transferegov 56925 — MinC: Territórios da C
- ultura 2026 (contrato de repasse a entes públicos estaduais) — Fim da j
- anela de proponente específico
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
@@ -1682,7 +1512,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1702,7 +1532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-1@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1725,7 +1555,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-2@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1747,7 +1577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-3@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1770,7 +1600,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-4@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1793,7 +1623,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-6@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20280223
 DTEND;VALUE=DATE:20280224
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1816,7 +1646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-7@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20290221
 DTEND;VALUE=DATE:20290222
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1839,7 +1669,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1861,7 +1691,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-1@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1884,7 +1714,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-2@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1909,7 +1739,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-3@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1933,7 +1763,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-4@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1956,7 +1786,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-5@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1979,7 +1809,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-6@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2002,7 +1832,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-7@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2025,7 +1855,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-8@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2048,7 +1878,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2069,7 +1899,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-1@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2092,7 +1922,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-2@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2116,7 +1946,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-3@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2140,7 +1970,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-4@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2163,7 +1993,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-5@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2186,7 +2016,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-6@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2209,7 +2039,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-7@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2232,7 +2062,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-8@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n

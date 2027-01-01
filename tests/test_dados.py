@@ -43,7 +43,7 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("cnpq-22-2026-sinapir", ids)
         self.assertIn("erasmus-plus-2027-jean-monnet-ensino-superior", ids)
         self.assertIn("capes-24-2026-pci-minter-dinter", ids)
-        self.assertIn("transferegov-56580-ms-pdi-saude-emenda", ids)
+        self.assertNotIn("transferegov-56580-ms-pdi-saude-emenda", ids)
         self.assertIn("tjmt-barra-do-garcas-prestacoes-pecuniarias-01-2026", ids)
         self.assertIn("lncc-sinapad-chamada-uso-2026", ids)
         self.assertIn("aws-cloud-credit-research", ids)
@@ -57,7 +57,8 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("serrapilheira-chamada-10-2026-ciencia", ids)
         self.assertNotIn("mma-salas-verdes-chamada-01-2026", ids)
         self.assertIn("capes-augm-edital-17-2026-chamada-02", ids)
-        self.assertIn("transferegov-56925-minc-territorios-cultura-2026", ids)
+        self.assertNotIn("transferegov-56925-minc-territorios-cultura-2026", ids)
+        self.assertNotIn("transferegov-55942-mec-fnde-ies-nao-federais", ids)
         self.assertIn("leakey-foundation-research-grants-2027-spring", ids)
         self.assertIn("eurohpc-eulac4uc-2027-casos-de-uso-conjuntos", ids)
         self.assertIn("cnpq-35-2026-desinformacao-digital", ids)
@@ -110,6 +111,9 @@ class TestDadosRadar(unittest.TestCase):
         self.assertIn("capes-32-2026-novacao", descartadas)
         self.assertNotIn("capes-32-2026-novacao", ids)
         self.assertIn("mma-salas-verdes-chamada-01-2026", descartadas)
+        self.assertIn("transferegov-56580-ms-pdi-saude-emenda", descartadas)
+        self.assertIn("transferegov-56925-minc-territorios-cultura-2026", descartadas)
+        self.assertIn("transferegov-55942-mec-fnde-ies-nao-federais", descartadas)
 
     def test_portais_tematicos_por_bloco(self):
         blocos = {b["bloco"] for b in self.dados["metadados"]["blocos_tematicos"]}

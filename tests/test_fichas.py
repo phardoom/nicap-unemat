@@ -126,13 +126,7 @@ class TestFichasAbertas(unittest.TestCase):
         cbhe = por_id["erasmus-plus-2027-cbhe"]
         self.assertEqual(cbhe["status_verificacao"], "verificado")
         self.assertEqual(cbhe["prazo"], "2027-02-09T17:00:00+01:00")
-        pdi = por_id["transferegov-56580-ms-pdi-saude-emenda"]
-        self.assertEqual(pdi["prazo"], "2026-12-31")
-        self.assertEqual(pdi["status_verificacao"], "a_confirmar")
-        self.assertEqual(pdi["grupos_fonte"], ["Recursos parlamentares", "Governo Federal"])
-        self.assertEqual(pdi["orgao_vinculado"][0]["nome"], "Ministério da Saúde")
-        self.assertEqual(pdi["valor_por_proposta"]["texto"], NI)
-        self.assertEqual(pdi["contrapartida"]["status"], "não informado")
+        self.assertNotIn("transferegov-56580-ms-pdi-saude-emenda", por_id)
         pci = por_id["capes-24-2026-pci-minter-dinter"]
         self.assertEqual(pci["prazo"], "2027-01-18T18:00:00-03:00")
         self.assertTrue(pci["prorrogado"])
@@ -153,12 +147,7 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertEqual(augm["prazo"], "2027-07-01T17:00:00-03:00")
         self.assertEqual(augm["status_verificacao"], "verificado")
         self.assertFalse(augm["prorrogado"])
-        minc = por_id["transferegov-56925-minc-territorios-cultura-2026"]
-        self.assertEqual(minc["prazo"], "2026-12-31")
-        self.assertEqual(minc["status_verificacao"], "a_confirmar")
-        self.assertFalse(minc["prorrogado"])
-        self.assertIn("Administração Pública Municipal", minc["elegibilidade"])
-        self.assertIn("indicação pelo minc", minc["resumo"].lower())
+        self.assertNotIn("transferegov-56925-minc-territorios-cultura-2026", por_id)
         leakey = por_id["leakey-foundation-research-grants-2027-spring"]
         self.assertEqual(leakey["prazo"], "2027-01-10")
         self.assertEqual(leakey["status_verificacao"], "verificado")
@@ -373,6 +362,15 @@ class TestFichasAbertas(unittest.TestCase):
         self.assertTrue(mma["prorrogado"])
         self.assertEqual(mma["motivo_descarte"], "prazo encerrado em 23/12/2026")
         self.assertNotIn("mma-salas-verdes-chamada-01-2026", por_id)
+        for enc_id in (
+            "transferegov-55942-mec-fnde-ies-nao-federais",
+            "transferegov-56580-ms-pdi-saude-emenda",
+            "transferegov-56925-minc-territorios-cultura-2026",
+        ):
+            enc = next(o for o in self.dados["descartadas"] if o["id"] == enc_id)
+            self.assertEqual(enc["prazo"], "2026-12-31")
+            self.assertEqual(enc["motivo_descarte"], "prazo encerrado em 31/12/2026")
+            self.assertNotIn(enc_id, por_id)
 
     def test_descartadas_sem_exigir_ficha(self):
         for op in self.dados["descartadas"]:

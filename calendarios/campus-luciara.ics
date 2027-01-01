@@ -225,47 +225,6 @@ TRIGGER:-P7D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:transferegov-55942-mec-fnde-ies-nao-federais@nicap.unemat.br
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
- no superior não federais (Transferegov 55942)
-DESCRIPTION:Órgão: MEC / FNDE via Transferegov\nValor: não informado no 
- edital\nEdital: https://api-publica.transferegov.gestao.gov.br/discriciona
- rias/todos-programas?id_programa=55942
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=55942
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MEC/FNDE: Apoio às ent
- idades de ensino superior não federais (Transferegov 55942)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:transferegov-55942-mec-fnde-ies-nao-federais-etapa-1@nicap.unemat.br
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
- no superior não federais (Transferegov 55942) — Janela para propostas c
- om emenda
-DESCRIPTION:Órgão: MEC / FNDE via Transferegov\nValor: não informado no 
- edital\nEdital: https://api-publica.transferegov.gestao.gov.br/discriciona
- rias/todos-programas?id_programa=55942\nEtapa: Janela para propostas com e
- menda
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=55942
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MEC/FNDE: Apoio às ent
- idades de ensino superior não federais (Transferegov 55942) — Janela pa
- ra propostas com emenda
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:cnpq-33-2026-bolsas-produtividade@nicap.unemat.br
 DTSTAMP:20261227T120000Z
 DTSTART;VALUE=DATE:20270107
@@ -913,7 +872,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-small-grants-call8@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
@@ -931,7 +890,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-small-grants-call8-etapa-1@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
@@ -949,7 +908,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-small-grants-call8-etapa-2@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
@@ -967,7 +926,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iki-small-grants-call8-etapa-3@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 SUMMARY:Prazo: IKI Small Grants — 8ª chamada internacional (soluções b
@@ -1061,7 +1020,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1081,7 +1040,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-1@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1106,7 +1065,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-2@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1129,7 +1088,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-3@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270126
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1152,7 +1111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-24-2026-pci-minter-dinter-etapa-4@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270504
 SUMMARY:Prazo: CAPES Edital 24/2026 — Projetos de Cooperação entre Inst
@@ -1469,7 +1428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1489,7 +1448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-1@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1512,7 +1471,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-2@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1534,7 +1493,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-3@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1557,7 +1516,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-4@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1580,7 +1539,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-6@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20280223
 DTEND;VALUE=DATE:20280224
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1603,7 +1562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:capes-29-2026-catedra-chico-mendes-etapa-7@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20290221
 DTEND;VALUE=DATE:20290222
 SUMMARY:Prazo: CAPES — Programa Cátedra Chico Mendes (Universidade de Bi
@@ -1626,7 +1585,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1648,7 +1607,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-1@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1671,7 +1630,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-2@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1696,7 +1655,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-3@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1720,7 +1679,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-4@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270320
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1743,7 +1702,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-5@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1766,7 +1725,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-6@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1789,7 +1748,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-7@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270806
 DTEND;VALUE=DATE:20270807
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1812,7 +1771,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-02-2026-ia-produtividade-industrial-etapa-8@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270827
 DTEND;VALUE=DATE:20270828
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1835,7 +1794,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1856,7 +1815,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-1@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1879,7 +1838,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-2@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1903,7 +1862,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-3@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1927,7 +1886,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-4@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1950,7 +1909,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-5@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1973,7 +1932,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-6@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270527
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -1996,7 +1955,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-7@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
@@ -2019,7 +1978,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:embrapii-cc-01-2026-minerais-criticos-etapa-8@nicap.unemat.br
-DTSTAMP:20261224T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
 SUMMARY:Prazo: Embrapii/MCTI — Chamada Pública Centro de Competência n
