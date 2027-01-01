@@ -6,47 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:NICAP UNEMAT — Ensino de graduação
 X-WR-TIMEZONE:America/Cuiaba
 BEGIN:VEVENT
-UID:transferegov-55942-mec-fnde-ies-nao-federais@nicap.unemat.br
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
- no superior não federais (Transferegov 55942)
-DESCRIPTION:Órgão: MEC / FNDE via Transferegov\nValor: não informado no 
- edital\nEdital: https://api-publica.transferegov.gestao.gov.br/discriciona
- rias/todos-programas?id_programa=55942
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=55942
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MEC/FNDE: Apoio às ent
- idades de ensino superior não federais (Transferegov 55942)
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:transferegov-55942-mec-fnde-ies-nao-federais-etapa-1@nicap.unemat.br
-DTSTAMP:20261231T120000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Prazo: Emenda parlamentar — MEC/FNDE: Apoio às entidades de ensi
- no superior não federais (Transferegov 55942) — Janela para propostas c
- om emenda
-DESCRIPTION:Órgão: MEC / FNDE via Transferegov\nValor: não informado no 
- edital\nEdital: https://api-publica.transferegov.gestao.gov.br/discriciona
- rias/todos-programas?id_programa=55942\nEtapa: Janela para propostas com e
- menda
-URL:https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-pr
- ogramas?id_programa=55942
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Lembrete: Prazo: Emenda parlamentar — MEC/FNDE: Apoio às ent
- idades de ensino superior não federais (Transferegov 55942) — Janela pa
- ra propostas com emenda
-TRIGGER:-P7D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:erasmus-plus-2027-jean-monnet-ensino-superior@nicap.unemat.br
 DTSTAMP:20261230T120000Z
 DTSTART;VALUE=DATE:20270203
