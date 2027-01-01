@@ -179,7 +179,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026@nicap.unemat.br
-DTSTAMP:20261231T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -202,7 +202,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-1@nicap.unemat.
  br
-DTSTAMP:20261231T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
@@ -228,7 +228,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tjmt-rosario-oeste-prestacoes-pecuniarias-08-2026-etapa-2@nicap.unemat.
  br
-DTSTAMP:20261231T120000Z
+DTSTAMP:20270101T120000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Prazo: TJMT\, Comarca de Rosário Oeste: credenciamento de entidade
