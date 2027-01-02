@@ -379,7 +379,7 @@
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/transferegov/pt-br",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): portal institucional carregou, com o mesmo conteúdo da leitura de 31/12 (18h).",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): portal institucional carregou. A API pública trouxe 1133 registros de programas de 2026 disponibilizados para MT (610 ids distintos). Nenhum tem fim de recebimento de proposta, de emenda ou de beneficiário específico a partir de 01/01/2027; o fim mais tardio é 31/12/2026. Não há programa de 2027 disponibilizado para MT.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -444,7 +444,7 @@
         "prioridade": "Muito alta",
         "url": "https://sigfap.fapemat.mt.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): a página inicial do SIGFAPEMAT só mostra login; sem lista pública de editais.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a página inicial do SIGFAPEMAT só mostra login; sem lista pública de editais.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
@@ -495,13 +495,13 @@
         "prioridade": "Alta",
         "url": "https://www.bndes.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): a home segue destacando a Chamada Rio Doce Participativo, voltada às comunidades atingidas da Bacia do Rio Doce, e uma chamada para instituição financeira. Nenhuma chamada nova elegível.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a home segue destacando a Chamada Rio Doce Participativo, voltada às comunidades atingidas da Bacia do Rio Doce, e uma chamada para instituição financeira. Nenhuma chamada nova elegível.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Diário Oficial da União",
@@ -573,13 +573,13 @@
         "prioridade": "Alta",
         "url": "https://petrobras.com.br/sustentabilidade/selecoes-publicas",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): a página informa que não há seleções em aberto. Há retificação do resultado da Seleção Pública OGR 2026, já encerrada.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a página informa que não há seleções em aberto. Há retificação do resultado da Seleção Pública OGR 2026, já encerrada.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Petrobras Patrocínios / Cultural",
@@ -650,13 +650,13 @@
         "prioridade": "Média",
         "url": "https://rnp.br/chamadas/chamadas-publicas/",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): a lista continua exibindo as mesmas chamadas de 2024 a 2026, como LibrasNET e Hackers do Bem, sem chamada nova elegível.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a lista continua exibindo as mesmas chamadas de 2024 a 2026, como LibrasNET e Hackers do Bem, sem chamada nova elegível.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "SENAI – Plataforma de Inovação",
@@ -752,13 +752,13 @@
         "prioridade": "Alta",
         "url": "https://fundoecos.org.br/editais/",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): seguem abertos até 29/01/2027, às 18h, o 53º (TIs Xerente e Funil, TO) e o 54º (TI Urubu Branco, MT, já no radar). Nenhum edital novo.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): seguem abertos até 29/01/2027, às 18h, o 53º (TIs Xerente e Funil, TO) e o 54º (TI Urubu Branco, MT, já no radar). Nenhum edital novo.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": true,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Fundação Grupo Boticário",
@@ -830,13 +830,13 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mma/pt-br/composicao/secex/dfre/fundo-nacional-do-meio-ambiente/editais-e-termos-de-referencia-1",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): permanece o resultado definitivo do Edital FNMA nº 1/2026, ArborizaCidades. Nenhuma chamada nova para a UNEMAT.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): permanece o resultado definitivo do Edital FNMA nº 1/2026, ArborizaCidades. Nenhuma chamada nova para a UNEMAT.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Instituto Serrapilheira",
@@ -907,13 +907,13 @@
         "prioridade": "Alta",
         "url": "https://climaesociedade.org/editais/",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): a página informa que não há nenhum edital com inscrições abertas.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a página informa que não há nenhum edital com inscrições abertas.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Agência Nacional de Águas – ANA",
@@ -1049,13 +1049,13 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/agricultura/pt-br/acesso-a-informacao/participacao-social/editais",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): a lista de 2026 mostra a chamada pública SDA nº 23/2026, já avaliada como sem repasse financeiro, e editais de credenciamento de laboratórios. Nenhuma chamada de fomento nova elegível.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a pasta de 2026 dos editais de seleção mostra editais SDA já conhecidos, inclusive a chamada nº 23/2026 e credenciamentos de laboratórios. A pasta de chamamento de 2026 respondeu 503 (manutenção). Nenhuma chamada de fomento nova elegível.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Ministério do Desenvolvimento Agrário – MDA",
@@ -1126,13 +1126,13 @@
         "prioridade": "Alta",
         "url": "https://www.itausocial.org.br/editais/",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): os editais mais recentes exibidos estão encerrados ou finalizados, ou já divulgaram resultado. Nenhuma chamada aberta nova.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): os editais mais recentes exibidos estão encerrados ou finalizados, ou já divulgaram resultado. O FIA 2026 segue com inscrições suspensas. Nenhuma chamada aberta nova.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Fundação Banco do Brasil",
@@ -1216,13 +1216,13 @@
         "prioridade": "Baixa",
         "url": "https://www.institutoclaro.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): a home traz notícias e projetos educativos, como a última aula do Mulher + Tech e o Campus Mobile; sem chamada aberta de fomento.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a home traz notícias e projetos educativos; sem chamada aberta de fomento.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Fundação Maria Cecilia Souto Vidigal",
@@ -1293,13 +1293,13 @@
         "prioridade": "Baixa",
         "url": "https://institutocea.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): a home traz projetos e conteúdos institucionais; sem chamada aberta aderente.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a home traz projetos e conteúdos institucionais; sem chamada aberta aderente.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Instituto Votorantim",
@@ -1370,7 +1370,7 @@
         "prioridade": "Média",
         "url": "https://www.setasc.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): editais de chamamento para entidades sociais sem fins lucrativos e convocações de conselhos; sem chamada nova aderente à UNEMAT.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): editais de chamamento para entidades sociais sem fins lucrativos e convocações de conselhos; sem chamada nova aderente à UNEMAT.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
@@ -1408,7 +1408,7 @@
         "prioridade": "Alta",
         "url": "https://saude.mt.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página inicial da Secretaria de Saúde; sem edital de fomento novo identificado.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): página inicial da Secretaria de Saúde, com notícias até 30/12/2026; sem edital de fomento novo identificado.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
@@ -1485,13 +1485,13 @@
         "prioridade": "Baixa",
         "url": "https://gcgh.grandchallenges.org/grant-opportunities",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): lido em inglês, a página informa que não há grant opportunities abertas.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): lido em inglês, a página informa que não há grant opportunities abertas.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "NIH Grants",
@@ -1575,13 +1575,13 @@
         "prioridade": "Alta",
         "url": "https://www.international-climate-initiative.com/en/find-funding",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): lido em inglês, seguem abertas Small Grants (08/01/2027), Medium Grants (12/01/2027) e Large Grants (09/02/2027), todas já no radar.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): lido em inglês, seguem abertas Small Grants (08/01/2027), Medium Grants (12/01/2027) e Large Grants (09/02/2027), todas já no radar.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/de",
         "bloco": "t12u",
         "chamada_aberta_aderente": true,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "IKI Small Grants",
@@ -1652,13 +1652,13 @@
         "prioridade": "Baixa",
         "url": "https://www.iadb.org/en",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): a única chamada aberta na listagem é 'The Economic Foundations of Tourism Development'. O documento voltou a responder 403; a elegibilidade não foi confirmada e a chamada não foi incluída.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a página de calls mostra a chamada aberta 'The Economic Foundations of Tourism Development', com prazo em 01/02/2027. O documento da chamada respondeu 403; elegibilidade e valor não confirmados, e a chamada não foi incluída.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es/en",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "BID Lab",
@@ -1703,13 +1703,13 @@
         "prioridade": "Média",
         "url": "https://www.undp.org/pt/brazil",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): o curl recebeu 403; a home foi lida por outra ferramenta e traz só notícias institucionais, sem chamada de fomento.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): o curl recebeu 403; a home foi lida por outra ferramenta e traz só notícias institucionais, sem chamada de fomento.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "pt/en",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "GEF / GEF Small Grants Programme",
@@ -1742,13 +1742,13 @@
         "prioridade": "Média",
         "url": "https://apply.ruffordsmallgrants.org/",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): lido em inglês, fluxo contínuo para conservação, sem prazo; já está no radar.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): lido em inglês, fluxo contínuo para conservação, sem prazo; já está no radar.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
         "chamada_aberta_aderente": true,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "CEPF",
@@ -1819,20 +1819,20 @@
         "prioridade": "Média",
         "url": "https://www.nationalgeographic.org/explore/grants-investments",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): lido em inglês, a página informa que atualmente não há oportunidades abertas.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): lido em inglês, a página informa que atualmente não há oportunidades abertas.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Prosas — Central de Editais",
         "prioridade": "Muito alta",
         "url": "https://produtos.prosas.com.br/editais",
         "acesso": "parcial",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): a central carregou a apresentação, mas o feed de editais não veio no HTML. Sem chamada nova confirmada por esse portal.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a central carregou a apresentação, mas o feed de editais não veio no HTML. Sem chamada nova confirmada por esse portal.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
@@ -1897,7 +1897,7 @@
         "prioridade": "Muito alta",
         "url": "https://euraxess.ec.europa.eu/worldwide/lac",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): lido em inglês: mudou apenas um destaque rotativo de notícias. Sem chamada nova aderente confirmada na página.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): lido em inglês: destaca o cofinanciamento de FAPs brasileiras para MSCA Staff Exchanges 2027, já no radar, e uma chamada de cotutela de tese com instituição suíça. Sem chamada institucional nova aderente confirmada.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "en",
         "bloco": "t37u",
@@ -2013,13 +2013,13 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/consumidor/direitos-difusos/selecao-em-andamento",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): a página de seleções em andamento continua informando apenas 'Não há'.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a página de seleções em andamento continua informando apenas 'Não há'.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "CNJ",
@@ -2090,13 +2090,13 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/editais-e-selecoes",
         "acesso": "parcial",
-        "observacao": "Em 31/12 (21h): a lista visível não carregou, mas os dados embutidos e a página de abertos mostram os itens já conhecidos. Nenhuma chamada de fomento nova e elegível para a UNEMAT.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a lista visível não carregou, mas os dados embutidos mostram os itens já conhecidos, inclusive editais de contratação de perfis e chamamentos anteriores. Nenhuma chamada de fomento nova e elegível para a UNEMAT.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "IBRAM — editais de chamamento público",
@@ -2231,13 +2231,13 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/mcom/pt-br",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): mudaram alguns destaques de notícias, sobre profissionais de telecomunicações, TV 3.0 e economia digital. Sem chamada de fomento para universidade.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a home não traz chamada de fomento para universidade.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Ministério da Igualdade Racial — editais",
@@ -2308,13 +2308,13 @@
         "prioridade": "Média",
         "url": "https://portaldatransparencia.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): portal de consulta de dados públicos, sem chamadas.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): portal de consulta de dados públicos, sem chamadas.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "Siga Brasil — Senado (inteligência orçamentária)",
@@ -2423,13 +2423,13 @@
         "prioridade": "Média",
         "url": "https://www.bresil.campusfrance.org/",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): conteúdo sobre estudos individuais na França, como o prazo individual do DAP; nenhuma chamada institucional nova.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): conteúdo sobre estudos individuais na França, como o prazo individual do DAP prorrogado até 15 de janeiro; nenhuma chamada institucional nova.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "AUF — Agence universitaire de la Francophonie",
@@ -2513,13 +2513,13 @@
         "prioridade": "Baixa",
         "url": "https://www.international.gc.ca/world-monde/funding-financement/index.aspx?lang=eng",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): lido em inglês; a lista mostra propostas contínuas para ONGs ou setor privado e mecanismos genéricos, sem chamada para universidade pública brasileira.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): lido em inglês; a página apresenta mecanismos genéricos de financiamento internacional, sem chamada aberta para universidade pública brasileira.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "AWS Cloud Credit for Research",
@@ -2577,13 +2577,13 @@
         "prioridade": "Média",
         "url": "https://cgi.br/editais/",
         "acesso": "carregou",
-        "observacao": "Em 31/12 (21h): só listagens antigas, sem chamada aberta nova.",
+        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): só listagens antigas, sem chamada aberta nova.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2026-12-31"
+        "verificado_em": "2027-01-01"
       },
       {
         "nome": "NIC.br",
@@ -2705,7 +2705,8 @@
       "Rodada das 09h de 01/01/2027 (lote 2): o DJE-MT respondeu 503. Energisa respondeu 403; FAS e FunBEA responderam 429; OCB-MT falhou na conexão; EUR-Lex devolveu HTTP 202 vazio; NIH respondeu 403. Essas páginas foram lidas por outra ferramenta quando possível, exceto NIH e PNCP, que não trouxeram lista. TJMT Barra do Garças mantida aberta e a confirmar, sem data final oficial.",
       "Rodada das 12h de 01/01/2027 (lote 3): a Plataforma de Inovação do SENAI não respondeu e a leitura alternativa retornou erro 500. British Council e UNESCO falharam no curl e foram lidos por outra ferramenta. REM MT falhou no curl e foi lido por outra ferramenta. CNPEM não foi baixado pelo curl e foi lido por outra ferramenta. O DJE-MT respondeu 503. DAAD segue no aviso do ciberataque de 17/12/2026. TJMT Barra do Garças mantida aberta e a confirmar, sem data final oficial.",
       "Rodada das 15h de 01/01/2027 (lote 4): SEDUC (editais) não abriu (falha de conexão e HTTP 504). SEMA-MT (editais) falhou no curl e a leitura alternativa não trouxe lista. IICA respondeu 403 no acesso direto. Fundação Telefônica Vivo respondeu 403 no acesso direto. Instituto Unibanco e UNGM sem lista no HTML. FAPEMAT editais sem a lista no HTML. TJMT Rosário Oeste: PDF do DJE-MT respondeu 503. DAAD segue na página provisória do ataque cibernético.",
-      "Rodada das 18h de 01/01/2027 (lote 5 + prioridade muito alta): Fundação SOS Mata Atlântica respondeu HTTP 502. FAPEMAT editais sem a lista no HTML. SIGFAPEMAT só mostra login. Prosas sem o feed de editais no HTML. TJMT Rosário Oeste: PDF do DJE-MT respondeu 503. DAAD segue na página provisória do ataque cibernético."
+      "Rodada das 18h de 01/01/2027 (lote 5 + prioridade muito alta): Fundação SOS Mata Atlântica respondeu HTTP 502. FAPEMAT editais sem a lista no HTML. SIGFAPEMAT só mostra login. Prosas sem o feed de editais no HTML. TJMT Rosário Oeste: PDF do DJE-MT respondeu 503. DAAD segue na página provisória do ataque cibernético.",
+      "Rodada das 21h de 01/01/2027 (lote 6): o DJE-MT respondeu 503, inclusive o PDF do edital de Rosário Oeste. SIGFAPEMAT só com login. Prosas sem o feed de editais no HTML. PNUD Brasil respondeu 403 no acesso direto e foi lido por outra ferramenta. IPHAN lido pelos dados embutidos. A pasta de chamamento de 2026 do MAPA respondeu 503. Documento da chamada do BID sobre turismo respondeu 403; chamada não incluída. DAAD segue na página provisória do ataque cibernético (Stand 21.12.2026). TJMT Barra do Garças mantida aberta e a confirmar, sem data final oficial."
     ],
     "blocos_tematicos": [
       {
@@ -3109,6 +3110,10 @@
       {
         "data": "2027-01-01",
         "descricao": "Rodada das 18h de 01/01/2027 (lote 5 + portais de prioridade muito alta): nenhuma oportunidade nova, prorrogada ou encerrada. TJMT Barra do Garças mantida aberta e a confirmar: a notícia oficial segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; as notícias do TJMT seguem até 30/12/2026; o DJE-MT respondeu 503. Reconferidos sem mudança de prazo: DAAD artistas e arquitetos (site ainda no aviso do ciberataque, a confirmar), IWT Challenge Fund Evidence Round 12 (até 15/02/2027, a confirmar quanto à liderança da UNEMAT) e TJMT Rosário Oeste (a confirmar; DJE-MT respondeu 503). Varridos os 29 portais do lote 5 e os 14 de prioridade muito alta. No FUNIR, a seleção Finep de subvenção para cooperativas de reciclagem já está descartada por ser restrita a empresas. No Transferegov, nenhum programa de MT com fim a partir de 01/01/2027. 63 abertas / 93 descartadas."
+      },
+      {
+        "data": "2027-01-01",
+        "descricao": "Rodada das 21h de 01/01/2027 (lote 6): nenhuma oportunidade nova, prorrogada ou encerrada. TJMT Barra do Garças mantida aberta e a confirmar: a notícia oficial segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; as notícias do TJMT seguem até 30/12/2026 e janeiro de 2027 ainda não tem notícia; o DJE-MT respondeu 503. Reconferidos sem mudança de prazo: DAAD artistas e arquitetos (página provisória do ataque cibernético, Stand 21.12.2026, a confirmar), IWT Challenge Fund Evidence Round 12 (aberto, prazo em 15/02/2027, a confirmar quanto à liderança da UNEMAT) e TJMT Rosário Oeste (a confirmar; PDF do DJE-MT respondeu 503). Varridos os 29 portais do lote 6. No BID, a chamada de pesquisa sobre turismo segue aberta até 01/02/2027, mas o documento respondeu 403 e a elegibilidade não foi confirmada. No Transferegov, 1133 registros de programas de 2026 disponibilizados para MT, sem programa com fim a partir de 01/01/2027 e sem programa de 2027. 63 abertas / 93 descartadas."
       }
     ],
     "rodizio": {
@@ -3154,8 +3159,8 @@
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
         "data": "2027-01-01",
-        "hora": "18:00",
-        "lote": 5,
+        "hora": "21:00",
+        "lote": 6,
         "novas": 0
       }
     },
