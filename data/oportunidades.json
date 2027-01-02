@@ -2,7 +2,7 @@
   "metadados": {
     "titulo": "Radar de financiamento externo da UNEMAT",
     "orgao_proponente": "NICAP — Núcleo de Inteligência e Captação de Recursos da UNEMAT",
-    "data_referencia": "2027-01-01",
+    "data_referencia": "2027-01-02",
     "fuso_usuario": "America/Cuiaba",
     "nota_prazos": "Datas avulsas estão no formato AAAA-MM-DD. Quando a hora foi publicada, o prazo entra em ISO 8601 com fuso: horário de Brasília (UTC-3) nos editais federais e de Mato Grosso (UTC-4) na chamada da Energisa MT, esta última a confirmar no edital. Prazos de chamadas europeias estão em horário da Europa Central (UTC+1) com a conversão para Brasília e Cuiabá no campo prazo_texto. Oportunidades com fluxo_continuo=true não têm prazo (campo prazo nulo).",
     "page": "https://cursor.com/canvas/store-9b524586-4624-4dec-983d-6b03d10f6da3/c946a906-7dd8-4111-b1fc-5c7202811729",
@@ -65,11 +65,12 @@
         "varredura_2026-12-31_1500": 0,
         "varredura_2026-12-31_1800": 0,
         "varredura_2026-12-31_2100": 0,
-        "varredura_2027-01-01_0600": 0
+        "varredura_2027-01-01_0600": 0,
+        "varredura_2027-01-02_0600": 0
       },
       "portais_por_acesso": {
-        "carregou": 149,
-        "parcial": 28
+        "carregou": 150,
+        "parcial": 27
       },
       "portais_por_lote": {
         "1": 30,
@@ -353,78 +354,78 @@
         "prioridade": "Muito alta",
         "url": "https://www.finep.gov.br/oportunidades",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): a página de oportunidades e a lista pública de chamadas foram lidas. A lista pública tem os mesmos 481 registros da leitura de 31/12 (18h), sem chamada nova. As chamadas abertas já conhecidas (PRONINC e pesquisa clínica para o SUS) seguem no radar. COOPERAMAIS Tecnologia ICT continua marcada como aberta na lista, mas já foi avaliada e descartada. A 5ª chamada Finep-RCN segue restrita a projetos com Selo Eureka. Sem chamada nova aderente.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Página e lista pública da Finep lidas: 481 registros, sem inclusão ou mudança relevante desde 01/01. PRONINC e pesquisa clínica para o SUS já estão no radar.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": true,
         "lote": 3,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "FAPEMAT",
         "prioridade": "Muito alta",
         "url": "https://www.fapemat.mt.gov.br/pt/editais_1",
         "acesso": "parcial",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): a página de editais carregou, mas não mostra lista de editais abertos. As notícias seguem até 31/12/2026, com o balanço de recursos para instituições de Ciência e Tecnologia de MT, sem edital novo de submissão.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): A página monitorada mostra apenas as abas Abertos, Encerrados e Resultado. A aba Abertos lista somente Laboratórios Multiusuários, Centelha 3 e PIETec, já descartados. Notícia mais recente: 31/12/2026.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": null,
         "lote": 4,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Transferegov",
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/transferegov/pt-br",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): portal institucional carregou. A API pública trouxe 1133 registros de programas de 2026 disponibilizados para MT (610 ids distintos). Nenhum tem fim de recebimento de proposta, de emenda ou de beneficiário específico a partir de 01/01/2027; o fim mais tardio é 31/12/2026. Não há programa de 2027 disponibilizado para MT.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Portal institucional carregou; notícias sobre Ordem de Pagamento de Parcerias e nova API de dados abertos. Nenhum programa aberto identificado na API.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": null,
         "lote": 6,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Transferegov (API pública)",
         "prioridade": "Muito alta",
         "url": "https://api-publica.transferegov.gestao.gov.br/discricionarias/todos-programas?uf_programa=MT&sit_programa=DISPONIBILIZADO",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): a API pública trouxe 1133 registros de programas de 2026 disponibilizados para MT (610 ids distintos). Nenhum tem fim de recebimento de proposta, de emenda ou de beneficiário específico a partir de 01/01/2027; o fim mais tardio é 31/12/2026. Não há programa de 2027 disponibilizado para MT.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): API respondeu. Nenhum programa para MT com situação de prazo não expirado; nenhum programa de 2027.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
-        "chamada_aberta_aderente": true,
+        "chamada_aberta_aderente": false,
         "lote": 2,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "CAPES",
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/capes/pt-br/assuntos/editais-e-resultados-capes",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): a lista de editais abertos é igual à de 31/12 (18h) e repete programas já registrados ou já avaliados, inclusive o Edital 32/2026 de novação, já descartado. Sem edital novo aderente.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Lista de editais abertos repete programas já registrados ou avaliados. A Rede Nordeste, ainda listada, encerrou propostas em 30/11/2026; o estudo de ingressantes é destinado a alunos individuais.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": true,
         "lote": 3,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "CNPq",
         "prioridade": "Muito alta",
         "url": "https://www.gov.br/cnpq/pt-br/chamadas/abertas-para-submissao",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): a lista de chamadas abertas é igual à de 31/12 (18h) e traz 35, 31, 37, 23, 39, 22, 38, 36, 27, 40, 32 e 33/2026, todas já no radar ou em descartadas. Nenhuma chamada nova.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Doze chamadas abertas: 35, 31, 37, 23, 39, 22, 38, 36, 27, 40, 32 e 33/2026, todas já registradas ou descartadas. Notícia mais recente do CNPq em 28/12/2026.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": true,
         "lote": 4,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "MCTI",
@@ -444,26 +445,26 @@
         "prioridade": "Muito alta",
         "url": "https://sigfap.fapemat.mt.gov.br/",
         "acesso": "parcial",
-        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a página inicial do SIGFAPEMAT só mostra login; sem lista pública de editais.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Somente tela de login; não há lista pública de editais.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": null,
         "lote": 6,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "SECITECI",
         "prioridade": "Alta",
         "url": "https://www.secitec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (09h, horário de Cuiabá): a lista de 2026 segue com o edital de incubação de startups, já descartado, e processos seletivos de alunos e de professores. Sem edital novo de fomento aderente.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Editais de 2026: incubação de startups, já descartada, credenciamento de profissionais e seleções de alunos. Sem edital novo de fomento.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": false,
         "lote": 2,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "SUDECO",
@@ -507,14 +508,14 @@
         "nome": "Diário Oficial da União",
         "prioridade": "Alta",
         "url": "https://www.in.gov.br/",
-        "acesso": "parcial",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): a raiz redireciona para a Imprensa Nacional. Sem chamada nova aderente identificada na página inicial.",
+        "acesso": "carregou",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Raiz redireciona para a Imprensa Nacional. Seções 1 e 3 sem itens em 01/01 e 02/01/2027. Na edição de 31/12/2026, o aviso do MEC sobre Mais Professores busca entidades para conceder descontos a docentes, sem financiamento.",
         "grupo_tematico": "Portais prioritários (fontes gerais)",
         "idioma": "pt",
         "bloco": "t2u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "CONFAP",
@@ -611,13 +612,13 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/aneel/pt-br/assuntos/programa-de-eficiencia-energetica/chamadas-publicas",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página explicativa sobre chamadas públicas do PEE; não lista chamada atual.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Página explicativa sobre chamadas públicas do PEE; não lista chamada atual.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "ANP – Investimentos em PD&I",
@@ -713,13 +714,13 @@
         "prioridade": "Baixa",
         "url": "https://desafios.enap.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): a página mostra navegação institucional, concursos e cursos; sem desafio de fomento novo aderente.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): O endereço mostra o portal geral da Enap, com concursos e cursos. O link interno de chamadas públicas do LIIA retornou 404.",
         "grupo_tematico": "Setoriais (energia, inovação, indústria, redes)",
         "idioma": "pt",
         "bloco": "t7u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "FUNBIO",
@@ -765,13 +766,13 @@
         "prioridade": "Alta",
         "url": "https://fundacaogrupoboticario.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página inicial institucional; sem edital atual identificado.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Página inicial com notícias institucionais e ambientais; sem edital atual identificado.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Fundação Amazônia Sustentável – FAS",
@@ -791,26 +792,26 @@
         "prioridade": "Alta",
         "url": "https://rem.sema.mt.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (12h, horário de Cuiabá): página institucional do REM MT lida por acesso alternativo; notícias de novembro e dezembro, sem chamada aberta nova.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Consulta direta interrompida; leitura alternativa abriu o portal. Notícia mais recente em 14/12/2026; sem chamada aberta identificada.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
         "lote": 3,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "SEMA — editais de aquisições e contratos",
         "prioridade": "Alta",
         "url": "https://www.sema.mt.gov.br/site/index.php/unidades-administrativas/aquisicoes-e-contratos/editais",
         "acesso": "parcial",
-        "observacao": "Em 01/01/2027 (15h, horário de Cuiabá): o curl falhou (conexão interrompida). A leitura alternativa abriu a página de editais, sem lista de editais nem chamada de fomento.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Consulta direta falhou por certificado; leitura alternativa mostrou somente contatos, sem lista de editais.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": null,
         "lote": 4,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "MMA — chamamentos públicos",
@@ -843,13 +844,13 @@
         "prioridade": "Alta",
         "url": "https://serrapilheira.org/todas-as-chamadas/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): a 10ª Chamada de Ciência e a chamada colaborativa 2026 já estão registradas ou avaliadas. Sem chamada nova aderente.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): A 10ª Chamada Pública de Ciência segue no radar; chamada colaborativa e Formação em Ecologia Quantitativa 2027 já descartadas. Nenhuma chamada mais recente no topo da lista.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": true,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "FunBEA",
@@ -920,13 +921,13 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/ana/pt-br/assuntos/acontece-na-ana/chamada-publica-para-selecao-de-bolsas",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página de chamadas de bolsas; sem chamada aberta nova aderente identificada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Chamadas de bolsistas ANA/CNPq apresentadas como encerradas.",
         "grupo_tematico": "Meio ambiente, biodiversidade e clima (eixo prioritário)",
         "idioma": "pt",
         "bloco": "t8u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Amazônia+10",
@@ -959,26 +960,26 @@
         "prioridade": "Média",
         "url": "https://www.fundacaomt.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página institucional de pesquisa agropecuária; sem edital de fomento identificado.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Página institucional de pesquisa agropecuária; sem edital de fomento identificado.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": null,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Embrapa",
         "prioridade": "Média",
         "url": "https://www.embrapa.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página inicial com notícias institucionais; sem chamada de fomento nova identificada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Notícias de pesquisa agropecuária; o edital mencionado é de licenciamento de produtores de sementes ou mudas.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "FAMATO",
@@ -1010,13 +1011,13 @@
         "prioridade": "Média",
         "url": "https://aprosoja.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página inicial institucional; sem edital identificado.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Página institucional sobre produção agrícola; link para Prêmio Aprosoja, sem edital de fomento identificado na página inicial.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "AMPA",
@@ -1074,26 +1075,26 @@
         "prioridade": "Média",
         "url": "https://www.sedec.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): conteúdo igual ao da leitura anterior. Editais listados são de 2026, incluindo chamamento de artesanato e pregões; sem chamada nova aderente.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Editais listados, o mais recente de 18/06/2026: chamamento de artesanato e pregões antigos.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
         "lote": 5,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "CONAB",
         "prioridade": "Baixa",
         "url": "https://www.gov.br/conab/pt-br/acesso-a-informacao/licitacoes-e-contratos/editais-de-chamamento",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): listas de chamamentos de contratação ou credenciamento; sem fomento novo aderente à UNEMAT.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Índice por unidade estadual. Nas páginas de Mato Grosso e da Matriz foram vistos chamamentos de contratação e credenciamento; nenhum com data de 2027.",
         "grupo_tematico": "Agronegócio, agricultura familiar e desenvolvimento rural",
         "idioma": "pt",
         "bloco": "t9u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "OCB-MT",
@@ -1139,13 +1140,13 @@
         "prioridade": "Alta",
         "url": "https://fbb.org.br/editais-de-projetos/editais-publicos/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): a página informa que ainda não há editais públicos abertos.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Informa que ainda não há editais públicos abertos. Reflorestar e Rio Doce estão com inscrições encerradas.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Fundação Maria Emília",
@@ -1229,13 +1230,13 @@
         "prioridade": "Média",
         "url": "https://fundacaomariacecilia.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página inicial com publicações sobre primeira infância; sem edital identificado.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Página inicial com publicações sobre primeira infância; sem edital identificado.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "BrazilFoundation",
@@ -1306,13 +1307,13 @@
         "prioridade": "Baixa",
         "url": "https://www.institutovotorantim.org.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página institucional; sem edital identificado.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Página institucional; sem edital de fomento identificado.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Fundação Grupo Volkswagen",
@@ -1357,26 +1358,26 @@
         "prioridade": "Alta",
         "url": "https://www3.seduc.mt.gov.br/editais",
         "acesso": "parcial",
-        "observacao": "Em 01/01/2027 (15h, horário de Cuiabá): o curl falhou com conexão interrompida; a leitura alternativa da página de editais retornou 504.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): a página de editais não abriu (conexão interrompida e HTTP 504). Nenhum endereço substituto foi encontrado.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": null,
         "lote": 4,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "SETASC",
         "prioridade": "Média",
         "url": "https://www.setasc.mt.gov.br/editais",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): editais de chamamento para entidades sociais sem fins lucrativos e convocações de conselhos; sem chamada nova aderente à UNEMAT.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Conteúdo igual ao de 01/01/2027: chamamentos para entidades sociais, convocações de conselhos e cadastro de instituições de direitos humanos.",
         "grupo_tematico": "Educação, inclusão social e desenvolvimento humano",
         "idioma": "pt",
         "bloco": "t10u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Ministério da Saúde – DECIT",
@@ -1408,26 +1409,26 @@
         "prioridade": "Alta",
         "url": "https://saude.mt.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): página inicial da Secretaria de Saúde, com notícias até 30/12/2026; sem edital de fomento novo identificado.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Notícias até 30/12/2026 sobre serviços de saúde; sem edital de fomento identificado.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
         "chamada_aberta_aderente": false,
         "lote": 6,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "PPSUS",
         "prioridade": "Alta",
         "url": "https://www.gov.br/saude/pt-br/composicao/sectics/ppsus",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página descritiva do programa PPSUS; sem chamada aberta identificada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Página descritiva do PPSUS; sem chamada aberta identificada.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "pt",
         "bloco": "t11u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Fiocruz",
@@ -1511,13 +1512,13 @@
         "prioridade": "Baixa",
         "url": "https://fic.nih.gov/Funding/NonNIH/Pages/default.aspx",
         "acesso": "parcial",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): o diretório Non-NIH Funding Opportunities carregou; sem oportunidade nova aderente identificada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Lido em inglês. O diretório informa que não há oportunidades correspondentes aos critérios exibidos.",
         "grupo_tematico": "Saúde, medicina e pesquisa aplicada ao SUS",
         "idioma": "en",
         "bloco": "t11u",
         "chamada_aberta_aderente": null,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "FIOTEC",
@@ -1601,13 +1602,13 @@
         "prioridade": "Média",
         "url": "https://www.daad-brasil.org/pt/bolsas/busca/",
         "acesso": "parcial",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): o curl falhou (conexão interrompida). A leitura alternativa mostrou o aviso do DAAD sobre o ciberataque de 17/12/2026; as páginas seguem com o aviso, sem busca de bolsas disponível.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Consulta direta interrompida. A leitura alternativa, em alemão, mostra o aviso sobre o ciberataque de 17/12/2026 (atualização 21/12/2026); busca de bolsas indisponível. O DAAD já tem uma chamada no radar, não reconferida hoje.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "de/en/pt",
         "bloco": "t12u",
         "chamada_aberta_aderente": null,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "British Council",
@@ -1678,13 +1679,13 @@
         "prioridade": "Baixa",
         "url": "https://www.fao.org/home/en/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página inicial com notícias institucionais; sem chamada de fomento identificada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Lido em inglês; notícias institucionais, sem chamada de fomento identificada.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en/es/fr",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "UNESCO",
@@ -1768,13 +1769,13 @@
         "prioridade": "Média",
         "url": "https://www.darwininitiative.org.uk/how-to-apply/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): a página de candidatura segue referindo a Round 32, já encerrada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Lido em inglês: Round 32 está encerrada e já consta nas descartadas.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t12u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Grants.gov",
@@ -1832,78 +1833,78 @@
         "prioridade": "Muito alta",
         "url": "https://produtos.prosas.com.br/editais",
         "acesso": "parcial",
-        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): a central carregou a apresentação, mas o feed de editais não veio no HTML. Sem chamada nova confirmada por esse portal.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): A central mostra apenas a apresentação e o carregamento do feed. O feed do blog retornou 404.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": null,
         "lote": 6,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Capta (ISPN) — oportunidades e editais abertos",
         "prioridade": "Muito alta",
         "url": "https://capta.org.br/fontes-de-financiamento/oportunidades/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): agregador. O conteúdo é o mesmo da leitura anterior, salvo o hash do e-mail ofuscado. Itens visíveis são fluxo contínuo de OSC (Impactarte) e chamamento para aldeias indígenas. Sem chamada nova aderente à UNEMAT.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Agregador com chamadas para organizações da sociedade civil, comunidades tradicionais e regiões específicas; nenhuma chamada nova aderente.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": null,
         "lote": 3,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "FomentaBR",
         "prioridade": "Muito alta",
         "url": "https://www.fomentabr.org/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): a página inicial não lista editais no HTML; a API de chamadas respondeu com 649 registros, e a descoberta mais recente é de 17/12/2026. As chamadas listadas já estão no radar, são de fundações de outros estados, ou restritas. Sem chamada nova aderente.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): HTML inicial vazio, mas a API pública retornou os mesmos 649 registros de 01/01, sem alterações.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": null,
         "lote": 2,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "FUNIR — Radar de Oportunidades (Ubá-MG)",
         "prioridade": "Muito alta",
         "url": "https://funir.mg.gov.br/servicos/radar-de-oportunidades",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): agregador, páginas 1 a 6 lidas (54 oportunidades). Em relação a 31/12 (18h), saiu da primeira página a chamada de vídeos da 16ª Mostra Circuito Tela Verde, encerrada em 31/12/2026 e sem repasse financeiro, e entrou a seleção Finep de subvenção para cooperativas de reciclagem, até 25/03/2027, já descartada porque a subvenção é restrita a empresas. As páginas 2 a 6 são iguais às da rodada das 15h. Nenhuma chamada nova aderente confirmada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Lidas as seis páginas, com 54 oportunidades. As páginas 2 a 6 estão iguais às de 01/01. A maioria dos itens é restrita; Ambev Brasilidades 2027 não inclui MT. PRONINC já está no radar.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": true,
         "lote": 4,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Grant Office Unicamp — chamadas abertas",
         "prioridade": "Muito alta",
         "url": "https://prp.unicamp.br/grant-office/oportunidades/chamadas-abertas/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): agregador. Conteúdo igual ao da leitura de 31/12 (18h). As chamadas listadas já estão no radar, são da FAPESP/São Paulo ou restritas a grantees. Sem chamada nova aderente.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Chamadas já conhecidas, da FAPESP ou restritas a beneficiários anteriores; nenhum item novo identificado.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": true,
         "lote": 2,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "EURAXESS Latin America and the Caribbean",
         "prioridade": "Muito alta",
         "url": "https://euraxess.ec.europa.eu/worldwide/lac",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (21h, horário de Cuiabá): lido em inglês: destaca o cofinanciamento de FAPs brasileiras para MSCA Staff Exchanges 2027, já no radar, e uma chamada de cotutela de tese com instituição suíça. Sem chamada institucional nova aderente confirmada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Lido em inglês. Mantém o destaque do cofinanciamento das FAPs para MSCA Staff Exchanges 2027, já no radar. O destaque novo é sobre o European Research Day 2026 em Nova Délhi, um evento.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "en",
         "bloco": "t37u",
         "chamada_aberta_aderente": true,
         "lote": 6,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "FAPESP — chamadas de propostas",
@@ -1923,13 +1924,13 @@
         "prioridade": "Alta",
         "url": "https://www.firjan.com.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): notícias institucionais; sem fomento novo aderente.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Notícias e serviços institucionais, voltados principalmente à indústria do Rio de Janeiro.",
         "grupo_tematico": "Agregadores e observatórios de oportunidades",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Meu Fomento",
@@ -1949,26 +1950,26 @@
         "prioridade": "Muito alta",
         "url": "https://www.tjmt.jus.br/noticias",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (18h, horário de Cuiabá): as notícias de dezembro de 2026 seguem até 30/12/2026 e janeiro de 2027 ainda não tem notícia. Não há edital novo de prestações pecuniárias nem retificação de Barra do Garças ou de Rosário Oeste. O aviso de Vera já está em descartadas, porque o edital veda instituições de ensino superior.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): TJMT: 140 notícias de dezembro de 2026, até 30/12, iguais às de ontem; janeiro de 2027 ainda sem notícias. DJEN sem novo edital de prestações pecuniárias. A API do DJE-MT retornou 503. A reabertura da JUVAM/Cuiabá, registrada até 29/01/2027, não apresentou alteração nas fontes lidas.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": true,
         "lote": 2,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "MPMT",
         "prioridade": "Alta",
         "url": "https://www.mpmt.mp.br/",
         "acesso": "parcial",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página inicial institucional sem edital novo de destinação de recursos. O Banco de Projetos não respondeu nesta rodada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Notícias até 30/12/2026, sem edital novo de destinação de recursos. BAPRE abriu por leitura alternativa e mostra apenas estrutura institucional, sem edital ou prazo de cadastro.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": null,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "MPT-MT (PRT 23ª Região) — editais de destinação de recursos ou bens",
@@ -2039,26 +2040,26 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/saju/editais-e-convenios",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página informativa sobre contratos de repasse, TEDs e MROSC; sem edital aberto novo.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Índice informativo sobre contratos de repasse, TEDs e MROSC. A subpágina de editais excedeu o tempo de resposta.",
         "grupo_tematico": "Poder Judiciário, Ministério Público e fundos especiais",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "SECEL-MT — editais de cultura",
         "prioridade": "Alta",
         "url": "https://www.secel.mt.gov.br/editais-de-cultura",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): os primeiros editais, 51 e 39/2026, de 21/12/2026, já estão em descartadas; os demais listados também já foram avaliados. Sem edital novo aderente.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Editais mais recentes são os de 21/12/2026 (51 e 39/2026), já descartados; os demais primeiros itens também já foram avaliados.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Ministério do Esporte — ações e programas",
@@ -2129,13 +2130,13 @@
         "prioridade": "Média",
         "url": "https://www.gov.br/ancine/pt-br/fsa/chamadas-publicas-capa",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): capa das chamadas do FSA; sem chamada nova aderente identificada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Capa e lista de chamadas em andamento lidas; os prazos de inscrição listados são de 2025 e 2026.",
         "grupo_tematico": "Cultura, esporte, turismo e patrimônio",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "SALIC (Lei Rouanet)",
@@ -2167,13 +2168,13 @@
         "prioridade": "Alta",
         "url": "https://iomat.mt.gov.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): edições mais recentes continuam sendo o nº 29.387, de 30/12/2026 (ordinária, Extra e Extra 2). Não há edição de 31/12/2026 nem de 01/01/2027 listada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Edições mais recentes continuam sendo o nº 29.387, de 30/12/2026 (ordinária, Extra e Extra 2).",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "PNCP — Portal Nacional de Contratações Públicas (inteligência)",
@@ -2244,13 +2245,13 @@
         "prioridade": "Alta",
         "url": "https://www.gov.br/igualdaderacial/pt-br/assuntos/editais",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página de editais modificada em 16/12/2026; as chamadas CNPq/MIR já estão no radar. Sem edital novo.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Índice, editais de fomento e de educação lidos. CNPq/MIR já estão no radar; demais editais são para terreiros ou lideranças individuais.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": true,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Ministério dos Povos Indígenas — editais abertos",
@@ -2321,13 +2322,13 @@
         "prioridade": "Média",
         "url": "https://www12.senado.leg.br/orcamento/sigabrasil",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): portal de consulta orçamentária; não é lista de editais.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Portal de consulta orçamentária; não publica lista de editais.",
         "grupo_tematico": "Governo, desenvolvimento regional e políticas públicas",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Transferegov (API pública) — Transferências Especiais",
@@ -2372,13 +2373,13 @@
         "prioridade": "Média",
         "url": "https://www.ukri.org/opportunity/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): o funding finder lista oportunidades, e as mais recentes seguem exigindo organização sediada no Reino Unido. Sem chamada nova aderente confirmada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Lido em inglês. Dez oportunidades mais recentes, a última publicada em 23/12/2026; as descrições de elegibilidade exibidas exigem organização no Reino Unido.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "en",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "Belmont Forum — open opportunities",
@@ -2436,13 +2437,13 @@
         "prioridade": "Baixa",
         "url": "https://www.auf.org/appels-a-propositions/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): o curl retornou 403; a leitura alternativa abriu a página. As chamadas abertas são regionais ou de candidatura individual/parceiros (Femme Francophone Entrepreneure, transformação pedagógica, desafio do Marrocos, PIMEF) e não são fomento aderente novo para a UNEMAT.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Consulta direta retornou 403; leitura alternativa em francês abriu quatro chamadas, as mesmas de ontem: regionais, individuais ou para parceiros do PIMEF.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "fr",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "CYTED — convocatoria Redes Temáticas",
@@ -2462,13 +2463,13 @@
         "prioridade": "Média",
         "url": "https://oei.int/oficinas/brasil/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): notícias institucionais; sem edital aberto identificado.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Lido em espanhol; notícias institucionais até 18/12/2026, sem edital aberto identificado.",
         "grupo_tematico": "Organismos internacionais e fundos estrangeiros",
         "idioma": "es",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "JICA Brasil",
@@ -2590,13 +2591,13 @@
         "prioridade": "Baixa",
         "url": "https://nic.br/",
         "acesso": "carregou",
-        "observacao": "Em 01/01/2027 (06h, horário de Cuiabá): página institucional; sem chamada de fomento nova identificada.",
+        "observacao": "Em 02/01/2027 (06h, horário de Cuiabá): Notícias institucionais. Há chamada do CGI.br para atividades autogestionadas do Dia Zero do 17º Fórum da Internet no Brasil; não é financiamento.",
         "grupo_tematico": "Tecnologia, créditos computacionais e infraestrutura",
         "idioma": "pt",
         "bloco": "t37u",
         "chamada_aberta_aderente": false,
         "lote": 1,
-        "verificado_em": "2027-01-01"
+        "verificado_em": "2027-01-02"
       },
       {
         "nome": "LNCC — SINAPAD/SDumont, chamada de propostas de uso",
@@ -3114,6 +3115,10 @@
       {
         "data": "2027-01-01",
         "descricao": "Rodada das 21h de 01/01/2027 (lote 6): nenhuma oportunidade nova, prorrogada ou encerrada. TJMT Barra do Garças mantida aberta e a confirmar: a notícia oficial segue informando apenas o prazo de 30 dias úteis, sem data-calendário final; as notícias do TJMT seguem até 30/12/2026 e janeiro de 2027 ainda não tem notícia; o DJE-MT respondeu 503. Reconferidos sem mudança de prazo: DAAD artistas e arquitetos (página provisória do ataque cibernético, Stand 21.12.2026, a confirmar), IWT Challenge Fund Evidence Round 12 (aberto, prazo em 15/02/2027, a confirmar quanto à liderança da UNEMAT) e TJMT Rosário Oeste (a confirmar; PDF do DJE-MT respondeu 503). Varridos os 29 portais do lote 6. No BID, a chamada de pesquisa sobre turismo segue aberta até 01/02/2027, mas o documento respondeu 403 e a elegibilidade não foi confirmada. No Transferegov, 1133 registros de programas de 2026 disponibilizados para MT, sem programa com fim a partir de 01/01/2027 e sem programa de 2027. 63 abertas / 93 descartadas."
+      },
+      {
+        "data": "2027-01-02",
+        "descricao": "Rodada das 06h de 02/01/2027 (lote 1, com os portais de prioridade muito alta e o núcleo do governo de Mato Grosso): nenhuma oportunidade nova, prorrogada ou encerrada. TJMT Barra do Garças mantida aberta e a confirmar: o edital e as notícias oficiais seguem informando apenas o prazo de 30 dias úteis, sem data-calendário final; as notícias do TJMT seguem até 30/12/2026 e janeiro de 2027 ainda não tem notícia; o DJE-MT respondeu 503. Reconferidos sem mudança de prazo: DAAD artistas e arquitetos (página provisória do ataque cibernético, Stand 21.12.2026, a confirmar), IWT Challenge Fund Evidence Round 12 (aberto, prazo em 15/02/2027, a confirmar quanto à liderança da UNEMAT) e TJMT Rosário Oeste (a confirmar; PDF do DJE-MT respondeu 503). Reconferidos em fluxo contínuo, sem mudança: LNCC/SINAPAD, CNPEM/LNLS Sirius, CNPEM/Biominas Banco de Moléculas, AWS Cloud Credit for Research e Google Cloud research credits. Varridos os 30 portais do lote 1, os 14 de prioridade muito alta e o núcleo estadual (FAPEMAT, SIGFAPEMAT, SECITECI, SEDUC, SES, SEMA, SEDEC, SETASC, SECEL e IOMAT). A SEDUC não abriu (HTTP 504). No radar da FUNIR, o canal permanente de patrocínios da CAIXA foi revisto e não foi incluído, como nas rodadas anteriores. No Transferegov, nenhum programa de MT com fim a partir de 02/01/2027 e nenhum programa de 2027. 63 abertas / 93 descartadas."
       }
     ],
     "rodizio": {
@@ -3158,9 +3163,9 @@
       },
       "atualizado_em": "2026-12-16",
       "ultima_rodada": {
-        "data": "2027-01-01",
-        "hora": "21:00",
-        "lote": 6,
+        "data": "2027-01-02",
+        "hora": "06:00",
+        "lote": 1,
         "novas": 0
       }
     },
@@ -4737,7 +4742,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2027-01-01",
+      "verificado_em": "2027-01-02",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -4969,7 +4974,7 @@
           "data": null
         }
       ],
-      "verificado_em": "2027-01-01",
+      "verificado_em": "2027-01-02",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5032,7 +5037,7 @@
       "proponente_unemat": "Pesquisador(a) da UNEMAT como coordenador(a) da proposta, submetida no JEMS (SBC) com o formulário do LNCC.",
       "link_edital_pdf": "https://sdumont.lncc.br/formularios/SDumont_Formulario_de_Proposta.pdf",
       "etapas": [],
-      "verificado_em": "2026-12-26",
+      "verificado_em": "2027-01-02",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5095,7 +5100,7 @@
       "proponente_unemat": "Pesquisador(a) da UNEMAT com experiência em síncrotron, com proposta no SAU Online após contato com o gestor da linha.",
       "link_edital_pdf": "https://lnls.cnpem.br/call-for-proposals-for-commissioning-experiments/",
       "etapas": [],
-      "verificado_em": "2026-12-26",
+      "verificado_em": "2027-01-02",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5166,7 +5171,7 @@
       "proponente_unemat": "Pesquisador(a) da UNEMAT com acesso ao patrimônio genético cadastrado no SisGen, com inscrição pelo formulário do SAU Online.",
       "link_edital_pdf": "https://pages.cnpem.br/edital-banco-moleculas/wp-content/uploads/sites/203/2025/09/Edital-Banco-de-Moleculas.pdf",
       "etapas": [],
-      "verificado_em": "2026-12-26",
+      "verificado_em": "2027-01-02",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5236,7 +5241,7 @@
       "proponente_unemat": "Docente, pesquisador(a) ou pós-graduando(a) da UNEMAT, com e-mail institucional @unemat.br, em candidatura individual.",
       "link_edital_pdf": "https://aws.amazon.com/government-education/research-and-technical-computing/cloud-credit-for-research/faqs/",
       "etapas": [],
-      "verificado_em": "2026-12-26",
+      "verificado_em": "2027-01-02",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -5376,7 +5381,7 @@
       "proponente_unemat": "Docente, pós-doutorando(a) ou doutorando(a) da UNEMAT, em candidatura individual pelo formulário do programa, com conta de faturamento Google Cloud própria do projeto.",
       "link_edital_pdf": "https://support.google.com/google-cloud-higher-ed/answer/10724468?hl=en",
       "etapas": [],
-      "verificado_em": "2026-12-26",
+      "verificado_em": "2027-01-02",
       "prorrogado": false,
       "prazo_original": null
     },
@@ -6514,7 +6519,7 @@
           "data": "2027-09-01"
         }
       ],
-      "verificado_em": "2027-01-01",
+      "verificado_em": "2027-01-02",
       "prorrogado": false,
       "prazo_original": null
     },
